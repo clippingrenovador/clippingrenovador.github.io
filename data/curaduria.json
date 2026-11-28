@@ -1,152 +1,45 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
-  {
-   "texto": "Según La Nación, dirigentes de distintos espacios opositores analizaron la construcción de una agenda común para enfrentar a Javier Milei en las elecciones de 2027. Urgente24 mencionó a Guillermo Michel entre los participantes.",
-   "fuentes": [
-    "6df130903ab8",
-    "2cb3b5d12aa4"
-   ]
-  },
-  {
-   "texto": "Diario Voces informó que el peronismo mantendrá las PASO en la provincia de Buenos Aires, mientras a nivel nacional avanza su suspensión.",
-   "fuentes": [
-    "206cd559b5c3",
-    "79abdb1ea13f"
-   ]
-  },
-  {
-   "texto": "Sergio Massa anticipó en Córdoba que la propuesta electoral del peronismo incluirá un capítulo sobre inteligencia artificial, empleo y producción, según Infobae.",
-   "fuentes": [
-    "df080cfd8645"
-   ]
-  },
-  {
-   "texto": "El intendente de Tres Arroyos, Pablo Garate, y el gobernador Axel Kicillof entregaron 120 viviendas a vecinos del distrito.",
-   "fuentes": [
-    "4f5ff1512eb1",
-    "3b20f253c971"
-   ]
-  }
+  {"texto": "Según TN, Sergio Massa imagina una interna digital para dirimir candidaturas del peronismo frente a Axel Kicillof, en el marco del debate por la suspensión de las PASO.", "fuentes": ["7de2246d32e4", "27c20717825a"]},
+  {"texto": "El senador bonaerense Sebastián Galmarini cuestionó la política exterior del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar a la presentación argentina sobre Malvinas.", "fuentes": ["1c20ed83d2ad"]},
+  {"texto": "Malena Galmarini volvió a criticar la gestión del intendente de Tigre, Julio Zamora, mientras distintos medios informaron el acercamiento de Zamora al gobernador Axel Kicillof.", "fuentes": ["4a9dd5030773", "06ee7a5f29c7"]},
+  {"texto": "El intendente de Tres Arroyos, Pablo Garate, recibió a su par de Malvinas Argentinas, Leo Nardini, y advirtió que el municipio triplicó la ayuda social ante la crisis.", "fuentes": ["210a7656ba70", "17b7e289ba97"]}
  ],
  "retirar": [],
  "temas": [
-  {
-   "id": "oposicion-agenda-comun",
-   "titulo": "Dirigentes opositores analizaron una agenda común frente a Milei rumbo a 2027",
-   "resumen": "Según La Nación, dirigentes de la oposición analizaron la posible construcción de una agenda común para derrotar a Javier Milei en las elecciones de 2027. Urgente24 mencionó entre los participantes a Martín Lousteau, Guillermo Michel, Gabriel Katopodis y Emilio Monzó, y Prensa Libre describió el encuentro como un debate entre la oposición peronista y radical.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    "6df130903ab8",
-    "2cb3b5d12aa4"
-   ],
-   "otras": [
-    "31fe3878be2a",
-    "75d6ccf6d063"
-   ]
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: Massa advirtió que al Gobierno todavía le falta Diputados",
-   "resumen": "Tras la media sanción en el Senado de la suspensión de las PASO, Sergio Massa cuestionó el festejo del Gobierno y advirtió que todavía debe conseguir los votos en Diputados, según BorderPeriodismo y La Noticia Web. Diario Voces informó que el peronismo mantendrá las primarias en la provincia de Buenos Aires. La Nación analizó cuánto beneficia a Milei la suspensión y Perfil planteó quién financiaría una interna del PJ.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "79abdb1ea13f",
-    "1c1cd7306b8b",
-    "206cd559b5c3"
-   ],
-   "otras": [
-    "eff7dec79101",
-    "b77d89e9b792",
-    "3edc00cca2c0",
-    "af9b138f3f7c",
-    "4095d2f7ada0",
-    "fe9032fff24d",
-    "4077098ee1a3",
-    "0a7d39d4352c",
-    "420a24c20d6d",
-    "8a4a9a754ff5"
-   ]
-  },
-  {
-   "id": "garate-tres-arroyos",
-   "titulo": "Tres Arroyos: Garate y Kicillof entregaron 120 viviendas",
-   "resumen": "El intendente de Tres Arroyos, Pablo Garate, y el gobernador Axel Kicillof entregaron 120 viviendas a vecinos del distrito. Según Código Baires, Garate dejó abierta la puerta a buscar la reelección; en declaraciones radiales había señalado que las definiciones para 2027 no corresponden a este año.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    "4f5ff1512eb1",
-    "3b20f253c971",
-    "e4446236bb0c"
-   ],
-   "otras": [
-    "74e1ff22add9"
-   ]
-  },
-  {
-   "id": "chacabuco-golia",
-   "titulo": "Chacabuco: Golía presentó un tractor municipal y habló del año electoral",
-   "resumen": "El intendente de Chacabuco, Darío Golía, presentó un nuevo tractor adquirido por el municipio y se realizan gestiones para el regreso del Rally Federal, según Chacabuco en Red. Chacabuquero informó que Golía hizo un guiño hacia el año electoral.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    "f75255a7ed91",
-    "5feb9fd21960",
-    "3243996bb3a4"
-   ],
-   "otras": [
-    "e7a036f0dc37"
-   ]
-  },
-  {
-   "id": "san-fernando-fate-litio",
-   "titulo": "Planta de baterías de litio en el predio de Fate: crece el rechazo en San Fernando",
-   "resumen": "Zona Norte Diario informó que crece el rechazo a la planta de baterías de litio que Aluar busca instalar en el predio de Fate, en San Fernando. Según InfoBAN, Alejandro Crespo afirmó que Madanes Quintanilla busca expulsarlos de Fate por ese negocio.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "1b223b366df9",
-    "ae7451570689"
-   ],
-   "otras": []
-  }
+  {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: la “interna digital” que imagina Massa y el debate en el peronismo",
+   "resumen": "Según TN, Sergio Massa imagina una “interna digital” para definir candidaturas frente a Axel Kicillof si se suspenden las PASO. Tras la media sanción en el Senado, Massa había advertido que al Gobierno todavía le faltan los votos de Diputados. 617 News y Agencia Noticias Argentinas analizaron cómo resolvería el PJ su interna sin primarias, y El Litoral informó que el Gobierno incluyó la reforma electoral en el temario de sesiones extraordinarias.",
+   "tono": "mixto", "dirigentes": ["Sergio Massa"],
+   "principales": ["7de2246d32e4", "79abdb1ea13f", "27c20717825a"],
+   "otras": ["ca9832332368", "78289f472ce5", "cd6cc5a5b47a", "a7b3c0cbea95", "a69373dc2bee", "206cd559b5c3", "eff7dec79101", "b77d89e9b792"]},
+  {"id": "galmarini-malvinas", "titulo": "Malvinas: Sebastián Galmarini criticó la política exterior tras el fallo del Tribunal del Mar",
+   "resumen": "Sebastián Galmarini publicó en Zona Norte Diario la columna “La soberanía no puede quedar en manos de la improvisación”. En sus redes calificó el rechazo del Tribunal Internacional del Derecho del Mar a la presentación argentina como un grave retroceso para la soberanía sobre las Islas Malvinas. La diputada Marina Dorotea también cuestionó al Gobierno por el tema.",
+   "tono": "neutro", "dirigentes": ["Sebastián Galmarini", "Marina Dorotea"],
+   "principales": ["1c20ed83d2ad"], "otras": []},
+  {"id": "malena-galmarini-tigre", "titulo": "Malena Galmarini evalúa volver a ser candidata en Tigre y critica a Zamora",
+   "resumen": "Malena Galmarini criticó la gestión del intendente Julio Zamora y afirmó “No aguantamos más”, según Que Pasa Web. En días anteriores había dicho que está pensando “seriamente” en volver a ser candidata a intendenta de Tigre, según La Noticia Web.",
+   "tono": "positivo", "dirigentes": ["Malena Galmarini"],
+   "principales": ["4a9dd5030773", "4eed8dada59f"], "otras": []},
+  {"id": "zamora-kicillof-tigre", "titulo": "Tigre: Julio Zamora se acerca a Kicillof",
+   "resumen": "Diputados Bonaerenses informó que Axel Kicillof suma como aliado al intendente de Tigre, Julio Zamora. Grupo La Provincia lo describió como un aliado con cuentas pendientes con Massa, y DataClave señaló que el respaldo del gobernador podría complicar la unidad del PJ en el distrito.",
+   "tono": "negativo", "dirigentes": ["Sergio Massa"],
+   "principales": ["06ee7a5f29c7", "43a7c7211406", "4e1a3dfd4070"], "otras": ["300fd8f6b4bf"]},
+  {"id": "garate-tres-arroyos", "titulo": "Tres Arroyos: Garate recibió a Nardini y advirtió por la crisis",
+   "resumen": "El intendente de Tres Arroyos, Pablo Garate, recorrió el distrito junto al intendente de Malvinas Argentinas, Leo Nardini, según La Voz del Pueblo y LU24. En declaraciones a La Brújula 24, Garate dijo que no ve la recuperación económica y que el municipio triplicó la ayuda social. Días antes había entregado 120 viviendas junto al gobernador Axel Kicillof.",
+   "tono": "positivo", "dirigentes": ["Pablo Garate"],
+   "principales": ["210a7656ba70", "17b7e289ba97", "46df52dfe5fc"], "otras": ["6474ce1d8ef5", "4f5ff1512eb1"]},
+  {"id": "chacabuco-golia", "titulo": "Chacabuco: Golía sumó maquinaria y anunció obras",
+   "resumen": "El intendente de Chacabuco, Darío Golía, presentó nueva maquinaria para el Parque Vial, según Diario Democracia. Infonoroeste informó la firma de la obra eléctrica para la Quinta 1010 y el anuncio del mejorado de una calle. Chacabuquero había señalado que Golía hizo un guiño hacia el año electoral.",
+   "tono": "positivo", "dirigentes": ["Darío Golía"],
+   "principales": ["37634000686c", "079e30e31235", "f75255a7ed91"], "otras": ["5feb9fd21960"]}
  ],
  "redes": [
-  {
-   "url": "https://x.com/felipemromeroo/status/2126537427154276770",
-   "autor": "@felipemromeroo",
-   "nota": "Sobre la reconstrucción federal del peronismo."
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2126471026972520717",
-   "autor": "@marinadorotea",
-   "nota": "Sobre la inversión en educación, ciencia y tecnología."
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2126295307612831801",
-   "autor": "@DiegoGiuliano",
-   "nota": "Sobre los fondos universitarios en el Presupuesto 2027."
-  }
+  {"url": "https://x.com/SebasGalmarini/status/2126696117572173968", "autor": "@SebasGalmarini", "nota": "Sobre el rechazo del Tribunal del Derecho del Mar a la presentación argentina por Malvinas."},
+  {"url": "https://x.com/SebasGalmarini/status/2126657197664878911", "autor": "@SebasGalmarini", "nota": "Crítica al Gobierno por el revés en Malvinas."},
+  {"url": "https://x.com/marinadorotea/status/2126657770216927563", "autor": "@marinadorotea", "nota": "Sobre la soberanía territorial y los recursos naturales."},
+  {"url": "https://x.com/MichelGuilleOK/status/2126058925124694261", "autor": "@MichelGuilleOK", "nota": "Sobre las medidas antidumping y el empleo en Tierra del Fuego."},
+  {"url": "https://x.com/ceciliamoreauok/status/2126077572429521082", "autor": "@ceciliamoreauok", "nota": "Sobre las votaciones del oficialismo en Diputados."}
  ],
- "entrevistas": [
-  {
-   "video_id": "g6M2f6m3bEA"
-  },
-  {
-   "video_id": "oFEeRoHKfdI"
-  },
-  {
-   "video_id": "H2lxMFOIWbA"
-  }
- ]
+ "entrevistas": [{"video_id": "JxqoyF4ZGYg"}]
 }
