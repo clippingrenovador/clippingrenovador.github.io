@@ -2,81 +2,383 @@
  "desde": "2026-11-22",
  "hasta": "2026-11-28",
  "claves": [
-  {"texto": "El Senado dio media sanción a la reforma electoral que suspende las PASO. Sergio Massa advirtió que el Gobierno «se apura si celebra», porque todavía falta la votación en la Cámara de Diputados.", "fuentes": ["523fdbcb6555", "efe08b092cdd"]},
-  {"texto": "Según Infobae, Cristina Kirchner expuso su acuerdo con Sergio Massa mientras Axel Kicillof sigue un camino paralelo. Cristina y Máximo Kirchner desmintieron una frase contra el gobernador que le había atribuido Clarín.", "fuentes": ["2a31815b6e7d", "37b20e430bc8", "d61524d97436"]},
-  {"texto": "En Córdoba, Massa participó del cierre del foro «IA y políticas públicas» y anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre inteligencia artificial, empleo y producción.", "fuentes": ["df080cfd8645", "4cc1f381f26d"]},
-  {"texto": "Según una encuesta de Analogías publicada por El Destape, Axel Kicillof y Sergio Massa le ganarían a Javier Milei en un eventual balotaje, por 6 y 2,4 puntos respectivamente.", "fuentes": ["7d3ba4124022", "858a70771fd1"]},
-  {"texto": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles. En el Congreso, la oposición consiguió 11 billones de pesos para las universidades en el Presupuesto 2027.", "fuentes": ["c0a3d515f035", "b20f87a4ee03", "1d5567a825b4"]}
+  {
+   "texto": "El Senado dio media sanción a la reforma electoral que suspende las PASO. Sergio Massa advirtió que el Gobierno «se apura si celebra», porque todavía falta la votación en la Cámara de Diputados.",
+   "fuentes": [
+    "523fdbcb6555",
+    "efe08b092cdd"
+   ]
+  },
+  {
+   "texto": "Ante la suspensión de las PASO, el senador Sergio Uñac propuso que el peronismo defina sus candidaturas de 2027 en «seis superdomingos»: internas en seis domingos sucesivos, uno por región (NEA, NOA, Cuyo, Centro, AMBA y Sur). Según TN, Sergio Massa imagina una interna digital.",
+   "fuentes": [
+    "17e356996cc7",
+    "man-mdz-unac25",
+    "7de2246d32e4"
+   ]
+  },
+  {
+   "texto": "Según Infobae, Cristina Kirchner expuso su acuerdo con Sergio Massa mientras Axel Kicillof sigue un camino paralelo. Cristina y Máximo Kirchner desmintieron una frase contra el gobernador que le había atribuido Clarín.",
+   "fuentes": [
+    "2a31815b6e7d",
+    "37b20e430bc8",
+    "d61524d97436"
+   ]
+  },
+  {
+   "texto": "En Córdoba, Massa participó del cierre del foro «IA y políticas públicas» y anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre inteligencia artificial, empleo y producción.",
+   "fuentes": [
+    "df080cfd8645",
+    "4cc1f381f26d"
+   ]
+  },
+  {
+   "texto": "Según una encuesta de Analogías publicada por El Destape, Axel Kicillof y Sergio Massa le ganarían a Javier Milei en un eventual balotaje, por 6 y 2,4 puntos respectivamente.",
+   "fuentes": [
+    "7d3ba4124022",
+    "858a70771fd1"
+   ]
+  },
+  {
+   "texto": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles. En el Congreso, la oposición consiguió 11 billones de pesos para las universidades en el Presupuesto 2027.",
+   "fuentes": [
+    "c0a3d515f035",
+    "b20f87a4ee03",
+    "1d5567a825b4"
+   ]
+  }
  ],
  "temas": [
-  {"id": "semanal-paso", "titulo": "Suspensión de las PASO: media sanción en el Senado y advertencia de Massa",
+  {
+   "id": "semanal-paso",
+   "titulo": "Suspensión de las PASO: media sanción en el Senado y advertencia de Massa",
    "resumen": "El Senado dio media sanción a la reforma electoral que suspende las PASO, según La Noticia 1 y la diaria. En Cadena 3, Sergio Massa afirmó que el Gobierno «se apura si celebra» porque todavía falta la Cámara de Diputados, según La Política Online. Durante la semana, Infobae informó que el PJ busca consenso sobre cómo elegir a su candidato presidencial sin primarias, Cecilia Moreau afirmó que el peronismo irá unido con o sin PASO y Diario Voces informó que el peronismo mantendrá las PASO bonaerenses.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa", "Cecilia Moreau"],
-   "principales": ["efe08b092cdd", "523fdbcb6555", "a068c6006d9f"],
-   "otras": ["9e6cdc0731ec", "50e3a076ad18", "3a2a0b2f663e", "206cd559b5c3", "62b225f7d14e", "43835b940246", "eff7dec79101", "79abdb1ea13f"]},
-  {"id": "semanal-cristina-massa", "titulo": "Cristina Kirchner, Massa y Kicillof: el reordenamiento del peronismo",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa",
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    "efe08b092cdd",
+    "523fdbcb6555",
+    "a068c6006d9f"
+   ],
+   "otras": [
+    "9e6cdc0731ec",
+    "50e3a076ad18",
+    "3a2a0b2f663e",
+    "206cd559b5c3",
+    "62b225f7d14e",
+    "43835b940246",
+    "eff7dec79101",
+    "79abdb1ea13f"
+   ]
+  },
+  {
+   "id": "semanal-candidatos-sin-paso",
+   "titulo": "Sin PASO: las propuestas para elegir al candidato del peronismo",
+   "resumen": "El senador Sergio Uñac propuso que el Partido Justicialista defina sus candidaturas de 2027 en «seis superdomingos peronistas»: internas en seis domingos sucesivos, una por región (NEA, NOA, Cuyo, Centro, AMBA y Sur), con los candidatos recorriendo cada territorio, según El Intransigente, MDZ y Cronos Noticias. Según TN e Identidad Correntina, Sergio Massa imagina una interna digital para definir las candidaturas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "17e356996cc7",
+    "man-mdz-unac25",
+    "7de2246d32e4"
+   ],
+   "otras": [
+    "man-cronos-unac25",
+    "9ba5bee66515",
+    "fc8d6d20d11d",
+    "3eb461447649"
+   ]
+  },
+  {
+   "id": "semanal-cristina-massa",
+   "titulo": "Cristina Kirchner, Massa y Kicillof: el reordenamiento del peronismo",
    "resumen": "Según Infobae, Cristina Kirchner expuso su acuerdo con Sergio Massa mientras Axel Kicillof avanza por un camino paralelo. Clarín le atribuyó a la expresidenta la frase «Estoy harta de que Axel camine sobre mi cadáver», que Cristina y Máximo Kirchner desmintieron, según InfoPlatense. Fernando Galmarini afirmó que Cristina Kirchner respaldará una eventual candidatura presidencial de Massa en 2027, según Medios del Aire.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa"],
-   "principales": ["2a31815b6e7d", "37b20e430bc8", "d61524d97436"],
-   "otras": ["67747e0ea668", "3c332641d61c", "3511f54d981a", "c69a845116d1", "56529e8cf2d7", "eaf633fe6535"]},
-  {"id": "semanal-massa-cordoba-ia", "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
-   "resumen": "Sergio Massa participó en la FAMAF de la Universidad Nacional de Córdoba del cierre del foro «IA y políticas públicas» y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei, y Perfil, que reclamó por el presupuesto universitario.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["df080cfd8645", "b3615104d63d", "4cc1f381f26d"],
-   "otras": ["770d31e03e17", "7d58d8615059", "a88f0e4c0172", "5ae2c6c95697", "eca96be88289", "12c656631b2c"]},
-  {"id": "semanal-encuestas", "titulo": "Encuestas: Kicillof y Massa, por delante de Milei en un eventual balotaje",
-   "resumen": "Según una encuesta de Analogías publicada por El Destape, en un eventual balotaje Axel Kicillof le ganaría a Javier Milei por 6 puntos y Sergio Massa por 2,4. Clarín informó sobre una encuesta que midió a ambos frente a Milei, que llegó a Cristina Kirchner y sacudió la interna del PJ. Perfil difundió además una encuesta cordobesa según la cual, entre Kicillof y Massa, solo uno le ganaría con claridad a Milei.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["7d3ba4124022", "d8b319c8e1b4", "136fceec3120"],
-   "otras": ["858a70771fd1", "7d4585eb2fe8", "e8ee1649e448", "3c18a39113b4"]},
-  {"id": "semanal-interna-kicillof", "titulo": "Interna con Kicillof: gobernadores, reelección de intendentes y críticas de Grabois",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "2a31815b6e7d",
+    "37b20e430bc8",
+    "d61524d97436"
+   ],
+   "otras": [
+    "67747e0ea668",
+    "3c332641d61c",
+    "3511f54d981a",
+    "c69a845116d1",
+    "56529e8cf2d7",
+    "eaf633fe6535"
+   ]
+  },
+  {
+   "id": "semanal-interna-kicillof",
+   "titulo": "Interna con Kicillof: gobernadores, reelección de intendentes y críticas de Grabois",
    "resumen": "La Nación informó que la interna del peronismo también se disputa en las provincias, donde Axel Kicillof y Sergio Massa buscan sumar gobernadores de cara a 2027. Según Primera Página, el gobernador quiere habilitar la reelección indefinida de intendentes y Massa se opone. Mientras Kicillof encabezaba un acto con intendentes en La Plata, Alexis Guerrera buscó tender puentes, según La Noticia 1; en tanto, Juan Grabois calificó como «una falta de respeto a la memoria histórica» la imagen de Perón generada con inteligencia artificial que se usó en el acto de Massa, según La Noticia Web.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa", "Alexis Guerrera"],
-   "principales": ["c94454a76024", "839d08e09051", "91f1f87bb1d4"],
-   "otras": ["0937299e3f07", "e3b6d79d8e28", "c77ba61bcdaa", "3282e1905aad", "cd87041c2b62"]},
-  {"id": "semanal-respaldos-massa", "titulo": "Respaldos a Massa rumbo a 2027",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    "c94454a76024",
+    "839d08e09051",
+    "91f1f87bb1d4"
+   ],
+   "otras": [
+    "0937299e3f07",
+    "e3b6d79d8e28",
+    "c77ba61bcdaa",
+    "3282e1905aad",
+    "cd87041c2b62"
+   ]
+  },
+  {
+   "id": "semanal-encuestas",
+   "titulo": "Encuestas: Kicillof y Massa, por delante de Milei en un eventual balotaje",
+   "resumen": "Según una encuesta de Analogías publicada por El Destape, en un eventual balotaje Axel Kicillof le ganaría a Javier Milei por 6 puntos y Sergio Massa por 2,4. Clarín informó sobre una encuesta que midió a ambos frente a Milei, que llegó a Cristina Kirchner y sacudió la interna del PJ. Perfil difundió además una encuesta cordobesa según la cual, entre Kicillof y Massa, solo uno le ganaría con claridad a Milei.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "7d3ba4124022",
+    "d8b319c8e1b4",
+    "136fceec3120"
+   ],
+   "otras": [
+    "858a70771fd1",
+    "7d4585eb2fe8",
+    "e8ee1649e448",
+    "3c18a39113b4"
+   ]
+  },
+  {
+   "id": "semanal-massa-cordoba-ia",
+   "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
+   "resumen": "Sergio Massa participó en la FAMAF de la Universidad Nacional de Córdoba del cierre del foro «IA y políticas públicas» y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei, y Perfil, que reclamó por el presupuesto universitario.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "df080cfd8645",
+    "b3615104d63d",
+    "4cc1f381f26d"
+   ],
+   "otras": [
+    "770d31e03e17",
+    "7d58d8615059",
+    "a88f0e4c0172",
+    "5ae2c6c95697",
+    "eca96be88289",
+    "12c656631b2c"
+   ]
+  },
+  {
+   "id": "semanal-respaldos-massa",
+   "titulo": "Respaldos a Massa rumbo a 2027",
    "resumen": "El intendente de Villarino, Carlos Bevilacqua, respaldó a Sergio Massa para 2027 y pidió una fórmula que integre conurbano e interior, según Flipr.news y elsello.info, y Mario Giacobbe lo definió como «el mejor candidato a presidente que tiene el peronismo», según Letra P. Silvina García Larraburu se reunió con Massa y lo invitó a Bariloche, según Bache3000, y en Misiones Cacho Bárbaro anticipó que lo acompañará en 2027, según MisionesOnline. El gobernador de La Rioja, Ricardo Quintela, encabezó un encuentro con la juventud del Frente Renovador en la Ciudad de Buenos Aires, según Fenix951.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["133816723c74", "0886346b6fa6", "a7a6edbd8d16"],
-   "otras": ["a207ef31d5a3", "59e7003d429c", "e558699ac41e", "470e60bea70a", "2f5f215587ee", "d64309f75c82"]},
-  {"id": "semanal-presupuesto", "titulo": "Presupuesto 2027: fondos para universidades y planteos de los diputados del FR",
-   "resumen": "En el debate del Presupuesto 2027 en la Cámara de Diputados, la oposición impuso cambios y consiguió 11 billones de pesos para las universidades nacionales, según Radio LV11 y Border Periodismo; Infobae informó que el Gobierno buscará revertir ese aumento en el Senado. Guillermo Michel explicó su voto en contra del proyecto, según 0343.com.ar, y Diego Giuliano cuestionó la falta de fondos para Santa Fe, según La Capital. Cecilia Moreau exigió partidas específicas para discapacidad y salud, según Infobrisas, y criticó el rechazo al proyecto de endeudamiento familiar, según El Intransigente.",
-   "tono": "mixto", "dirigentes": ["Guillermo Michel", "Diego Giuliano", "Cecilia Moreau"],
-   "principales": ["1d5567a825b4", "d4e3ff66af85", "8d1967c5c22c"],
-   "otras": ["9437ed5e6679", "3bebba8d5d8d", "2c224417cd7b", "96a852c72de4", "52a8fbcc64ac"]},
-  {"id": "semanal-combustibles", "titulo": "Combustibles: media sanción al proyecto de Rasquetti sobre aviso de aumentos",
-   "resumen": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles, según Flipr.news y Provincia Noticias. La Nación había informado que la iniciativa, que obliga a anunciar con antelación las subas en los surtidores, enfrenta a Sergio Massa con las petroleras. Rasquetti defendió el proyecto y afirmó que las petroleras «le roban al consumidor», según La Noticia 1.",
-   "tono": "positivo", "dirigentes": ["Ayelén Rasquetti", "Sergio Massa"],
-   "principales": ["c0a3d515f035", "f33a329a1cd8", "3c633c8f08a4"],
-   "otras": ["5cad66ac8660", "1db9e02ec4bf", "b20f87a4ee03", "fceb7a7fd705"]},
-  {"id": "semanal-ludopatia", "titulo": "Ludopatía: Micaela Morán celebró la ley de prevención",
-   "resumen": "La exdiputada Micaela Morán celebró la ley de prevención de la ludopatía y regulación de las apuestas online, surgida de su proyecto, según Parlamentario, La Noticia 1 e InfoBAN. En el debate sobre apuestas online en la Cámara de Diputados bonaerense, Rubén Eslaiman mantuvo un enfrentamiento con el diputado del PRO Rovello, según Código Baires, La Noticia 1 y Flipr.news. El Frente Renovador bonaerense impulsa además la creación de una línea gratuita de asistencia para casos de ludopatía infantil, según Cronos Noticias y Flipr.news.",
-   "tono": "positivo", "dirigentes": ["Micaela Morán", "Rubén Eslaiman"],
-   "principales": ["ab9ec5e09f26", "f2ad3f04a162", "bd8af13853f3"],
-   "otras": ["4381b5391dae", "a25e326b8662", "ba5f3426e5e5", "3ce9c78f3cd0", "9377dc2c0952", "416e7dcd404e"]},
-  {"id": "semanal-tigre", "titulo": "Tigre: Malena Galmarini evalúa volver a ser candidata",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "133816723c74",
+    "0886346b6fa6",
+    "a7a6edbd8d16"
+   ],
+   "otras": [
+    "a207ef31d5a3",
+    "59e7003d429c",
+    "e558699ac41e",
+    "470e60bea70a",
+    "2f5f215587ee",
+    "d64309f75c82"
+   ]
+  },
+  {
+   "id": "semanal-presupuesto",
+   "titulo": "Diputados del FR: Presupuesto 2027, rutas y foro anti-Milei",
+   "resumen": "En el debate del Presupuesto 2027 en la Cámara de Diputados, la oposición impuso cambios y consiguió 11 billones de pesos para las universidades nacionales, según Radio LV11 y Border Periodismo; Infobae informó que el Gobierno buscará revertir ese aumento en el Senado. Guillermo Michel explicó su voto en contra del proyecto, según 0343.com.ar, y Diego Giuliano cuestionó la falta de fondos para Santa Fe, según La Capital. Cecilia Moreau exigió partidas específicas para discapacidad y salud, según Infobrisas, y criticó el rechazo al proyecto de endeudamiento familiar, según El Intransigente. Guillermo Michel integrará con Martín Lousteau, Emilio Monzó y Juliana Di Tullio un foro contra el programa de Milei en la UBA, según La Nación, y cuestionó al gobernador Rogelio Frigerio por la paralización de las obras viales en Entre Ríos, según 0343 Noticias.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau",
+    "Diego Giuliano",
+    "Guillermo Michel"
+   ],
+   "principales": [
+    "1d5567a825b4",
+    "d4e3ff66af85",
+    "8d1967c5c22c"
+   ],
+   "otras": [
+    "9437ed5e6679",
+    "3bebba8d5d8d",
+    "2c224417cd7b",
+    "96a852c72de4",
+    "52a8fbcc64ac",
+    "58fa89aec7d5",
+    "78f2c28e5152",
+    "d664eb701a4c",
+    "2cb3b5d12aa4"
+   ]
+  },
+  {
+   "id": "semanal-tigre",
+   "titulo": "Tigre: Malena Galmarini evalúa volver a ser candidata",
    "resumen": "Malena Galmarini cuestionó la gestión del intendente Julio Zamora, llamó a «recuperar el municipio» y dijo que está pensando «seriamente» en volver a ser candidata a intendenta de Tigre, según InfoBAN y NorteOnline. El Concejo Deliberante aprobó las ordenanzas preparatorias fiscal e impositiva 2027 con los votos del oficialismo y La Libertad Avanza y el rechazo del bloque del Frente Renovador, según La Noticia Web. Zamora, por su parte, afirmó que Axel Kicillof «es la mejor alternativa», según Urgente24.",
-   "tono": "mixto", "dirigentes": ["Malena Galmarini"],
-   "principales": ["36b249a73a0a", "7643c5fbd10c", "3841c9e1e28c"],
-   "otras": ["134ae93e196d", "4eed8dada59f", "5040c4b522e8", "ef683e736be4", "262758c5b3ed", "4e1a3dfd4070"]}
+   "tono": "mixto",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    "36b249a73a0a",
+    "7643c5fbd10c",
+    "3841c9e1e28c"
+   ],
+   "otras": [
+    "134ae93e196d",
+    "4eed8dada59f",
+    "5040c4b522e8",
+    "ef683e736be4",
+    "262758c5b3ed",
+    "4e1a3dfd4070"
+   ]
+  },
+  {
+   "id": "semanal-legislatura-bonaerense",
+   "titulo": "Legislatura bonaerense: combustibles y ludopatía",
+   "resumen": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles, según Flipr.news y Provincia Noticias. La Nación había informado que la iniciativa, que obliga a anunciar con antelación las subas en los surtidores, enfrenta a Sergio Massa con las petroleras. Rasquetti defendió el proyecto y afirmó que las petroleras «le roban al consumidor», según La Noticia 1. La exdiputada Micaela Morán celebró la ley de prevención de la ludopatía y regulación de las apuestas online, surgida de su proyecto, según Parlamentario, La Noticia 1 e InfoBAN. En el debate sobre apuestas online en la Cámara de Diputados bonaerense, Rubén Eslaiman mantuvo un enfrentamiento con el diputado del PRO Rovello, según Código Baires, La Noticia 1 y Flipr.news. El Frente Renovador bonaerense impulsa además la creación de una línea gratuita de asistencia para casos de ludopatía infantil, según Cronos Noticias y Flipr.news.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Ayelén Rasquetti",
+    "Micaela Morán",
+    "Rubén Eslaiman",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "c0a3d515f035",
+    "ab9ec5e09f26",
+    "f33a329a1cd8"
+   ],
+   "otras": [
+    "3c633c8f08a4",
+    "5cad66ac8660",
+    "1db9e02ec4bf",
+    "b20f87a4ee03",
+    "fceb7a7fd705",
+    "f2ad3f04a162",
+    "bd8af13853f3",
+    "4381b5391dae",
+    "a25e326b8662",
+    "ba5f3426e5e5",
+    "3ce9c78f3cd0",
+    "9377dc2c0952",
+    "416e7dcd404e"
+   ]
+  },
+  {
+   "id": "semanal-gestion",
+   "titulo": "Gestión: escuelas en San Fernando, viviendas en Tres Arroyos y obras en Chacabuco",
+   "resumen": "Juan Andreotti anunció obras en cinco escuelas de San Fernando durante el verano y comenzó la construcción de la nueva sede de la Universidad Nacional del Delta, según Grupo La Provincia y Clarín. En Tres Arroyos, Pablo Garate entregó 120 viviendas junto al gobernador Axel Kicillof. Darío Golía firmó un convenio para la red eléctrica y el alumbrado público de la Quinta 1010 en Chacabuco.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti",
+    "Pablo Garate",
+    "Darío Golía"
+   ],
+   "principales": [
+    "ea8423de5785",
+    "3b20f253c971",
+    "b973da6ebeaf"
+   ],
+   "otras": [
+    "8cf5b5630af0",
+    "66b3de74b1d3",
+    "4f5ff1512eb1",
+    "80df563ccf9d",
+    "bb46dc95e3ea"
+   ]
+  },
+  {
+   "id": "semanal-criticas",
+   "titulo": "Las críticas de la semana",
+   "resumen": "El presidente Javier Milei se burló de la recreación de Perón con inteligencia artificial en el acto de San Fernando, según El Intransigente. El diputado Fernando Iglesias preguntó si Massa y Kicillof repudiaron un homenaje a Santucho. Primera Página informó que Roberto Costa, que había pedido el voto por Massa, coordina ahora La Libertad Avanza.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "753a8a357c32",
+    "e4d6e21b8fa4",
+    "092c5a5b21c3"
+   ],
+   "otras": []
+  }
  ],
  "redes": [
-  {"url": "https://x.com/FrenteRenovador/status/2126429706740179064", "autor": "@FrenteRenovador", "nota": "Sobre la visita de Sergio Massa a Córdoba y el financiamiento de la universidad, la ciencia y la tecnología."},
-  {"url": "https://x.com/FrenteRenovador/status/2125681706858365306", "autor": "@FrenteRenovador", "nota": "Sobre la recesión técnica informada por el INDEC."},
-  {"url": "https://x.com/MichelGuilleOK/status/2125331169990398329", "autor": "@MichelGuilleOK", "nota": "Guillermo Michel, sobre la recesión."},
-  {"url": "https://x.com/ceciliamoreauok/status/2125772741248753906", "autor": "@ceciliamoreauok", "nota": "Cecilia Moreau reclamó partidas para la ley de Discapacidad en el Presupuesto 2027."},
-  {"url": "https://x.com/marinadorotea/status/2126202273453777074", "autor": "@marinadorotea", "nota": "La diputada Marina Dorotea Salzmann, sobre los fondos para las universidades en el Presupuesto 2027."},
-  {"url": "https://x.com/DiegoGiuliano/status/2126104990582534166", "autor": "@DiegoGiuliano", "nota": "Diego Giuliano, sobre los recursos de Santa Fe en el Presupuesto 2027."},
-  {"url": "https://x.com/RubenEslaiman/status/2126004798709199260", "autor": "@RubenEslaiman", "nota": "Rubén Eslaiman, sobre la aprobación del proyecto sobre ludopatía en Diputados bonaerense."},
-  {"url": "https://x.com/felipemromeroo/status/2125753285717930443", "autor": "@felipemromeroo", "nota": "Felipe Romero recibió al gobernador Ricardo Quintela en el ciclo de formación política de la juventud del FR."}
+  {
+   "url": "https://x.com/FrenteRenovador/status/2126429706740179064",
+   "autor": "@FrenteRenovador",
+   "nota": "Sobre la visita de Sergio Massa a Córdoba y el financiamiento de la universidad, la ciencia y la tecnología."
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2125681706858365306",
+   "autor": "@FrenteRenovador",
+   "nota": "Sobre la recesión técnica informada por el INDEC."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2125331169990398329",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel, sobre la recesión."
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2125772741248753906",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau reclamó partidas para la ley de Discapacidad en el Presupuesto 2027."
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2126202273453777074",
+   "autor": "@marinadorotea",
+   "nota": "La diputada Marina Dorotea Salzmann, sobre los fondos para las universidades en el Presupuesto 2027."
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2126104990582534166",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano, sobre los recursos de Santa Fe en el Presupuesto 2027."
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2126004798709199260",
+   "autor": "@RubenEslaiman",
+   "nota": "Rubén Eslaiman, sobre la aprobación del proyecto sobre ludopatía en Diputados bonaerense."
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2125753285717930443",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero recibió al gobernador Ricardo Quintela en el ciclo de formación política de la juventud del FR."
+  }
  ],
  "entrevistas": [
-  {"video_id": "g6M2f6m3bEA"},
-  {"video_id": "OBD695QwnYw", "titulo": "\"Estamos en emergencia política\", dijo el diputado nacional Diego Giuliano 💬", "canal": "Aire de Santa Fe"},
-  {"video_id": "PZ4kI9wtH2Y", "titulo": "Diego Giuliano sobre las PASO: “Milei resuelve las candidaturas en un ascensor”", "canal": "RADIO REALPOLITIK FM"},
-  {"video_id": "ouHwErVCoxo"},
-  {"video_id": "JxqoyF4ZGYg"},
-  {"video_id": "H2lxMFOIWbA"},
-  {"video_id": "HfD6qDT0OYo"}
+  {
+   "video_id": "g6M2f6m3bEA"
+  },
+  {
+   "video_id": "ouHwErVCoxo"
+  },
+  {
+   "video_id": "JxqoyF4ZGYg"
+  },
+  {
+   "video_id": "H2lxMFOIWbA"
+  },
+  {
+   "video_id": "HfD6qDT0OYo"
+  }
  ]
 }

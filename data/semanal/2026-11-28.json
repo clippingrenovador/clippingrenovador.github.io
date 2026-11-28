@@ -1,6 +1,6 @@
 {
  "id": "2026-11-28",
- "generado": "2026-11-28T08:44-03:00",
+ "generado": "2026-11-28T13:11-03:00",
  "titulo_semana": "Semana del 22 de noviembre al 28 de noviembre",
  "rango_dias": "22–28",
  "rango_mes": "nov",
@@ -15,6 +15,23 @@
     {
      "medio": "La Política Online",
      "url": "https://www.lapoliticaonline.com/politica/massa-el-gobierno-se-apura-si-celebra-paso-en-el-senado-falta-diputados/"
+    }
+   ]
+  },
+  {
+   "texto": "Ante la suspensión de las PASO, el senador Sergio Uñac propuso que el peronismo defina sus candidaturas de 2027 en «seis superdomingos»: internas en seis domingos sucesivos, uno por región (NEA, NOA, Cuyo, Centro, AMBA y Sur). Según TN, Sergio Massa imagina una interna digital.",
+   "fuentes": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/11/25/seis-superdomingos-peronistas-propuesta-sergio-unac-definir-candidatos-pj/"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/11/26/sergio-unac-propuso-seis-superdomingos-peronistas-para-definir-las-candidaturas-de-2027-1998227.html"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/11/28/los-limites-del-modelo-economico-de-milei-la-decision-de-bullrich-y-la-interna-digital-que-quiere-massa/"
     }
    ]
   },
@@ -157,6 +174,61 @@
    "cantidad_notas": 11
   },
   {
+   "id": "semanal-candidatos-sin-paso",
+   "titulo": "Sin PASO: las propuestas para elegir al candidato del peronismo",
+   "resumen": "El senador Sergio Uñac propuso que el Partido Justicialista defina sus candidaturas de 2027 en «seis superdomingos peronistas»: internas en seis domingos sucesivos, una por región (NEA, NOA, Cuyo, Centro, AMBA y Sur), con los candidatos recorriendo cada territorio, según El Intransigente, MDZ y Cronos Noticias. Según TN e Identidad Correntina, Sergio Massa imagina una interna digital para definir las candidaturas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "“Seis superdomingos peronistas”: la propuesta de Sergio Uñac para definir los candidatos del PJ",
+     "url": "https://elintransigente.com/2026/11/25/seis-superdomingos-peronistas-propuesta-sergio-unac-definir-candidatos-pj/",
+     "fecha": "2026-11-25T10:22-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "titulo": "Sergio Uñac propuso \"seis superdomingos peronistas\" para definir las candidaturas de 2027",
+     "url": "https://www.mdzol.com/politica/2026/11/26/sergio-unac-propuso-seis-superdomingos-peronistas-para-definir-las-candidaturas-de-2027-1998227.html",
+     "fecha": "2026-11-26T09:00-03:00",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "Los límites del modelo de Milei, la decisión de Bullrich y la “interna digital” que imagina Massa para enfrentar a Kicillof",
+     "url": "https://tn.com.ar/politica/2026/11/28/los-limites-del-modelo-economico-de-milei-la-decision-de-bullrich-y-la-interna-digital-que-quiere-massa/",
+     "fecha": "2026-11-28T05:29-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Cronos Noticias",
+     "url": "https://infocronos.com.ar/nota/59045/unac-planteo-realizar-seis-superdomingos-peronistas-para-definir-a-los-candidatos-del-pj/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/-se-vienen-los-superdomingos-peronistas-en-2027-_a6b07257c5e0aceca404117fb",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/46882_el-gobierno-negocia-la-suspensin-de-las-paso-y-massa-propone-una-interna-digital.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://pinamar24.com.ar/nota/2311202601462612/sergio-massa-impulsa-una-interna-virtual-con-reconocimiento-facial-para-definir-las-candidaturas-del-peronismo",
+     "dominio": "pinamar24.com.ar"
+    }
+   ],
+   "cantidad_notas": 7
+  },
+  {
    "id": "semanal-cristina-massa",
    "titulo": "Cristina Kirchner, Massa y Kicillof: el reordenamiento del peronismo",
    "resumen": "Según Infobae, Cristina Kirchner expuso su acuerdo con Sergio Massa mientras Axel Kicillof avanza por un camino paralelo. Clarín le atribuyó a la expresidenta la frase «Estoy harta de que Axel camine sobre mi cadáver», que Cristina y Máximo Kirchner desmintieron, según InfoPlatense. Fernando Galmarini afirmó que Cristina Kirchner respaldará una eventual candidatura presidencial de Massa en 2027, según Medios del Aire.",
@@ -222,6 +294,122 @@
    "cantidad_notas": 9
   },
   {
+   "id": "semanal-interna-kicillof",
+   "titulo": "Interna con Kicillof: gobernadores, reelección de intendentes y críticas de Grabois",
+   "resumen": "La Nación informó que la interna del peronismo también se disputa en las provincias, donde Axel Kicillof y Sergio Massa buscan sumar gobernadores de cara a 2027. Según Primera Página, el gobernador quiere habilitar la reelección indefinida de intendentes y Massa se opone. Mientras Kicillof encabezaba un acto con intendentes en La Plata, Alexis Guerrera buscó tender puentes, según La Noticia 1; en tanto, Juan Grabois calificó como «una falta de respeto a la memoria histórica» la imagen de Perón generada con inteligencia artificial que se usó en el acto de Massa, según La Noticia Web.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "La interna peronista también se disputa en las provincias: Kicillof y Massa buscan sumar gobernadores de cara a 2027",
+     "url": "https://www.lanacion.com.ar/politica/la-interna-peronista-tambien-se-disputa-en-las-provincias-kicillof-y-massa-buscan-sumar-gobernadores-nid23112026/",
+     "fecha": "2026-11-23T16:18-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "Kicillof quiere habilitar la reelección indefinida de intendentes, pero Massa se opone",
+     "url": "https://primerapagina.info/politica/kicillof-quiere-habilitar-la-reeleccion-indefinida-de-intendentes--pero-massa-se-opone_a6b05df1dcd25aee2889a987b",
+     "fecha": "2026-11-24T19:09-03:00",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "En medio de la interna, Kicillof encabeza acto en La Plata y Guerrera trata de tender puentes desde el massismo",
+     "url": "https://www.lanoticia1.com/noticia/en-medio-de-la-interna-kicillof-encabeza-acto-en-la-plata-y-guerrera-trata-de-tender-puentes-con-el-massismo",
+     "fecha": "2026-11-23T23:27-03:00",
+     "dominio": "lanoticia1.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Punto Capital Noticias",
+     "url": "https://www.puntocapitalnoticias.com/kicillof-reune-a-intendentes-en-la-plata-y-el-massismo-busca-recomponer-la-unidad-del-peronismo/",
+     "dominio": "puntocapitalnoticias.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603695/reelecciones-contra-reloj-kicillof-llega-a-diciembre-sin-acuerdo-y-con-los-inten",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/grabois-cruzo-el-acto-de-massa-por-el-peron-hecho-con-ia-es-una-falta-de-respeto-a-la-memoria-historica/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/grabois-bardeo-al-peron-hecho-con-ia-que-uso-massa_a6b0303fccd25aee288756a37",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Compacto Diario",
+     "url": "https://compactodiario.com.ar/kicillof-y-massa-la-lucha-por-el-liderazgo-peronista-se-intensifica-en-las-provincias/?amp=1",
+     "dominio": "compactodiario.com.ar"
+    }
+   ],
+   "cantidad_notas": 8
+  },
+  {
+   "id": "semanal-encuestas",
+   "titulo": "Encuestas: Kicillof y Massa, por delante de Milei en un eventual balotaje",
+   "resumen": "Según una encuesta de Analogías publicada por El Destape, en un eventual balotaje Axel Kicillof le ganaría a Javier Milei por 6 puntos y Sergio Massa por 2,4. Clarín informó sobre una encuesta que midió a ambos frente a Milei, que llegó a Cristina Kirchner y sacudió la interna del PJ. Perfil difundió además una encuesta cordobesa según la cual, entre Kicillof y Massa, solo uno le ganaría con claridad a Milei.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "Encuesta balotaje elecciones presidenciales Argentina 2027: Kicillof le gana a Milei por 6 puntos y Massa por 2,4, según Analogías",
+     "url": "https://www.eldestapeweb.com/politica/encuesta-balotaje-elecciones-presidenciales-argentina-2027-kicillof-le-gana-milei-6-puntos-massa-2-4-analogias-20261123115946?outputType=amp",
+     "fecha": "2026-11-23T12:01-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "La encuesta que le llegó a Cristina y sacudió la interna del PJ: Kicillof y Massa vs. Milei en el balotaje",
+     "url": "https://www.clarin.com/politica/encuesta-llego-cristina-sacudio-interna-pj-kicillof-massa-vs-milei-balotaje_0_myy9iqEAr9.html",
+     "fecha": "2026-11-25T06:01-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Entre Kicillof y Massa, solo uno le ganaría con claridad a Milei en un balotaje: qué dice una encuesta cordobesa",
+     "url": "https://www.perfil.com/cordoba/entre-kicillof-y-massa-solo-uno-le-ganaria-con-claridad-a-milei-en-un-balotaje-que-dice-una-encuesta-cordobesa-aOgPf1m9k75G",
+     "fecha": "2026-11-27T09:28-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603711/encuesta-milei-kicillof-massa-balotaje-2027-analogias",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://perfil.com/politica/una-encuesta-midio-a-milei-frente-a-kicillof-y-a-massa-en-un-eventual-balotaje-arCqj1T3SusA",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/otra-encuesta-dice-que-massa-le-ganaria-a-milei-en-un-balotaje",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/paso-aceleran-definiciones-peronismo-encuesta-ilusiona-202611270545",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "cantidad_notas": 7
+  },
+  {
    "id": "semanal-massa-cordoba-ia",
    "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
    "resumen": "Sergio Massa participó en la FAMAF de la Universidad Nacional de Córdoba del cierre del foro «IA y políticas públicas» y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei, y Perfil, que reclamó por el presupuesto universitario.",
@@ -285,122 +473,6 @@
     }
    ],
    "cantidad_notas": 9
-  },
-  {
-   "id": "semanal-encuestas",
-   "titulo": "Encuestas: Kicillof y Massa, por delante de Milei en un eventual balotaje",
-   "resumen": "Según una encuesta de Analogías publicada por El Destape, en un eventual balotaje Axel Kicillof le ganaría a Javier Milei por 6 puntos y Sergio Massa por 2,4. Clarín informó sobre una encuesta que midió a ambos frente a Milei, que llegó a Cristina Kirchner y sacudió la interna del PJ. Perfil difundió además una encuesta cordobesa según la cual, entre Kicillof y Massa, solo uno le ganaría con claridad a Milei.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "El Destape",
-     "titulo": "Encuesta balotaje elecciones presidenciales Argentina 2027: Kicillof le gana a Milei por 6 puntos y Massa por 2,4, según Analogías",
-     "url": "https://www.eldestapeweb.com/politica/encuesta-balotaje-elecciones-presidenciales-argentina-2027-kicillof-le-gana-milei-6-puntos-massa-2-4-analogias-20261123115946?outputType=amp",
-     "fecha": "2026-11-23T12:01-03:00",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "La encuesta que le llegó a Cristina y sacudió la interna del PJ: Kicillof y Massa vs. Milei en el balotaje",
-     "url": "https://www.clarin.com/politica/encuesta-llego-cristina-sacudio-interna-pj-kicillof-massa-vs-milei-balotaje_0_myy9iqEAr9.html",
-     "fecha": "2026-11-25T06:01-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Perfil",
-     "titulo": "Entre Kicillof y Massa, solo uno le ganaría con claridad a Milei en un balotaje: qué dice una encuesta cordobesa",
-     "url": "https://www.perfil.com/cordoba/entre-kicillof-y-massa-solo-uno-le-ganaria-con-claridad-a-milei-en-un-balotaje-que-dice-una-encuesta-cordobesa-aOgPf1m9k75G",
-     "fecha": "2026-11-27T09:28-03:00",
-     "dominio": "perfil.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/amp/603711/encuesta-milei-kicillof-massa-balotaje-2027-analogias",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://perfil.com/politica/una-encuesta-midio-a-milei-frente-a-kicillof-y-a-massa-en-un-eventual-balotaje-arCqj1T3SusA",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Noticias Urbanas",
-     "url": "https://www.noticiasurbanas.com.ar/otra-encuesta-dice-que-massa-le-ganaria-a-milei-en-un-balotaje",
-     "dominio": "noticiasurbanas.com.ar"
-    },
-    {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/politica/paso-aceleran-definiciones-peronismo-encuesta-ilusiona-202611270545",
-     "dominio": "eldestapeweb.com"
-    }
-   ],
-   "cantidad_notas": 7
-  },
-  {
-   "id": "semanal-interna-kicillof",
-   "titulo": "Interna con Kicillof: gobernadores, reelección de intendentes y críticas de Grabois",
-   "resumen": "La Nación informó que la interna del peronismo también se disputa en las provincias, donde Axel Kicillof y Sergio Massa buscan sumar gobernadores de cara a 2027. Según Primera Página, el gobernador quiere habilitar la reelección indefinida de intendentes y Massa se opone. Mientras Kicillof encabezaba un acto con intendentes en La Plata, Alexis Guerrera buscó tender puentes, según La Noticia 1; en tanto, Juan Grabois calificó como «una falta de respeto a la memoria histórica» la imagen de Perón generada con inteligencia artificial que se usó en el acto de Massa, según La Noticia Web.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa",
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    {
-     "medio": "La Nación",
-     "titulo": "La interna peronista también se disputa en las provincias: Kicillof y Massa buscan sumar gobernadores de cara a 2027",
-     "url": "https://www.lanacion.com.ar/politica/la-interna-peronista-tambien-se-disputa-en-las-provincias-kicillof-y-massa-buscan-sumar-gobernadores-nid23112026/",
-     "fecha": "2026-11-23T16:18-03:00",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Kicillof quiere habilitar la reelección indefinida de intendentes, pero Massa se opone",
-     "url": "https://primerapagina.info/politica/kicillof-quiere-habilitar-la-reeleccion-indefinida-de-intendentes--pero-massa-se-opone_a6b05df1dcd25aee2889a987b",
-     "fecha": "2026-11-24T19:09-03:00",
-     "dominio": "primerapagina.info"
-    },
-    {
-     "medio": "La Noticia 1",
-     "titulo": "En medio de la interna, Kicillof encabeza acto en La Plata y Guerrera trata de tender puentes desde el massismo",
-     "url": "https://www.lanoticia1.com/noticia/en-medio-de-la-interna-kicillof-encabeza-acto-en-la-plata-y-guerrera-trata-de-tender-puentes-con-el-massismo",
-     "fecha": "2026-11-23T23:27-03:00",
-     "dominio": "lanoticia1.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Punto Capital Noticias",
-     "url": "https://www.puntocapitalnoticias.com/kicillof-reune-a-intendentes-en-la-plata-y-el-massismo-busca-recomponer-la-unidad-del-peronismo/",
-     "dominio": "puntocapitalnoticias.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/amp/603695/reelecciones-contra-reloj-kicillof-llega-a-diciembre-sin-acuerdo-y-con-los-inten",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/grabois-cruzo-el-acto-de-massa-por-el-peron-hecho-con-ia-es-una-falta-de-respeto-a-la-memoria-historica/",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "Bardeo.news",
-     "url": "https://bardeo.news/politica/grabois-bardeo-al-peron-hecho-con-ia-que-uso-massa_a6b0303fccd25aee288756a37",
-     "dominio": "bardeo.news"
-    },
-    {
-     "medio": "Compacto Diario",
-     "url": "https://compactodiario.com.ar/kicillof-y-massa-la-lucha-por-el-liderazgo-peronista-se-intensifica-en-las-provincias/?amp=1",
-     "dominio": "compactodiario.com.ar"
-    }
-   ],
-   "cantidad_notas": 8
   },
   {
    "id": "semanal-respaldos-massa",
@@ -469,13 +541,13 @@
   },
   {
    "id": "semanal-presupuesto",
-   "titulo": "Presupuesto 2027: fondos para universidades y planteos de los diputados del FR",
-   "resumen": "En el debate del Presupuesto 2027 en la Cámara de Diputados, la oposición impuso cambios y consiguió 11 billones de pesos para las universidades nacionales, según Radio LV11 y Border Periodismo; Infobae informó que el Gobierno buscará revertir ese aumento en el Senado. Guillermo Michel explicó su voto en contra del proyecto, según 0343.com.ar, y Diego Giuliano cuestionó la falta de fondos para Santa Fe, según La Capital. Cecilia Moreau exigió partidas específicas para discapacidad y salud, según Infobrisas, y criticó el rechazo al proyecto de endeudamiento familiar, según El Intransigente.",
+   "titulo": "Diputados del FR: Presupuesto 2027, rutas y foro anti-Milei",
+   "resumen": "En el debate del Presupuesto 2027 en la Cámara de Diputados, la oposición impuso cambios y consiguió 11 billones de pesos para las universidades nacionales, según Radio LV11 y Border Periodismo; Infobae informó que el Gobierno buscará revertir ese aumento en el Senado. Guillermo Michel explicó su voto en contra del proyecto, según 0343.com.ar, y Diego Giuliano cuestionó la falta de fondos para Santa Fe, según La Capital. Cecilia Moreau exigió partidas específicas para discapacidad y salud, según Infobrisas, y criticó el rechazo al proyecto de endeudamiento familiar, según El Intransigente. Guillermo Michel integrará con Martín Lousteau, Emilio Monzó y Juliana Di Tullio un foro contra el programa de Milei en la UBA, según La Nación, y cuestionó al gobernador Rogelio Frigerio por la paralización de las obras viales en Entre Ríos, según 0343 Noticias.",
    "tono": "mixto",
    "dirigentes": [
-    "Guillermo Michel",
+    "Cecilia Moreau",
     "Diego Giuliano",
-    "Cecilia Moreau"
+    "Guillermo Michel"
    ],
    "principales": [
     {
@@ -525,131 +597,29 @@
      "medio": "Rosario3",
      "url": "https://www.rosario3.com/politica/diego-giuliano-a-santa-fe-se-la-defiende-con-hechos-20261126-0069.html",
      "dominio": "rosario3.com"
-    }
-   ],
-   "cantidad_notas": 8
-  },
-  {
-   "id": "semanal-combustibles",
-   "titulo": "Combustibles: media sanción al proyecto de Rasquetti sobre aviso de aumentos",
-   "resumen": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles, según Flipr.news y Provincia Noticias. La Nación había informado que la iniciativa, que obliga a anunciar con antelación las subas en los surtidores, enfrenta a Sergio Massa con las petroleras. Rasquetti defendió el proyecto y afirmó que las petroleras «le roban al consumidor», según La Noticia 1.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Ayelén Rasquetti",
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Flipr.news",
-     "titulo": "PBA: Diputados dio media sanción al proyecto de Rasquetti para informar los cambios en el precio de los combustibles",
-     "url": "https://flipr.com.ar/buenos-aires/conurbano/norteonline/pba-diputados-dio-media-sancion-al-proyecto-de-rasquetti-para-informar-los-cambios-en-el-precio-de-los-combustibles/",
-     "fecha": "2026-11-27T11:19-03:00",
-     "dominio": "flipr.com.ar"
     },
     {
      "medio": "La Nación",
-     "titulo": "Un proyecto que obliga a anunciar con antelación las subas en surtidores enfrenta a Massa con las petroleras",
-     "url": "https://www.lanacion.com.ar/economia/un-proyecto-que-obliga-a-anunciar-las-subas-en-surtidores-tres-dias-antes-enfrenta-a-massa-con-las-nid24112026/",
-     "fecha": "2026-11-24T18:10-03:00",
+     "url": "https://www.lanacion.com.ar/politica/lousteau-monzo-michel-di-tullio-ferraro-y-katopodis-en-un-foro-anti-milei-en-la-uba-nid23112026/",
      "dominio": "lanacion.com.ar"
     },
     {
-     "medio": "Provincia Noticias",
-     "titulo": "Diputados dio media sanción a un proyecto de Massa para controlar las subas en los combustibles",
-     "url": "https://provincianoticias.com.ar/nota/23022/diputados-dio-media-sancion-a-un-proyecto-de-massa-para-controlar-las-subas-en-los-combustibles/",
-     "fecha": "2026-11-26T21:11-03:00",
-     "dominio": "provincianoticias.com.ar"
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/entre-rios/michel-sobre-la-paralisis-de-las-obras-viales-frigerio-es-milei-tambien-con-el-desastre-de-las-rutas_1795360380",
+     "dominio": "0343.com.ar"
+    },
+    {
+     "medio": "19640 Noticias",
+     "url": "https://19640noticias.com/contenido/105137/guillermo-michel-recesion-industria-tierra-del-fuego-ley-19640",
+     "dominio": "19640noticias.com"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/lousteau-michel-katopodis-monzo-ferraro-di-tullio-y-avelluto-la-union-hace-la-fuerza-n637657/amp",
+     "dominio": "urgente24.com"
     }
    ],
-   "otras": [
-    {
-     "medio": "La Noticia 1",
-     "url": "https://www.lanoticia1.com/noticia/le-roban-al-consumidor-rasquetti-cruzo-a-las-petroleras-y-defendio-su-proyecto-para-regular-los-aumentos",
-     "dominio": "lanoticia1.com"
-    },
-    {
-     "medio": "Codigo Baires",
-     "url": "https://www.codigobaires.com.ar/2026-11-24/combustibles-rasquetti-cruzo-a-las-petroleras-por-los-aumentos-y-defendio-su-proyecto-252039/",
-     "dominio": "codigobaires.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/comercial/ayelen-rasquetti-impulsa-una-mayor-transparencia-en-los-precios-de-los-combustibles-y-busca-poner-limites-a-los-aumentos-sorpresivos.-admGe3V9i8LJ",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/amp/603682/combustibles-avanza-el-proyecto-bonaerense-sobre-informacion-de-precios-y-crece-",
-     "dominio": "grupolaprovincia.com"
-    }
-   ],
-   "cantidad_notas": 7
-  },
-  {
-   "id": "semanal-ludopatia",
-   "titulo": "Ludopatía: Micaela Morán celebró la ley de prevención",
-   "resumen": "La exdiputada Micaela Morán celebró la ley de prevención de la ludopatía y regulación de las apuestas online, surgida de su proyecto, según Parlamentario, La Noticia 1 e InfoBAN. En el debate sobre apuestas online en la Cámara de Diputados bonaerense, Rubén Eslaiman mantuvo un enfrentamiento con el diputado del PRO Rovello, según Código Baires, La Noticia 1 y Flipr.news. El Frente Renovador bonaerense impulsa además la creación de una línea gratuita de asistencia para casos de ludopatía infantil, según Cronos Noticias y Flipr.news.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Micaela Morán",
-    "Rubén Eslaiman"
-   ],
-   "principales": [
-    {
-     "medio": "Parlamentario",
-     "titulo": "Micaela Morán celebró la ley contra la ludopatía: “Se podrá actuar desde el Estado, la sociedad civil y las familias”",
-     "url": "https://www.parlamentario.com/2026/11/27/micaela-moran-celebro-la-ley-contra-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias/",
-     "fecha": "2026-11-27T02:07-03:00",
-     "dominio": "parlamentario.com"
-    },
-    {
-     "medio": "La Noticia 1",
-     "titulo": "Ley de prevención de la ludopatía: \"Se podrá actuar desde el estado, la sociedad civil y las familias\", destacó la exdiputada Micaela Morán",
-     "url": "https://www.lanoticia1.com/noticia/ley-de-prevencion-de-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias-destaco-la-exdiputada-micaela-moran",
-     "fecha": "2026-11-26T16:00-03:00",
-     "dominio": "lanoticia1.com"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Eslaiman cruzó a Rovello por Angelici y hubo amenaza de piñas",
-     "url": "https://www.codigobaires.com.ar/2026-11-26/eslaiman-cruzo-a-rovello-por-angelici-y-hubo-amenaza-de-pinas-252088/amp",
-     "fecha": "2026-11-26T17:28-03:00",
-     "dominio": "codigobaires.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/26/11/2026/micaela-moran-sobre-su-proyecto-de-ley-para-la-prevencion-de-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias/",
-     "dominio": "infoban.com.ar"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/26/11/2026/micaela-moran-destaco-el-avance-de-la-ley-de-prevencion-de-la-ludopatia-y-regulacion-de-las-apuestas-online/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Flipr.news",
-     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/excelente-ambiente-laboral-dos-diputados-bonaerenses-casi-se-van-a-las-pinas-en-el-debate-por-las-apuestas-online/",
-     "dominio": "flipr.com.ar"
-    },
-    {
-     "medio": "La Noticia 1",
-     "url": "https://www.lanoticia1.com/noticia/defende-a-los-bonaerenses-no-a-angelici-diputado-del-massismo-cruzo-a-uno-del-pro-en-el-debate-de-la-ley-de-ludopatia",
-     "dominio": "lanoticia1.com"
-    },
-    {
-     "medio": "Cronos noticias",
-     "url": "https://infocronos.com.ar/nota/59006/el-massismo-busca-crear-una-linea-gratuita-de-asistencia-para-casos-de-ludopatia-infantil/",
-     "dominio": "infocronos.com.ar"
-    },
-    {
-     "medio": "Flipr.news",
-     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/el-massismo-bonaerense-busca-crear-una-linea-de-asistencia-para-casos-de-ludopatia-infantil/",
-     "dominio": "flipr.com.ar"
-    }
-   ],
-   "cantidad_notas": 9
+   "cantidad_notas": 12
   },
   {
    "id": "semanal-tigre",
@@ -715,6 +685,205 @@
     }
    ],
    "cantidad_notas": 9
+  },
+  {
+   "id": "semanal-legislatura-bonaerense",
+   "titulo": "Legislatura bonaerense: combustibles y ludopatía",
+   "resumen": "La Cámara de Diputados bonaerense dio media sanción al proyecto de Ayelén Rasquetti para informar los cambios en el precio de los combustibles, según Flipr.news y Provincia Noticias. La Nación había informado que la iniciativa, que obliga a anunciar con antelación las subas en los surtidores, enfrenta a Sergio Massa con las petroleras. Rasquetti defendió el proyecto y afirmó que las petroleras «le roban al consumidor», según La Noticia 1. La exdiputada Micaela Morán celebró la ley de prevención de la ludopatía y regulación de las apuestas online, surgida de su proyecto, según Parlamentario, La Noticia 1 e InfoBAN. En el debate sobre apuestas online en la Cámara de Diputados bonaerense, Rubén Eslaiman mantuvo un enfrentamiento con el diputado del PRO Rovello, según Código Baires, La Noticia 1 y Flipr.news. El Frente Renovador bonaerense impulsa además la creación de una línea gratuita de asistencia para casos de ludopatía infantil, según Cronos Noticias y Flipr.news.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Ayelén Rasquetti",
+    "Micaela Morán",
+    "Rubén Eslaiman",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Flipr.news",
+     "titulo": "PBA: Diputados dio media sanción al proyecto de Rasquetti para informar los cambios en el precio de los combustibles",
+     "url": "https://flipr.com.ar/buenos-aires/conurbano/norteonline/pba-diputados-dio-media-sancion-al-proyecto-de-rasquetti-para-informar-los-cambios-en-el-precio-de-los-combustibles/",
+     "fecha": "2026-11-27T11:19-03:00",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "Micaela Morán celebró la ley contra la ludopatía: “Se podrá actuar desde el Estado, la sociedad civil y las familias”",
+     "url": "https://www.parlamentario.com/2026/11/27/micaela-moran-celebro-la-ley-contra-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias/",
+     "fecha": "2026-11-27T02:07-03:00",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "Un proyecto que obliga a anunciar con antelación las subas en surtidores enfrenta a Massa con las petroleras",
+     "url": "https://www.lanacion.com.ar/economia/un-proyecto-que-obliga-a-anunciar-las-subas-en-surtidores-tres-dias-antes-enfrenta-a-massa-con-las-nid24112026/",
+     "fecha": "2026-11-24T18:10-03:00",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/nota/23022/diputados-dio-media-sancion-a-un-proyecto-de-massa-para-controlar-las-subas-en-los-combustibles/",
+     "dominio": "provincianoticias.com.ar"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/le-roban-al-consumidor-rasquetti-cruzo-a-las-petroleras-y-defendio-su-proyecto-para-regular-los-aumentos",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-11-24/combustibles-rasquetti-cruzo-a-las-petroleras-por-los-aumentos-y-defendio-su-proyecto-252039/",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/comercial/ayelen-rasquetti-impulsa-una-mayor-transparencia-en-los-precios-de-los-combustibles-y-busca-poner-limites-a-los-aumentos-sorpresivos.-admGe3V9i8LJ",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603682/combustibles-avanza-el-proyecto-bonaerense-sobre-informacion-de-precios-y-crece-",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/ley-de-prevencion-de-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias-destaco-la-exdiputada-micaela-moran",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-11-26/eslaiman-cruzo-a-rovello-por-angelici-y-hubo-amenaza-de-pinas-252088/amp",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/26/11/2026/micaela-moran-sobre-su-proyecto-de-ley-para-la-prevencion-de-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/26/11/2026/micaela-moran-destaco-el-avance-de-la-ley-de-prevencion-de-la-ludopatia-y-regulacion-de-las-apuestas-online/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/excelente-ambiente-laboral-dos-diputados-bonaerenses-casi-se-van-a-las-pinas-en-el-debate-por-las-apuestas-online/",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/defende-a-los-bonaerenses-no-a-angelici-diputado-del-massismo-cruzo-a-uno-del-pro-en-el-debate-de-la-ley-de-ludopatia",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59006/el-massismo-busca-crear-una-linea-gratuita-de-asistencia-para-casos-de-ludopatia-infantil/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/el-massismo-bonaerense-busca-crear-una-linea-de-asistencia-para-casos-de-ludopatia-infantil/",
+     "dominio": "flipr.com.ar"
+    }
+   ],
+   "cantidad_notas": 16
+  },
+  {
+   "id": "semanal-gestion",
+   "titulo": "Gestión: escuelas en San Fernando, viviendas en Tres Arroyos y obras en Chacabuco",
+   "resumen": "Juan Andreotti anunció obras en cinco escuelas de San Fernando durante el verano y comenzó la construcción de la nueva sede de la Universidad Nacional del Delta, según Grupo La Provincia y Clarín. En Tres Arroyos, Pablo Garate entregó 120 viviendas junto al gobernador Axel Kicillof. Darío Golía firmó un convenio para la red eléctrica y el alumbrado público de la Quinta 1010 en Chacabuco.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti",
+    "Pablo Garate",
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Andreotti anunció obras en cinco escuelas de San Fernando durante el verano",
+     "url": "https://grupolaprovincia.com/contenido/603696/andreotti-anuncio-obras-en-cinco-escuelas-de-san-fernando-durante-el-verano",
+     "fecha": "2026-11-25T07:44-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Kicillof y Garate entregaron 120 viviendas en Tres Arroyos",
+     "url": "https://grupolaprovincia.com/amp/603742/kicillof-y-garate-entregaron-120-viviendas-en-tres-arroyos",
+     "fecha": "2026-11-26T08:05-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía firmó convenio para la red eléctrica y alumbrado público en la Quinta 1010 y anunció obra de empedrado",
+     "url": "https://chacabucoenred.com/golia-firmo-convenio-para-la-red-electrica-y-alumbrado-publico-en-la-quinta-1010-y-anuncio-obra-de-empedrado/",
+     "fecha": "2026-11-26T15:50-03:00",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/zonales/universidad-delta-nueva-sede-san-fernando_0_jkI6375ZU8.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "nuevonortedigital.com.ar",
+     "url": "https://nuevonortedigital.com.ar/municipios/san-fernando/comenzo-la-construccion-de-la-universidad-nacional-del-delta-andreotti-recorrio-las-obras-en-san-fernando/",
+     "dominio": "nuevonortedigital.com.ar"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-11-27/garate-recibio-a-kicillof-entrego-120-viviendas-y-dejo-abierta-la-puerta-a-la-reeleccion-252114/",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "Cuarto Político",
+     "url": "https://www.cuartopolitico.com/nota/2026-11-26-8-11-0-golia-inauguro-42-nuevas-luminarias-led-en-cucha-cucha-y-destaco-las-obras-en-las-localidades",
+     "dominio": "cuartopolitico.com"
+    },
+    {
+     "medio": "Que Pensas Chacabuco",
+     "url": "https://www.quepensaschacabuco.com/entrada/golia-anuncio-luces-led-de-calidad-mejorado-de-camino-y-el-comienzo-en-40-dias-de-las-viviendas-para-la-quinta-1010--38123/",
+     "dominio": "quepensaschacabuco.com"
+    }
+   ],
+   "cantidad_notas": 8
+  },
+  {
+   "id": "semanal-criticas",
+   "titulo": "Las críticas de la semana",
+   "resumen": "El presidente Javier Milei se burló de la recreación de Perón con inteligencia artificial en el acto de San Fernando, según El Intransigente. El diputado Fernando Iglesias preguntó si Massa y Kicillof repudiaron un homenaje a Santucho. Primera Página informó que Roberto Costa, que había pedido el voto por Massa, coordina ahora La Libertad Avanza.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Javier Milei se mofó del “Perón versión IA” recreado en el acto peronista en San Fernando",
+     "url": "https://elintransigente.com/2026/11/25/javier-milei-mofo-peron-version-ia-recreado-acto-peronista-san-fernando/",
+     "fecha": "2026-11-25T11:16-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Fernando Iglesias preguntó si Massa y Kicillof repudiaron el homenaje a Santucho",
+     "url": "https://elintransigente.com/2026/11/24/fernando-iglesias-pregunto-si-massa-kicillof-repudiaron-homenaje-santucho/",
+     "fecha": "2026-11-24T17:51-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "De pedir el voto por Massa a coordinar La Libertad Avanza: el giro de Roberto Costa",
+     "url": "https://primerapagina.info/politica/de-pedir-el-voto-por-massa-a-coordinar-la-libertad-avanza--el-giro-de-roberto-costa_a6b089f155e0aceca405a8824",
+     "fecha": "2026-11-26T19:14-03:00",
+     "dominio": "primerapagina.info"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3
   }
  ],
  "redes": [
@@ -769,22 +938,6 @@
    "url": "https://www.youtube.com/watch?v=g6M2f6m3bEA"
   },
   {
-   "youtube": "OBD695QwnYw",
-   "titulo": "\"Estamos en emergencia política\", dijo el diputado nacional Diego Giuliano 💬",
-   "canal": "Aire de Santa Fe",
-   "fecha_txt": "",
-   "duracion": "",
-   "url": "https://www.youtube.com/watch?v=OBD695QwnYw"
-  },
-  {
-   "youtube": "PZ4kI9wtH2Y",
-   "titulo": "Diego Giuliano sobre las PASO: “Milei resuelve las candidaturas en un ascensor”",
-   "canal": "RADIO REALPOLITIK FM",
-   "fecha_txt": "",
-   "duracion": "",
-   "url": "https://www.youtube.com/watch?v=PZ4kI9wtH2Y"
-  },
-  {
    "youtube": "ouHwErVCoxo",
    "titulo": "\"Este es un Gobierno completamente inhumano” Marina Salzmann a Juan Amorín",
    "canal": "Radio10",
@@ -818,8 +971,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 656,
-  "medios": 252,
-  "temas": 10
+  "notas_analizadas": 686,
+  "medios": 264,
+  "temas": 12
  }
 }
