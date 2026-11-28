@@ -1,8 +1,34 @@
 {
- "generado": "2026-11-28T17:13-03:00",
- "total": 745,
- "nuevas_ultima_corrida": 32,
- "errores": [],
+ "generado": "2026-11-28T18:12-03:00",
+ "total": 736,
+ "nuevas_ultima_corrida": 0,
+ "errores": [
+  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "massismo: HTTP Error 503: Service Unavailable",
+  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
+  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
+  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
+  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
+ ],
  "notas": [
   {
    "id": "628d93e0d5e5",
@@ -10629,137 +10655,6 @@
    ],
    "visto": "2026-11-21T19:59-03:00",
    "url_original": "https://mi8.com.ar/timerman-anticipo-una-campana-muy-sucia-y-analizo-las-chances-de-reeleccion-de-milei/",
-   "revisada": true
-  },
-  {
-   "id": "b40e355e4a62",
-   "titulo": "El peronismo se queda con seis integrantes en el Consejo de la Magistratura",
-   "medio": "Perfil",
-   "medio_url": "https://perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOG5rOUUtNlBtYVFNTDkzdGo2c1d2M0ZOZzFuR2xqX2pSTkR0SDBKOWtfUUNWQmE5c3RrTlB1THI0UFlOSVJhUFdUVWtkNnZGTkZJcDZkaWk0T3A3T3pnM0N2c3lTcklrQ1BQbXg4TWY0SmdTRHdOVTBqM2JoWGdvWHBhT3d0UnpfSzNpV0hiZ1o4MzA5RTBNaGk2a1dKel9Wd1VPR2hOajRadk1nNmhwblRpYVA5d1U?oc=5",
-   "fecha": "2026-11-21T18:02-03:00",
-   "busquedas": [
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-21T19:00-03:00",
-   "url_original": "https://perfil.com/politica/el-peronismo-se-queda-con-seis-integrantes-en-el-consejo-de-la-magistratura-aLcli7I1M0ma",
-   "revisada": true
-  },
-  {
-   "id": "69e51c8b1b6c",
-   "titulo": "El peronismo busca reorganizarse para 2027 en medio de las negociaciones de Milei con los gobernadores",
-   "medio": "DameNoticias",
-   "medio_url": "https://www.damenoticias.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVk4xVFZpdng0dHMzUWZxZUJiODBsZWJfbDBETzRidEVmWW1MXzFkdy03bWNJVWpTWUN4X3g2UXEtbmFMcW1UaktxOXQ1b0ZBTHVRNE5jTVZibjdaSDAxejZlTU1RNzE2VlM0UFJnRUYzR0lNTThXdHV0eXVyc3RyeE41TmF0VEdENkpHbVVjQUh2cDlMVUJIeS13blMtRkZkaVVsWHVPZXJfOVVjYjZOdlhZdVFPTVlRcGpXQWs3UmVHRE01UzdrTV8wQkw3Vm1rOGRwb0FjeWlUTmM?oc=5",
-   "fecha": "2026-11-21T18:01-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-21T18:59-03:00",
-   "url_original": "https://www.damenoticias.com/nota/660235-el-peronismo-busca-reorganizarse-para-2027-en-medio-de-las-negociaciones-de-milei-con-los-gobernadores",
-   "revisada": true
-  },
-  {
-   "id": "40f7d2f8e009",
-   "titulo": "Javier Milei busca suspender las PASO para evitar una interna con Bullrich y complicar a Kicillof",
-   "medio": "Nexofin",
-   "medio_url": "https://www.nexofin.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTVxOEtEWUNvWlR1d3NvN3JtS1ZDekxkOG9sU1lndXFOZURIQ0JPbTBWanZJOG5vZVU0Rk9BOEx6ZHNtbDJKM2FUWW12UG5ZRjVhNUNvNHg2X291U09RdXhzem54czRBcEIxRWZfT2c5VmdReVgwazhnbVY3T09KanVFMGk2QUxxZFhxWWI3c3gzSUx3ckVMN3RQeFlIUUFIWjFDVlRPNlF0YU9xS1ZiWHRIZnpHWm1POEZOSkRXc2pxODVxN1RCS3l1cC1Lck1HU3NOYkR30gHbAUFVX3lxTE1MdEt2emVKWWtfNzNvRkFfTFpKZkliNElhRDNET2hQU2g4ZlZrYnl0aVFVd05iVVctWXVwbC0yT1VrbjIwSkgteHJNWFM0Y2kzRFFpbG9TdU9vcTBKdTlCMDVENDZEZGVxVlJBQzktaE83THVNS0VZRHhsV3VtYUo0Sm9BaVM4ZEY4RnNVdTl2M2hJbzM5cmtnODAwVmFHUnhJNUh3amdWUE1wU3AyeVlJM2gtOFBmM0FWcEpVRThqQWdXRWtmTnpkaW43U2pXczVibjloYUllZWw3bw?oc=5",
-   "fecha": "2026-11-21T17:54-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-21T18:59-03:00",
-   "url_original": "https://www.nexofin.com/notas/1302974-javier-milei-busca-suspender-las-paso-para-evitar-una-interna-con-bullrich-y-complicar-a-kicillof-n-/",
-   "revisada": true
-  },
-  {
-   "id": "e21a334f9bdc",
-   "titulo": "El PJ se reorganiza para 2027 y Massa busca liderar el armado mientras Javier Milei negocia concesiones con los gobernadores",
-   "medio": "Mnews",
-   "medio_url": "https://mnews.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdWlER2R5UGhHTUZPVDF0YVIxYWRlX0x1QTRWT2pqZFQ3Y2ZZeWpJdUFsbjVvMFF1aExud2J1bnJhMzR0TEhoaFhWVmp5WmZad054QmxLdmRFcmwtbTRtQTBTeEdIR05aSzNQWThmaE9SM1QxZVExRjRjQlo5RGdaSlVqMkdVd2VJTHd2SG1QamNEZUk5RjZ1R0RhNVZicVcycmVKZEVsSzloTk9vM2tmZ2dnYndPdzVZeExpOUhqR2xuMlZKdXFJQVo4M1M1cnFKV1dkRVFvRURNa19jTWNxMkhsMF9QbGZKcnhHNkhKOUxjZDg?oc=5",
-   "fecha": "2026-11-21T17:49-03:00",
-   "busquedas": [
-    "massismo",
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-21T18:00-03:00",
-   "url_original": "https://mnews.com.ar/politica/185215-El-PJ-se-reorganiza-para-2027-y-Massa-busca-liderar-el-armado-mientras-Javier-Milei-negocia-concesiones-con-los-gobernadores",
-   "revisada": true
-  },
-  {
-   "id": "9d7be3cb8cfd",
-   "titulo": "Argentina LNG: adjudicaciones de caños y ductos generaron ahorros millonarios",
-   "medio": "LA17",
-   "medio_url": "https://lu17.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWlTMDE2NWJGa1ZJdU0wSmpEUzgwcHIyNnI1cXN5XzhHbjd0VWtXbEpkQnFZWU9reEU3elF3Z0RXZ2FpRFYwYU4zOGVfTUtVaVdfcVdZWWJkT3V0TmIwbGlmM0NMRWRWbVk2eV9HbFUtTXY0SnZIVVFqYjFnMWRFcHVtN3RSLWdKbENxbndweHhLb04zdTVkTl9QamhxbjRGeFRKVXdoZlVWVk5FSm9j?oc=5",
-   "fecha": "2026-11-21T17:43-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-11-22T00:09-03:00",
-   "url_original": "https://lu17.com/contenido/158702/argentina-lng-adjudicaciones-de-canos-y-ductos-generaron-ahorros-millonarios",
-   "revisada": true
-  },
-  {
-   "id": "b9a9f7e32b75",
-   "titulo": "Encuesta nacional: Bullrich y Kicillof empatan en imagen positiva y desplazan a Milei",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2dSTk5DeXFPZE1EMHpkVEZQNG9XRVRuaHpTMVctZW5tM1c4OUh3XzlZNFNFNUFWdzhKWjBWMmRNR01lNGN4dE9jRE1tejFHbVdFZVBMQTAxSGNQWHhjSDVZTE1ZM05GRUZoNUp6endvYUZwRkRKZTRudmpkRHZoUFRlNUdvMlBTUmwyaVhRNS1vX2RvOVJvaHlhWkxLYlE4eVpIV2w0Y21USVY3eVphSS1B?oc=5",
-   "fecha": "2026-11-21T17:38-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-11-21T18:00-03:00",
-   "url_original": "https://holasalta.com/post/encuesta-nacional-bullrich-y-kicillof-empatan-en-imagen-positiva-y-desplazan-a-milei/",
-   "revisada": true
-  },
-  {
-   "id": "e0fa8f4847fa",
-   "titulo": "El peronismo se reorganiza para 2027 y Sergio Massa busca liderar el armado mientras Javier Milei negocia concesiones con los gobernadores en medio de las tensiones políticas",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVGV1MWgyV0plSFRYOWNobzZiZG5xOUtjNnNDQlFBbUZoRDZCcC1VMV9RNlVuZ285TWlLNnpJQmlWSnh3RzNmbFpqbC1pQm5UTVlqU01PS0RXSkZiTE1hUGliLXZ3enFzR3AzWndSZmZOMVRncWFKTFU0dDBmejMySmJJcTlqTzNEUXFTeUhxY1hlYUVRR2llMmpMNVJXc2p0clg2NFhTYW9QdGNteC00NEZQTF8zLURXVkVSX1BKR053eWxZc2xTT2NJQ2VzUzJla3dzTlB4X1lmVlRtQU9mR0g3dXAzeDQxY1pfempJczRNVTV0aGc?oc=5",
-   "fecha": "2026-11-21T17:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-21T18:00-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/11/21/el-pj-se-reorganiza-para-2027-y-massa-busca-liderar-el-armado-mientras-javier-milei-negocia-concesiones-con-los-gobernadores/",
-   "revisada": true
-  },
-  {
-   "id": "c61da54202e3",
-   "titulo": "El intendente de Tres Arroyos, Pablo Garate, participó de actividades por la soberanía y la educación",
-   "medio": "Ecos Diarios Necochea",
-   "medio_url": "https://elecos.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTc2S0k3dzhBN1BwSmJ4Q01tckpYcTZOQVNGOEcyRU9mUlNvbWZMWTJSbGRYQ2RfRy1kVk1UQ1BxTzNfeU9VSDdDc0Zyd2x5UXNLYzIyM0s2MDlEQXFnNnBINUhGUkk3djJieGVIYXU1TEFBYkdRSWdGa0FGVDYzSWhRbkR6UUpOd0hpZS1ZZHFRRXJPQnQ5YjRPaE1YZUFpTGFLU1MwVW9zYXRIdUdqUXdReEJtS09ZWWlLcV9B?oc=5",
-   "fecha": "2026-11-21T17:21-03:00",
-   "busquedas": [
-    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-21T18:00-03:00",
-   "url_original": "https://elecos.com.ar/el-intendente-de-tres-arroyos-pablo-garate-participo-de-actividades-por-la-soberania-y-la-educacion",
-   "revisada": true
-  },
-  {
-   "id": "b2db91ecf295",
-   "titulo": "Denuncian recortes en salud, universidades y discapacidad en el Presupuesto 2027",
-   "medio": "LA17",
-   "medio_url": "https://lu17.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0M0Y2FPaEk5UEQyTFRfMU8yUUFGeEZ5UEsyVmtkLUNDQmx5R2IxM1NDMW8yVmJKYXJhSzhpZTQwZzgwNWNKald1QjZzWkplZWxjVXpRR0FDbXpMa2NZbVA1bmN0SHBRMlJDTE9CQng4OXN1RHRfNGtfUlhuWURVMjlleEZCNGxnX3Y5ZXl6bGYzaDFYN1NrcFp1NXR1VVEtRTBDZ05MY1JuYzh3OTVGTC0tYw?oc=5",
-   "fecha": "2026-11-21T17:20-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-11-21T18:00-03:00",
-   "url_original": "https://lu17.com/contenido/158672/denuncian-recortes-en-salud-universidades-y-discapacidad-en-el-presupuesto-2027",
    "revisada": true
   }
  ]
