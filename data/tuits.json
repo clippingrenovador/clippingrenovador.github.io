@@ -1,7 +1,33 @@
 {
- "generado": "2026-11-28T14:10-03:00",
- "total": 87,
+ "generado": "2026-11-28T15:04-03:00",
+ "total": 89,
  "tuits": [
+  {
+   "id": "2126706021275971594",
+   "usuario": "Carli_Bianco",
+   "visto": "2026-11-28T15:04-03:00",
+   "url": "https://twitter.com/Carli_Bianco/status/2126706021275971594",
+   "citado_en": [
+    {
+     "medio": "La Nación",
+     "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+     "nota_id": "ddd131937a9b"
+    }
+   ]
+  },
+  {
+   "id": "2126676931043307713",
+   "usuario": "RossiAgustinOk",
+   "visto": "2026-11-28T15:04-03:00",
+   "url": "https://twitter.com/RossiAgustinOk/status/2126676931043307713",
+   "citado_en": [
+    {
+     "medio": "La Nación",
+     "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+     "nota_id": "ddd131937a9b"
+    }
+   ]
+  },
   {
    "id": "2126686848575590484",
    "usuario": "QuintelaRicardo",
@@ -99,6 +125,11 @@
    "visto": "2026-11-28T10:26-03:00",
    "url": "https://twitter.com/InfoqomN/status/1866149644826239156",
    "citado_en": [
+    {
+     "medio": "Infoqom",
+     "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
+     "nota_id": "0ec2d7e5efc3"
+    },
     {
      "medio": "Infoqom",
      "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
