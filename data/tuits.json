@@ -1,13 +1,96 @@
 {
- "generado": "2026-11-28T10:26-03:00",
- "total": 82,
+ "generado": "2026-11-28T12:09-03:00",
+ "total": 88,
  "tuits": [
+  {
+   "id": "2125935543640814000",
+   "usuario": "rosarioromeroOK",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/rosarioromeroOK/status/2125935543640814000",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
+  {
+   "id": "2125983856331530738",
+   "usuario": "dievalen",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/dievalen/status/2125983856331530738",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
+  {
+   "id": "2125952673836921210",
+   "usuario": "LMontenegrochdk",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/LMontenegrochdk/status/2125952673836921210",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
+  {
+   "id": "2125714337444876600",
+   "usuario": "marinadorotea",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/marinadorotea/status/2125714337444876600",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
+  {
+   "id": "2125585634605531510",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2125585634605531510",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
+  {
+   "id": "2125994525998915768",
+   "usuario": "EcharrenF",
+   "visto": "2026-11-28T12:09-03:00",
+   "url": "https://twitter.com/EcharrenF/status/2125994525998915768",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
+    }
+   ]
+  },
   {
    "id": "1866149644826239156",
    "usuario": "InfoqomN",
    "visto": "2026-11-28T10:26-03:00",
    "url": "https://twitter.com/InfoqomN/status/1866149644826239156",
    "citado_en": [
+    {
+     "medio": "Infoqom",
+     "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
+     "nota_id": "0ec2d7e5efc3"
+    },
     {
      "medio": "Infoqom",
      "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
@@ -134,6 +217,11 @@
    "visto": "2026-11-27T18:17-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2126112969067307428",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
+     "nota_id": "e88617bf7bb8"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
@@ -756,6 +844,11 @@
      "medio": "La Noticia 1",
      "titulo": "Día de la no violencia contra la mujer: \"Faltan denuncias, no falsas denuncias\", cuestionó la diputada necochense Jimena López",
      "nota_id": "f01e33a9afd5"
+    },
+    {
+     "medio": "La Tecla",
+     "titulo": "Intendentes en cumbre, polémica por proyectos y cruces por la economía: la semana política en redes",
+     "nota_id": "090ee148a86b"
     }
    ]
   },
