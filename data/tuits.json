@@ -1,7 +1,20 @@
 {
- "generado": "2026-11-28T13:09-03:00",
- "total": 88,
+ "generado": "2026-11-28T14:10-03:00",
+ "total": 87,
  "tuits": [
+  {
+   "id": "2126686848575590484",
+   "usuario": "QuintelaRicardo",
+   "visto": "2026-11-28T14:10-03:00",
+   "url": "https://twitter.com/QuintelaRicardo/status/2126686848575590484",
+   "citado_en": [
+    {
+     "medio": "El Termometro",
+     "titulo": "Ferraresi recibió a Quintela con la mira en el futuro del peronismo",
+     "nota_id": "f8a155db0ef0"
+    }
+   ]
+  },
   {
    "id": "2125935543640814000",
    "usuario": "rosarioromeroOK",
@@ -86,6 +99,11 @@
    "visto": "2026-11-28T10:26-03:00",
    "url": "https://twitter.com/InfoqomN/status/1866149644826239156",
    "citado_en": [
+    {
+     "medio": "Infoqom",
+     "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
+     "nota_id": "0ec2d7e5efc3"
+    },
     {
      "medio": "Infoqom",
      "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
@@ -222,6 +240,11 @@
    "visto": "2026-11-27T18:17-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2126112969067307428",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
+     "nota_id": "e88617bf7bb8"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
@@ -1872,32 +1895,6 @@
      "medio": "Infonews",
      "titulo": "Encuesta encendió las alarmas: crece la oposición a Milei y más de la mitad quiere otro gobierno",
      "nota_id": "1fc5252c3d25"
-    }
-   ]
-  },
-  {
-   "id": "2123599310327799987",
-   "usuario": "ceciliamoreauok",
-   "visto": "2026-11-21T14:05-03:00",
-   "url": "https://twitter.com/ceciliamoreauok/status/2123599310327799987",
-   "citado_en": [
-    {
-     "medio": "Gente de Salta",
-     "titulo": "Cecilia Moreau pidió unidad en el peronismo: “Con PASO o sin PASO, vamos a ir unidos a la elección”",
-     "nota_id": "73c742facabb"
-    }
-   ]
-  },
-  {
-   "id": "2123589644080091472",
-   "usuario": "RPN_Oficial",
-   "visto": "2026-11-21T14:05-03:00",
-   "url": "https://twitter.com/RPN_Oficial/status/2123589644080091472",
-   "citado_en": [
-    {
-     "medio": "Gente de Salta",
-     "titulo": "Cecilia Moreau pidió unidad en el peronismo: “Con PASO o sin PASO, vamos a ir unidos a la elección”",
-     "nota_id": "73c742facabb"
     }
    ]
   }
