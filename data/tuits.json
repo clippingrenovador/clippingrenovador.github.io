@@ -1,7 +1,33 @@
 {
- "generado": "2026-11-28T15:04-03:00",
- "total": 89,
+ "generado": "2026-11-28T16:19-03:00",
+ "total": 91,
  "tuits": [
+  {
+   "id": "2126696423815078198",
+   "usuario": "pabloquirno",
+   "visto": "2026-11-28T16:19-03:00",
+   "url": "https://twitter.com/pabloquirno/status/2126696423815078198",
+   "citado_en": [
+    {
+     "medio": "Todo Provincial",
+     "titulo": "Ex Combatientes piden interpelar a Quirno y Santilli tras el revés judicial por la explotación petrolera en Malvinas",
+     "nota_id": "72ede7b31e7b"
+    }
+   ]
+  },
+  {
+   "id": "2122845649448149356",
+   "usuario": "AlexisGuerrera",
+   "visto": "2026-11-28T16:19-03:00",
+   "url": "https://twitter.com/AlexisGuerrera/status/2122845649448149356",
+   "citado_en": [
+    {
+     "medio": "Todo Provincial",
+     "titulo": "Ex Combatientes piden interpelar a Quirno y Santilli tras el revés judicial por la explotación petrolera en Malvinas",
+     "nota_id": "72ede7b31e7b"
+    }
+   ]
+  },
   {
    "id": "2126706021275971594",
    "usuario": "Carli_Bianco",
@@ -125,6 +151,11 @@
    "visto": "2026-11-28T10:26-03:00",
    "url": "https://twitter.com/InfoqomN/status/1866149644826239156",
    "citado_en": [
+    {
+     "medio": "Infoqom",
+     "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
+     "nota_id": "0ec2d7e5efc3"
+    },
     {
      "medio": "Infoqom",
      "titulo": "Dirigentes de distintos espacios opositores buscan construir una alternativa a Milei para 2027",
