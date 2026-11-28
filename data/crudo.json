@@ -1,35 +1,124 @@
 {
- "generado": "2026-11-28T18:12-03:00",
- "total": 736,
- "nuevas_ultima_corrida": 0,
- "errores": [
-  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "massismo: HTTP Error 503: Service Unavailable",
-  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
-  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
-  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
-  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
- ],
+ "generado": "2026-11-28T19:07-03:00",
+ "total": 740,
+ "nuevas_ultima_corrida": 31,
+ "errores": [],
  "notas": [
+  {
+   "id": "93243eb48703",
+   "titulo": "Massa desembarcó en Córdoba y apuntó contra Milei por las PASO: “El Gobierno se apura si celebra”",
+   "medio": "La Plata 1",
+   "medio_url": "https://www.laplata1.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUZVdGlraFY2Rm41TTNrdU96M0dOVUpldmtuWHM3bnN6aGp3WGpvd3l1N1piMnZ2Sm54blpRd3hlcWtCcmdqTmx0Wlg0THFyVndqbE8xM2FORUpkc2NUYXZZU0J6Yy1XeWZFQ19sM09sbUxqbWtXYVZ2UnJCbnZYWjloOTBURVB0Uk4yR2RhZUNoaVFHNUoxV19PR1hvNjZVSVFUaXVkNnF0SU1zYUszcktCbUZUUUJNNTVxNlkyQjR5V2x1ZXVSZXJDQllvVXNjcHo3VA?oc=5",
+   "fecha": "2026-11-28T18:41-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.laplata1.com/2026-11-28/massa-desembarco-en-cordoba-y-apunto-contra-milei-por-las-paso-el-gobierno-se-apura-si-celebra-127376/",
+   "revisada": true
+  },
+  {
+   "id": "847ca1c1145a",
+   "titulo": "Sin PASO, el peronismo prepara otra cumbre: Kicillof, Máximo y Massa buscan frenar la suspensión en Diputados",
+   "medio": "InfoPlatense",
+   "medio_url": "https://www.infoplatense.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU25zTjlLTXRQNHZNbWI4UjN0Y240RXNlSkgyU3hzZ2xTME9HdktNS1JmQnBQYnVlRXBDUEx3ejlVZTZOUG15a29kcUVLTFZMLWZwc0FYYTdzOENiWTRyMFphQmktc25raUZFU2o3SDlEeU9OLV9KeFcyT29vcWNVaWhBTGtlSk45UlQ3MldUcVh4ZTJUbVhOb2VLcW03OVBZRTFjSkRuTDM0S0xNX2JXRFBJYWlGOWp1bTh5ekN3X3hDc1o0RUNhTWlYeTVXdmxwMVRVWUV3?oc=5",
+   "fecha": "2026-11-28T18:33-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.infoplatense.com.ar/sin-paso-el-peronismo-prepara-otra-cumbre-kicillof-maximo-y-massa-buscan-frenar-la-suspension-en-diputados/",
+   "revisada": true
+  },
+  {
+   "id": "50db8e29d8fa",
+   "titulo": "Opositores de distintos signos piden una gran coalición para enfrentar a Milei en 2027",
+   "medio": "MendoVoz",
+   "medio_url": "https://www.mendovoz.com",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUGpYa1BhN3hCc0dXZ3lIZjFrLW9DUGJub0twd19LZnVlS0ZYYVY4QXI5MWE1WHJpeWJ0dEtGQnhjdmlHZmZtTF82TEw1ankyQzlCTURSS0M1NUVSa29yRHhoWUtRZm5WeDBqaVlYUklBU0ZfdjMtSnBkbmk3SDJzZVhOc2hEdEZFMHJmSkJ5bGVJZzJwMXJRd0lTa0lLNkZubHpZN21hS3FMMTVGR1VyQVJsYVNsRDNtbWR6djZDS0xPOW1FNThnSy1zdkVOUnp1eEdyZ2pxSU80ZU5faTAzVWZlcEZtT0hGWDRKQQ?oc=5",
+   "fecha": "2026-11-28T18:30-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.mendovoz.com/actualidad/nacionales/2026/11/28/opositores-de-distintos-signos-piden-una-gran-coalicion-para-enfrentar-a-milei-en-2027-171117.html",
+   "revisada": true
+  },
+  {
+   "id": "df431864d36d",
+   "titulo": "Sebastián Galmarini: \"con Malvinas no se juega, menos se improvisa\".",
+   "medio": "Diario Lo Nuestro",
+   "medio_url": "https://www.diariolonuestro.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPai1VbGZlZFJBTFVvNGE0RjE0VlkyM0x5YXU2TEFzdzZ2TndKcTlnZUVBaFlvT09SaTd6TGNnSXdUdThBOGszMm9NeWhMcDh3dXhCYkIwbkQ3cEl3RlhiYWJ5c0dObHNrX3p1WF9fZ1pvRF85WUxTd1hVcTIzVV9KUXM4eGVLcm9SMzQxd3lYSEpGVEZCSEtIQmRSTkZZTUw3cVhzVjRCbDd2em5vZkVPQ1pLaFhjUQ?oc=5",
+   "fecha": "2026-11-28T18:00-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.diariolonuestro.com.ar/single-post/sebasti%C3%A1n-galmarini-con-malvinas-no-se-juega-menos-se-improvisa",
+   "revisada": true
+  },
+  {
+   "id": "6add92515e97",
+   "titulo": "Natalia de la Sota cuestionó el rechazo del tribunal a frenar el proyecto petrolero",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcVEzSlVhbEZUNXRMSzlQZmRtaWEtdWRFbDZJUnppblRaM1FyRmZVcTdTT3R1clB3VjFvN2NYYkJJU2RvWUQzaFlkaklZQXc3NTQwRndlOWtZVllnYzRLa1NDLXFZRVl5YUhoT1RvRnpyWXBlUUc4eFd1UUE1ajhQbnNtaERqRFFkandmUHhmaURzRlF5MXRZaExleWdvVGk2S2FQTWcwc2Y?oc=5",
+   "fecha": "2026-11-28T17:31-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://elintransigente.com/2026/11/28/natalia-sota-cuestiono-rechazo-tribunal-frenar-proyecto-petrolero/",
+   "revisada": true
+  },
+  {
+   "id": "0fb95cbd546d",
+   "titulo": "La reacción opositora al fallo por Malvinas: críticas a la estrategia de Casa Rosada y pedido de diálogo",
+   "medio": "Los Andes",
+   "medio_url": "https://www.losandes.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWWR3MXhxYTRIc0NvMVQ1cHlCSUZUbmpSSm4ybEdwTktxT2xqSUI1MnlueDBWZFRNb0N6LWZOeUFQRTQyWVRMc3BqNlVkNFpRazVwMERkc01IcEFZVHhDQUxTNjRKTDdISTR5eGg0OW0tYU1nX1NYR0M2VERWby1NdGhhMGVNampmOGxaeDY1dTZoWWpPNHpYZUF5dlZ6SUdVVXhGN2ZOTDVocFRzbkhLbW1aY3kzenVFa0V0M2FDTHJZM283Mmc1T3ZmSWI4VGt4eWQ4?oc=5",
+   "fecha": "2026-11-28T17:26-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.losandes.com.ar/politica/la-reaccion-opositora-al-fallo-malvinas-criticas-la-estrategia-casa-rosada-y-pedido-dialogo-n6015942",
+   "revisada": true
+  },
+  {
+   "id": "78d66c65f2ae",
+   "titulo": "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados",
+   "medio": "Clarin.com",
+   "medio_url": "https://www.clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5",
+   "fecha": "2026-11-28T17:18-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "revisada": true
+  },
+  {
+   "id": "6151f36e58c7",
+   "titulo": "El Frente Renovador pidió explicaciones a Pablo Quirno tras el fallo sobre Malvinas y pidió abrir una \"mesa de diálogo\"",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbzJ6LXRpQTRCZFpTWHk2NDNiWGpZbXpwc1NhSDh3UC1xaWs1QXRVWllTLVlXdzlHWGpSYlBHYXlvWEptODNJRkZyN0FHZmU2UVZJc0pGc1VvWDNUc0NKRHBRbXhsUnYtbmlfVHE4R01VQnBJVDlxT3Q3V3hyZG5xblJtSWdlWEJRanIzWFpHZG54Nm9EWHU5V3ZwYk9URVVzeVJTRUpaV3MtVDJjSGxSalpDYTNURF9STmMycTZDSldoV2J1MmgxTGZMOVFxU2Nh?oc=5",
+   "fecha": "2026-11-28T17:17-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://elintransigente.com/2026/11/28/frente-renovador-pidio-explicaciones-pablo-quirno-fallo-sobre-malvinas-pidio-abrir-mesa-dialogo/",
+   "revisada": true
+  },
   {
    "id": "628d93e0d5e5",
    "titulo": "Malvinas: el peronismo cuestionó la estrategia de LLA tras el fallo del Tribunal del Mar y llevarán el tema al Congreso",
@@ -959,6 +1048,20 @@
    "revisada": true
   },
   {
+   "id": "b1e5e6fa3f47",
+   "titulo": "Más maquinaria: Golía presentó un nuevo tractor adquirido por el Municipio",
+   "medio": "Municipalidad de Chacabuco",
+   "medio_url": "https://chacabuco.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODBySFJBWTFPaTFNNm5Rdkp5VlZBaGh3NlR2WTZVTFV6WW1BQk1hYXk5dERQOEhsdzNQVUNpVDI4NmFYdEF2WjRUSlBfX3RwZG56YWIwMGc1enNrbTdnTXZNaVlJNWVMbGJCZE5lTjVVMFhhRWotV0Jwd0JCYXBhM2E2cExUOXR1YTJpdmFNbFZWN1FvNW96X3h0bkVzaHhE?oc=5",
+   "fecha": "2026-11-27T22:12-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-11-28T19:06-03:00",
+   "url_original": "https://chacabuco.gob.ar/mas-maquinaria-golia-presento-un-nuevo-tractor-adquirido-por-el-municipio/",
+   "revisada": true
+  },
+  {
    "id": "f0baafc01f9d",
    "titulo": "Massa aterrizó en Córdoba y apuntó al Presupuesto y las PASO",
    "medio": "Identidad Correntina",
@@ -984,6 +1087,20 @@
    ],
    "visto": "2026-11-28T04:38-03:00",
    "url_original": "https://www.pagina12.com.ar/2026/11/27/passalacqua-y-rovira-una-ruptura-definitiva/",
+   "revisada": true
+  },
+  {
+   "id": "fc0990aa74ff",
+   "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador - Medios Provincia",
+   "medio": "www.examedia.com.ar",
+   "medio_url": "https://www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xV3dud3E4SVM4TTJ5b3ZSU0NkXzRkd1d4TDhuT29KOUJCd19qQVE5RnIteTc0OHpJXzBzZWN4X3JrOTI3aUVTZWZqN1NELUc0RzM4RVE1d1R5QzJQVFE?oc=5",
+   "fecha": "2026-11-27T20:48-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-28T19:05-03:00",
+   "url_original": "https://www.examedia.com.ar/portada/post/88318945",
    "revisada": true
   },
   {
@@ -10565,96 +10682,6 @@
    ],
    "visto": "2026-11-22T17:04-03:00",
    "url_original": "https://diputadosbsas.com.ar/pj-bonaerense-maximo-kirchner-congreso-2/",
-   "revisada": true
-  },
-  {
-   "id": "718f86c3fa82",
-   "titulo": "Massa acelera el armado federal del Frente Renovador rumbo a 2027: Damián \"loly\" Loffler referente massista en Tierra del Fuego.",
-   "medio": "www.lalicuadoratdf.com.ar",
-   "medio_url": "https://www.lalicuadoratdf.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT3o5YnJiMTZORDBzc1J6ejQ0TmhtZ2tXTmxDTVExSjdOSzdQRTdkUXgzak9xNUZZczFrbjYzS3dyQmJ3Y0x6UUVwYlVCdkQ1Q1Q2UW03Y0FPQkJ1cU1fMXVwVFdvbUpkbWJ2N0RzMV9uSFBONVNIYUNNd05ucXJaRVZCWXRnUWlHMFRSYzFJbXBxSUlpV0J0SnkxWVI4clhQQ0R4emVIUEkxSHpVTG82Y09Ldm1Hei1TLWFFQ3RSRVFKMFVhVVcxaThyaFF3YVVTbk9UVUhKaHUzVFV4X0R6T09CLWh1bkh6RWhMNnRvZHl3Zw?oc=5",
-   "fecha": "2026-11-21T19:01-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-21T19:59-03:00",
-   "url_original": "https://www.lalicuadoratdf.com.ar/2026/11/massa-acelera-el-armado-federal-del-frente-renovador-rumbo-a-2027-loly-loffler-referente-massista-en-tierra-del-fuego/",
-   "revisada": true
-  },
-  {
-   "id": "7cccf4ef04fd",
-   "titulo": "Pulseda interna en el peronismo. Massa y Cristina Kirchner consolidan su alianza interna y vuelcan la presión sobre Axel Kicillof",
-   "medio": "Informe Digital",
-   "medio_url": "https://informedigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa2ZGMG5LQUpSelg5ckxLTGtZdkRsckxmQXVEUUs4Sm8wckFIRkN6UGp3d3I0blZ2ZzV1UEYwbTBVRzFVcEp1N19LYmJoYlFMaXpGaUt0aGNScXpaTFZoM3JURUI4OFZ1R2ZvY2MtTGhNQVd6aHcyczVkbzdvQTRYYnYtOVVsbFlQQWxwZnBVdy1EZUlnNjNwLUVHLW5CVTRTZHlha0tCLXgwNi1QenhSZERWcG1QTXFWMW9SRldRX3FoWDBwYmxVVS1mSWM4RmZyX3lobnVyb0lSTkEwZW1iTmR3OXY2cmU5VWEwUWpFanE?oc=5",
-   "fecha": "2026-11-21T19:00-03:00",
-   "busquedas": [
-    "massismo",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-22T01:17-03:00",
-   "url_original": "https://informedigital.com.ar/pulseda-interna-en-el-peronismo-massa-y-cristina-kirchner-consolidan-su-alianza-interna-y-vuelcan-la-presion-sobre-axel-kicillof/",
-   "revisada": true
-  },
-  {
-   "id": "ff4882b1dc02",
-   "titulo": "Peronismo: Massa y Cristina Kirchner consolidan su alianza interna y vuelcan la presión sobre Axel Kicillof",
-   "medio": "La Nación",
-   "medio_url": "https://www.lanacion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE4zUWtpa0xIU1FHOFE4aWNqYXFzMG1HTndWekFGd3YyVzA5Yk82RGFTajV1alN4NjNLUmNBMHduaF85c1hwamhJdEItcXZueEdrcFA0NlBzVmVubk5tbUoxTGNGWmRwRmlkUWFobjN6N25KLWZlUjV1MzFjOWRJYWJTT1ljRjRVd2NyeDBJakdWendmdk9aRnd5X25sSE9BY0xTYnpNcTY1NW5rM3ZieEZDNFlXNzg3dnZWQ2swZVlxNHVraXBNQmF4RXp2VkhoVC0xTGsxNjdiN1l5R3QtZA?oc=5",
-   "fecha": "2026-11-21T18:48-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "massismo",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-21T18:59-03:00",
-   "url_original": "https://www.lanacion.com.ar/politica/peronismo-massa-y-cristina-kirchner-consolidan-su-alianza-interna-y-vuelcan-la-presion-sobre-axel-nid21112026/",
-   "revisada": true
-  },
-  {
-   "id": "2cde0ff3a426",
-   "titulo": "Chascomús reconoció a los medallistas de los Juegos Bonaerenses 2026",
-   "medio": "El Cronista | Chascomús",
-   "medio_url": "https://www.elcronista.ar",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFBWTUZ4cEVZaU54RlFIN1QzR3pYRWdKZ0JGcWdlRUtUVFNnV25XaHFJNTBLSDZYbFlRWmxyekxhNFhUdFlqQUw3RG5DeU15aUpzQ2tUMlN0ZFZGMkVSQUZOdWhuVWJoWlRVZWcyU0xpZm96eklTMGw4ZVA4TnQtZ1ZIc1lDMkhvVlRURHNWTHBEd0g0LWw2R1dB?oc=5",
-   "fecha": "2026-11-21T18:45-03:00",
-   "busquedas": [
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-21T20:56-03:00",
-   "url_original": "https://www.elcronista.ar/chascomus-reconocio-a-los-medallistas-de-los-juegos-bonaerenses-2026",
-   "revisada": true
-  },
-  {
-   "id": "86989c43e548",
-   "titulo": "Sergio Massa lidera la reorganización del peronismo para 2027",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmpuNm1sRlRXVFViSlozM0Fna19xMEZEQ0NJbEs3dHQ3QlNGS1o0WHB4NF9DMEFSSFFiWE9fQ1I2VXIzSXdEOElkam9kZTBMbW5PUktTX1ZIZ3hBMU1zbFVLNWtXM012RVM5WVo4LTBobmlZazJVTTNoQ0F5Vmk0LXcwdWl4MUFOdFNGcDdVNWc5eXp5UG5pNFhIaGZtdVYwTm13WXlFaUVvR090RXVWYWtMQnNyM0k2aTZn?oc=5",
-   "fecha": "2026-11-21T18:44-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-21T18:59-03:00",
-   "url_original": "https://holasalta.com/post/el-peronismo-busca-reorganizarse-para-2027-mientras-el-gobierno-nacional-enfrenta-tensiones/",
-   "revisada": true
-  },
-  {
-   "id": "b33458fe9323",
-   "titulo": "Timerman anticipó “una campaña muy sucia” y analizó las chances de reelección de Milei",
-   "medio": "Canal 8 Mar del Plata",
-   "medio_url": "https://mi8.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWZEejByQXhaeDR4VjY5VXZ4aWdXSHN5QjJKemRSRXBMY0FXYWFMM1ZoSE9VcXd4VVFTNnlMLXlxRHRfdE1HQjBpRlV6allUMFp5WkZiZEM2cXBDX0RrSml1MWs3c3ZzMzQ4UWtZSk10enEyUl9fcDN2aUU0bnFnenU3S2N3R04zNGFhWmIybGt2WDZ1NmcwTEZGdVJ3cFY3eDRxaHdmOA?oc=5",
-   "fecha": "2026-11-21T18:40-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-21T19:59-03:00",
-   "url_original": "https://mi8.com.ar/timerman-anticipo-una-campana-muy-sucia-y-analizo-las-chances-de-reeleccion-de-milei/",
    "revisada": true
   }
  ]

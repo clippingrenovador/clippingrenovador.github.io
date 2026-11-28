@@ -1,7 +1,20 @@
 {
- "generado": "2026-11-28T18:12-03:00",
+ "generado": "2026-11-28T19:06-03:00",
  "total": 90,
  "tuits": [
+  {
+   "id": "2126745893772607679",
+   "usuario": "NataliaDLSok",
+   "visto": "2026-11-28T19:06-03:00",
+   "url": "https://twitter.com/NataliaDLSok/status/2126745893772607679",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Natalia de la Sota cuestionó el rechazo del tribunal a frenar el proyecto petrolero",
+     "nota_id": "6add92515e97"
+    }
+   ]
+  },
   {
    "id": "2126300013265653772",
    "usuario": "PatoBullrich",
@@ -30,6 +43,11 @@
      "medio": "Diario Popular",
      "titulo": "Malvinas: el Frente Renovador reclamó explicaciones a Quirno y pidió una mesa de diálogo",
      "nota_id": "703edace44bc"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "El Frente Renovador pidió explicaciones a Pablo Quirno tras el fallo sobre Malvinas y pidió abrir una \"mesa de diálogo\"",
+     "nota_id": "6151f36e58c7"
     }
    ]
   },
@@ -1921,29 +1939,6 @@
      "medio": "SL24",
      "titulo": "Las idas y vueltas de Federico Pucciariello enfurecieron a Traferri y dejaron al peronismo sin candidato mientras Unidos y LLA cierran el acuerdo provincial",
      "nota_id": "b7a2a741dce0"
-    }
-   ]
-  },
-  {
-   "id": "2123517703826612429",
-   "usuario": "SergioMassa",
-   "visto": "2026-11-21T19:00-03:00",
-   "url": "https://twitter.com/SergioMassa/status/2123517703826612429",
-   "citado_en": [
-    {
-     "medio": "La Nación",
-     "titulo": "Peronismo: Massa y Cristina Kirchner consolidan su alianza interna y vuelcan la presión sobre Axel Kicillof",
-     "nota_id": "ff4882b1dc02"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "La grieta del peronismo en la pelea 2027",
-     "nota_id": "5a73bda049be"
-    },
-    {
-     "medio": "La Nación",
-     "titulo": "Peronismo: Massa y Cristina Kirchner consolidan su alianza interna y vuelcan la presión sobre Kicillof",
-     "nota_id": "7adc98cf62cd"
     }
    ]
   }
