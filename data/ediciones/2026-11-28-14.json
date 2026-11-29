@@ -1,6 +1,6 @@
 {
  "id": "2026-11-28-14",
- "generado": "2026-11-28T14:08-03:00",
+ "generado": "2026-11-28T21:33-03:00",
  "hora": "14",
  "claves": [
   {
@@ -127,7 +127,7 @@
     }
    ],
    "cantidad_notas": 11,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-22T06:10-03:00"
   },
@@ -151,9 +151,9 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "id": "malena-galmarini-tigre",
@@ -181,7 +181,7 @@
    ],
    "otras": [],
    "cantidad_notas": 2,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-25T05:34-03:00"
   },
@@ -224,7 +224,7 @@
     }
    ],
    "cantidad_notas": 4,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-27T21:34-03:00"
   },
@@ -272,7 +272,7 @@
     }
    ],
    "cantidad_notas": 5,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-28T06:10-03:00"
   },
@@ -315,7 +315,7 @@
     }
    ],
    "cantidad_notas": 4,
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-27T21:34-03:00"
   },
@@ -651,25 +651,25 @@
    "url": "https://x.com/SebasGalmarini/status/2126696117572173968",
    "autor": "@SebasGalmarini",
    "nota": "Sobre el rechazo del Tribunal del Derecho del Mar a la presentación argentina por Malvinas.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/marinadorotea/status/2126657770216927563",
    "autor": "@marinadorotea",
    "nota": "Sobre la soberanía territorial y los recursos naturales.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/SebasGalmarini/status/2126657197664878911",
    "autor": "@SebasGalmarini",
    "nota": "Crítica al Gobierno por el revés en Malvinas.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/felipemromeroo/status/2126537427154276770",
@@ -715,17 +715,17 @@
    "url": "https://x.com/ceciliamoreauok/status/2126077572429521082",
    "autor": "@ceciliamoreauok",
    "nota": "Sobre las votaciones del oficialismo en Diputados.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/MichelGuilleOK/status/2126058925124694261",
    "autor": "@MichelGuilleOK",
    "nota": "Sobre las medidas antidumping y el empleo en Tierra del Fuego.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   }
  ],
  "entrevistas": [
@@ -736,9 +736,9 @@
    "fecha_txt": "hace 41 min",
    "duracion": "27:51",
    "url": "https://www.youtube.com/watch?v=JxqoyF4ZGYg",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "youtube": "g6M2f6m3bEA",
@@ -808,8 +808,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 85,
-  "medios": 73,
+  "notas_analizadas": 87,
+  "medios": 68,
   "temas": 11
  }
 }

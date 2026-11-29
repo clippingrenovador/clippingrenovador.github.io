@@ -1,90 +1,237 @@
 {
- "id": "2026-11-28-14",
- "generado": "2026-11-28T14:08-03:00",
- "hora": "14",
+ "id": "2026-11-28-22",
+ "generado": "2026-11-28T21:34-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según TN, Sergio Massa imagina una interna digital para dirimir candidaturas del peronismo frente a Axel Kicillof, en el marco del debate por la suspensión de las PASO.",
+   "texto": "El Frente Renovador pidió que el canciller Pablo Quirno explique ante el Congreso la estrategia del Gobierno nacional tras el fallo del Tribunal Internacional del Derecho del Mar sobre Malvinas, y solicitó abrir una mesa de diálogo.",
+   "fuentes": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/malvinas--el-frente-renovador-pidio-que-pablo-quirno-se-presente-en-el-congreso-y-solicito-al-gobierno-abrir-una-mesa-de-dialogo_a6b0b171d2650c851d70fdcde"
+    },
+    {
+     "medio": "Diario Popular",
+     "url": "https://www.diariopopular.com.ar/politica/malvinas-el-frente-renovador-reclamo-explicaciones-quirno-y-pidio-una-mesa-dialogo-n931538"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/"
+    }
+   ]
+  },
+  {
+   "texto": "Según Clarín, el Partido Justicialista prepara una tercera cumbre con Sergio Massa, Máximo Kirchner y Axel Kicillof para intentar frenar en Diputados la suspensión de las PASO.",
+   "fuentes": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/sin-paso-el-peronismo-prepara-otra-cumbre-kicillof-maximo-y-massa-buscan-frenar-la-suspension-en-diputados/"
+    }
+   ]
+  },
+  {
+   "texto": "Sergio Massa expresó su respaldo al presidente del Gobierno español, Pedro Sánchez, de cara a las elecciones en España.",
+   "fuentes": [
+    {
+     "medio": "C5N",
+     "url": "https://www.c5n.com/politica/el-respaldo-sergio-massa-pedro-sanchez-antes-las-elecciones-espana-fuerza-n255569"
+    },
+    {
+     "medio": "Minutouno",
+     "url": "https://www.minutouno.com/politica/ese-abrazo-eterno-que-une-espana-y-argentina-sergio-massa-apoyo-pedro-sanchez-cara-las-elecciones-n6350427"
+    }
+   ]
+  },
+  {
+   "texto": "TN informó sobre negociaciones entre Cristina Kirchner y Sergio Massa respecto de la candidatura de Axel Kicillof, en el marco del debate por la interna del peronismo sin primarias.",
    "fuentes": [
     {
      "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/11/28/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof-y-las-dos-cartas-del-gobernador-para-defender-su-candidatura/"
+    },
+    {
+     "medio": "TN",
      "url": "https://tn.com.ar/politica/2026/11/28/los-limites-del-modelo-economico-de-milei-la-decision-de-bullrich-y-la-interna-digital-que-quiere-massa/"
-    },
-    {
-     "medio": "617 News",
-     "url": "https://617.news/suspension-paso-kicillof-interna-peronismo-2027/"
-    }
-   ]
-  },
-  {
-   "texto": "El senador bonaerense Sebastián Galmarini cuestionó la política exterior del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar a la presentación argentina sobre Malvinas.",
-   "fuentes": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/"
-    }
-   ]
-  },
-  {
-   "texto": "Malena Galmarini volvió a criticar la gestión del intendente de Tigre, Julio Zamora, mientras distintos medios informaron el acercamiento de Zamora al gobernador Axel Kicillof.",
-   "fuentes": [
-    {
-     "medio": "Que Pasa Web",
-     "url": "https://www.quepasaweb.com.ar/malena-galmarini-critico-la-gestion-de-julio-zamora-no-aguantamos-mas-szn1/"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/kicillof-suma-aliado-julio-zamora-tigre/"
-    }
-   ]
-  },
-  {
-   "texto": "El intendente de Tres Arroyos, Pablo Garate, recibió a su par de Malvinas Argentinas, Leo Nardini, y advirtió que el municipio triplicó la ayuda social ante la crisis.",
-   "fuentes": [
-    {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-con-garate"
-    },
-    {
-     "medio": "La Brújula 24",
-     "url": "https://www.labrujula24.com/notas/2026/11/28/garate-preocupado-por-la-crisis-no-vemos-la-recuperacion-triplicamos-la-ayuda-social-n533077/"
     }
    ]
   }
  ],
  "temas": [
   {
+   "id": "galmarini-malvinas",
+   "titulo": "Malvinas: el Frente Renovador pidió que Quirno explique en el Congreso el fallo del Tribunal del Mar",
+   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. El senador bonaerense Sebastián Galmarini ya había publicado la columna “La soberanía no puede quedar en manos de la improvisación”.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Marina Dorotea"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Malvinas: el Frente Renovador pidió que Pablo Quirno se presente en el Congreso y solicitó al Gobierno abrir una mesa de diálogo",
+     "url": "https://noticiasargentinas.com/politica/malvinas--el-frente-renovador-pidio-que-pablo-quirno-se-presente-en-el-congreso-y-solicito-al-gobierno-abrir-una-mesa-de-dialogo_a6b0b171d2650c851d70fdcde",
+     "fecha": "2026-11-28T15:41-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
+     "fecha": "2026-11-28T14:18-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "Malvinas: el Frente Renovador reclamó explicaciones a Quirno y pidió una mesa de diálogo",
+     "url": "https://www.diariopopular.com.ar/politica/malvinas-el-frente-renovador-reclamo-explicaciones-quirno-y-pidio-una-mesa-dialogo-n931538",
+     "fecha": "2026-11-28T16:20-03:00",
+     "dominio": "diariopopular.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Diario Lo Nuestro",
+     "url": "https://www.diariolonuestro.com.ar/single-post/sebasti%C3%A1n-galmarini-con-malvinas-no-se-juega-menos-se-improvisa",
+     "dominio": "diariolonuestro.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/11/28/frente-renovador-pidio-explicaciones-pablo-quirno-fallo-sobre-malvinas-pidio-abrir-mesa-dialogo/",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Esquiu",
+     "url": "https://www.elesquiu.com/politica/2026/11/28/el-frente-renovador-pidio-que-quirno-explique-la-estrategia-del-gobierno-en-el-congreso-605133.html",
+     "dominio": "elesquiu.com"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentinodiario.com.ar/politica/28/11/2026/el-frente-renovador-pide-que-quirno-explique-la-estrategia-por-malvinas/",
+     "dominio": "elargentinodiario.com.ar"
+    },
+    {
+     "medio": "Compacto Diario",
+     "url": "https://compactodiario.com.ar/frente-renovador-exige-explicaciones-al-canciller-quirno-sobre-la-estrategia-en-malvinas/?amp=1",
+     "dominio": "compactodiario.com.ar"
+    },
+    {
+     "medio": "Info del Estero",
+     "url": "https://infodelestero.com/2026/11/28/el-frente-renovador-cuestiono-la-estrategia-argentina-por-malvinas-y-pidio-que-quirno-explique",
+     "dominio": "infodelestero.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/malvinas-el-peronismo-cuestiono-la-estrategia-de-quirno-tras-el-fallo-del-tribunal-del-mar-y-pidio-explicaciones-en-el-congreso-aDd6r8S93XHF",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/11/28/entreguismo-y-citacion-a-quirno-el-peronismo-se-unio-en-criticas-a-milei-tras-el-fallo-adverso-del-tribunal-del-mar-1998573.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Los Andes",
+     "url": "https://www.losandes.com.ar/politica/la-reaccion-opositora-al-fallo-malvinas-criticas-la-estrategia-casa-rosada-y-pedido-dialogo-n6015942",
+     "dominio": "losandes.com.ar"
+    },
+    {
+     "medio": "La Gaceta",
+     "url": "https://www.lagaceta.com.ar/nota/amp/1164745/politica/oposicion-cuestiono-estrategia-milei-causa-malvinas-pidio-renuncia-quirno-deberia-dar-paso-al-costado.html",
+     "dominio": "lagaceta.com.ar"
+    }
+   ],
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:33-03:00"
+  },
+  {
    "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: la “interna digital” que imagina Massa y el debate en el peronismo",
-   "resumen": "Según TN, Sergio Massa imagina una “interna digital” para definir candidaturas frente a Axel Kicillof si se suspenden las PASO. Tras la media sanción en el Senado, Massa había advertido que al Gobierno todavía le faltan los votos de Diputados. 617 News y Agencia Noticias Argentinas analizaron cómo resolvería el PJ su interna sin primarias, y El Litoral informó que el Gobierno incluyó la reforma electoral en el temario de sesiones extraordinarias.",
+   "titulo": "Suspensión de las PASO: el PJ prepara otra cumbre con Massa y crecen las versiones sobre la interna",
+   "resumen": "Según Clarín, el PJ prepara su tercera cumbre con Sergio Massa, Máximo Kirchner y Axel Kicillof para intentar frenar en Diputados la suspensión de las PASO. TN publicó que Cristina Kirchner y Massa negocian cómo definir la candidatura frente a Kicillof, y antes había informado que Massa imagina una “interna digital” si no hay primarias. Otros medios analizaron las alternativas de Kicillof en ese escenario.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
+     "medio": "Clarin.com",
+     "titulo": "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5",
+     "fecha": "2026-11-28T17:18-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "La emboscada de Cristina Kirchner y Sergio Massa contra Axel Kicillof: qué negocian en secreto para no dejarlo afuera de 2027",
+     "url": "https://tn.com.ar/politica/2026/11/28/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof-y-las-dos-cartas-del-gobernador-para-defender-su-candidatura/",
+     "fecha": "2026-11-28T14:11-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
      "medio": "TN",
      "titulo": "Los límites del modelo de Milei, la decisión de Bullrich y la “interna digital” que imagina Massa para enfrentar a Kicillof",
      "url": "https://tn.com.ar/politica/2026/11/28/los-limites-del-modelo-economico-de-milei-la-decision-de-bullrich-y-la-interna-digital-que-quiere-massa/",
      "fecha": "2026-11-28T05:29-03:00",
      "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "BorderPeriodismo",
-     "titulo": "Massa cuestionó el festejo del Gobierno por las PASO y advirtió que todavía debe conseguir los votos en Diputados",
-     "url": "https://borderperiodismo.com/actualidad/massa-cuestiono-el-festejo-del-gobierno-por-las-paso-y-advirtio-que-todavia-debe-conseguir-los-votos-en-diputados/",
-     "fecha": "2026-11-27T12:15-03:00",
-     "dominio": "borderperiodismo.com"
-    },
-    {
-     "medio": "617 News",
-     "titulo": "Suspensión de las PASO: Kicillof pierde margen y el peronismo enfrenta una interna sin árbitro",
-     "url": "https://617.news/suspension-paso-kicillof-interna-peronismo-2027/",
-     "fecha": "2026-11-28T10:54-03:00",
-     "dominio": "617.news"
     }
    ],
    "otras": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/sin-paso-el-peronismo-prepara-otra-cumbre-kicillof-maximo-y-massa-buscan-frenar-la-suspension-en-diputados/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20400/el-pj-prepara-una-cumbre-para-frenar-la-suspension-de-las-paso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/429711/suspension-de-las-paso-el-peronismo-prepara-un-ultimo-intento-para-frenar-el-proyecto-de-milei.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Diario Huarpe",
+     "url": "https://www.diariohuarpe.com/nota/cristina-kirchner-y-massa-desafian-a-kicillof-por-la-candidatura-presidencial-2026112815450",
+     "dominio": "diariohuarpe.com"
+    },
+    {
+     "medio": "REALPOLITIK",
+     "url": "https://realpolitik.com.ar/nota/75425/hoy-se-perfilan-dos-espacios-para-la-interna-kicillof-y-el-peronismo-detras-de-massa/",
+     "dominio": "realpolitik.com.ar"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentinodiario.com.ar/politica/28/11/2026/sin-paso-kicillof-pierde-su-mejor-carta-y-el-peronismo-busca-otra-salida/",
+     "dominio": "elargentinodiario.com.ar"
+    },
+    {
+     "medio": "DameNoticias",
+     "url": "https://damenoticias.com/nota/661124-tension-en-el-peronismo-las-dos-alternativas-de-kicillof-para-defender-su-candidatura",
+     "dominio": "damenoticias.com"
+    },
+    {
+     "medio": "617 News",
+     "url": "https://617.news/suspension-paso-kicillof-interna-peronismo-2027/",
+     "dominio": "617.news"
+    },
+    {
+     "medio": "BorderPeriodismo",
+     "url": "https://borderperiodismo.com/actualidad/massa-cuestiono-el-festejo-del-gobierno-por-las-paso-y-advirtio-que-todavia-debe-conseguir-los-votos-en-diputados/",
+     "dominio": "borderperiodismo.com"
+    },
     {
      "medio": "Agencia Noticias Argentinas",
      "url": "https://noticiasargentinas.com/politica/con-las-paso-pendiendo-de-un-hilo--cual-es-el-panorama-que-se-abre-en-el-pj-y-como-se-puede-resolver-su-interna_a6b09d462a19c06437a4d4610?output=amp",
@@ -126,272 +273,45 @@
      "dominio": "perfil.com"
     }
    ],
-   "cantidad_notas": 11,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 20,
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2026-11-22T06:10-03:00"
   },
   {
-   "id": "galmarini-malvinas",
-   "titulo": "Malvinas: Sebastián Galmarini criticó la política exterior tras el fallo del Tribunal del Mar",
-   "resumen": "Sebastián Galmarini publicó en Zona Norte Diario la columna “La soberanía no puede quedar en manos de la improvisación”. En sus redes calificó el rechazo del Tribunal Internacional del Derecho del Mar a la presentación argentina como un grave retroceso para la soberanía sobre las Islas Malvinas. La diputada Marina Dorotea también cuestionó al Gobierno por el tema.",
+   "id": "massa-pedro-sanchez",
+   "titulo": "Massa respaldó a Pedro Sánchez antes de las elecciones en España",
+   "resumen": "Sergio Massa publicó un mensaje de apoyo al presidente del Gobierno español, Pedro Sánchez, de cara a las elecciones en España. C5N y Minutouno destacaron la frase sobre “ese abrazo eterno que une a España y Argentina”.",
    "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini",
-    "Marina Dorotea"
-   ],
-   "principales": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "La soberanía no puede quedar en manos de la improvisación",
-     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
-     "fecha": "2026-11-28T12:56-03:00",
-     "dominio": "zonanortediario.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
-  },
-  {
-   "id": "malena-galmarini-tigre",
-   "titulo": "Malena Galmarini evalúa volver a ser candidata en Tigre y critica a Zamora",
-   "resumen": "Malena Galmarini criticó la gestión del intendente Julio Zamora y afirmó “No aguantamos más”, según Que Pasa Web. En días anteriores había dicho que está pensando “seriamente” en volver a ser candidata a intendenta de Tigre, según La Noticia Web.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "Que Pasa Web",
-     "titulo": "Malena Galmarini criticó la gestión de Julio Zamora: \"No aguantamos mas\"",
-     "url": "https://www.quepasaweb.com.ar/malena-galmarini-critico-la-gestion-de-julio-zamora-no-aguantamos-mas-szn1/",
-     "fecha": "2026-11-28T12:21-03:00",
-     "dominio": "quepasaweb.com.ar"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Malena Galmarini y una posible candidatura en Tigre: “Estoy pensando seriamente en volver a hacerlo”",
-     "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-y-una-posible-candidatura-en-tigre-estoy-pensando-seriamente-en-volver-a-hacerlo/",
-     "fecha": "2026-11-27T14:48-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-25T05:34-03:00"
-  },
-  {
-   "id": "zamora-kicillof-tigre",
-   "titulo": "Tigre: Julio Zamora se acerca a Kicillof",
-   "resumen": "Diputados Bonaerenses informó que Axel Kicillof suma como aliado al intendente de Tigre, Julio Zamora. Grupo La Provincia lo describió como un aliado con cuentas pendientes con Massa, y DataClave señaló que el respaldo del gobernador podría complicar la unidad del PJ en el distrito.",
-   "tono": "negativo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Kicillof suma como aliado a Julio Zamora de Tigre",
-     "url": "https://diputadosbsas.com.ar/kicillof-suma-aliado-julio-zamora-tigre/",
-     "fecha": "2026-11-28T12:43-03:00",
-     "dominio": "diputadosbsas.com.ar"
+     "medio": "C5N",
+     "titulo": "El respaldo de Sergio Massa a Pedro Sánchez antes de las elecciones en España: \"¡Fuerza!\"",
+     "url": "https://www.c5n.com/politica/el-respaldo-sergio-massa-pedro-sanchez-antes-las-elecciones-espana-fuerza-n255569",
+     "fecha": "2026-11-28T20:19-03:00",
+     "dominio": "c5n.com"
     },
     {
-     "medio": "Grupo La Provincia",
-     "titulo": "Camino al 2027: Kicillof suma un aliado con cuentas pendientes con Massa",
-     "url": "https://grupolaprovincia.com/contenido/603824/camino-al-2027-kicillof-suma-un-aliado-con-cuentas-pendientes-con-massa",
-     "fecha": "2026-11-27T17:08-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "DataClave",
-     "titulo": "Propio o ajeno: Kicillof se anota a favor a intendente que podría complicar la unidad del PJ en distrito clave",
-     "url": "https://www.dataclave.com.ar/poder/propio-o-ajeno--kicillof-se-anota-a-favor-a-intendente-que-podria-complicar-la-unidad-del-pj-en-distrito-clave_a6b0992073dfd5ff77aecd13d",
-     "fecha": "2026-11-27T16:15-03:00",
-     "dominio": "dataclave.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Lo Nuestro",
-     "url": "https://www.diariolonuestro.com.ar/single-post/unidad-julio-zamora-y-axel-kicillof-dieron-los-primeros-pasos",
-     "dominio": "diariolonuestro.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "id": "garate-tres-arroyos",
-   "titulo": "Tres Arroyos: Garate recibió a Nardini y advirtió por la crisis",
-   "resumen": "El intendente de Tres Arroyos, Pablo Garate, recorrió el distrito junto al intendente de Malvinas Argentinas, Leo Nardini, según La Voz del Pueblo y LU24. En declaraciones a La Brújula 24, Garate dijo que no ve la recuperación económica y que el municipio triplicó la ayuda social. Días antes había entregado 120 viviendas junto al gobernador Axel Kicillof.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    {
-     "medio": "La Voz del Pueblo",
-     "titulo": "Leo Nardini visitó Tres Arroyos y recorrió el distrito con Garate",
-     "url": "https://www.lavozdelpueblo.com.ar/leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-con-garate",
-     "fecha": "2026-11-28T11:47-03:00",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "La Brújula 24",
-     "titulo": "Garate, preocupado por la crisis: \"No vemos la recuperación, triplicamos la ayuda social\"",
-     "url": "https://www.labrujula24.com/notas/2026/11/28/garate-preocupado-por-la-crisis-no-vemos-la-recuperacion-triplicamos-la-ayuda-social-n533077/",
-     "fecha": "2026-11-28T10:50-03:00",
-     "dominio": "labrujula24.com"
-    },
-    {
-     "medio": "LU24 – Radio Tres Arroyos",
-     "titulo": "El intendente de Malvinas Argentinas, Leo Nardini, visitó Tres Arroyos y desarrolló una agenda de trabajo junto a Pablo Garate",
-     "url": "https://www.lu24.com.ar/locales/el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-desarroll",
-     "fecha": "2026-11-28T11:35-03:00",
-     "dominio": "lu24.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario 3",
-     "url": "https://www.diario3.com.ar/gestion-e-intercambio-el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-junto-a-pablo-garate/",
-     "dominio": "diario3.com.ar"
-    },
-    {
-     "medio": "Codigo Baires",
-     "url": "https://www.codigobaires.com.ar/2026-11-27/garate-recibio-a-kicillof-entrego-120-viviendas-y-dejo-abierta-la-puerta-a-la-reeleccion-252114/",
-     "dominio": "codigobaires.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T06:10-03:00"
-  },
-  {
-   "id": "chacabuco-golia",
-   "titulo": "Chacabuco: Golía sumó maquinaria y anunció obras",
-   "resumen": "El intendente de Chacabuco, Darío Golía, presentó nueva maquinaria para el Parque Vial, según Diario Democracia. Infonoroeste informó la firma de la obra eléctrica para la Quinta 1010 y el anuncio del mejorado de una calle. Chacabuquero había señalado que Golía hizo un guiño hacia el año electoral.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Se presentó una nueva maquinaria para el Parque Vial de Chacabuco",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/348641-se-presento-una-nueva-maquinaria-para-el-parque-vi/",
-     "fecha": "2026-11-28T09:48-03:00",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Infonoroeste",
-     "titulo": "Chacabuco: firmaron la obra eléctrica para la Quinta 1010 y anunciaron el mejorado de una calle",
-     "url": "https://infonoroeste.com.ar/nota/55770/chacabuco-firmaron-la-obra-electrica-para-la-quinta-1010-y-anunciaron-el-mejorado-de-una-calle/",
-     "fecha": "2026-11-28T08:49-03:00",
-     "dominio": "infonoroeste.com.ar"
-    },
-    {
-     "medio": "Chacabuquero",
-     "titulo": "Desde Chacabuco Golía hizo un guiño hacia el año electoral",
-     "url": "https://www.chacabuquero.com.ar/2026/11/desde-chacabuco-golia-hizo-un-guino.html",
-     "fecha": "2026-11-28T00:22-03:00",
-     "dominio": "chacabuquero.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Chacabuco en Red",
-     "url": "https://chacabucoenred.com/golia-presento-un-nuevo-tractor-adquirido-por-el-municipio/",
-     "dominio": "chacabucoenred.com"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-11-28T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "id": "oposicion-agenda-comun",
-   "titulo": "Dirigentes opositores analizaron una agenda común frente a Milei rumbo a 2027",
-   "resumen": "Según La Nación, dirigentes de la oposición analizaron la posible construcción de una agenda común para derrotar a Javier Milei en las elecciones de 2027. Urgente24 mencionó entre los participantes a Martín Lousteau, Guillermo Michel, Gabriel Katopodis y Emilio Monzó, y Prensa Libre describió el encuentro como un debate entre la oposición peronista y radical.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "La Nación",
-     "titulo": "La oposición analizó la posible construcción de una agenda común para derrotar a Milei en las elecciones",
-     "url": "https://www.lanacion.com.ar/politica/la-oposicion-analizo-la-posible-construccion-de-una-agenda-comun-para-derrotar-a-milei-en-las-nid27112026/",
-     "fecha": "2026-11-27T22:44-03:00",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Urgente24",
-     "titulo": "Lousteau, Michel, Katopodis, Monzó, Ferraro, Di Tullio y Avelluto: La unión hace la fuerza",
-     "url": "https://urgente24.com/actualidad/lousteau-michel-katopodis-monzo-ferraro-di-tullio-y-avelluto-la-union-hace-la-fuerza-n637657/amp",
-     "fecha": "2026-11-28T00:38-03:00",
-     "dominio": "urgente24.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Compacto Diario",
-     "url": "https://compactodiario.com.ar/oposicion-se-une-para-crear-una-agenda-comun-contra-milei-en-las-elecciones-de-2027/?amp=1",
-     "dominio": "compactodiario.com.ar"
-    },
-    {
-     "medio": "Prensa Libre Online",
-     "url": "https://prensalibreonline.com.ar/politica/oposicion-peronista-y-radical-debatio-agenda-comun-para-derrotar-a-milei",
-     "dominio": "prensalibreonline.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-11-28T06:10-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-11-28T06:10-03:00"
-  },
-  {
-   "id": "san-fernando-fate-litio",
-   "titulo": "Planta de baterías de litio en el predio de Fate: crece el rechazo en San Fernando",
-   "resumen": "Zona Norte Diario informó que crece el rechazo a la planta de baterías de litio que Aluar busca instalar en el predio de Fate, en San Fernando. Según InfoBAN, Alejandro Crespo afirmó que Madanes Quintanilla busca expulsarlos de Fate por ese negocio.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "San Fernando: Crece el rechazo a una planta de baterías de litio que Aluar busca instalar en el predio de Fate",
-     "url": "https://www.zonanortediario.com.ar/27/11/2026/san-fernando-crece-el-rechazo-a-una-planta-de-baterias-de-litio-que-aluar-busca-instalar-en-el-predio-de-fate/",
-     "fecha": "2026-11-27T08:57-03:00",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "InfoBAN",
-     "titulo": "Alejandro Crespo: \"Madanes Quintanilla nos quiere expulsar de FATE por su negocio de baterías de litio\"",
-     "url": "https://www.infoban.com.ar/27/11/2026/alejandro-crespo-madanes-quintanilla-nos-quiere-expulsar-de-fate-por-su-negocio-de-baterias-de-litio/",
-     "fecha": "2026-11-27T15:39-03:00",
-     "dominio": "infoban.com.ar"
+     "medio": "Minutouno",
+     "titulo": "\"Ese abrazo eterno que une a España y Argentina\": Sergio Massa apoyó a Pedro Sánchez de cara a las elecciones",
+     "url": "https://www.minutouno.com/politica/ese-abrazo-eterno-que-une-espana-y-argentina-sergio-massa-apoyo-pedro-sanchez-cara-las-elecciones-n6350427",
+     "fecha": "2026-11-28T20:23-03:00",
+     "dominio": "minutouno.com"
     }
    ],
    "otras": [],
    "cantidad_notas": 2,
-   "vigente_desde": "2026-11-28T06:10-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-11-26T21:34-03:00"
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:34-03:00"
   },
   {
    "id": "massa-ia-cordoba",
    "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
-   "resumen": "Sergio Massa participó del cierre del foro «IA y políticas públicas» en la FAMAF de la Universidad Nacional de Córdoba y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae y Noticias Urbanas, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que en su paso por Córdoba le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei. Identidad Correntina destacó que en su visita también apuntó al Presupuesto y a las PASO, y Tiempo de San Juan informó que buscó acercar a Llaryora a un frente contra Milei.",
+   "resumen": "Sergio Massa participó del cierre del foro «IA y políticas públicas» en la FAMAF de la Universidad Nacional de Córdoba y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae y Noticias Urbanas, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei, y La Plata 1 destacó sus críticas al Gobierno por las PASO.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -420,6 +340,11 @@
     }
    ],
    "otras": [
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-11-28/massa-desembarco-en-cordoba-y-apunto-contra-milei-por-las-paso-el-gobierno-se-apura-si-celebra-127376/",
+     "dominio": "laplata1.com"
+    },
     {
      "medio": "Identidad Correntina",
      "url": "https://www.identidadcorrentina.com.ar/noticia/47331_massa-aterriz-en-crdoba-y-apunt-al-presupuesto-y-las-paso.htm",
@@ -581,95 +506,327 @@
      "dominio": "newsdigitales.com"
     }
    ],
-   "cantidad_notas": 35,
-   "vigente_desde": "2026-11-27T21:34-03:00",
+   "cantidad_notas": 36,
+   "vigente_desde": "2026-11-28T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-26T21:34-03:00"
   },
   {
-   "id": "garcia-larraburu-massa",
-   "titulo": "García Larraburu se reunió con Massa y lo invitó a Bariloche",
-   "resumen": "La senadora Silvina García Larraburu mantuvo una reunión con Sergio Massa y lo invitó a visitar Bariloche, según Bache3000.",
-   "tono": "positivo",
+   "id": "berazategui-balor",
+   "titulo": "Berazategui: Balor se acerca a Kicillof y un sector del peronismo local juega con Massa",
+   "resumen": "Según La Política Online, el intendente de Berazategui, Carlos Balor, se acerca a Axel Kicillof, mientras un sector del peronismo local se alinea con Sergio Massa.",
+   "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "Bache3000",
-     "titulo": "García Larraburu se reunió con Massa y lo invitó a visitar Bariloche",
-     "url": "https://baribache3000.com.ar/nota/7099/garcia-larraburu-se-reunio-con-massa-y-lo-invito-a-visitar-bariloche/",
-     "fecha": "2026-11-27T20:42-03:00",
-     "dominio": "baribache3000.com.ar"
+     "medio": "La Política Online",
+     "titulo": "Balor se acerca a Axel en Berazategui pero un sector el peronismo sale a jugar con Massa",
+     "url": "https://www.lapoliticaonline.com/conurbano/balor-se-acerca-a-axel-en-berazategui-pero-un-sector-el-peronismo-sale-a-jugar-con-massa/",
+     "fecha": "2026-11-28T19:39-03:00",
+     "dominio": "lapoliticaonline.com"
     }
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-11-27T21:34-03:00",
+   "vigente_desde": "2026-11-28T21:34-03:00",
    "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
+   "sumado": "2026-11-28T21:34-03:00"
   },
   {
-   "id": "san-fernando-andreotti",
-   "titulo": "San Fernando: nueva sede de la Universidad del Delta y equipamiento ante El Niño",
-   "resumen": "Clarín informó que la Universidad del Delta tendrá una nueva sede en San Fernando. El intendente Juan Andreotti participó en La Plata de la entrega de equipamiento provincial para afrontar el fenómeno de El Niño, según San Fernando Nuestro.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
+   "id": "oposicion-agenda-comun",
+   "titulo": "Dirigentes opositores analizaron una agenda común frente a Milei rumbo a 2027",
+   "resumen": "Según La Nación, dirigentes de la oposición analizaron la posible construcción de una agenda común para derrotar a Javier Milei en las elecciones de 2027. Urgente24 mencionó entre los participantes a Martín Lousteau, Guillermo Michel, Gabriel Katopodis y Emilio Monzó, y MendoVoz informó que opositores de distintos signos piden una gran coalición para enfrentar a Milei.",
+   "tono": "neutro",
+   "dirigentes": [],
    "principales": [
     {
-     "medio": "Clarin.com",
-     "titulo": "La Universidad del Delta tendrá una nueva sede en San Fernando",
-     "url": "https://www.clarin.com/zonales/universidad-delta-nueva-sede-san-fernando_0_jkI6375ZU8.html",
-     "fecha": "2026-11-27T16:42-03:00",
-     "dominio": "clarin.com"
+     "medio": "La Nación",
+     "titulo": "La oposición analizó la posible construcción de una agenda común para derrotar a Milei en las elecciones",
+     "url": "https://www.lanacion.com.ar/politica/la-oposicion-analizo-la-posible-construccion-de-una-agenda-comun-para-derrotar-a-milei-en-las-nid27112026/",
+     "fecha": "2026-11-27T22:44-03:00",
+     "dominio": "lanacion.com.ar"
     },
     {
-     "medio": "San Fernando Nuestro",
-     "titulo": "Andreotti participó en La Plata de la entrega de equipamiento para dar respuesta al fenómeno de El Niño",
-     "url": "https://sanfernandonuestro.com.ar/andreotti-participo-en-la-plata-de-la-entrega-de-equipamiento-para-dar-respuesta-al-fenomeno-de-el-nino/",
-     "fecha": "2026-11-27T14:22-03:00",
-     "dominio": "sanfernandonuestro.com.ar"
+     "medio": "Urgente24",
+     "titulo": "Lousteau, Michel, Katopodis, Monzó, Ferraro, Di Tullio y Avelluto: La unión hace la fuerza",
+     "url": "https://urgente24.com/actualidad/lousteau-michel-katopodis-monzo-ferraro-di-tullio-y-avelluto-la-union-hace-la-fuerza-n637657/amp",
+     "fecha": "2026-11-28T00:38-03:00",
+     "dominio": "urgente24.com"
     }
    ],
    "otras": [
     {
-     "medio": "Cronos noticias",
-     "url": "https://infocronos.com.ar/nota/59093/tras-la-cumbre-massista-en-san-fernando-kicillof-se-reunio-con-intendentes-y-entrego-equipo-para-enfrentar-a-el-nino/",
-     "dominio": "infocronos.com.ar"
+     "medio": "MendoVoz",
+     "url": "https://www.mendovoz.com/actualidad/nacionales/2026/11/28/opositores-de-distintos-signos-piden-una-gran-coalicion-para-enfrentar-a-milei-en-2027-171117.html",
+     "dominio": "mendovoz.com"
+    },
+    {
+     "medio": "Compacto Diario",
+     "url": "https://compactodiario.com.ar/oposicion-se-une-para-crear-una-agenda-comun-contra-milei-en-las-elecciones-de-2027/?amp=1",
+     "dominio": "compactodiario.com.ar"
+    },
+    {
+     "medio": "Prensa Libre Online",
+     "url": "https://prensalibreonline.com.ar/politica/oposicion-peronista-y-radical-debatio-agenda-comun-para-derrotar-a-milei",
+     "dominio": "prensalibreonline.com.ar"
     }
    ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-11-27T21:34-03:00",
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-11-28T21:34-03:00",
    "desde_hora": "22",
+   "sumado": "2026-11-28T06:10-03:00"
+  },
+  {
+   "id": "malena-galmarini-tigre",
+   "titulo": "Malena Galmarini evalúa volver a ser candidata en Tigre y critica a Zamora",
+   "resumen": "Malena Galmarini criticó la gestión del intendente Julio Zamora y afirmó “No aguantamos más”, según Que Pasa Web. En días anteriores había dicho que está pensando “seriamente” en volver a ser candidata a intendenta de Tigre, según La Noticia Web.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Que Pasa Web",
+     "titulo": "Malena Galmarini criticó la gestión de Julio Zamora: \"No aguantamos mas\"",
+     "url": "https://www.quepasaweb.com.ar/malena-galmarini-critico-la-gestion-de-julio-zamora-no-aguantamos-mas-szn1/",
+     "fecha": "2026-11-28T12:21-03:00",
+     "dominio": "quepasaweb.com.ar"
+    },
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Malena Galmarini y una posible candidatura en Tigre: “Estoy pensando seriamente en volver a hacerlo”",
+     "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-y-una-posible-candidatura-en-tigre-estoy-pensando-seriamente-en-volver-a-hacerlo/",
+     "fecha": "2026-11-27T14:48-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-28T21:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-25T05:34-03:00"
+  },
+  {
+   "id": "zamora-kicillof-tigre",
+   "titulo": "Tigre: Julio Zamora se acerca a Kicillof",
+   "resumen": "Diputados Bonaerenses informó que Axel Kicillof suma como aliado al intendente de Tigre, Julio Zamora. Grupo La Provincia lo describió como un aliado con cuentas pendientes con Massa, y DataClave señaló que el respaldo del gobernador podría complicar la unidad del PJ en el distrito.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "Kicillof suma como aliado a Julio Zamora de Tigre",
+     "url": "https://diputadosbsas.com.ar/kicillof-suma-aliado-julio-zamora-tigre/",
+     "fecha": "2026-11-28T12:43-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Camino al 2027: Kicillof suma un aliado con cuentas pendientes con Massa",
+     "url": "https://grupolaprovincia.com/contenido/603824/camino-al-2027-kicillof-suma-un-aliado-con-cuentas-pendientes-con-massa",
+     "fecha": "2026-11-27T17:08-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "DataClave",
+     "titulo": "Propio o ajeno: Kicillof se anota a favor a intendente que podría complicar la unidad del PJ en distrito clave",
+     "url": "https://www.dataclave.com.ar/poder/propio-o-ajeno--kicillof-se-anota-a-favor-a-intendente-que-podria-complicar-la-unidad-del-pj-en-distrito-clave_a6b0992073dfd5ff77aecd13d",
+     "fecha": "2026-11-27T16:15-03:00",
+     "dominio": "dataclave.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Lo Nuestro",
+     "url": "https://www.diariolonuestro.com.ar/single-post/unidad-julio-zamora-y-axel-kicillof-dieron-los-primeros-pasos",
+     "dominio": "diariolonuestro.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-11-28T21:33-03:00",
+   "desde_hora": "14",
    "sumado": "2026-11-27T21:34-03:00"
+  },
+  {
+   "id": "garate-tres-arroyos",
+   "titulo": "Tres Arroyos: Garate recibió a Nardini y advirtió por la crisis",
+   "resumen": "El intendente de Tres Arroyos, Pablo Garate, recorrió el distrito junto al intendente de Malvinas Argentinas, Leo Nardini, según La Voz del Pueblo y LU24. En declaraciones a La Brújula 24, Garate dijo que no ve la recuperación económica y que el municipio triplicó la ayuda social. Días antes había entregado 120 viviendas junto al gobernador Axel Kicillof.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "La Voz del Pueblo",
+     "titulo": "Leo Nardini visitó Tres Arroyos y recorrió el distrito con Garate",
+     "url": "https://www.lavozdelpueblo.com.ar/leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-con-garate",
+     "fecha": "2026-11-28T11:47-03:00",
+     "dominio": "lavozdelpueblo.com.ar"
+    },
+    {
+     "medio": "La Brújula 24",
+     "titulo": "Garate, preocupado por la crisis: \"No vemos la recuperación, triplicamos la ayuda social\"",
+     "url": "https://www.labrujula24.com/notas/2026/11/28/garate-preocupado-por-la-crisis-no-vemos-la-recuperacion-triplicamos-la-ayuda-social-n533077/",
+     "fecha": "2026-11-28T10:50-03:00",
+     "dominio": "labrujula24.com"
+    },
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "titulo": "El intendente de Malvinas Argentinas, Leo Nardini, visitó Tres Arroyos y desarrolló una agenda de trabajo junto a Pablo Garate",
+     "url": "https://www.lu24.com.ar/locales/el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-desarroll",
+     "fecha": "2026-11-28T11:35-03:00",
+     "dominio": "lu24.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario 3",
+     "url": "https://www.diario3.com.ar/gestion-e-intercambio-el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-junto-a-pablo-garate/",
+     "dominio": "diario3.com.ar"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-11-27/garate-recibio-a-kicillof-entrego-120-viviendas-y-dejo-abierta-la-puerta-a-la-reeleccion-252114/",
+     "dominio": "codigobaires.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-11-28T21:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-28T06:10-03:00"
+  },
+  {
+   "id": "chacabuco-golia",
+   "titulo": "Chacabuco: Golía sumó maquinaria y anunció obras",
+   "resumen": "El intendente de Chacabuco, Darío Golía, presentó nueva maquinaria para el Parque Vial, según Diario Democracia. Infonoroeste informó la firma de la obra eléctrica para la Quinta 1010 y el anuncio del mejorado de una calle. Chacabuquero había señalado que Golía hizo un guiño hacia el año electoral.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Se presentó una nueva maquinaria para el Parque Vial de Chacabuco",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/348641-se-presento-una-nueva-maquinaria-para-el-parque-vi/",
+     "fecha": "2026-11-28T09:48-03:00",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Chacabuco: firmaron la obra eléctrica para la Quinta 1010 y anunciaron el mejorado de una calle",
+     "url": "https://infonoroeste.com.ar/nota/55770/chacabuco-firmaron-la-obra-electrica-para-la-quinta-1010-y-anunciaron-el-mejorado-de-una-calle/",
+     "fecha": "2026-11-28T08:49-03:00",
+     "dominio": "infonoroeste.com.ar"
+    },
+    {
+     "medio": "Chacabuquero",
+     "titulo": "Desde Chacabuco Golía hizo un guiño hacia el año electoral",
+     "url": "https://www.chacabuquero.com.ar/2026/11/desde-chacabuco-golia-hizo-un-guino.html",
+     "fecha": "2026-11-28T00:22-03:00",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-presento-un-nuevo-tractor-adquirido-por-el-municipio/",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-11-28T21:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-27T21:34-03:00"
+  },
+  {
+   "id": "san-fernando-fate-litio",
+   "titulo": "Planta de baterías de litio en el predio de Fate: crece el rechazo en San Fernando",
+   "resumen": "Zona Norte Diario informó que crece el rechazo a la planta de baterías de litio que Aluar busca instalar en el predio de Fate, en San Fernando. Según InfoBAN, Alejandro Crespo afirmó que Madanes Quintanilla busca expulsarlos de Fate por ese negocio.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "San Fernando: Crece el rechazo a una planta de baterías de litio que Aluar busca instalar en el predio de Fate",
+     "url": "https://www.zonanortediario.com.ar/27/11/2026/san-fernando-crece-el-rechazo-a-una-planta-de-baterias-de-litio-que-aluar-busca-instalar-en-el-predio-de-fate/",
+     "fecha": "2026-11-27T08:57-03:00",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "Alejandro Crespo: \"Madanes Quintanilla nos quiere expulsar de FATE por su negocio de baterías de litio\"",
+     "url": "https://www.infoban.com.ar/27/11/2026/alejandro-crespo-madanes-quintanilla-nos-quiere-expulsar-de-fate-por-su-negocio-de-baterias-de-litio/",
+     "fecha": "2026-11-27T15:39-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-28T06:10-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-26T21:34-03:00"
   }
  ],
  "redes": [
   {
+   "url": "https://x.com/SergioMassa/status/2126815855384363306",
+   "autor": "@SergioMassa",
+   "nota": "Apoyo a Pedro Sánchez ante las elecciones en España.",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2126804036662014156",
+   "autor": "@DiegoGiuliano",
+   "nota": "Críticas a la gestión provincial en Santa Fe por salarios y jubilaciones.",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2126724601996603585",
+   "autor": "@FrenteRenovador",
+   "nota": "Sobre el rechazo al reclamo argentino por el petróleo en Malvinas.",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:34-03:00"
+  },
+  {
    "url": "https://x.com/SebasGalmarini/status/2126696117572173968",
    "autor": "@SebasGalmarini",
    "nota": "Sobre el rechazo del Tribunal del Derecho del Mar a la presentación argentina por Malvinas.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2126665020528632156",
+   "autor": "@SebasGalmarini",
+   "nota": "Sobre Malvinas y el derecho internacional.",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:34-03:00"
   },
   {
    "url": "https://x.com/marinadorotea/status/2126657770216927563",
    "autor": "@marinadorotea",
    "nota": "Sobre la soberanía territorial y los recursos naturales.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/SebasGalmarini/status/2126657197664878911",
    "autor": "@SebasGalmarini",
    "nota": "Crítica al Gobierno por el revés en Malvinas.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/felipemromeroo/status/2126537427154276770",
@@ -688,22 +845,6 @@
    "sumado": "2026-11-28T06:10-03:00"
   },
   {
-   "url": "https://x.com/FrenteRenovador/status/2126429706740179064",
-   "autor": "@FrenteRenovador",
-   "nota": "Sobre la visita a Córdoba y el financiamiento de la universidad y la ciencia.",
-   "vigente_desde": "2026-11-27T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2126420804015640869",
-   "autor": "@DiegoGiuliano",
-   "nota": "Reclamó que el Congreso trate la asistencia por las inundaciones en Santa Fe.",
-   "vigente_desde": "2026-11-27T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
    "url": "https://x.com/DiegoGiuliano/status/2126295307612831801",
    "autor": "@DiegoGiuliano",
    "nota": "Sobre los fondos universitarios en el Presupuesto 2027.",
@@ -715,20 +856,53 @@
    "url": "https://x.com/ceciliamoreauok/status/2126077572429521082",
    "autor": "@ceciliamoreauok",
    "nota": "Sobre las votaciones del oficialismo en Diputados.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "url": "https://x.com/MichelGuilleOK/status/2126058925124694261",
    "autor": "@MichelGuilleOK",
    "nota": "Sobre las medidas antidumping y el empleo en Tierra del Fuego.",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "EEARqLceQx4",
+   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
+   "canal": "C5N",
+   "fecha_txt": "hace 21 min",
+   "duracion": "5:51",
+   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-27T21:34-03:00"
+  },
+  {
+   "youtube": "ouHwErVCoxo",
+   "titulo": "\"Este es un Gobierno completamente inhumano” Marina Salzmann a Juan Amorín",
+   "canal": "Radio10",
+   "fecha_txt": "hace 13 min",
+   "duracion": "11:55",
+   "url": "https://www.youtube.com/watch?v=ouHwErVCoxo",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-27T21:34-03:00"
+  },
+  {
+   "youtube": "HfD6qDT0OYo",
+   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
+   "canal": "VOX AUDIOVISUAL",
+   "fecha_txt": "hace 29 min",
+   "duracion": "16:43",
+   "url": "https://www.youtube.com/watch?v=HfD6qDT0OYo",
+   "vigente_desde": "2026-11-28T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-27T21:34-03:00"
+  },
   {
    "youtube": "JxqoyF4ZGYg",
    "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
@@ -736,9 +910,9 @@
    "fecha_txt": "hace 41 min",
    "duracion": "27:51",
    "url": "https://www.youtube.com/watch?v=JxqoyF4ZGYg",
-   "vigente_desde": "2026-11-28T14:08-03:00",
+   "vigente_desde": "2026-11-28T21:33-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-28T14:08-03:00"
+   "sumado": "2026-11-28T21:33-03:00"
   },
   {
    "youtube": "g6M2f6m3bEA",
@@ -772,44 +946,11 @@
    "vigente_desde": "2026-11-28T06:10-03:00",
    "desde_hora": "06",
    "sumado": "2026-11-26T05:33-03:00"
-  },
-  {
-   "youtube": "EEARqLceQx4",
-   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
-   "canal": "C5N",
-   "fecha_txt": "hace 21 min",
-   "duracion": "5:51",
-   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
-   "vigente_desde": "2026-11-27T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "youtube": "ouHwErVCoxo",
-   "titulo": "\"Este es un Gobierno completamente inhumano” Marina Salzmann a Juan Amorín",
-   "canal": "Radio10",
-   "fecha_txt": "hace 13 min",
-   "duracion": "11:55",
-   "url": "https://www.youtube.com/watch?v=ouHwErVCoxo",
-   "vigente_desde": "2026-11-27T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "youtube": "HfD6qDT0OYo",
-   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
-   "canal": "VOX AUDIOVISUAL",
-   "fecha_txt": "hace 29 min",
-   "duracion": "16:43",
-   "url": "https://www.youtube.com/watch?v=HfD6qDT0OYo",
-   "vigente_desde": "2026-11-27T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 85,
-  "medios": 73,
+  "notas_analizadas": 87,
+  "medios": 68,
   "temas": 11
  }
 }
