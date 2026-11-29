@@ -1,7 +1,46 @@
 {
- "generado": "2026-11-29T10:27-03:00",
- "total": 94,
+ "generado": "2026-11-29T12:07-03:00",
+ "total": 96,
  "tuits": [
+  {
+   "id": "2127017190595629182",
+   "usuario": "splendidam990",
+   "visto": "2026-11-29T12:07-03:00",
+   "url": "https://twitter.com/splendidam990/status/2127017190595629182",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "“Hay una manipulación del sistema electoral”: la acusación de Carlos Bianco por la suspensión de las PASO",
+     "nota_id": "c8a17fa27fa8"
+    }
+   ]
+  },
+  {
+   "id": "2127020103208493226",
+   "usuario": "NVASplendid",
+   "visto": "2026-11-29T12:07-03:00",
+   "url": "https://twitter.com/NVASplendid/status/2127020103208493226",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "“Hay una manipulación del sistema electoral”: la acusación de Carlos Bianco por la suspensión de las PASO",
+     "nota_id": "c8a17fa27fa8"
+    }
+   ]
+  },
+  {
+   "id": "1326611238072311808",
+   "usuario": "DiGiacomoLuis",
+   "visto": "2026-11-29T12:07-03:00",
+   "url": "https://twitter.com/DiGiacomoLuis/status/1326611238072311808",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "Las PASO en Argentina: origen, evolución y por qué están cerca de desaparecer",
+     "nota_id": "68d395328e0a"
+    }
+   ]
+  },
   {
    "id": "2126837422587613382",
    "usuario": "QuintelaRicardo",
@@ -1948,19 +1987,6 @@
      "medio": "NOVA Bonaerense",
      "titulo": "¡Cristina Kirchner se acerca a Massa y profundiza la guerra con Kicillof!",
      "nota_id": "1daa5652e149"
-    }
-   ]
-  },
-  {
-   "id": "2122824681073865061",
-   "usuario": "Letra_P",
-   "visto": "2026-11-22T11:16-03:00",
-   "url": "https://twitter.com/Letra_P/status/2122824681073865061",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "La grieta del peronismo en la pelea 2027",
-     "nota_id": "5a73bda049be"
     }
    ]
   }
