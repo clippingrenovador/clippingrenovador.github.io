@@ -1,9 +1,52 @@
 {
- "generado": "2026-11-29T20:08-03:00",
- "total": 726,
- "nuevas_ultima_corrida": 24,
+ "generado": "2026-11-29T21:07-03:00",
+ "total": 722,
+ "nuevas_ultima_corrida": 29,
  "errores": [],
  "notas": [
+  {
+   "id": "97d33284b5b0",
+   "titulo": "El peronismo acelera una cumbre para definir candidaturas si caen las PASO",
+   "medio": "Identidad Correntina",
+   "medio_url": "https://www.identidadcorrentina.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYVBleFQtSmFlZmlfRHdkeG5qZG94NTlFa05oY2dibE9DMkFVSEVDQzk4NEgyTi1hekQwYXNhaHFja1ktd1VBQ3NjTjlJeHBkOUgwSVpEWTRRNjMxOUhLY1ppTkdJc2VxbFp4MDVDc0FVWVlFS3ZPZS11d3pkY0dfY1RSNE5HMzY4LVZMVnNtZkQ1UVM0RlJva0o5OHZJN093QnNsUmR3UHc2bmdpUS1ZRUtIcFFfUWNnWFFDbDdNRVNJMXkxWnIyVGNJcw?oc=5",
+   "fecha": "2026-11-29T21:02-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-29T21:05-03:00",
+   "url_original": "https://www.identidadcorrentina.com.ar/noticia/47517_el-peronismo-acelera-una-cumbre-para-definir-candidaturas-si-caen-las-paso.htm",
+   "revisada": true
+  },
+  {
+   "id": "cf043a099451",
+   "titulo": "En medio de las internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
+   "medio": "TN",
+   "medio_url": "https://tn.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdTUwalM2Qmd4azVkZXFGTUQ3bnFUVGpCWFhCdUE1VU5OeGI4OUY5bGUyWjB0c1UyaHI4OHVBRkE1RVdtcldqQnpERVl6T0FyOFJtUXBZSWQ0bDc3SnFsQTdhRHJKVm96WGdXNzlZV29jSUl6MXJGX3RpaVlDdHJYa1ZBcWktVzV4SElGenVRMldaZ1J1VktBYUZNSlJ3UllYS0hNVU5ZczI3X2NsTmlwSDI4Njh0SmhDVnBudjBlcFRSTUhudVJGbFdfOXFuc0JnbDVFbXpIMDlyXzRDZjFiemRfUDd6MkFkNnJ3Sy1UNTVNUjJE?oc=5",
+   "fecha": "2026-11-29T20:26-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-29T21:05-03:00",
+   "url_original": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
+   "revisada": true
+  },
+  {
+   "id": "0e854d082679",
+   "titulo": "Matías Nebot tras el intento de destitución en Saavedra: “Se respetó la democracia”",
+   "medio": "Página|12",
+   "medio_url": "https://www.pagina12.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2tFVlVpRkUzZmJ5UTBldUFPbkR3d3ZuX3dGcENSZWZMT3lUYXdzbHFLY0RBeUVXeExZR29hQmtqTjJaelhNWE8tLXRlSmV3OFBLLVBCYkFndzBuWkxnTVNNRjYtVWFVdkRDMEttcXhxbGlpeUpBV1hWWEJEUmNvSDNxS1N3UHQxOGJ0ZmZVbWgxb3NqNDJscmZaSlhmT3ZGdW9SUVBQQ3BhNlROR2tBLUdWUFo1eXVNQnR1Rg?oc=5",
+   "fecha": "2026-11-29T19:24-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-29T21:05-03:00",
+   "url_original": "https://www.pagina12.com.ar/2026/11/29/matias-nebot-tras-el-intento-de-destitucion-en-saavedra-se-respeto-la-democracia/",
+   "revisada": true
+  },
   {
    "id": "a9a4e3138d0f",
    "titulo": "Descubren otro negocio de Javier Faroni con la AFA en Miami que terminó con una demanda judicial por problemas con los pagos",
@@ -372,6 +415,20 @@
    "revisada": true
   },
   {
+   "id": "075cf255d56d",
+   "titulo": "Kicillofismo pide un frente amplio ante la posible caída de las PASO",
+   "medio": "Informe Digital",
+   "medio_url": "https://informedigital.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWQ0Slk3S3hWdDJnS1RMT0E2TXpSWXVWLXVVSDdNZXVSN2FKMVBZZzMySzhVWnFTTzF2cjlnTWFhWlFUUUswU2xSTWI4M191Q2FrWlFLdUJMaEEtdlZySzVraHJBOWxXMTZITkVGS0t3NG9uWVVDRDZ0VldMSTlDWmxHM3dicFY1SENmczBrbzU1TW5yRE9Sd0FpQWNsQnMy?oc=5",
+   "fecha": "2026-11-29T10:43-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-29T21:05-03:00",
+   "url_original": "https://informedigital.com.ar/kicillofismo-pide-un-frente-amplio-ante-la-posible-caida-de-las-paso/",
+   "revisada": true
+  },
+  {
    "id": "d9e7576e461f",
    "titulo": "Massa manifestó su apoyo a Sánchez de cara a los comicios en España",
    "medio": "DameNoticias",
@@ -572,6 +629,20 @@
    ],
    "visto": "2026-11-29T17:13-03:00",
    "url_original": "https://www.letrap.com.ar/politica/juntos-el-cambio-ensayos-ganarle-javier-milei-en-el-balotaje-n5428597/amp",
+   "revisada": true
+  },
+  {
+   "id": "00c736e30cfe",
+   "titulo": "Elecciones en España: Sánchez y Feijóo ya votaron en una jornada clave",
+   "medio": "MendoVoz",
+   "medio_url": "https://www.mendovoz.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnduNFF3SVpjS0tJSU9MTUgzWUI1b05wZU5Ed2YxWUVITGNQVm9adG9WNnpFTmkwT2w4WU5yZ2doVF91cl8zZS1kaUFuLVhlMkpZd0F3RjlBVlIzb0tZYV84dkZYdHZsNkx3czVzeDBuRlhUZTZST0hoeFRDYUxlbFJ5b0c5NnlnQ3JfYlZlRFlXT3F2UG85WlV1Tlh2Z0QxeHJ2T2h0NzRDcFdDa1hwekQwSW8yOHpvZmJZUHdqWHZuMDdWSFpxSWN3NFh5VzA?oc=5",
+   "fecha": "2026-11-29T09:25-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-29T21:05-03:00",
+   "url_original": "https://www.mendovoz.com/actualidad/mundo/2026/11/29/elecciones-en-espana-sanchez-y-feijoo-ya-votaron-en-una-jornada-clave-171130.html",
    "revisada": true
   },
   {
@@ -10321,137 +10392,6 @@
    ],
    "visto": "2026-11-22T22:41-03:00",
    "url_original": "https://elchorrillero.com/nota/2026/11/22/681091-cristina-kirchner-apura-su-acuerdo-con-massa-y-apunta-contra-kicillof-estoy-harta-de-que-axel-camine-sobre-mi-cadaver/amp/",
-   "revisada": true
-  },
-  {
-   "id": "117f67318c3c",
-   "titulo": "Quintela activa una gira federal por Chaco, Misiones y Buenos Aires rumbo a 2027",
-   "medio": "Eduardo German",
-   "medio_url": "https://eduardogerman.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUElNQ19DYUhYZ2gwMkpIaXR6T2MycVlncTJsMUJETFF4STJuRGhTRGpxN3d1bUN1Z0lUYlpkOHFubVJ5SmVXcVFtMTFCTkQ2OGxGY3hfZXlGUXZnSGd3eUdfTWw4VHZKbklfZXBIODNUbVBuMTNqYVNTelRFcXNTMFZfZjQ5bEpnNm5Gd2VYTkZoRjVVSW1HUklfNjZWVXZobTdPdzFKR1pfRjFrQ3RiWXNXM01hU09pOXp3bVpTSEcydklQcWJqbQ?oc=5",
-   "fecha": "2026-11-22T21:03-03:00",
-   "busquedas": [
-    "\"Jóvenes FR\""
-   ],
-   "visto": "2026-11-22T22:41-03:00",
-   "url_original": "https://eduardogerman.com/2026/11/22/quintela-lleva-la-agenda-de-la-rioja-a-misiones-una-escala-del-armado-nacional-rumbo-a-2027/",
-   "revisada": true
-  },
-  {
-   "id": "88998da2632a",
-   "titulo": "A una luz de esperanza",
-   "medio": "Al Poniente",
-   "medio_url": "https://alponiente.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVDhrRFd6aVNWRzg3bXI1UFhmdXJBRm5tWUl0UU5ZcVEtX28xOWZ5ejdwX0ZYOXJ2aUNaelpiY2x3N2lqM1pNNUwxZFlTUExfc0FnNERmei10QQ?oc=5",
-   "fecha": "2026-11-22T21:00-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-23T00:18-03:00",
-   "url_original": "https://alponiente.com/a-una-luz-de-esperanza/",
-   "revisada": true
-  },
-  {
-   "id": "4d97f6c51d6a",
-   "titulo": "Crece la interna del peronismo: Cristina Kirchner se distancia de Kicillof y avanza en un acuerdo con Massa",
-   "medio": "Diario Neuquino",
-   "medio_url": "https://diarioneuquino.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTTY2MjNqUk8zT0NjaVdaUU01cmFpQUxMMHRaVjBiZ3k2aFlncU41aUZQS3R4VzByal8wZjNIanA2T2lSSDRwLXpDTXZwbFNDdWFuU09SdUhrZ1B6aTh6UXAySi1GekFUYzdSZldZZldXOTA1clp1WDlNSHJyUzBvSm5CVzZFVHpuUVEzRWtqV0V1MFlhZkpVRVJrMU9zMkJiNS0ydEVhWWlPTHZTU3BrWnRQMXJKZUxVS0VwZDdSMFdZUGlobm9sNGdNb25VUGVDWDJB?oc=5",
-   "fecha": "2026-11-22T20:43-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-11-22T20:59-03:00",
-   "url_original": "https://diarioneuquino.com.ar/crece-la-interna-del-peronismo-cristina-kirchner-se-distancia-de-kicillof-y-avanza-en-un-acuerdo-con-massa/",
-   "revisada": true
-  },
-  {
-   "id": "12d2d21ae0cd",
-   "titulo": "Argentina 2027: cómo es el líder ideal y cuál es el país deseado",
-   "medio": "Clarin.com",
-   "medio_url": "https://www.clarin.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0NuSFJBMGgxdENnU1ZjLXYwU2N5UkZwUXVCMjczNWJJejlqa25DVlZQMHpTMFg3SV9JQzUyTXJaYWZFTEtiVk5EaDFvVF9LakMySzRfVVdaWTl6a0lmOWdSX3UyMlp3cTRPa0lBZ0FHU0NZUlQ0NGYwUExMX3dPTjEzRDJxeDRvR3lKR0FxV3ZfZw?oc=5",
-   "fecha": "2026-11-22T20:36-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-22T20:59-03:00",
-   "url_original": "https://www.clarin.com/opinion/argentina-2027-lider-ideal-pais-deseado_0_mt55lsrxli.html",
-   "revisada": true
-  },
-  {
-   "id": "b18da5ed6f8c",
-   "titulo": "Interna peronista: Massa y Kicillof definen estrategias ante el 2027",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXYzOS1yOXAtWXg3Q0NlU045Vk5oanBJWXZRZDhzdmZ6TUxCdGZkcDBDemU3NEJ3UG5vQmFYTVN2ZXBhY284cm1GLUZtaTByY21YbldMSmk4b3BzczJnTXRhSC1HcHhTUko5ZEE3V2lfRzlSdnFPR0p2TW1YTGVobFdHQXV6OUxucnVfcXdQRURITWV0M25vY0VkSXlVMThjQmNjNFBPTWVMOVRFa3V4bGFPSGZtc3JIQzRpdzZRMA?oc=5",
-   "fecha": "2026-11-22T20:35-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-22T20:59-03:00",
-   "url_original": "https://holasalta.com/post/interna-peronista-massa-y-kicillof-definen-estrategias-ante-una-posible-suspension-de-las-paso/",
-   "revisada": true
-  },
-  {
-   "id": "15a7f4806847",
-   "titulo": "Interna peronista: Massa y Kicillof definen estrategias ante una posible suspensión de las PASO",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXYzOS1yOXAtWXg3Q0NlU045Vk5oanBJWXZRZDhzdmZ6TUxCdGZkcDBDemU3NEJ3UG5vQmFYTVN2ZXBhY284cm1GLUZtaTByY21YbldMSmk4b3BzczJnTXRhSC1HcHhTUko5ZEE3V2lfRzlSdnFPR0p2TW1YTGVobFdHQXV6OUxucnVfcXdQRURITWV0M25vY0VkSXlVMThjQmNjNFBPTWVMOVRFa3V4bGFPSGZtc3JIQzRpdzZRMA?oc=5",
-   "fecha": "2026-11-22T20:35-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-23T03:29-03:00",
-   "url_original": "https://holasalta.com/post/interna-peronista-massa-y-kicillof-definen-estrategias-ante-una-posible-suspension-de-las-paso/",
-   "revisada": true
-  },
-  {
-   "id": "0c15234f97f0",
-   "titulo": "JOSÉ RAMÓN ARTEAGA RESPONDE A TODO EN CANAL \"DALE PLAY\"",
-   "medio": "Buenos Aires al día",
-   "medio_url": "https://www.buenosairesaldia.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVFWUXl3SU5wSWRYTFh5NktjR0lLTEZ1Z3FmUEZxMFFOTDlEX3JJVERqcXpDUkhnNW05TGVsZ0U2UGtjZE9OX01ha20wNVpMSm9odVI2MXo2b1RKSHp1UHVtMDZaZ3pPbXRhZ2k5ZmdQREgyNTBWMzZiRTNQLV9XYVBlU3VQVVNtN0RyNnpmWGlXcGVzZldGeWc3QmVDcWZRNzBzMVJiRmkyNmNMLWpr0gGvAUFVX3lxTE8xUVZReXdJTnBJZFhMWHk2S2NHSUtMRnVncWZQRnEwUU5MOURfcklURGpxekNSSGc1bTlMZWxnRTZQa2NkT05fTWFrbTA1WkxKb2h1UjYxejZvVEpIenVQdW0wNlpnek9tdGFnaTlmZ1BESDI1MFYzNmJFM1AtX1dhUGVTdVBVU203RHI2emZYaVdwZXNmV0Z5ZzdCZUNxZlE3MHMxUmJGaTI2Y0wtams?oc=5",
-   "fecha": "2026-11-22T20:31-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-23T00:18-03:00",
-   "url_original": "https://www.buenosairesaldia.com.ar/2026-11-22/jose-ramon-arteaga-responde-a-todo-en-canal-dale-play-48876/amp",
-   "revisada": true
-  },
-  {
-   "id": "650a2034b763",
-   "titulo": "Quintela vuelve a la escena nacional desde La Rioja, con 2027 en el horizonte",
-   "medio": "Eduardo German",
-   "medio_url": "https://eduardogerman.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHpaYnJWWE1DdjZSX1dqMjFYclpjLUJFdkZ2bThOX0NSQzNKNlhmUk4wZ2Jta1QyTnU5aVVkUHZJT2MyN3dXclZhU2kybkxNT3BySGNuWTZFY0ZJVl9pd0R6OWJhLWFiamJwNGNINXpuRDhfcWlINEtZTHlHNVpVSW9zb0ptLU5wdnl5bFJMVGlZRHlDbmlzZ1VCWVhhVUNzdDZIUWtOOUNiLXlPM3JqUzZUYmk?oc=5",
-   "fecha": "2026-11-22T20:26-03:00",
-   "busquedas": [
-    "\"Jóvenes FR\"",
-    "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-22T20:59-03:00",
-   "url_original": "https://eduardogerman.com/2026/11/22/quintela-vuelve-a-la-escena-nacional-desde-la-rioja-con-2027-en-el-horizonte/",
-   "revisada": true
-  },
-  {
-   "id": "c9f219451721",
-   "titulo": "La dupla Kirchner-Massa se consolida en la interna justicialista",
-   "medio": "Radio Cafayate",
-   "medio_url": "http://www.radiocafayate.com",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QZjdpalo2Y0VpbU5iNXVFd0FGZ0xwOUZJZlBxTk8xbkRzUTROYmxJNHhCZXpkUFE1NHplSjc4X2FjRlBhaXJrNEd0bjNCQQ?oc=5",
-   "fecha": "2026-11-22T20:17-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-22T20:59-03:00",
-   "url_original": "http://www.radiocafayate.com/?p=78010",
    "revisada": true
   }
  ]
