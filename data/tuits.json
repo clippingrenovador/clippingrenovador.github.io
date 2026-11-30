@@ -1,13 +1,31 @@
 {
- "generado": "2026-11-30T12:30-03:00",
- "total": 94,
+ "generado": "2026-11-30T14:27-03:00",
+ "total": 95,
  "tuits": [
+  {
+   "id": "2127049370499518753",
+   "usuario": "MichelGuilleOK",
+   "visto": "2026-11-30T14:27-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2127049370499518753",
+   "citado_en": [
+    {
+     "medio": "Elentrerios",
+     "titulo": "Tras la habilitación del gasoducto en el norte entrerriano, Michel destacó la gestión de Bordet en torno al proyecto",
+     "nota_id": "0c215828dcff"
+    }
+   ]
+  },
   {
    "id": "2126492669975089170",
    "usuario": "Nardini_Leo",
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126492669975089170",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
@@ -31,6 +49,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126439126144622995",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
