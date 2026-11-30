@@ -1,53 +1,40 @@
 {
- "id": "2026-11-30-06",
- "generado": "2026-11-30T06:09-03:00",
- "hora": "06",
+ "id": "2026-11-30-14",
+ "generado": "2026-11-30T13:39-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Según TN, Sergio Massa, el gobernador Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial ante la posible suspensión de las PASO. Radio Master Luján informó que el peronismo tantea una interna propia.",
+   "texto": "Ante la posible suspensión de las PASO, el peronismo discute el formato de una interna para definir su candidatura presidencial, según Clarín e Infobae. Aries informó que Sergio Massa, Máximo Kirchner y el gobernador Axel Kicillof preparan una nueva cumbre sobre el tema.",
    "fuentes": [
     {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/suspension-paso-peronismo-empieza-discutir-formato-interna-evitar-dedo-riesgo-ruptura_0_9JQypNgnec.html"
     },
     {
-     "medio": "radio master lujan",
-     "url": "https://radiomasterlujan.com.ar/el-peronismo-tantea-una-interna-propia-si-se-suspenden-las-paso/"
-    }
-   ]
-  },
-  {
-   "texto": "El ministro de Gobierno bonaerense, Carlos Bianco, sostuvo que sin PASO el PJ deberá acordar entre Kicillof y Massa, y que no ve más que dos opciones.",
-   "fuentes": [
-    {
-     "medio": "La Noticia 1",
-     "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones"
-    }
-   ]
-  },
-  {
-   "texto": "Tras el fallo del Tribunal del Mar sobre Malvinas, la oposición pidió la renuncia del canciller Pablo Quirno, según Aries On Line. La Libertad Avanza prepara el debate de la Ley Malvinas en Diputados.",
-   "fuentes": [
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/11/30/artificios-del-peronismo-para-ordenar-una-interna-descarnada-del-face-id-a-una-mesa-bonaerense-y-la-rebelion-del-interior/"
+    },
     {
      "medio": "Aries On Line",
-     "url": "https://ariesonline.com.ar/contenido/217931/fallo-por-malvinas-la-oposicion-pidio-la-renuncia-del-canciller-quirno"
-    },
-    {
-     "medio": "Diario Hoy En la noticia",
-     "url": "https://diariohoy.net/politica/lla-prepara-el-debate-por-la-ley-malvinas-290792/amp"
+     "url": "https://ariesonline.com.ar/contenido/217949/massa-maximo-kirchner-y-kicillof-preparan-otra-cumbre-para-frenar-la-suspension"
     }
    ]
   },
   {
-   "texto": "Diario Alfil publicó dos notas sobre el Frente Renovador en Córdoba: la repercusión de la visita de Massa a la Universidad Nacional de Córdoba y el movimiento del espacio en el sur a la espera de definiciones.",
+   "texto": "Según LA17, Sergio Massa definió a Luiz Inácio Lula da Silva como \"el Perón de este siglo\" y pidió al presidente Javier Milei que reconozca el triunfo electoral en Brasil.",
    "fuentes": [
     {
-     "medio": "Alfil",
-     "url": "https://diarioalfil.com.ar/contenido/24257/massa-en-la-unc-perez-mostro-musculo-e-incomoda-a-la-casa-de-trejo"
-    },
+     "medio": "LA17",
+     "url": "https://lu17.com/contenido/159879/para-massa-lula-es-el-peron-de-este-siglo-y-pide-a-milei-que-reconozca-triunfo-e"
+    }
+   ]
+  },
+  {
+   "texto": "La Tecla Mar del Plata informó que el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad en el debate del Presupuesto 2027.",
+   "fuentes": [
     {
-     "medio": "Alfil",
-     "url": "https://diarioalfil.com.ar/amp/24250/a-la-espera-de-definiciones-el-massismo-mueve-sus-fichas-en-el-sur"
+     "medio": "La Tecla Mar del Plata",
+     "url": "https://www.lateclamardelplata.com.ar/67754-presupuesto-2027-el-frente-renovador-puso-la-lupa-sobre-las-obras-pendientes-y-el-gasto-en-seguridad"
     }
    ]
   }
@@ -56,39 +43,79 @@
   {
    "id": "peronismo-sin-paso",
    "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
-   "resumen": "Según TN, Sergio Massa, Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial. La Nación informó que el peronismo baraja alternativas para administrar su interna y evitar la fractura, y La Política Online, que se impulsa una cumbre del PJ para definir cómo se eligen los candidatos sin primarias. El ministro bonaerense Carlos Bianco afirmó que el PJ deberá acordar entre Kicillof y Massa; Clarín ya había publicado que desde ese espacio ven solo dos opciones. Radio Master Luján informó que el peronismo tantea una interna propia si se suspenden las PASO.",
+   "resumen": "Clarín informó que el peronismo empieza a discutir el formato de una interna para evitar el \"dedo\" y el riesgo de ruptura, e Infobae repasó las alternativas en análisis, desde una mesa bonaerense hasta el reclamo del interior. Según Aries, Sergio Massa, Máximo Kirchner y Axel Kicillof preparan otra cumbre para frenar la suspensión de las PASO. TN había publicado que Massa, Kicillof y el PJ federal buscan acordar un mecanismo, y el ministro bonaerense Carlos Bianco afirmó que el PJ deberá acordar entre Kicillof y Massa.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
+     "medio": "Clarin.com",
+     "titulo": "Suspensión de las PASO: el peronismo empieza a discutir el formato de una interna para evitar el \"dedo\" y el riesgo de ruptura",
+     "url": "https://www.clarin.com/politica/suspension-paso-peronismo-empieza-discutir-formato-interna-evitar-dedo-riesgo-ruptura_0_9JQypNgnec.html",
+     "fecha": "2026-11-30T07:01-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Artificios del peronismo para ordenar una interna descarnada: del Face ID a una mesa bonaerense y la rebelión del interior",
+     "url": "https://www.infobae.com/politica/2026/11/30/artificios-del-peronismo-para-ordenar-una-interna-descarnada-del-face-id-a-una-mesa-bonaerense-y-la-rebelion-del-interior/",
+     "fecha": "2026-11-30T08:12-03:00",
+     "dominio": "infobae.com"
+    },
+    {
      "medio": "TN",
      "titulo": "En medio de las internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
      "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
      "fecha": "2026-11-29T20:26-03:00",
      "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "La Nación",
-     "titulo": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura",
-     "url": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/",
-     "fecha": "2026-11-29T16:40-03:00",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "Quieren armar una cumbre del PJ para definir como se eligen los candidatos sin PASO: \"Si no, los elige Cristin",
-     "url": "https://www.lapoliticaonline.com/politica/los-gobernadores-del-pj-reclaman-una-cumbre-de-maximo-massa-y-kicillof-antes-que-diputados-trate-las-paso/",
-     "fecha": "2026-11-29T15:45-03:00",
-     "dominio": "lapoliticaonline.com"
     }
    ],
    "otras": [
     {
+     "medio": "Aries On Line",
+     "url": "https://ariesonline.com.ar/contenido/217949/massa-maximo-kirchner-y-kicillof-preparan-otra-cumbre-para-frenar-la-suspension",
+     "dominio": "ariesonline.com.ar"
+    },
+    {
+     "medio": "Expresión del Sur",
+     "url": "https://expresiondelsur.com.ar/contenido/50262/sin-las-paso-el-peronismo-busca-ordenar-su-interna-y-los-gobernadores-reclaman-u",
+     "dominio": "expresiondelsur.com.ar"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/politica/los-gobernadores-del-pj-reclaman-una-cumbre-de-maximo-massa-y-kicillof-antes-que-diputados-trate-las-paso/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
      "medio": "La Noticia 1",
      "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
      "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/los-4-metodos-que-analiza-el-peronismo-para-definir-a-su-candidato-a-presidente_a6b0d6da7c34cf90c9c12c0aa",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20540/el-peronismo-debate-como-elegir-candidato-si-se-suspenden-las-paso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Diario La Capital de Mar del Plata",
+     "url": "https://www.lacapitalmdp.com/las-variantes-que-aparecen-si-se-suspenden-las-paso-y-la-encuesta-de-unicef-que-encendio-luces-de-alerta/",
+     "dominio": "lacapitalmdp.com"
+    },
+    {
+     "medio": "Diagonales",
+     "url": "https://www.diagonales.com/nacion/sin-paso--el-kicillofismo-quiere-una-interna-peronista-para-elegir-la-candidatura-presidencial_a6b0c37d8c34cf90c9c067b87",
+     "dominio": "diagonales.com"
     },
     {
      "medio": "Identidad Correntina",
@@ -99,26 +126,6 @@
      "medio": "InfoPlatense",
      "url": "https://www.infoplatense.com.ar/sin-paso-como-elige-el-peronismo-a-su-candidato-las-cinco-opciones-que-circulan-y-la-que-nadie-quiere-nombrar/",
      "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Clarin.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-desde-el-entorno-de-axel-kicillof-ven-solo-dos-opciones-sin-paso-4818449/",
-     "dominio": "rionegro.com.ar"
-    },
-    {
-     "medio": "2Urbanos",
-     "url": "https://2urbanos.com/nota/50669/suspension-de-las-paso-massa-kicillof-y-maximo-kirchner-preparan-una-nueva-cumbre-del-pj/",
-     "dominio": "2urbanos.com"
     },
     {
      "medio": "radio master lujan",
@@ -146,10 +153,77 @@
      "dominio": "red23noticias.com.ar"
     }
    ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-11-30T06:09-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 19,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
    "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "massa-lula",
+   "titulo": "Massa sobre Lula: \"el Perón de este siglo\"",
+   "resumen": "Según LA17, Sergio Massa definió a Luiz Inácio Lula da Silva como \"el Perón de este siglo\" y le pidió al presidente Javier Milei que reconozca el triunfo electoral en Brasil.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "LA17",
+     "titulo": "Para Massa, Lula es \"el Perón de este siglo\" y pide a Milei que reconozca triunfo en Brasil",
+     "url": "https://lu17.com/contenido/159879/para-massa-lula-es-el-peron-de-este-siglo-y-pide-a-milei-que-reconozca-triunfo-e",
+     "fecha": "2026-11-30T12:19-03:00",
+     "dominio": "lu17.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "id": "fr-presupuesto-mdp",
+   "titulo": "Presupuesto 2027: el Frente Renovador revisa obras pendientes y gasto en seguridad",
+   "resumen": "La Tecla Mar del Plata informó que el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad en el debate del Presupuesto 2027.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Tecla Mar del Plata",
+     "titulo": "Presupuesto 2027: el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad",
+     "url": "https://www.lateclamardelplata.com.ar/67754-presupuesto-2027-el-frente-renovador-puso-la-lupa-sobre-las-obras-pendientes-y-el-gasto-en-seguridad",
+     "fecha": "2026-11-30T08:32-03:00",
+     "dominio": "lateclamardelplata.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "id": "auza-tandil",
+   "titulo": "Tandil: preguntas sobre el acercamiento de Auza al Frente Renovador",
+   "resumen": "El Diario de Tandil planteó si Auza ya juega con D'Alessandro y con Sergio Massa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El diario de Tandil",
+     "titulo": "¿Auza ya está jugando con D’Alessandro y Massa?",
+     "url": "https://www.eldiariodetandil.com/nota-auza-ya-esta-jugando-con-d%E2%80%99alessandro-y-massa--2168",
+     "fecha": "2026-11-30T06:56-03:00",
+     "dominio": "eldiariodetandil.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
   },
   {
    "id": "galmarini-malvinas",
@@ -642,130 +716,16 @@
    "vigente_desde": "2026-11-29T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-29T21:34-03:00"
-  },
-  {
-   "id": "quintela-juventud-fr",
-   "titulo": "Ricardo Quintela participó de un encuentro con la Juventud del Frente Renovador",
-   "resumen": "El gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la juventud del Frente Renovador. Según Eduardo German, afirmó que “el futuro de nuestro movimiento también se construye escuchando” a los jóvenes.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Eduardo German",
-     "titulo": "Quintela, ante la juventud del Frente Renovador: «El futuro de nuestro movimiento también se construye escuchando",
-     "url": "https://eduardogerman.com/2026/11/29/quintela-juventud-frente-renovador-futuro-movimiento-escuchando/",
-     "fecha": "2026-11-29T10:00-03:00",
-     "dominio": "eduardogerman.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-29T13:34-03:00"
-  },
-  {
-   "id": "malena-galmarini-tigre",
-   "titulo": "Malena Galmarini evalúa volver a ser candidata en Tigre y critica a Zamora",
-   "resumen": "Según La Plata 1, Malena Galmarini analiza volver a competir por la Intendencia de Tigre y sostuvo: “Si llevás 15 años, los problemas son tuyos”. Antes había criticado la gestión del intendente Julio Zamora y afirmado “No aguantamos más”, según Que Pasa Web.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "La Plata 1",
-     "titulo": "Malena Galmarini analiza volver a competir por la Intendencia de Tigre: “Si llevás 15 años, los problemas son tuyos”",
-     "url": "https://www.laplata1.com/2026-11-29/malena-galmarini-analiza-volver-a-competir-por-la-intendencia-de-tigre-si-llevas-15-anos-los-problemas-son-tuyos-127378/",
-     "fecha": "2026-11-29T07:46-03:00",
-     "dominio": "laplata1.com"
-    },
-    {
-     "medio": "Que Pasa Web",
-     "titulo": "Malena Galmarini criticó la gestión de Julio Zamora: \"No aguantamos mas\"",
-     "url": "https://www.quepasaweb.com.ar/malena-galmarini-critico-la-gestion-de-julio-zamora-no-aguantamos-mas-szn1/",
-     "fecha": "2026-11-28T12:21-03:00",
-     "dominio": "quepasaweb.com.ar"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Malena Galmarini y una posible candidatura en Tigre: “Estoy pensando seriamente en volver a hacerlo”",
-     "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-y-una-posible-candidatura-en-tigre-estoy-pensando-seriamente-en-volver-a-hacerlo/",
-     "fecha": "2026-11-27T14:48-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-25T05:34-03:00"
-  },
-  {
-   "id": "zamora-kicillof-tigre",
-   "titulo": "Tigre: Julio Zamora se acerca a Kicillof",
-   "resumen": "Diputados Bonaerenses informó que Axel Kicillof suma como aliado al intendente de Tigre, Julio Zamora. Grupo La Provincia lo describió como un aliado con cuentas pendientes con Massa, y DataClave señaló que el respaldo del gobernador podría complicar la unidad del PJ en el distrito. Diario Hoy informó que Zamora se sumó al MDF.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Kicillof suma como aliado a Julio Zamora de Tigre",
-     "url": "https://diputadosbsas.com.ar/kicillof-suma-aliado-julio-zamora-tigre/",
-     "fecha": "2026-11-28T12:43-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Camino al 2027: Kicillof suma un aliado con cuentas pendientes con Massa",
-     "url": "https://grupolaprovincia.com/contenido/603824/camino-al-2027-kicillof-suma-un-aliado-con-cuentas-pendientes-con-massa",
-     "fecha": "2026-11-27T17:08-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "DataClave",
-     "titulo": "Propio o ajeno: Kicillof se anota a favor a intendente que podría complicar la unidad del PJ en distrito clave",
-     "url": "https://www.dataclave.com.ar/poder/propio-o-ajeno--kicillof-se-anota-a-favor-a-intendente-que-podria-complicar-la-unidad-del-pj-en-distrito-clave_a6b0992073dfd5ff77aecd13d",
-     "fecha": "2026-11-27T16:15-03:00",
-     "dominio": "dataclave.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Hoy En la noticia",
-     "url": "https://diariohoy.net/politica/zamora-se-sumo-al-mdf-290725/amp",
-     "dominio": "diariohoy.net"
-    },
-    {
-     "medio": "Diario Lo Nuestro",
-     "url": "https://www.diariolonuestro.com.ar/single-post/unidad-julio-zamora-y-axel-kicillof-dieron-los-primeros-pasos",
-     "dominio": "diariolonuestro.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-27T21:34-03:00"
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/MichelGuilleOK/status/2127049370499518753",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel sobre el gas de Vaca Muerta en el norte entrerriano.",
-   "vigente_desde": "2026-11-29T13:34-03:00",
+   "url": "https://x.com/marinadorotea/status/2127403586887844009",
+   "autor": "@marinadorotea",
+   "nota": "Marina Salzmann critica el Presupuesto 2027.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
    "desde_hora": "14",
-   "sumado": "2026-11-29T13:34-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2127006573184839715",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel desde Villaguay, rumbo a 2027.",
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-29T13:34-03:00"
+   "sumado": "2026-11-30T13:39-03:00"
   },
   {
    "url": "https://x.com/felipemromeroo/status/2126839774610907605",
@@ -782,6 +742,30 @@
    "vigente_desde": "2026-11-30T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-11-30T06:09-03:00"
+  },
+  {
+   "url": "https://x.com/SergioMassa/status/2126815855384363306",
+   "autor": "@SergioMassa",
+   "nota": "Sergio Massa respalda a Pedro Sánchez.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2126724601996603585",
+   "autor": "@FrenteRenovador",
+   "nota": "El Frente Renovador sobre el fallo por Malvinas.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2126696117572173968",
+   "autor": "@SebasGalmarini",
+   "nota": "Sebastián Galmarini sobre el rechazo del Tribunal del Mar.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
   },
   {
    "url": "https://x.com/marinadorotea/status/2126315852530360434",
@@ -858,8 +842,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 69,
-  "medios": 50,
+  "notas_analizadas": 57,
+  "medios": 48,
   "temas": 12
  }
 }
