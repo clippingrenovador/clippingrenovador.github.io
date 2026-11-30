@@ -1,7 +1,20 @@
 {
- "generado": "2026-11-30T16:31-03:00",
- "total": 94,
+ "generado": "2026-11-30T18:10-03:00",
+ "total": 95,
  "tuits": [
+  {
+   "id": "2126495241251246386",
+   "usuario": "ANDigitalOK",
+   "visto": "2026-11-30T18:10-03:00",
+   "url": "https://twitter.com/ANDigitalOK/status/2126495241251246386",
+   "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "La Justicia rechazó otro pedido de Cristina Kirchner para que le retiren la tobillera electrónica",
+     "nota_id": "bddeb6cc0331"
+    }
+   ]
+  },
   {
    "id": "2127049370499518753",
    "usuario": "MichelGuilleOK",
@@ -45,6 +58,11 @@
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
      "nota_id": "eb6cc432ddaa"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
     }
    ]
   },
@@ -54,6 +72,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126439126144622995",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
