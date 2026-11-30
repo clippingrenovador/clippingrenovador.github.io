@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-29T21:07-03:00",
- "total": 722,
- "nuevas_ultima_corrida": 29,
+ "generado": "2026-11-29T22:49-03:00",
+ "total": 721,
+ "nuevas_ultima_corrida": 28,
  "errores": [],
  "notas": [
   {
@@ -34,6 +34,21 @@
    "revisada": true
   },
   {
+   "id": "a15cbca51aa9",
+   "titulo": "En medio de las diferencias internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
+   "medio": "TN",
+   "medio_url": "https://tn.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOUY1V1RMSFBLNERHRVgzdGVBLTMzY3dIQW8xaV9CWUR2QU5kbElpMXA0VHc2ODBUemQ1RW50QTFNZ21lOUNOaExxRWtmNDlfNHB3Smw3d2M0dmQ5bFNTdkVUMHg4SmV4WjRXVzN4TU5MR1MtMlg4TGZUMFVqVy1kdHRXZFRLRkRfSVlvOVYxUHpzOU15OGNtSlZHd0xocnFMdERiWXpXWWdRNHBFUFluTUVkQmtMTG1uWFQ0dWdoQ0lFME1lRDJWSVI3U01LNDRMOWJvMV9aSkJNUTFkOE5sLVUtT0pPanBDdWxLTVBCWEpjZWVOUnM4cVQ0VF9yNzI1RFRYLTdKMzjSAYgCQVVfeXFMTTlGNVdUTEhQSzRER0VYM3RlQS0zM2N3SEFvMWlfQllEdkFOZGxJaTFwNFR3NjgwVHpkNUVudEExTWdtZTlDTmhMcUVrZjQ5XzRwd0psN3djNHZkOWxTU3ZFVDB4OEpleFo0V1czeE1OTEdTLTJYOExmVDBValctZHR0V2RUS0ZEX0lZbzlWMVB6czlNeThjbUpWR3dMaHJxTHREYll6V1lnUTRwRVBZbk1FZEJrTExtblhUNHVnaENJRTBNZUQyVklSN1NNSzQ0TDlibzFfWkpCTVExZDhObC1VLU9KT2pwQ3VsS01QQlhKY2VlTlJzOHFUNFRfcjcyNURUWC03SjM4?oc=5",
+   "fecha": "2026-11-29T20:26-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-29T22:47-03:00",
+   "url_original": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/?outputType=amp",
+   "revisada": true
+  },
+  {
    "id": "0e854d082679",
    "titulo": "Matías Nebot tras el intento de destitución en Saavedra: “Se respetó la democracia”",
    "medio": "Página|12",
@@ -45,6 +60,20 @@
    ],
    "visto": "2026-11-29T21:05-03:00",
    "url_original": "https://www.pagina12.com.ar/2026/11/29/matias-nebot-tras-el-intento-de-destitucion-en-saavedra-se-respeto-la-democracia/",
+   "revisada": true
+  },
+  {
+   "id": "35c395e100c3",
+   "titulo": "Massa respaldo a Pedro Sánchez en España",
+   "medio": "periodismoypunto",
+   "medio_url": "https://periodismoypunto.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2plc0lGeDZiZFgtV2ZyU1ZZQ215akE1LVpWLWd1djNzeTR5cjNuNldXV0RLbGFaR05ETjFMYVBndFJVdG9kc2pkWkdRaS1zLUJlcWgxV0NhdGhfR3drYnFUOW5GUGFJcEYzR0Y4b21QTjZPNzl4RHdKQUp2dGphdmRNeTFtRF9LS2M5Vg?oc=5",
+   "fecha": "2026-11-29T19:07-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-11-29T22:47-03:00",
+   "url_original": "https://periodismoypunto.com/contenido/5331/massa-respaldo-a-pedro-sanchez-en-espana",
    "revisada": true
   },
   {
@@ -130,6 +159,20 @@
    ],
    "visto": "2026-11-29T19:09-03:00",
    "url_original": "https://www.lapiramide.net/noticias/2026/11/29/367080-guillermo-michel-cruzo-a-rolando-figueroa-por-el-gasoducto-que-llega-al-norte-entrerriano",
+   "revisada": true
+  },
+  {
+   "id": "c87fb05d57e7",
+   "titulo": "Fallo por Malvinas: la oposición pidió la renuncia del canciller Quirno",
+   "medio": "Aries On Line",
+   "medio_url": "https://ariesonline.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVVIYzlBanppWVR3MzZBMTYtbTR3X1NOemhFQVRGVVREcFE2Vlo1WmN0UDIxa0hkaHI4WEc4cFNuQ2hNa3I4ZEtGRXNxZ2RhdU5xU1hybVFyWE9NLWM4RGRGTkRuRmlMSU5jSkFwdHVsYU5WSHVwS2dYTWxaWFFsaFRjekN5cFZmMTNKTXppeHlOWm9YbXJUaVFfbW1fNzE4ZlJhdGR3bFd0SzUxSjI0bzVPb3k?oc=5",
+   "fecha": "2026-11-29T16:15-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-11-29T22:47-03:00",
+   "url_original": "https://ariesonline.com.ar/contenido/217931/fallo-por-malvinas-la-oposicion-pidio-la-renuncia-del-canciller-quirno",
    "revisada": true
   },
   {
@@ -703,6 +746,20 @@
    "revisada": true
   },
   {
+   "id": "471d37ad1163",
+   "titulo": "Con seis candidatos a intendente, cien mil tandilenses van a las urnas",
+   "medio": "El diario de Tandil",
+   "medio_url": "https://www.eldiariodetandil.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGw3QXFPLXQ0QklDQjlndlBIU3J3NUtwb196Wnl0TVd6eWdpRzBXSE8taHlPa25NZEs1aVR2Tloyc255NWRxMXRlUGNyMHczRjBQMUkxQS1YYWVYaVhOaVBobkFVR0ZrcFZPZGx3cUtRb2lRTXFwOG92WHM5ek42bk96WndtMGU0NjlyUVhwTXpqVnhTUlBidUhLc2Y4SGVZeFZ5bjc0MXo3NENEQ25FNEo1RQ?oc=5",
+   "fecha": "2026-11-29T08:27-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-29T22:47-03:00",
+   "url_original": "https://www.eldiariodetandil.com/nota-con-seis-candidatos-a-intendente--cien-mil-tandilenses-van-a-las-urnas-3087",
+   "revisada": true
+  },
+  {
    "id": "292304bb3330",
    "titulo": "Suspensión de las PASO: Massa, Kicillof y Máximo Kirchner preparan una nueva cumbre del PJ",
    "medio": "2Urbanos",
@@ -728,6 +785,20 @@
    ],
    "visto": "2026-11-29T14:09-03:00",
    "url_original": "https://www.codigobaires.com.ar/2026-11-29/obscenidades-252123/",
+   "revisada": true
+  },
+  {
+   "id": "368230b9d012",
+   "titulo": "Convocan a sesiones extraordinarias con la Ley de Soberanía al frente",
+   "medio": "El Esquiu",
+   "medio_url": "https://www.elesquiu.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFpSTllHdENiakU4Z1NWellZRUI5V0tVZFJQbEFJcHlZRlU1ZVhNSlZqTkRYOEp4bENiNWMzaUZENldaWG4tYzY4QXZIWVZMUmZBOGZ0V1g0b1gxbmJyN2xPQ05sb2ZTVVM0MEV5QzN6blJrTXVRb0w2TEdKM0h3Z21hUWRyNXBaaEp1LWVydkswVzA3VmJIZk9WNzg4djdXYjRnU1gycVB5dnRwb1AxUFhVZXZkM1M2eVdVNGNaRWdHXzM0R3lR?oc=5",
+   "fecha": "2026-11-29T08:10-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-11-29T22:47-03:00",
+   "url_original": "https://www.elesquiu.com/nacionales/2026/11/29/convocan-a-sesiones-extraordinarias-con-la-ley-de-soberania-al-frente-605199.html",
    "revisada": true
   },
   {
@@ -10302,96 +10373,6 @@
    ],
    "visto": "2026-11-23T12:28-03:00",
    "url_original": "https://patagonia24.com.ar/contenido/22522/paradoja-a-mas-votos-sin-paso-mas-tension-financiera",
-   "revisada": true
-  },
-  {
-   "id": "5750800e3eab",
-   "titulo": "El peronismo busca una estrategia común para definir sus candidaturas de cara a 2027",
-   "medio": "El Liberal",
-   "medio_url": "https://www.elliberal.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRk5ESkJXdDdPaUtobmFrSXFZamdrYUlrdG1sSTJKZHF4ZFJ2Yi1kVml2OW9zNnhKeHZ2ek9VU1pOVFNacmpLTUlBLUZUNHhjZWZSMEJlVUZJNHJQQXRHaWpqNHBaZWltdHg5MEV1THhrUm1LRlVIVGR2YVh2OXpLR1czVENNQjNla1N0alNrTThDSElDS3lfTFZOb0pwOUZfNURTUkVNdWZwZGZwSkU3eThBR1A5TWhwaWUyTEdoLUlTak9PallwVkdlYXTSAdYBQVVfeXFMTU41czlQWlBGOExuVzY3R2hJS0d5T3B6QlZUbTEtdXByOVI4U0Y5VnZxSTRzM0tqd2JCa1NodWhFREF5Z1QwZFlXMkxvRVdSbGVaVThIS19NVFc2TE5FMkowSGhrbW1QUzZEWjd5Uy1qYUZyVUNfRFdVNjBwM3FWTTNUTHVMZVg5ZlBTSWlqdHV6TV9vTFZnOWswblFnNnVRRmp6NGxsQnV6bXVKOW5qSkszc2JfUGZZajVWMG9Zbk9tUlFVQ2FjdmxDSzFkVGRuRmNRZGp3UQ?oc=5",
-   "fecha": "2026-11-22T22:08-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-23T00:18-03:00",
-   "url_original": "https://www.elliberal.com.ar/nota/98797/2026/11/el-peronismo-busca-una-estrategia-comun-para-definir-sus-candidaturas-de-cara-a-2027",
-   "revisada": true
-  },
-  {
-   "id": "d301af84bd07",
-   "titulo": "Peronismo 2027: el armado de Massa, Kicillof y las opciones para definir candidato",
-   "medio": "» Cholila Online",
-   "medio_url": "https://cholilaonline.ar",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjVXVmFPSHpWa2E1bWYzdG0ta2Z5V3hfRThlMGhVLWFBRGRsb29iWXF3OG1iRDl1a1lhOEZ0SWhXd3FSd2F2Sm5tdkxHRVNfTVRMMlFBRW95Zy1ZU1VYaGtKejVUZUo5ZE1SQVQ0bWhZbDhLd1JHb1dCaGlFTHFyd092c09vakRxdWZncmRMbndXUkpsdE9ac1VoUk5zazdDd2hYODcwQXBFRnJG?oc=5",
-   "fecha": "2026-11-22T21:36-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-22T22:41-03:00",
-   "url_original": "https://cholilaonline.ar/2026/11/interna-partidaria-acuerdo-listas-alternativas-peronismo-2027-sin-paso.html",
-   "revisada": true
-  },
-  {
-   "id": "99a5a1c57c9f",
-   "titulo": "El acercamiento entre Cristina y Massa reordena la interna peronista",
-   "medio": "Identidad Correntina",
-   "medio_url": "https://www.identidadcorrentina.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUW14NFNyMTkyLWNUVEZSN0F1RXBqVWFvRkYtazlVUnNGWEV5aHp0MWNhaVBjZUhrYkZlU0l6MmpJbklXbW10VWhOcGo1bW1aemI2QUhsdGQtbEJ3VEgzWGhvZ1N4d3VLOVczY2NaMi1GdExwZDBLczk3R21fVVBCdGtnY015Q2lNdzBrMEMxRWdjVFZJQ1JKcmJ6dHMyb3VtT0x4QmZSYnN2NXgwVXllRkp0UDI5WHVLRnhYX1BNZnhpaTQ?oc=5",
-   "fecha": "2026-11-22T21:33-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-22T22:41-03:00",
-   "url_original": "https://www.identidadcorrentina.com.ar/noticia/46907_el-acercamiento-entre-cristina-y-massa-reordena-la-interna-peronista.htm",
-   "revisada": true
-  },
-  {
-   "id": "ee75cf140e40",
-   "titulo": "De boca en boca y #Satirita",
-   "medio": "Diario Jornada",
-   "medio_url": "https://www.diariojornada.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1c1TFRPLVl5c1N4TTVBblBhdWtzZERIN3dWT3htSUJnZXBWcmpPblQ3eGJmbUxLV0EzZXZHQ0V1NXNZUkV6eDdJMXhnYWRvT1lOU05wWDZrWGVaenE3Z1lsNlJ5OU5CRzB5QnhvVndGa2poaXo3d0lvdEJMWHdJaQ?oc=5",
-   "fecha": "2026-11-22T21:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-22T22:41-03:00",
-   "url_original": "https://www.diariojornada.com.ar/427497/politica/de_boca_en_boca_y_satirita",
-   "revisada": true
-  },
-  {
-   "id": "b25236850860",
-   "titulo": "El peronismo empieza a delinear su armado electoral para 2027: qué opciones tiene para definir candidato sin PASO",
-   "medio": "Tucumán Despierta",
-   "medio_url": "https://tucumandespierta.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbkdYTkYtVnByM3dqWWZFTk9qRl85RkxQMlN5RzItSTBYT0U3cXpGT0ZmeERGdk1XdVhLM3VDT2FsQUxOWE5zS0FSQW81WG5uNDcwR3cxRnhTY3JvU2xSU19ITDlzZEt5Z3lTWjlHVjA3aE9SWWdwSFFGS0FFbFdvSlYtZWU2SWFvZ0tkdVUwY1E2aUdhUUJ0YzJIRW8xbUdVWE91aGxwMzRDTkNTX0NRaTlXZ05JelZ4dXBTd0FnWkRuQVprcElSZVUzb25kVG9xbEVxVmtHV1kxUQ?oc=5",
-   "fecha": "2026-11-22T21:11-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-23T20:15-03:00",
-   "url_original": "https://tucumandespierta.com/el-peronismo-empieza-a-delinear-su-armado-electoral-para-2027-que-opciones-tiene-para-definir-candidato-sin-paso/",
-   "revisada": true
-  },
-  {
-   "id": "09ed5ab82bf0",
-   "titulo": "Cristina Kirchner apura su acuerdo con Massa y apunta contra Kicillof: “Estoy harta de que Axel camine sobre mi cadáver”",
-   "medio": "El Chorrillero",
-   "medio_url": "https://elchorrillero.com",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcWlJb0tkclJCTnlfOXA0eG01c01pOUNGZEh5bl83dkJvRW5yUnJZcU0zZnMzWEZ5cVBCUDNGRTd2aUF2QVVlc3ZHRFp6TzFoeUZIcTg1ci1wUGFtazUtR0hGTzVRUWp5WVFQRkZxbU9vMDNOR3hSaFpYREhRSTc3MlZwSjZuUTdCd1dxc1ljS3lmR1RxQlBGMjJadGdMV2wyMmVKOFhMaU4zaHp5RXdnV3JWZVRVb3ltN21DS0JySHdBVHVEMWdJYVJDUXVQZWlWS2tXQXJsdE9xaFdIU1l4ZWFlSmY2ZWpiQjdzcURneGVYY2R5bnVTOXYwOVFJZXlE0gGAAkFVX3lxTE1xaUlvS2RyUkJOeV85cDR4bTVzTWk5Q0ZkSHluXzd2Qm9FbnJScllxTTNmczNYRnlxUEJQM0ZFN3ZpQXZBVWVzdkdEWnpPMWh5RkhxODVyLXBQYW1rNS1HSEZPNVFRanlZUVBGRnFtT28wM05HeFJoWlhESFFJNzcyVnBKNm5RN0J3V3FzWWNLeWZHVHFCUEYyMlp0Z0xXbDIyZUo4WExpTjNoenlFd2dXclZlVFVveW03bUNLQnJId0FUdUQxZ0lhUkNRdVBlaVZLa1dBcmx0T3FoV0hTWXhlYWVKZjZlamJCN3NxRGd4ZVhjZHludVM5djA5UUlleUQ?oc=5",
-   "fecha": "2026-11-22T21:08-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-22T22:41-03:00",
-   "url_original": "https://elchorrillero.com/nota/2026/11/22/681091-cristina-kirchner-apura-su-acuerdo-con-massa-y-apunta-contra-kicillof-estoy-harta-de-que-axel-camine-sobre-mi-cadaver/amp/",
    "revisada": true
   }
  ]
