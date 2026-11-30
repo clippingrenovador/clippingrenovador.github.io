@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T10:48-03:00",
- "total": 96,
+ "generado": "2026-11-30T12:30-03:00",
+ "total": 94,
  "tuits": [
   {
    "id": "2126492669975089170",
@@ -8,6 +8,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126492669975089170",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
@@ -26,6 +31,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126439126144622995",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
@@ -1966,32 +1976,6 @@
      "medio": "Agencia NOVA",
      "titulo": "El pacto en el Senado para dinamitar las PASO, el terror de Caputo a Cristina y el salvavidas oculto a Massa",
      "nota_id": "4398d075327a"
-    }
-   ]
-  },
-  {
-   "id": "2123819912011370916",
-   "usuario": "Letra_P",
-   "visto": "2026-11-23T12:29-03:00",
-   "url": "https://twitter.com/Letra_P/status/2123819912011370916",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Los oídos de Axel Kicillof, el candidato en construcción",
-     "nota_id": "8bea4027e80b"
-    }
-   ]
-  },
-  {
-   "id": "2121238429073654017",
-   "usuario": "Letra_P",
-   "visto": "2026-11-23T12:29-03:00",
-   "url": "https://twitter.com/Letra_P/status/2121238429073654017",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Los oídos de Axel Kicillof, el candidato en construcción",
-     "nota_id": "8bea4027e80b"
     }
    ]
   }
