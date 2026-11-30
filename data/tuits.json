@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T18:10-03:00",
- "total": 95,
+ "generado": "2026-11-30T19:27-03:00",
+ "total": 94,
  "tuits": [
   {
    "id": "2126495241251246386",
@@ -63,6 +63,11 @@
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
      "nota_id": "eb6cc432ddaa"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
     }
    ]
   },
@@ -72,6 +77,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126439126144622995",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
@@ -2001,24 +2011,6 @@
      "medio": "El Intransigente",
      "titulo": "Sebastian Galmarini cuestionó el crecimiento urbano sin planificación en San Isidro",
      "nota_id": "0a21806a4a04"
-    }
-   ]
-  },
-  {
-   "id": "2124912743719330128",
-   "usuario": "GugaLusto",
-   "visto": "2026-11-23T19:13-03:00",
-   "url": "https://twitter.com/GugaLusto/status/2124912743719330128",
-   "citado_en": [
-    {
-     "medio": "La Nación",
-     "titulo": "Lousteau, Monzó, Michel, Di Tullio, Ferraro y Katopodis confluirán en un foro anti Milei en la UBA",
-     "nota_id": "58fa89aec7d5"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición se reunirá en la UBA para protagonizar un encuentro \"para ganarle a Javier Milei\"",
-     "nota_id": "3fcf6714d94a"
     }
    ]
   }
