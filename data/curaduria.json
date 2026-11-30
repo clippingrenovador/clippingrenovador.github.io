@@ -1,39 +1,114 @@
 {
- "hora": "14",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según Clarín, desde el espacio del gobernador Axel Kicillof plantean que, sin las PASO, solo hay dos opciones para definir la candidatura presidencial del peronismo. El PJ prepara una nueva cumbre con Sergio Massa, Máximo Kirchner y Kicillof para intentar frenar la suspensión en Diputados.",
+   "texto": "Según TN, Sergio Massa, el gobernador Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial ante la posible suspensión de las PASO. La Nación informó que el peronismo evalúa alternativas para administrar su interna y evitar la fractura.",
    "fuentes": [
-    "b40a4e0772d7",
-    "78d66c65f2ae"
+    "cf043a099451",
+    "87366d4f9f0f"
    ]
   },
   {
-   "texto": "Tras el fallo del Tribunal Internacional del Derecho del Mar sobre Malvinas, el Frente Renovador pidió que el canciller Pablo Quirno explique la estrategia del Gobierno en el Congreso. La Libertad Avanza busca acuerdos para tratar la ley de soberanía en Diputados.",
+   "texto": "El ministro de Gobierno bonaerense, Carlos Bianco, sostuvo que sin PASO el PJ deberá acordar entre Kicillof y Massa, y que no ve más que dos opciones.",
    "fuentes": [
-    "703edace44bc",
-    "ebda2ec6eed0"
+    "314d78c2a153"
    ]
   },
   {
-   "texto": "El gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la juventud del Frente Renovador.",
+   "texto": "Guillermo Michel respondió al gobernador de Neuquén, Rolando Figueroa, por el gasoducto que llega al norte entrerriano y reivindicó la gestión de Gustavo Bordet.",
    "fuentes": [
-    "831f97e9ee77"
+    "64a4c2b9b145",
+    "5d16baa0ecd2"
    ]
   },
   {
-   "texto": "Malena Galmarini analiza volver a competir por la Intendencia de Tigre, según La Plata 1.",
+   "texto": "Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial por problemas con los pagos.",
    "fuentes": [
-    "5f81928d3f62"
+    "a9a4e3138d0f"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
+   "resumen": "Según TN, Sergio Massa, Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial. La Nación informó que el peronismo baraja alternativas para administrar su interna y evitar la fractura, y La Política Online, que se impulsa una cumbre del PJ para definir cómo se eligen los candidatos sin primarias. El ministro bonaerense Carlos Bianco afirmó que el PJ deberá acordar entre Kicillof y Massa; Clarín ya había publicado que desde ese espacio ven solo dos opciones.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "cf043a099451",
+    "87366d4f9f0f",
+    "b3d7a08a5056"
+   ],
+   "otras": [
+    "314d78c2a153",
+    "97d33284b5b0",
+    "708010517980",
+    "b40a4e0772d7",
+    "78d66c65f2ae",
+    "7c51bee2a43d",
+    "292304bb3330"
+   ]
+  },
+  {
+   "id": "michel-gasoducto",
+   "titulo": "Michel respondió a Figueroa por el gasoducto del norte entrerriano",
+   "resumen": "Guillermo Michel cuestionó al gobernador de Neuquén, Rolando Figueroa, por el gasoducto que lleva gas de Vaca Muerta al norte entrerriano, según La Pirámide. Análisis Digital informó que Michel reivindicó la gestión de Gustavo Bordet tras la habilitación de la obra.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    "5d16baa0ecd2",
+    "64a4c2b9b145"
+   ],
+   "otras": []
+  },
+  {
+   "id": "faroni-afa-miami",
+   "titulo": "Clarín publicó otro negocio de Javier Faroni con la AFA en Miami",
+   "resumen": "Clarín informó que se conoció otro negocio de Javier Faroni con la AFA en Miami, que terminó en una demanda judicial por problemas con los pagos.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Javier Faroni"
+   ],
+   "principales": [
+    "a9a4e3138d0f"
+   ],
+   "otras": []
+  },
+  {
+   "id": "massa-duhalde",
+   "titulo": "La reaparición de Duhalde en el armado peronista",
+   "resumen": "TN analizó la reaparición de Eduardo Duhalde en el armado peronista. Contexto Tucumán, en su repaso semanal, hizo referencia a una jugada de Sergio Massa con Duhalde.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "37d4a86e483f",
+    "81cc9871cae1"
+   ],
+   "otras": []
+  },
+  {
+   "id": "nebot-saavedra",
+   "titulo": "Saavedra: Matías Nebot habló tras el intento de destitución",
+   "resumen": "Según Página|12, tras el intento de destitución en Saavedra, Matías Nebot afirmó que “se respetó la democracia”.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "0e854d082679"
+   ],
+   "otras": []
+  },
+  {
    "id": "galmarini-malvinas",
    "titulo": "Malvinas: el Frente Renovador pidió que Quirno explique en el Congreso el fallo del Tribunal del Mar",
-   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. El senador bonaerense Sebastián Galmarini ya había publicado la columna “La soberanía no puede quedar en manos de la improvisación”. Según Parlamentario, tras el fallo crecen en la oposición los pedidos de renuncia del canciller. Según Diario Río Negro y Agencia Noticias Argentinas, La Libertad Avanza busca acuerdos para debatir en Diputados la ley de soberanía sobre Malvinas.",
+   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. Según Parlamentario, crecen en la oposición los pedidos de renuncia del canciller. Según Diario Río Negro, DataClave y Agencia Noticias Argentinas, La Libertad Avanza busca acuerdos para debatir en Diputados la ley de soberanía sobre Malvinas.",
    "tono": "positivo",
    "dirigentes": [
     "Sebastián Galmarini",
@@ -48,209 +123,38 @@
     "fbecb8d992d8",
     "46286a1d27fb",
     "e98084225300",
+    "73887ea25da7",
+    "f3d273b37b20",
+    "5848460ecd85",
     "bde6f1b84d38",
     "ebda2ec6eed0",
-    "1c20ed83d2ad",
-    "df431864d36d",
-    "6151f36e58c7",
-    "d7e7096716d0",
-    "b0fce60499ff",
-    "1499511c3dd0",
-    "547fd2b59cf3",
-    "628d93e0d5e5",
-    "c7f262c1d28a",
-    "0fb95cbd546d",
-    "3d6168794254",
     "24360a5239ab",
-    "ebaa11c073fa",
     "695c9c3dfadf"
-   ]
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el PJ prepara otra cumbre con Massa y crecen las versiones sobre la interna",
-   "resumen": "Según Clarín, el PJ prepara su tercera cumbre con Sergio Massa, Máximo Kirchner y Axel Kicillof para intentar frenar en Diputados la suspensión de las PASO. Clarín también informó que desde el espacio de Kicillof plantean que, sin primarias, solo hay dos opciones para definir un candidato presidencial. TN publicó que Cristina Kirchner y Massa negocian cómo definir la candidatura, y antes había informado que Massa imagina una “interna digital” si no hay primarias. Infobae, Tiempo Argentino y El Día analizaron los escenarios que evalúa el peronismo para resolver su interna.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "b40a4e0772d7",
-    "78d66c65f2ae",
-    "4a2c7bfd0c1b"
-   ],
-   "otras": [
-    "7c51bee2a43d",
-    "48ba9b8bb02b",
-    "c8a17fa27fa8",
-    "68d395328e0a",
-    "847ca1c1145a",
-    "399ecf48cb8d",
-    "1fbf20507e1c",
-    "f0cbdf1e89eb",
-    "cb092f923591",
-    "0c807e251bc2",
-    "f40ef3c43e40",
-    "27c20717825a",
-    "79abdb1ea13f",
-    "ca9832332368",
-    "78289f472ce5",
-    "cd6cc5a5b47a",
-    "a7b3c0cbea95",
-    "a69373dc2bee",
-    "206cd559b5c3",
-    "eff7dec79101",
-    "b77d89e9b792",
-    "a3f98efd8e7f",
-    "0399b2e16b22",
-    "8cff9f06696c",
-    "cfdbfa696e76",
-    "7de2246d32e4"
-   ]
-  },
-  {
-   "id": "massa-pedro-sanchez",
-   "titulo": "Massa respaldó a Pedro Sánchez antes de las elecciones en España",
-   "resumen": "Sergio Massa publicó un mensaje de apoyo al presidente del Gobierno español, Pedro Sánchez, de cara a las elecciones en España. C5N y Minutouno destacaron la frase sobre “ese abrazo eterno que une a España y Argentina”, y Ámbito señaló que Massa devolvió gentilezas a Sánchez.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "f25fe2856c18",
-    "97d130dbef16",
-    "f70206859fab"
-   ],
-   "otras": [
-    "d9e7576e461f",
-    "ea89d36195c6"
-   ]
-  },
-  {
-   "id": "massa-ia-cordoba",
-   "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
-   "resumen": "Sergio Massa participó del cierre del foro «IA y políticas públicas» en la FAMAF de la Universidad Nacional de Córdoba y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae y Noticias Urbanas, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei, y La Plata 1 destacó sus críticas al Gobierno por las PASO.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "df080cfd8645",
-    "b3615104d63d",
-    "770d31e03e17"
-   ],
-   "otras": [
-    "682da02e96c9",
-    "93243eb48703",
-    "f0baafc01f9d",
-    "098b6c4d4d91",
-    "aeaa2f74a6e2",
-    "c03f592cfe13",
-    "fc302548993f",
-    "34a243120da4",
-    "d0fa5d98a1c5",
-    "66e0b1ac3a26",
-    "0dce3207a6a6",
-    "42abd4a6bda3",
-    "5ae2c6c95697",
-    "7d58d8615059",
-    "d8764cda4670",
-    "8caf85066692",
-    "eca96be88289",
-    "12c656631b2c",
-    "4cc1f381f26d",
-    "a88f0e4c0172",
-    "322a46e25c98",
-    "6d27a13e13ba",
-    "f3f8dddd92be",
-    "ca6fc55df48a",
-    "7076f73aeb9d",
-    "396e7b03a0f1",
-    "f40733f90a14",
-    "6889a32e2817",
-    "07bdf0e2fee9",
-    "ff1acc897ac3",
-    "673a136157e6",
-    "067c108f53e5",
-    "414fdba55f91",
-    "e7e41659ba7e"
-   ]
-  },
-  {
-   "id": "quintela-juventud-fr",
-   "titulo": "Ricardo Quintela participó de un encuentro con la Juventud del Frente Renovador",
-   "resumen": "El gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la juventud del Frente Renovador. Según Eduardo German, afirmó que “el futuro de nuestro movimiento también se construye escuchando” a los jóvenes.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    "831f97e9ee77"
-   ],
-   "otras": []
-  },
-  {
-   "id": "malena-galmarini-tigre",
-   "titulo": "Malena Galmarini evalúa volver a ser candidata en Tigre y critica a Zamora",
-   "resumen": "Según La Plata 1, Malena Galmarini analiza volver a competir por la Intendencia de Tigre y sostuvo: “Si llevás 15 años, los problemas son tuyos”. Antes había criticado la gestión del intendente Julio Zamora y afirmado “No aguantamos más”, según Que Pasa Web.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    "5f81928d3f62",
-    "4a9dd5030773",
-    "4eed8dada59f"
-   ],
-   "otras": []
-  },
-  {
-   "id": "zamora-kicillof-tigre",
-   "titulo": "Tigre: Julio Zamora se acerca a Kicillof",
-   "resumen": "Diputados Bonaerenses informó que Axel Kicillof suma como aliado al intendente de Tigre, Julio Zamora. Grupo La Provincia lo describió como un aliado con cuentas pendientes con Massa, y DataClave señaló que el respaldo del gobernador podría complicar la unidad del PJ en el distrito. Diario Hoy informó que Zamora se sumó al MDF.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "06ee7a5f29c7",
-    "43a7c7211406",
-    "4e1a3dfd4070"
-   ],
-   "otras": [
-    "1c06071b7473",
-    "300fd8f6b4bf"
-   ]
-  },
-  {
-   "id": "chacabuco-golia",
-   "titulo": "Chacabuco: Golía sumó maquinaria y anunció obras",
-   "resumen": "El Frente Renovador de Chacabuco despidió el año junto al intendente Darío Golía y a Hugo Moro, según Cuarto Político. Diario Democracia informó que Golía presentó nueva maquinaria para el Parque Vial, e Infonoroeste, la firma de la obra eléctrica para la Quinta 1010.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía",
-    "Hugo Moro"
-   ],
-   "principales": [
-    "4d3a8c01bf5d",
-    "37634000686c",
-    "079e30e31235"
-   ],
-   "otras": [
-    "5feb9fd21960",
-    "f75255a7ed91"
    ]
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/MichelGuilleOK/status/2127049370499518753",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel sobre el gas de Vaca Muerta en el norte entrerriano."
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2127006573184839715",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel desde Villaguay, rumbo a 2027."
+   "url": "https://x.com/felipemromeroo/status/2126839774610907605",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero sobre las limitaciones del modelo económico del Gobierno."
   }
  ],
- "entrevistas": []
+ "entrevistas": [
+  {
+   "video_id": "H2lxMFOIWbA"
+  },
+  {
+   "video_id": "JxqoyF4ZGYg"
+  },
+  {
+   "video_id": "HfD6qDT0OYo"
+  },
+  {
+   "video_id": "ouHwErVCoxo"
+  },
+  {
+   "video_id": "EEARqLceQx4"
+  }
+ ]
 }

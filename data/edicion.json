@@ -1,58 +1,235 @@
 {
- "id": "2026-11-29-14",
- "generado": "2026-11-29T13:34-03:00",
- "hora": "14",
+ "id": "2026-11-29-22",
+ "generado": "2026-11-29T21:34-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según Clarín, desde el espacio del gobernador Axel Kicillof plantean que, sin las PASO, solo hay dos opciones para definir la candidatura presidencial del peronismo. El PJ prepara una nueva cumbre con Sergio Massa, Máximo Kirchner y Kicillof para intentar frenar la suspensión en Diputados.",
+   "texto": "Según TN, Sergio Massa, el gobernador Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial ante la posible suspensión de las PASO. La Nación informó que el peronismo evalúa alternativas para administrar su interna y evitar la fractura.",
+   "fuentes": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/"
+    }
+   ]
+  },
+  {
+   "texto": "El ministro de Gobierno bonaerense, Carlos Bianco, sostuvo que sin PASO el PJ deberá acordar entre Kicillof y Massa, y que no ve más que dos opciones.",
+   "fuentes": [
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones"
+    }
+   ]
+  },
+  {
+   "texto": "Guillermo Michel respondió al gobernador de Neuquén, Rolando Figueroa, por el gasoducto que llega al norte entrerriano y reivindicó la gestión de Gustavo Bordet.",
+   "fuentes": [
+    {
+     "medio": "La Pirámide",
+     "url": "https://www.lapiramide.net/noticias/2026/11/29/367080-guillermo-michel-cruzo-a-rolando-figueroa-por-el-gasoducto-que-llega-al-norte-entrerriano"
+    },
+    {
+     "medio": "Análisis Digital",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTW5jb0E3WVVKUkhQQ2JoNzdoQU5vNnBVWWFQVUUxZ3dMVDc3NWxKcUNibEpFejY4Z3BKb09laExabHNlSW5hM3JHQUQ2NnU1UlBjcDUtRm5idGtpTmJ2VzBuaVJMTlh5X1NsRUdERGhyajRSRWRadGx6MGpVT2tHMzYzVGcyZGVacHdzZTl5Y1R2ZVcwOUdmX1BHalpFbXBlbXhYY2E0clJLNEM3OWEtQndvc1Z3bGJIV1hhUHU4TWg3T2VqYmVZbFJFYUdDeGMyV28wTW55TUpjeFEyek1YQXpWSXFieUVYb0tZbg?oc=5"
+    }
+   ]
+  },
+  {
+   "texto": "Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial por problemas con los pagos.",
    "fuentes": [
     {
      "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html"
-    },
-    {
-     "medio": "Clarin.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "texto": "Tras el fallo del Tribunal Internacional del Derecho del Mar sobre Malvinas, el Frente Renovador pidió que el canciller Pablo Quirno explique la estrategia del Gobierno en el Congreso. La Libertad Avanza busca acuerdos para tratar la ley de soberanía en Diputados.",
-   "fuentes": [
-    {
-     "medio": "Diario Popular",
-     "url": "https://www.diariopopular.com.ar/politica/malvinas-el-frente-renovador-reclamo-explicaciones-quirno-y-pidio-una-mesa-dialogo-n931538"
-    },
-    {
-     "medio": "Agencia Noticias Argentinas",
-     "url": "https://noticiasargentinas.com/politica/diputados--la-libertad-avanza-busca-acuerdos-para-debatir-la-ley-de-soberania-sobre-malvinas_a6b0c2c717034804162329961"
-    }
-   ]
-  },
-  {
-   "texto": "El gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la juventud del Frente Renovador.",
-   "fuentes": [
-    {
-     "medio": "Eduardo German",
-     "url": "https://eduardogerman.com/2026/11/29/quintela-juventud-frente-renovador-futuro-movimiento-escuchando/"
-    }
-   ]
-  },
-  {
-   "texto": "Malena Galmarini analiza volver a competir por la Intendencia de Tigre, según La Plata 1.",
-   "fuentes": [
-    {
-     "medio": "La Plata 1",
-     "url": "https://www.laplata1.com/2026-11-29/malena-galmarini-analiza-volver-a-competir-por-la-intendencia-de-tigre-si-llevas-15-anos-los-problemas-son-tuyos-127378/"
+     "url": "https://www.clarin.com/politica/descubren-negocio-javier-faroni-afa-miami-termino-demanda-judicial-problemas-pagos_0_mbJN3qSbno.html"
     }
    ]
   }
  ],
  "temas": [
   {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
+   "resumen": "Según TN, Sergio Massa, Axel Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial. La Nación informó que el peronismo baraja alternativas para administrar su interna y evitar la fractura, y La Política Online, que se impulsa una cumbre del PJ para definir cómo se eligen los candidatos sin primarias. El ministro bonaerense Carlos Bianco afirmó que el PJ deberá acordar entre Kicillof y Massa; Clarín ya había publicado que desde ese espacio ven solo dos opciones.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "En medio de las internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
+     "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
+     "fecha": "2026-11-29T20:26-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura",
+     "url": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/",
+     "fecha": "2026-11-29T16:40-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "titulo": "Quieren armar una cumbre del PJ para definir como se eligen los candidatos sin PASO: \"Si no, los elige Cristin",
+     "url": "https://www.lapoliticaonline.com/politica/los-gobernadores-del-pj-reclaman-una-cumbre-de-maximo-massa-y-kicillof-antes-que-diputados-trate-las-paso/",
+     "fecha": "2026-11-29T15:45-03:00",
+     "dominio": "lapoliticaonline.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47517_el-peronismo-acelera-una-cumbre-para-definir-candidaturas-si-caen-las-paso.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/sin-paso-como-elige-el-peronismo-a-su-candidato-las-cinco-opciones-que-circulan-y-la-que-nadie-quiere-nombrar/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-desde-el-entorno-de-axel-kicillof-ven-solo-dos-opciones-sin-paso-4818449/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "2Urbanos",
+     "url": "https://2urbanos.com/nota/50669/suspension-de-las-paso-massa-kicillof-y-maximo-kirchner-preparan-una-nueva-cumbre-del-pj/",
+     "dominio": "2urbanos.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "michel-gasoducto",
+   "titulo": "Michel respondió a Figueroa por el gasoducto del norte entrerriano",
+   "resumen": "Guillermo Michel cuestionó al gobernador de Neuquén, Rolando Figueroa, por el gasoducto que lleva gas de Vaca Muerta al norte entrerriano, según La Pirámide. Análisis Digital informó que Michel reivindicó la gestión de Gustavo Bordet tras la habilitación de la obra.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Análisis Digital",
+     "titulo": "Michel reivindicó la gestión de Bordet tras la habilitación del gasoducto en el norte entrerriano",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTW5jb0E3WVVKUkhQQ2JoNzdoQU5vNnBVWWFQVUUxZ3dMVDc3NWxKcUNibEpFejY4Z3BKb09laExabHNlSW5hM3JHQUQ2NnU1UlBjcDUtRm5idGtpTmJ2VzBuaVJMTlh5X1NsRUdERGhyajRSRWRadGx6MGpVT2tHMzYzVGcyZGVacHdzZTl5Y1R2ZVcwOUdmX1BHalpFbXBlbXhYY2E0clJLNEM3OWEtQndvc1Z3bGJIV1hhUHU4TWg3T2VqYmVZbFJFYUdDeGMyV28wTW55TUpjeFEyek1YQXpWSXFieUVYb0tZbg?oc=5",
+     "fecha": "2026-11-29T14:05-03:00",
+     "dominio": "analisisdigital.com.ar"
+    },
+    {
+     "medio": "La Pirámide",
+     "titulo": "Guillermo Michel cruzó a Rolando Figueroa por el gasoducto que llega al norte entrerriano",
+     "url": "https://www.lapiramide.net/noticias/2026/11/29/367080-guillermo-michel-cruzo-a-rolando-figueroa-por-el-gasoducto-que-llega-al-norte-entrerriano",
+     "fecha": "2026-11-29T16:33-03:00",
+     "dominio": "lapiramide.net"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
+   "id": "faroni-afa-miami",
+   "titulo": "Clarín publicó otro negocio de Javier Faroni con la AFA en Miami",
+   "resumen": "Clarín informó que se conoció otro negocio de Javier Faroni con la AFA en Miami, que terminó en una demanda judicial por problemas con los pagos.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Javier Faroni"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Descubren otro negocio de Javier Faroni con la AFA en Miami que terminó con una demanda judicial por problemas con los pagos",
+     "url": "https://www.clarin.com/politica/descubren-negocio-javier-faroni-afa-miami-termino-demanda-judicial-problemas-pagos_0_mbJN3qSbno.html",
+     "fecha": "2026-11-29T17:31-03:00",
+     "dominio": "clarin.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
+   "id": "massa-duhalde",
+   "titulo": "La reaparición de Duhalde en el armado peronista",
+   "resumen": "TN analizó la reaparición de Eduardo Duhalde en el armado peronista. Contexto Tucumán, en su repaso semanal, hizo referencia a una jugada de Sergio Massa con Duhalde.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "El enojo del Gobierno con Bullrich, la próxima disputa interna y la reaparición de Duhalde en el armado peronista",
+     "url": "https://tn.com.ar/politica/2026/11/29/la-apuesta-de-milei-para-blindar-su-alianza-con-trump-la-jugada-de-massa-con-duhalde-y-el-cortocircuito-entre-caputo-y-menem/",
+     "fecha": "2026-11-29T14:07-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Contexto Tucumán",
+     "titulo": "La apuesta de Javier Milei para blindar su alianza con Trump, la jugada de Massa con Duhalde y el cortocircuito entre Caputo y Menem",
+     "url": "https://www.contextotucuman.com/nota/429760/la-apuesta-de-javier-milei-para-blindar-su-alianza-con-trump-la-jugada-de-massa-con-duhalde-y-el-cortocircuito-entre-caputo-y-menem.html",
+     "fecha": "2026-11-29T16:34-03:00",
+     "dominio": "contextotucuman.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
+   "id": "nebot-saavedra",
+   "titulo": "Saavedra: Matías Nebot habló tras el intento de destitución",
+   "resumen": "Según Página|12, tras el intento de destitución en Saavedra, Matías Nebot afirmó que “se respetó la democracia”.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Página|12",
+     "titulo": "Matías Nebot tras el intento de destitución en Saavedra: “Se respetó la democracia”",
+     "url": "https://www.pagina12.com.ar/2026/11/29/matias-nebot-tras-el-intento-de-destitucion-en-saavedra-se-respeto-la-democracia/",
+     "fecha": "2026-11-29T19:24-03:00",
+     "dominio": "pagina12.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
    "id": "galmarini-malvinas",
    "titulo": "Malvinas: el Frente Renovador pidió que Quirno explique en el Congreso el fallo del Tribunal del Mar",
-   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. El senador bonaerense Sebastián Galmarini ya había publicado la columna “La soberanía no puede quedar en manos de la improvisación”. Según Parlamentario, tras el fallo crecen en la oposición los pedidos de renuncia del canciller. Según Diario Río Negro y Agencia Noticias Argentinas, La Libertad Avanza busca acuerdos para debatir en Diputados la ley de soberanía sobre Malvinas.",
+   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. Según Parlamentario, crecen en la oposición los pedidos de renuncia del canciller. Según Diario Río Negro, DataClave y Agencia Noticias Argentinas, La Libertad Avanza busca acuerdos para debatir en Diputados la ley de soberanía sobre Malvinas.",
    "tono": "positivo",
    "dirigentes": [
     "Sebastián Galmarini",
@@ -98,6 +275,21 @@
      "dominio": "rionegro.com.ar"
     },
     {
+     "medio": "DataClave",
+     "url": "https://www.dataclave.com.ar/poder/malvinas--la-libertad-avanza-busca-aliados-para-conseguir-quorum-y-debatir-su-ley-de-soberania_a6b0c503a6d7e7ecd73b7086e",
+     "dominio": "dataclave.com.ar"
+    },
+    {
+     "medio": "Diario San Rafael",
+     "url": "https://diariosanrafael.com.ar/malvinas-el-oficialismo-busca-acuerdos-para-aprobar-la-ley-de-defensa-de-la-soberania-nacional/",
+     "dominio": "diariosanrafael.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/diputados-busca-acuerdos-por-la-ley-de-soberania-malvinas/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
      "medio": "Mnews",
      "url": "https://mnews.com.ar/politica/185746-Ley-Malvinas-el-oficialismo-negocia-con-aliados-para-tratarla-el-miercoles-en-Diputados",
      "dominio": "mnews.com.ar"
@@ -108,69 +300,9 @@
      "dominio": "noticiasargentinas.com"
     },
     {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/28/11/2026/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Diario Lo Nuestro",
-     "url": "https://www.diariolonuestro.com.ar/single-post/sebasti%C3%A1n-galmarini-con-malvinas-no-se-juega-menos-se-improvisa",
-     "dominio": "diariolonuestro.com.ar"
-    },
-    {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/11/28/frente-renovador-pidio-explicaciones-pablo-quirno-fallo-sobre-malvinas-pidio-abrir-mesa-dialogo/",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "El Esquiu",
-     "url": "https://www.elesquiu.com/politica/2026/11/28/el-frente-renovador-pidio-que-quirno-explique-la-estrategia-del-gobierno-en-el-congreso-605133.html",
-     "dominio": "elesquiu.com"
-    },
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentinodiario.com.ar/politica/28/11/2026/el-frente-renovador-pide-que-quirno-explique-la-estrategia-por-malvinas/",
-     "dominio": "elargentinodiario.com.ar"
-    },
-    {
-     "medio": "Compacto Diario",
-     "url": "https://compactodiario.com.ar/frente-renovador-exige-explicaciones-al-canciller-quirno-sobre-la-estrategia-en-malvinas/?amp=1",
-     "dominio": "compactodiario.com.ar"
-    },
-    {
-     "medio": "Info del Estero",
-     "url": "https://infodelestero.com/2026/11/28/el-frente-renovador-cuestiono-la-estrategia-argentina-por-malvinas-y-pidio-que-quirno-explique",
-     "dominio": "infodelestero.com"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/malvinas-el-peronismo-cuestiono-la-estrategia-de-quirno-tras-el-fallo-del-tribunal-del-mar-y-pidio-explicaciones-en-el-congreso-aDd6r8S93XHF",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/11/28/entreguismo-y-citacion-a-quirno-el-peronismo-se-unio-en-criticas-a-milei-tras-el-fallo-adverso-del-tribunal-del-mar-1998573.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "Los Andes",
-     "url": "https://www.losandes.com.ar/politica/la-reaccion-opositora-al-fallo-malvinas-criticas-la-estrategia-casa-rosada-y-pedido-dialogo-n6015942",
-     "dominio": "losandes.com.ar"
-    },
-    {
-     "medio": "La Gaceta",
-     "url": "https://www.lagaceta.com.ar/nota/amp/1164745/politica/oposicion-cuestiono-estrategia-milei-causa-malvinas-pidio-renuncia-quirno-deberia-dar-paso-al-costado.html",
-     "dominio": "lagaceta.com.ar"
-    },
-    {
      "medio": "Parlamentario",
      "url": "https://www.parlamentario.com/2026/11/28/467095/",
      "dominio": "parlamentario.com"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEdESHhfeWlPRmNJWTV6ajV1RHI1WXBQOGN6RVBMTFlfNnBMUGhSdGI5RXVZWWRvamNyMW42OXZhTGxzanI2MDFDSFdFVk8ycWEyZGFEZE1FZ0J0WkNXZ19lMTZBMXNIN2RpTldSbzFreDBEdm91SHk1c2R2QUliZFB1RHp6TFZRM250b3o5RjJfUmhIVjM1VlRZMTJ6ekJESUVuaGJ3NWZJZ2k5S1JwNW42cw?oc=5",
-     "dominio": "cholilaonline.ar"
     },
     {
      "medio": "Diario El Día de La Plata",
@@ -178,178 +310,10 @@
      "dominio": "eldia.com"
     }
    ],
-   "cantidad_notas": 22,
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 13,
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2026-11-28T21:33-03:00"
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el PJ prepara otra cumbre con Massa y crecen las versiones sobre la interna",
-   "resumen": "Según Clarín, el PJ prepara su tercera cumbre con Sergio Massa, Máximo Kirchner y Axel Kicillof para intentar frenar en Diputados la suspensión de las PASO. Clarín también informó que desde el espacio de Kicillof plantean que, sin primarias, solo hay dos opciones para definir un candidato presidencial. TN publicó que Cristina Kirchner y Massa negocian cómo definir la candidatura, y antes había informado que Massa imagina una “interna digital” si no hay primarias. Infobae, Tiempo Argentino y El Día analizaron los escenarios que evalúa el peronismo para resolver su interna.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Elecciones 2027: desde el espacio de Kicillof plantean que sin PASO solo hay dos opciones para definir un candidato",
-     "url": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html",
-     "fecha": "2026-11-29T10:28-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGdaSVJCRHplXzdoejdCWmZUdk9sTzJrYzdnejBIdkZzUllmZ3NjbkhOMThEMXVhb0E0bVp2TUpIQ2lfRWoyS2dxaDJqemRQdVZ6NTZqRDI4RUlqNjhCSUprR0Fvd1k5cmktY3pSeHBER09TNDIzRExpSVZBUDhqd1Y1NzUzYUhIMjNhSWdjaDlIUmZhNnhsUWhVX2RTTHBFeVhRRUhyQ3dOX1hfbXB1OTR3bUx0M0hwUVFDWDdzcE9tYzMycDM0WVVDUlBZa0pnYk90UUFhQQ?oc=5",
-     "fecha": "2026-11-28T17:18-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "TN",
-     "titulo": "La emboscada de Cristina Kirchner y Sergio Massa contra Axel Kicillof: qué negocian en secreto para no dejarlo afuera de 2027",
-     "url": "https://tn.com.ar/politica/2026/11/28/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof-y-las-dos-cartas-del-gobernador-para-defender-su-candidatura/",
-     "fecha": "2026-11-28T14:11-03:00",
-     "dominio": "tn.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-desde-el-entorno-de-axel-kicillof-ven-solo-dos-opciones-sin-paso-4818449/",
-     "dominio": "rionegro.com.ar"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/el-armado-de-kicillof-busca-un-acuerdo-para-su-candidatura-presidencial-y-el-kirchnerismo-exige-definiciones/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/11/29/hay-manipulacion-sistema-electoral-acusacion-carlos-bianco-suspension-paso/",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "Parlamentario",
-     "url": "https://www.parlamentario.com/2026/11/29/las-paso-historia-de-una-herramienta-en-retirada/",
-     "dominio": "parlamentario.com"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/sin-paso-el-peronismo-prepara-otra-cumbre-kicillof-maximo-y-massa-buscan-frenar-la-suspension-en-diputados/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/20400/el-pj-prepara-una-cumbre-para-frenar-la-suspension-de-las-paso",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "Contexto Tucumán",
-     "url": "https://www.contextotucuman.com/nota/429711/suspension-de-las-paso-el-peronismo-prepara-un-ultimo-intento-para-frenar-el-proyecto-de-milei.html",
-     "dominio": "contextotucuman.com"
-    },
-    {
-     "medio": "Diario Huarpe",
-     "url": "https://www.diariohuarpe.com/nota/cristina-kirchner-y-massa-desafian-a-kicillof-por-la-candidatura-presidencial-2026112815450",
-     "dominio": "diariohuarpe.com"
-    },
-    {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75425/hoy-se-perfilan-dos-espacios-para-la-interna-kicillof-y-el-peronismo-detras-de-massa/",
-     "dominio": "realpolitik.com.ar"
-    },
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentinodiario.com.ar/politica/28/11/2026/sin-paso-kicillof-pierde-su-mejor-carta-y-el-peronismo-busca-otra-salida/",
-     "dominio": "elargentinodiario.com.ar"
-    },
-    {
-     "medio": "DameNoticias",
-     "url": "https://damenoticias.com/nota/661124-tension-en-el-peronismo-las-dos-alternativas-de-kicillof-para-defender-su-candidatura",
-     "dominio": "damenoticias.com"
-    },
-    {
-     "medio": "617 News",
-     "url": "https://617.news/suspension-paso-kicillof-interna-peronismo-2027/",
-     "dominio": "617.news"
-    },
-    {
-     "medio": "BorderPeriodismo",
-     "url": "https://borderperiodismo.com/actualidad/massa-cuestiono-el-festejo-del-gobierno-por-las-paso-y-advirtio-que-todavia-debe-conseguir-los-votos-en-diputados/",
-     "dominio": "borderperiodismo.com"
-    },
-    {
-     "medio": "Agencia Noticias Argentinas",
-     "url": "https://noticiasargentinas.com/politica/con-las-paso-pendiendo-de-un-hilo--cual-es-el-panorama-que-se-abre-en-el-pj-y-como-se-puede-resolver-su-interna_a6b09d462a19c06437a4d4610?output=amp",
-     "dominio": "noticiasargentinas.com"
-    },
-    {
-     "medio": "El Litoral",
-     "url": "https://www.ellitoral.com/politica/congreso-nacional-presupuesto-paso-biocombustibles-extraordinarias_0_7hMwCdSDuv.html",
-     "dominio": "ellitoral.com"
-    },
-    {
-     "medio": "Radio Facundo Quiroga",
-     "url": "https://facundoquiroga.com/sin-paso-el-peronismo-enfrenta-una-encrucijada-rumbo-a-2027/",
-     "dominio": "facundoquiroga.com"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/el-peronismo-ante-la-posible-eliminacion-de-las-paso-el-desafio-de-evitar-una-ruptura-interna/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Mundo Gremial",
-     "url": "https://mundogremial.com/le-molesta-al-peronismo-la-suspension-de-las-paso/",
-     "dominio": "mundogremial.com"
-    },
-    {
-     "medio": "www.diariovoces.com.ar",
-     "url": "https://www.diariovoces.com.ar/politica/el-peronismo-mantendra-las-paso-bonaerenses-los-candidatos-de-kicillof-massa-y-el-tapado-de-cristina-kirchner/",
-     "dominio": "diariovoces.com.ar"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/opinion/cuanto-beneficia-a-milei-la-suspension-de-las-paso-nid28112026/",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/el-pj-tiene-candidatos-propuestas-y-una-pregunta-sin-respuesta-quien-paga-la-interna-aHyNm3R6xE8y",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/opinion/2026/11/29/quien-gana-con-la-suspension-de-las-paso/",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "Tiempo Argentino",
-     "url": "https://www.tiempoar.com.ar/ta_article/los-escenarios-que-evalua-el-peronismo-para-resolver-su-interna-sin-las-paso/",
-     "dominio": "tiempoar.com.ar"
-    },
-    {
-     "medio": "Diario El Día de La Plata",
-     "url": "https://www.eldia.com/opinion/las-paso-agitan-la-interna-y-aceleran-la-carrera-electoral-en-la-provincia-opinion_1795929354",
-     "dominio": "eldia.com"
-    },
-    {
-     "medio": "El Tribuno",
-     "url": "https://www.eltribuno.com/nacionales/2026-11-29-0-0-0-sin-las-paso-se-profundiza-la-interna-del-peronismo",
-     "dominio": "eltribuno.com"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/11/28/los-limites-del-modelo-economico-de-milei-la-decision-de-bullrich-y-la-interna-digital-que-quiere-massa/",
-     "dominio": "tn.com.ar"
-    }
-   ],
-   "cantidad_notas": 29,
-   "vigente_desde": "2026-11-29T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-22T06:10-03:00"
   },
   {
    "id": "massa-pedro-sanchez",
@@ -761,151 +725,6 @@
    "vigente_desde": "2026-11-29T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "id": "massa-saenz-2027",
-   "titulo": "Letra P: Massa y Sáenz caminan separados rumbo a 2027",
-   "resumen": "Según Letra P, Sergio Massa y el gobernador de Salta, Gustavo Sáenz, mantienen en pausa una vieja sociedad política y caminan separados rumbo a 2027. El medio analizó los motivos de ese distanciamiento.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sergio Massa y Gustavo Sáenz, una vieja sociedad en el freezer: por qué caminan separados rumbo a 2027",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXN1TUx1eE5pdGItdTg3OUtfUG9EYWJUZUN0MnlaU3JKUW1zRzF5dDVRNkdOLTFZYXdLUFFNdzUyZkJOalJZeFp2SGJNQzRSc05DbS12SHJtbjk2T3o5WXhKVHBoenA2cy1Va1BUV1JieTR3ZzhHRE05VTFlUXJwRHdrQ2FNUXlod2YzaExSdExjanBHUjZ2b2d3ZEN6ZEhLbVBwcTgwNENEMWNlVl9KUHdiNWdGY2JfTzNRQVFYdVRCbHMxTmswcmFjMlBfNjNR0gHWAUFVX3lxTE9GU3FqYnJ5WjdlelBVOXRBamlSdDRCTXRwc2o1S0ZLdzVFU09mVzBFMmhxNTMxZ0s1V1ZSeEtfMnV5UDZmUDRzM0dzRUZ4WGRhNmhSZlpHNWVrVlE4MGk0VklRS3ptSXc0LVQ3bzRLT29ueHlKalRoNUJpY1RucEtYRDh1R0hHS09UMVBjTGw2TC12V1U5YXU2NUxfQjJoVkFGU3ZJT0JmX19va05IaUpHYjFVNWJfbWtJdzNTdUJvS0FHc0RFV3ZXV3RMd2RyN0t3VHhDNFE?oc=5",
-     "fecha": "2026-11-29T00:00-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-11-29T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-11-29T06:08-03:00"
-  },
-  {
-   "id": "berazategui-balor",
-   "titulo": "Berazategui: Balor se acerca a Kicillof y un sector del peronismo local juega con Massa",
-   "resumen": "Según La Política Online, el intendente de Berazategui, Carlos Balor, se acerca a Axel Kicillof, mientras un sector del peronismo local se alinea con Sergio Massa. Diario 5 Días informó sobre el giro de Mario Giacobbe en el PJ de Berazategui, del reclamo por las PASO a impulsar a Massa.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Política Online",
-     "titulo": "En Berazategui, Balor se acerca a Kicillof pero un sector el peronismo sale a jugar con Massa",
-     "url": "https://www.lapoliticaonline.com/conurbano/balor-se-acerca-a-axel-en-berazategui-pero-un-sector-el-peronismo-sale-a-jugar-con-massa/",
-     "fecha": "2026-11-28T19:39-03:00",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "diario5dias.com.ar",
-     "titulo": "Del reclamo por las PASO a impulsar a Massa: el giro de Mario Giacobbe que no pasó desapercibido en el PJ de Berazategui",
-     "url": "https://diario5dias.com.ar/noticia/Del-reclamo-PASO-impulsar-Massa",
-     "fecha": "2026-11-28T22:58-03:00",
-     "dominio": "diario5dias.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-11-29T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-11-28T21:34-03:00"
-  },
-  {
-   "id": "oposicion-agenda-comun",
-   "titulo": "Dirigentes opositores analizaron una agenda común frente a Milei rumbo a 2027",
-   "resumen": "Según La Nación, dirigentes de la oposición analizaron la posible construcción de una agenda común para derrotar a Javier Milei en las elecciones de 2027. Urgente24 mencionó entre los participantes a Martín Lousteau, Guillermo Michel, Gabriel Katopodis y Emilio Monzó, y MendoVoz informó que opositores de distintos signos piden una gran coalición para enfrentar a Milei.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "La Nación",
-     "titulo": "La oposición analizó la posible construcción de una agenda común para derrotar a Milei en las elecciones",
-     "url": "https://www.lanacion.com.ar/politica/la-oposicion-analizo-la-posible-construccion-de-una-agenda-comun-para-derrotar-a-milei-en-las-nid27112026/",
-     "fecha": "2026-11-27T22:44-03:00",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Urgente24",
-     "titulo": "Lousteau, Michel, Katopodis, Monzó, Ferraro, Di Tullio y Avelluto: La unión hace la fuerza",
-     "url": "https://urgente24.com/actualidad/lousteau-michel-katopodis-monzo-ferraro-di-tullio-y-avelluto-la-union-hace-la-fuerza-n637657/amp",
-     "fecha": "2026-11-28T00:38-03:00",
-     "dominio": "urgente24.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "MendoVoz",
-     "url": "https://www.mendovoz.com/actualidad/nacionales/2026/11/28/opositores-de-distintos-signos-piden-una-gran-coalicion-para-enfrentar-a-milei-en-2027-171117.html",
-     "dominio": "mendovoz.com"
-    },
-    {
-     "medio": "Compacto Diario",
-     "url": "https://compactodiario.com.ar/oposicion-se-une-para-crear-una-agenda-comun-contra-milei-en-las-elecciones-de-2027/?amp=1",
-     "dominio": "compactodiario.com.ar"
-    },
-    {
-     "medio": "Prensa Libre Online",
-     "url": "https://prensalibreonline.com.ar/politica/oposicion-peronista-y-radical-debatio-agenda-comun-para-derrotar-a-milei",
-     "dominio": "prensalibreonline.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-11-28T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-28T06:10-03:00"
-  },
-  {
-   "id": "garate-tres-arroyos",
-   "titulo": "Tres Arroyos: Garate recibió a Nardini y advirtió por la crisis",
-   "resumen": "El intendente de Tres Arroyos, Pablo Garate, recorrió el distrito junto al intendente de Malvinas Argentinas, Leo Nardini, según La Voz del Pueblo y LU24. En declaraciones a La Brújula 24, Garate dijo que no ve la recuperación económica y que el municipio triplicó la ayuda social. Días antes había entregado 120 viviendas junto al gobernador Axel Kicillof.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    {
-     "medio": "La Voz del Pueblo",
-     "titulo": "Leo Nardini visitó Tres Arroyos y recorrió el distrito con Garate",
-     "url": "https://www.lavozdelpueblo.com.ar/leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-con-garate",
-     "fecha": "2026-11-28T11:47-03:00",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "La Brújula 24",
-     "titulo": "Garate, preocupado por la crisis: \"No vemos la recuperación, triplicamos la ayuda social\"",
-     "url": "https://www.labrujula24.com/notas/2026/11/28/garate-preocupado-por-la-crisis-no-vemos-la-recuperacion-triplicamos-la-ayuda-social-n533077/",
-     "fecha": "2026-11-28T10:50-03:00",
-     "dominio": "labrujula24.com"
-    },
-    {
-     "medio": "LU24 – Radio Tres Arroyos",
-     "titulo": "El intendente de Malvinas Argentinas, Leo Nardini, visitó Tres Arroyos y desarrolló una agenda de trabajo junto a Pablo Garate",
-     "url": "https://www.lu24.com.ar/locales/el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-desarroll",
-     "fecha": "2026-11-28T11:35-03:00",
-     "dominio": "lu24.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario 3",
-     "url": "https://www.diario3.com.ar/gestion-e-intercambio-el-intendente-de-malvinas-argentinas-leo-nardini-visito-tres-arroyos-y-recorrio-el-distrito-junto-a-pablo-garate/",
-     "dominio": "diario3.com.ar"
-    },
-    {
-     "medio": "Codigo Baires",
-     "url": "https://www.codigobaires.com.ar/2026-11-27/garate-recibio-a-kicillof-entrego-120-viviendas-y-dejo-abierta-la-puerta-a-la-reeleccion-252114/",
-     "dominio": "codigobaires.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T06:10-03:00"
   }
  ],
  "redes": [
@@ -934,79 +753,45 @@
    "sumado": "2026-11-29T06:08-03:00"
   },
   {
-   "url": "https://x.com/SergioMassa/status/2126815855384363306",
-   "autor": "@SergioMassa",
-   "nota": "Apoyo a Pedro Sánchez ante las elecciones en España.",
-   "vigente_desde": "2026-11-28T21:34-03:00",
+   "url": "https://x.com/felipemromeroo/status/2126839774610907605",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero sobre las limitaciones del modelo económico del Gobierno.",
+   "vigente_desde": "2026-11-29T21:34-03:00",
    "desde_hora": "22",
-   "sumado": "2026-11-28T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2126804036662014156",
-   "autor": "@DiegoGiuliano",
-   "nota": "Críticas a la gestión provincial en Santa Fe por salarios y jubilaciones.",
-   "vigente_desde": "2026-11-28T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-28T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/FrenteRenovador/status/2126724601996603585",
-   "autor": "@FrenteRenovador",
-   "nota": "Sobre el rechazo al reclamo argentino por el petróleo en Malvinas.",
-   "vigente_desde": "2026-11-28T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-28T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2126696117572173968",
-   "autor": "@SebasGalmarini",
-   "nota": "Sobre el rechazo del Tribunal del Derecho del Mar a la presentación argentina por Malvinas.",
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T21:33-03:00"
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2126665020528632156",
-   "autor": "@SebasGalmarini",
-   "nota": "Sobre Malvinas y el derecho internacional.",
-   "vigente_desde": "2026-11-28T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-28T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2126657770216927563",
-   "autor": "@marinadorotea",
-   "nota": "Sobre la soberanía territorial y los recursos naturales.",
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T21:33-03:00"
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2126657197664878911",
-   "autor": "@SebasGalmarini",
-   "nota": "Crítica al Gobierno por el revés en Malvinas.",
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T21:33-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2126077572429521082",
-   "autor": "@ceciliamoreauok",
-   "nota": "Sobre las votaciones del oficialismo en Diputados.",
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T21:33-03:00"
+   "sumado": "2026-11-29T21:34-03:00"
   }
  ],
  "entrevistas": [
   {
-   "youtube": "EEARqLceQx4",
-   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
-   "canal": "C5N",
-   "fecha_txt": "hace 21 min",
-   "duracion": "5:51",
-   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
-   "vigente_desde": "2026-11-28T21:34-03:00",
+   "youtube": "H2lxMFOIWbA",
+   "titulo": "FELI ROMERO JOVEN DEL FRENTE RENOVADOR CAYÓ A ALGUIEN CAE",
+   "canal": "ALGUIEN CAE",
+   "fecha_txt": "hace 59 min",
+   "duracion": "58:26",
+   "url": "https://www.youtube.com/watch?v=H2lxMFOIWbA",
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
+   "youtube": "JxqoyF4ZGYg",
+   "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
+   "canal": "Diagonales Stream",
+   "fecha_txt": "hace 41 min",
+   "duracion": "27:51",
+   "url": "https://www.youtube.com/watch?v=JxqoyF4ZGYg",
+   "vigente_desde": "2026-11-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-28T21:33-03:00"
+  },
+  {
+   "youtube": "HfD6qDT0OYo",
+   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
+   "canal": "VOX AUDIOVISUAL",
+   "fecha_txt": "hace 29 min",
+   "duracion": "16:43",
+   "url": "https://www.youtube.com/watch?v=HfD6qDT0OYo",
+   "vigente_desde": "2026-11-29T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-27T21:34-03:00"
   },
@@ -1017,36 +802,25 @@
    "fecha_txt": "hace 13 min",
    "duracion": "11:55",
    "url": "https://www.youtube.com/watch?v=ouHwErVCoxo",
-   "vigente_desde": "2026-11-28T21:34-03:00",
+   "vigente_desde": "2026-11-29T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-27T21:34-03:00"
   },
   {
-   "youtube": "HfD6qDT0OYo",
-   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
-   "canal": "VOX AUDIOVISUAL",
-   "fecha_txt": "hace 29 min",
-   "duracion": "16:43",
-   "url": "https://www.youtube.com/watch?v=HfD6qDT0OYo",
-   "vigente_desde": "2026-11-28T21:34-03:00",
+   "youtube": "EEARqLceQx4",
+   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
+   "canal": "C5N",
+   "fecha_txt": "hace 21 min",
+   "duracion": "5:51",
+   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
+   "vigente_desde": "2026-11-29T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "youtube": "JxqoyF4ZGYg",
-   "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
-   "canal": "Diagonales Stream",
-   "fecha_txt": "hace 41 min",
-   "duracion": "27:51",
-   "url": "https://www.youtube.com/watch?v=JxqoyF4ZGYg",
-   "vigente_desde": "2026-11-28T21:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-28T21:33-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 95,
-  "medios": 61,
+  "notas_analizadas": 72,
+  "medios": 51,
   "temas": 12
  }
 }
