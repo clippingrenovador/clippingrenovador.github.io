@@ -1,7 +1,20 @@
 {
- "generado": "2026-11-30T19:27-03:00",
- "total": 94,
+ "generado": "2026-11-30T21:10-03:00",
+ "total": 93,
  "tuits": [
+  {
+   "id": "2127485067253444613",
+   "usuario": "RubenEslaiman",
+   "visto": "2026-11-30T21:10-03:00",
+   "url": "https://twitter.com/RubenEslaiman/status/2127485067253444613",
+   "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Diputados dio otro paso para habilitar las pistolas Taser en la Policía bonaerense",
+     "nota_id": "644a7c7ac0a4"
+    }
+   ]
+  },
   {
    "id": "2126495241251246386",
    "usuario": "ANDigitalOK",
@@ -68,6 +81,11 @@
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
      "nota_id": "eb6cc432ddaa"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
     }
    ]
   },
@@ -77,6 +95,11 @@
    "visto": "2026-11-30T08:30-03:00",
    "url": "https://twitter.com/Nardini_Leo/status/2126439126144622995",
    "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
+     "nota_id": "eb6cc432ddaa"
+    },
     {
      "medio": "La Noticia 1",
      "titulo": "Nardini recorrió Tres Arroyos y ratificó que quiere ser gobernador: \"Un intendente debe estar al frente de la Provincia\"",
@@ -1985,32 +2008,6 @@
      "medio": "El Intransigente",
      "titulo": "Juan Manzur cuestionó las políticas de Milei y reclamó recuperar el poder adquisitivo",
      "nota_id": "2eb2fae50666"
-    }
-   ]
-  },
-  {
-   "id": "2124976739948581363",
-   "usuario": "Solanopo",
-   "visto": "2026-11-23T21:08-03:00",
-   "url": "https://twitter.com/Solanopo/status/2124976739948581363",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Gabriel Solano cuestionó a quienes piden suspender el homenaje a Santucho en la UBA",
-     "nota_id": "3c496e79236a"
-    }
-   ]
-  },
-  {
-   "id": "2124972486945096059",
-   "usuario": "SebasGalmarini",
-   "visto": "2026-11-23T20:16-03:00",
-   "url": "https://twitter.com/SebasGalmarini/status/2124972486945096059",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastian Galmarini cuestionó el crecimiento urbano sin planificación en San Isidro",
-     "nota_id": "0a21806a4a04"
     }
    ]
   }
