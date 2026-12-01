@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-01T17:32-03:00",
- "total": 97,
+ "generado": "2026-12-01T20:02-03:00",
+ "total": 94,
  "tuits": [
   {
    "id": "2115869624613163445",
@@ -8,6 +8,11 @@
    "visto": "2026-12-01T17:32-03:00",
    "url": "https://twitter.com/Letra_P/status/2115869624613163445",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
+    },
     {
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
@@ -21,6 +26,11 @@
    "visto": "2026-12-01T17:32-03:00",
    "url": "https://twitter.com/Letra_P/status/2123212158825631924",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
+    },
     {
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
@@ -2006,80 +2016,6 @@
      "medio": "NewsDigitales",
      "titulo": "Las reacciones del Gobierno y la oposición a la recesión: \"MAGA!\", \"fake news\" y \"fracaso\"",
      "nota_id": "2e684a142944"
-    }
-   ]
-  },
-  {
-   "id": "2125331169990398329",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-11-24T19:18-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2125331169990398329",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Guillermo Michel: «Los que pierden son la clase media, los jubilados de hoy»",
-     "nota_id": "6e62a1544311"
-    }
-   ]
-  },
-  {
-   "id": "2125320586339717371",
-   "usuario": "FerIglesias",
-   "visto": "2026-11-24T19:18-03:00",
-   "url": "https://twitter.com/FerIglesias/status/2125320586339717371",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Fernando Iglesias preguntó si Massa y Kicillof repudiaron el homenaje a Santucho",
-     "nota_id": "e4d6e21b8fa4"
-    }
-   ]
-  },
-  {
-   "id": "2125219347819827542",
-   "usuario": "infobaenvivo",
-   "visto": "2026-11-24T19:18-03:00",
-   "url": "https://twitter.com/infobaenvivo/status/2125219347819827542",
-   "citado_en": [
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "El negocio de los 900.000 millones: la trastienda política, el lobby de los zares del juego y la batalla por la caja",
-     "nota_id": "4d63bd05157c"
     }
    ]
   }
