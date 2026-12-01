@@ -1,27 +1,26 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {"texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. Según Infobae, gana consenso la necesidad de una interna para legitimar un candidato, y El Destape informó que crece la expectativa por una cumbre peronista para definir el mecanismo.", "fuentes": ["8b7a5730706a", "62f5d090f0d3"]},
-    {"texto": "Avanzó en la Legislatura bonaerense el proyecto del Frente Renovador para habilitar el uso de pistolas Taser en la Policía de la Provincia, que quedó a un paso del tratamiento en el recinto.", "fuentes": ["b05b095b1539", "644a7c7ac0a4"]},
-    {"texto": "La vicegobernadora Verónica Magario convocó al Senado bonaerense para el jueves, con la ley de ludopatía como tema central, tras el pedido de 15 senadores peronistas.", "fuentes": ["e94102c45041", "cd284b597593"]},
-    {"texto": "Según InfoBAN y Urgente24, una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje.", "fuentes": ["5952babde0b3", "362bbbc54527"]}
+    {"texto": "Distintos medios difundieron una encuesta que ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje. Según El Argentino Diario, la diferencia es de 45% a 41%.", "fuentes": ["668e282f8a20", "5c9741a4388a", "5952babde0b3"]},
+    {"texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. MDZ analizó el escenario entre Axel Kicillof, Sergio Massa y Máximo Kirchner, y El Destape informó que crece la expectativa por una cumbre para definir el mecanismo.", "fuentes": ["ce15366172d9", "62f5d090f0d3", "8b7a5730706a"]},
+    {"texto": "La vicegobernadora Verónica Magario convocó al Senado bonaerense para tratar la ley de ludopatía, tras el pedido de senadores de La Cámpora y del Frente Renovador.", "fuentes": ["7e71af3e7af9", "e94102c45041"]},
+    {"texto": "Avanza en la Cámara de Diputados bonaerense el proyecto del Frente Renovador para habilitar el uso de pistolas Taser en la Policía de la Provincia.", "fuentes": ["d04a6601e9a8", "5ef75a0b8dde"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "peronismo-sin-paso", "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
-     "resumen": "Infobae informó que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna; El Destape señaló que crece la expectativa por una cumbre peronista para definir cómo elegir candidatos. Grupo La Provincia publicó que el gobernador Axel Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Sergio Massa y Máximo Kirchner. Letra P señaló que en Entre Ríos el dilema de una interna se observa en el espejo de Massa contra Kicillof.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["8b7a5730706a", "62f5d090f0d3", "d9acbe6eeab2"],
-     "otras": ["d0cfab3ef82a", "f674d193f60e", "09106476e8cd", "b00c2335e14b", "a2a9f2caea75", "2753583ed97a"]},
-    {"id": "fr-taser", "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
-     "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.",
-     "tono": "positivo", "dirigentes": ["Rubén Eslaiman"],
-     "principales": ["b05b095b1539", "644a7c7ac0a4", "6ad37843ecf8"],
-     "otras": ["5ef75a0b8dde", "089c80a4c013", "10a920dcfa39", "0d2ddf4d3db4"]}
+    {"id": "encuesta-massa-balotaje", "titulo": "Encuesta: Massa por encima de Milei en un eventual balotaje", "resumen": "Distintos medios difundieron una encuesta que ubica a Sergio Massa por encima de Javier Milei en una eventual segunda vuelta; según El Argentino Diario, por 45% a 41%. Noticias Argentinas destacó el cambio en ese escenario respecto de julio, y Urgente24 publicó que Milei pierde indecisos también frente a Massa.", "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["668e282f8a20", "5c9741a4388a", "5952babde0b3"], "otras": ["362bbbc54527", "55b806135367", "c4580ed89fdb"]},
+    {"id": "peronismo-sin-paso", "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial", "resumen": "Infobae informó que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna; El Destape señaló que crece la expectativa por una cumbre peronista para definir cómo elegir candidatos. MDZ describió el escenario entre Axel Kicillof, Sergio Massa y Máximo Kirchner como un rompecabezas con piezas que no encajan.", "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["8b7a5730706a", "62f5d090f0d3", "ce15366172d9"], "otras": ["834b990e1834", "11f4b91eaa8c", "d9acbe6eeab2", "d0cfab3ef82a", "f674d193f60e", "09106476e8cd", "b00c2335e14b", "a2a9f2caea75", "2753583ed97a"]},
+    {"id": "ludopatia-senado", "titulo": "Ley de ludopatía: Magario convocó al Senado bonaerense", "resumen": "Ante el pedido de La Cámpora y del Frente Renovador, la vicegobernadora Verónica Magario convocó al Senado bonaerense para tratar la ley de ludopatía, según el Semanario de Junín. InfoPlatense informó que 15 senadores peronistas habían pedido sesionar el jueves.", "tono": "neutro", "dirigentes": [],
+     "principales": ["7e71af3e7af9", "e94102c45041", "e8856c4c7f05"], "otras": ["b7fa7b8b0b8c"]},
+    {"id": "fr-taser", "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador", "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.", "tono": "positivo", "dirigentes": ["Rubén Eslaiman"],
+     "principales": ["b05b095b1539", "d04a6601e9a8", "644a7c7ac0a4"], "otras": ["6ad37843ecf8", "5ef75a0b8dde", "98d63339f0f7", "089c80a4c013", "10a920dcfa39", "cd284b597593"]},
+    {"id": "giuliano-licencias", "titulo": "Giuliano: \"Enfermarse nunca debió ser una falta\"", "resumen": "El diputado nacional Diego Giuliano sostuvo, junto a gremios docentes de Santa Fe, que \"enfermarse nunca debió ser una falta\" y que \"el dolor nunca debió castigarse\", según Aire de Santa Fe y Sin Mordaza.", "tono": "positivo", "dirigentes": ["Diego Giuliano"],
+     "principales": ["0b58ecff50f3", "15ea58aa0c97"], "otras": []},
+    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía presentó nuevos móviles para seguridad y tránsito", "resumen": "El intendente de Chacabuco, Darío Golía, presentó nuevos móviles para Seguridad, Tránsito y Desarrollo Social. Diario Democracia informó que el municipio incorporó vehículos y cámaras para reforzar los controles.", "tono": "positivo", "dirigentes": ["Darío Golía"],
+     "principales": ["65e23203645e", "4816210746cf"], "otras": ["1db9aecf41b1", "39e02f5b6b26"]}
   ],
-  "redes": [
-    {"url": "https://x.com/MichelGuilleOK/status/2127454884773708253", "autor": "@MichelGuilleOK", "nota": "Sobre el fallo por el femicidio de Micaela García."},
-    {"url": "https://x.com/felipemromeroo/status/2127466705987240161", "autor": "@felipemromeroo", "nota": "A 25 años del 2001."}
-  ],
-  "entrevistas": [{"video_id": "H2lxMFOIWbA"}]
+  "redes": [],
+  "entrevistas": [{"video_id": "ElOFP9GCEXg"}]
 }
