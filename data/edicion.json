@@ -1,8 +1,21 @@
 {
- "id": "2026-11-30-22",
- "generado": "2026-11-30T21:33-03:00",
- "hora": "22",
+ "id": "2026-12-01-06",
+ "generado": "2026-12-01T05:33-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. Según Infobae, gana consenso la necesidad de una interna para legitimar un candidato, y El Destape informó que crece la expectativa por una cumbre peronista para definir el mecanismo.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp"
+    }
+   ]
+  },
   {
    "texto": "Avanzó en la Legislatura bonaerense el proyecto del Frente Renovador para habilitar el uso de pistolas Taser en la Policía de la Provincia, que quedó a un paso del tratamiento en el recinto.",
    "fuentes": [
@@ -11,38 +24,21 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWl3bGE4LUQ2QmFMdDVlSnNmaHZlU2wxYTN0MVJuc1lhRHBZRVhZTEdBOW94a0c0alhZQ2RTTEFFYXV0S1pzTTBYYzRMNlN3U3BrZGRvaEZPYVphTWFnbHFCSEdqVUhfWnJ2UU1DN3R0RGZIQURCVU9CRWkzODNaVFF2OEQwdkJUWWI5SnFJbXN3Q1BYMWRtVlBwcDN6ZlFXV3BGVkVtZ1pLRThKTkRTTg?oc=5"
     },
     {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/el-proyecto-que-habilita-el-uso-de-armas-taser-quedo-a-un-paso-del-tratamiento-en-el-recinto/"
-    },
-    {
      "medio": "ANDigital",
      "url": "https://andigital.com.ar/nota/145298/diputados-dio-otro-paso-para-habilitar-las-pistolas-taser-en-la-policia-bonaerense/"
     }
    ]
   },
   {
-   "texto": "En el Senado bonaerense, 15 senadores peronistas pidieron sesionar por la ley de ludopatía y la vicegobernadora Verónica Magario convocó para el jueves, según InfoPlatense e Infocielo.",
+   "texto": "La vicegobernadora Verónica Magario convocó al Senado bonaerense para el jueves, con la ley de ludopatía como tema central, tras el pedido de 15 senadores peronistas.",
    "fuentes": [
     {
      "medio": "InfoPlatense",
      "url": "https://www.infoplatense.com.ar/ley-de-ludopatia-15-senadores-peronistas-pidieron-sesionar-y-magario-convoco-para-el-jueves/"
     },
     {
-     "medio": "Infocielo",
-     "url": "https://www.infocielo.com/politica-y-economia/se-tensa-la-interna-en-el-senado-por-la-ley-de-ludopatia-la-campora-y-el-massismo-piden-sesionar-este-jueves"
-    }
-   ]
-  },
-  {
-   "texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. Grupo La Provincia informó que el gobernador Axel Kicillof sostiene las PASO bonaerenses antes de negociar con Sergio Massa y Máximo Kirchner.",
-   "fuentes": [
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c"
-    },
-    {
-     "medio": "Urgente24",
-     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp"
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171531-a-la-espera-del-presupuesto-dos-proyectos-resonantes-avanzan-en-la-legislatura"
     }
    ]
   },
@@ -64,18 +60,25 @@
   {
    "id": "peronismo-sin-paso",
    "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
-   "resumen": "Urgente24 informó que, sin PASO, el peronismo empieza a discutir quién enfrentará a Milei en 2027. Grupo La Provincia publicó que el gobernador Axel Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Sergio Massa y Máximo Kirchner, y Diagonales informó que evalúa mantenerlas más allá de lo que ocurra a nivel nacional. Letra P señaló que en Entre Ríos el dilema de una interna se observa en el espejo de Massa contra Kicillof.",
+   "resumen": "Infobae informó que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna; El Destape señaló que crece la expectativa por una cumbre peronista para definir cómo elegir candidatos. Grupo La Provincia publicó que el gobernador Axel Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Sergio Massa y Máximo Kirchner. Letra P señaló que en Entre Ríos el dilema de una interna se observa en el espejo de Massa contra Kicillof.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "Urgente24",
-     "titulo": "Sin PASO y con internas, el peronismo empieza a discutir quién enfrentará a Milei en 2027",
-     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp",
-     "fecha": "2026-11-30T17:12-03:00",
-     "dominio": "urgente24.com"
+     "medio": "Infobae",
+     "titulo": "El PJ necesita legitimar un candidato para evitar una ruptura y gana consenso la necesidad de una interna",
+     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/",
+     "fecha": "2026-12-01T03:22-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Crece la expectativa por una cumbre peronista para definir cómo elegir candidatos",
+     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp",
+     "fecha": "2026-12-01T00:06-03:00",
+     "dominio": "eldestapeweb.com"
     },
     {
      "medio": "Grupo La Provincia",
@@ -83,30 +86,28 @@
      "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c",
      "fecha": "2026-11-30T15:29-03:00",
      "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Entre Ríos: sin PASO, Bahillo y Bastián se asoman al dilema de una interna en el espejo de Massa vs. Kicillof",
-     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626",
-     "fecha": "2026-11-30T17:06-03:00",
-     "dominio": "letrap.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "Diagonales",
      "url": "https://www.diagonales.com/provincia/kicillof-evalua-mantener-la-paso-provincial-mas-alla-de-lo-que-suceda-a-nivel-nacional_a6b0d88e9c34cf90c9c166b6d",
      "dominio": "diagonales.com"
     },
     {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/20601/paso-2027-el-peronismo-busca-frenar-la-suspension-en-diputados",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "CONFIRMADO NECOCHEA",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX21XUWdULTdLUEFzeHI5UDJONDFGSUl3S2hMa3pfY2xPOFY1VGM1TS12OTZMNDRMWTl6Vk1VX2FCc0VmeU5BbkZEVy1QTWpTaEJQVEpmRlpyX0hpR0xFdU9POGZGME15TnhwaDJocjg1QVhtc0JpSzYwSGEybDMtc1MtVDRlWkJoZTY1Q2pMNHJEcEpoTmVxMW4wMmFleHdIVkhQTDJTdXlib25HejlpTXBTbDNnZ25t?oc=5",
-     "dominio": "confirmadonecochea.com"
+     "medio": "Expresión del Sur",
+     "url": "https://expresiondelsur.com.ar/contenido/50262/sin-las-paso-el-peronismo-busca-ordenar-su-interna-y-los-gobernadores-reclaman-u",
+     "dominio": "expresiondelsur.com.ar"
     },
     {
      "medio": "Impacto Castex",
@@ -114,14 +115,14 @@
      "dominio": "impactocastex.com.ar"
     },
     {
-     "medio": "Cronos noticias",
-     "url": "https://infocronos.com.ar/nota/59109/habra-paso-bonaerense-el-gobierno-de-kicillof-define-el-calendario-electoral-2027/",
-     "dominio": "infocronos.com.ar"
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/los-4-metodos-que-analiza-el-peronismo-para-definir-a-su-candidato-a-presidente_a6b0d6da7c34cf90c9c12c0aa",
+     "dominio": "bardeo.news"
     }
    ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-11-30T21:33-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-11-22T06:10-03:00"
   },
   {
@@ -157,9 +158,19 @@
    ],
    "otras": [
     {
+     "medio": "Infomiba",
+     "url": "https://infomiba.com.ar/nota/59943/avanza-el-proyecto-para-habilitar-las-taser-en-la-provincia/",
+     "dominio": "infomiba.com.ar"
+    },
+    {
      "medio": "Cronos noticias",
      "url": "https://infocronos.com.ar/nota/59127/pistolas-taser-para-la-policia-bonaerense-el-proyecto-avanzo-y-dio-un-nuevo-paso-para-llegar-al-recinto/",
      "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "2Urbanos",
+     "url": "https://2urbanos.com/nota/50679/avanza-en-la-legislatura-bonaerense-el-proyecto-que-habilita-el-uso-de-pistolas-taser/",
+     "dominio": "2urbanos.com"
     },
     {
      "medio": "La Tecla",
@@ -167,9 +178,9 @@
      "dominio": "latecla.info"
     }
    ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-11-30T21:33-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-11-30T21:33-03:00"
   },
   {
@@ -744,6 +755,14 @@
    "sumado": "2026-11-30T21:33-03:00"
   },
   {
+   "url": "https://x.com/felipemromeroo/status/2127466705987240161",
+   "autor": "@felipemromeroo",
+   "nota": "A 25 años del 2001.",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-01T05:33-03:00"
+  },
+  {
    "url": "https://x.com/felipemromeroo/status/2127460732904096137",
    "autor": "@felipemromeroo",
    "nota": "Felipe Romero sobre la formación de la juventud.",
@@ -768,6 +787,14 @@
    "sumado": "2026-11-30T21:33-03:00"
   },
   {
+   "url": "https://x.com/MichelGuilleOK/status/2127454884773708253",
+   "autor": "@MichelGuilleOK",
+   "nota": "Sobre el fallo por el femicidio de Micaela García.",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-01T05:33-03:00"
+  },
+  {
    "url": "https://x.com/FrenteRenovador/status/2127452068503867579",
    "autor": "@FrenteRenovador",
    "nota": "El FR difunde la participación de Felipe Romero en Diagonales.",
@@ -784,14 +811,6 @@
    "sumado": "2026-11-30T13:39-03:00"
   },
   {
-   "url": "https://x.com/felipemromeroo/status/2126839774610907605",
-   "autor": "@felipemromeroo",
-   "nota": "Felipe Romero sobre las limitaciones del modelo económico del Gobierno.",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-29T21:34-03:00"
-  },
-  {
    "url": "https://twitter.com/QuintelaRicardo/status/2126837422587613382",
    "autor": "@QuintelaRicardo",
    "nota": "Ricardo Quintela tras su encuentro con la Juventud del Frente Renovador.",
@@ -806,17 +825,20 @@
    "vigente_desde": "2026-11-30T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-30T13:39-03:00"
-  },
-  {
-   "url": "https://x.com/FrenteRenovador/status/2126724601996603585",
-   "autor": "@FrenteRenovador",
-   "nota": "El Frente Renovador sobre el fallo por Malvinas.",
-   "vigente_desde": "2026-11-30T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-30T13:39-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "H2lxMFOIWbA",
+   "titulo": "FELI ROMERO JOVEN DEL FRENTE RENOVADOR CAYÓ A ALGUIEN CAE",
+   "canal": "ALGUIEN CAE",
+   "fecha_txt": "hace 59 min",
+   "duracion": "58:26",
+   "url": "https://www.youtube.com/watch?v=H2lxMFOIWbA",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
   {
    "youtube": "RjB13AYB8rI",
    "titulo": "El Bunker I Programa con Malena Galmarini",
@@ -838,66 +860,11 @@
    "vigente_desde": "2026-11-30T21:33-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-30T21:33-03:00"
-  },
-  {
-   "youtube": "H2lxMFOIWbA",
-   "titulo": "FELI ROMERO JOVEN DEL FRENTE RENOVADOR CAYÓ A ALGUIEN CAE",
-   "canal": "ALGUIEN CAE",
-   "fecha_txt": "hace 59 min",
-   "duracion": "58:26",
-   "url": "https://www.youtube.com/watch?v=H2lxMFOIWbA",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-29T21:34-03:00"
-  },
-  {
-   "youtube": "JxqoyF4ZGYg",
-   "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
-   "canal": "Diagonales Stream",
-   "fecha_txt": "hace 41 min",
-   "duracion": "27:51",
-   "url": "https://www.youtube.com/watch?v=JxqoyF4ZGYg",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-28T21:33-03:00"
-  },
-  {
-   "youtube": "HfD6qDT0OYo",
-   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
-   "canal": "VOX AUDIOVISUAL",
-   "fecha_txt": "hace 29 min",
-   "duracion": "16:43",
-   "url": "https://www.youtube.com/watch?v=HfD6qDT0OYo",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "youtube": "ouHwErVCoxo",
-   "titulo": "\"Este es un Gobierno completamente inhumano” Marina Salzmann a Juan Amorín",
-   "canal": "Radio10",
-   "fecha_txt": "hace 13 min",
-   "duracion": "11:55",
-   "url": "https://www.youtube.com/watch?v=ouHwErVCoxo",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
-  },
-  {
-   "youtube": "EEARqLceQx4",
-   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
-   "canal": "C5N",
-   "fecha_txt": "hace 21 min",
-   "duracion": "5:51",
-   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
-   "vigente_desde": "2026-11-29T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-27T21:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 83,
-  "medios": 61,
+  "notas_analizadas": 93,
+  "medios": 65,
   "temas": 12
  }
 }

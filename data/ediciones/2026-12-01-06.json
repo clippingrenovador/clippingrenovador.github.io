@@ -1,0 +1,870 @@
+{
+ "id": "2026-12-01-06",
+ "generado": "2026-12-01T05:33-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. Según Infobae, gana consenso la necesidad de una interna para legitimar un candidato, y El Destape informó que crece la expectativa por una cumbre peronista para definir el mecanismo.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp"
+    }
+   ]
+  },
+  {
+   "texto": "Avanzó en la Legislatura bonaerense el proyecto del Frente Renovador para habilitar el uso de pistolas Taser en la Policía de la Provincia, que quedó a un paso del tratamiento en el recinto.",
+   "fuentes": [
+    {
+     "medio": "Desalambrar",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWl3bGE4LUQ2QmFMdDVlSnNmaHZlU2wxYTN0MVJuc1lhRHBZRVhZTEdBOW94a0c0alhZQ2RTTEFFYXV0S1pzTTBYYzRMNlN3U3BrZGRvaEZPYVphTWFnbHFCSEdqVUhfWnJ2UU1DN3R0RGZIQURCVU9CRWkzODNaVFF2OEQwdkJUWWI5SnFJbXN3Q1BYMWRtVlBwcDN6ZlFXV3BGVkVtZ1pLRThKTkRTTg?oc=5"
+    },
+    {
+     "medio": "ANDigital",
+     "url": "https://andigital.com.ar/nota/145298/diputados-dio-otro-paso-para-habilitar-las-pistolas-taser-en-la-policia-bonaerense/"
+    }
+   ]
+  },
+  {
+   "texto": "La vicegobernadora Verónica Magario convocó al Senado bonaerense para el jueves, con la ley de ludopatía como tema central, tras el pedido de 15 senadores peronistas.",
+   "fuentes": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/ley-de-ludopatia-15-senadores-peronistas-pidieron-sesionar-y-magario-convoco-para-el-jueves/"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171531-a-la-espera-del-presupuesto-dos-proyectos-resonantes-avanzan-en-la-legislatura"
+    }
+   ]
+  },
+  {
+   "texto": "Según InfoBAN y Urgente24, una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje.",
+   "fuentes": [
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/30/11/2026/una-nueva-encuesta-ubica-a-sergio-massa-por-encima-de-javier-milei-en-un-eventual-balotaje/"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/se-consolida-el-rechazo-milei-que-pierde-indecisos-tambien-contra-massa-n637752/amp"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
+   "resumen": "Infobae informó que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna; El Destape señaló que crece la expectativa por una cumbre peronista para definir cómo elegir candidatos. Grupo La Provincia publicó que el gobernador Axel Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Sergio Massa y Máximo Kirchner. Letra P señaló que en Entre Ríos el dilema de una interna se observa en el espejo de Massa contra Kicillof.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "El PJ necesita legitimar un candidato para evitar una ruptura y gana consenso la necesidad de una interna",
+     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/",
+     "fecha": "2026-12-01T03:22-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Crece la expectativa por una cumbre peronista para definir cómo elegir candidatos",
+     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp",
+     "fecha": "2026-12-01T00:06-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Massa y Máximo",
+     "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c",
+     "fecha": "2026-11-30T15:29-03:00",
+     "dominio": "grupolaprovincia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Diagonales",
+     "url": "https://www.diagonales.com/provincia/kicillof-evalua-mantener-la-paso-provincial-mas-alla-de-lo-que-suceda-a-nivel-nacional_a6b0d88e9c34cf90c9c166b6d",
+     "dominio": "diagonales.com"
+    },
+    {
+     "medio": "Expresión del Sur",
+     "url": "https://expresiondelsur.com.ar/contenido/50262/sin-las-paso-el-peronismo-busca-ordenar-su-interna-y-los-gobernadores-reclaman-u",
+     "dominio": "expresiondelsur.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20583/el-pj-busca-una-cumbre-para-definir-candidaturas-sin-las-paso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/los-4-metodos-que-analiza-el-peronismo-para-definir-a-su-candidato-a-presidente_a6b0d6da7c34cf90c9c12c0aa",
+     "dominio": "bardeo.news"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "fr-taser",
+   "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
+   "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "Desalambrar",
+     "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWl3bGE4LUQ2QmFMdDVlSnNmaHZlU2wxYTN0MVJuc1lhRHBZRVhZTEdBOW94a0c0alhZQ2RTTEFFYXV0S1pzTTBYYzRMNlN3U3BrZGRvaEZPYVphTWFnbHFCSEdqVUhfWnJ2UU1DN3R0RGZIQURCVU9CRWkzODNaVFF2OEQwdkJUWWI5SnFJbXN3Q1BYMWRtVlBwcDN6ZlFXV3BGVkVtZ1pLRThKTkRTTg?oc=5",
+     "fecha": "2026-11-30T20:03-03:00",
+     "dominio": "desalambrar.com.ar"
+    },
+    {
+     "medio": "ANDigital",
+     "titulo": "Diputados dio otro paso para habilitar las pistolas Taser en la Policía bonaerense",
+     "url": "https://andigital.com.ar/nota/145298/diputados-dio-otro-paso-para-habilitar-las-pistolas-taser-en-la-policia-bonaerense/",
+     "fecha": "2026-11-30T19:13-03:00",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "La Noticia Web",
+     "titulo": "El proyecto que habilita el uso de armas taser quedó a un paso del tratamiento en el recinto",
+     "url": "https://www.lanoticiaweb.com.ar/el-proyecto-que-habilita-el-uso-de-armas-taser-quedo-a-un-paso-del-tratamiento-en-el-recinto/",
+     "fecha": "2026-11-30T18:56-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Infomiba",
+     "url": "https://infomiba.com.ar/nota/59943/avanza-el-proyecto-para-habilitar-las-taser-en-la-provincia/",
+     "dominio": "infomiba.com.ar"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59127/pistolas-taser-para-la-policia-bonaerense-el-proyecto-avanzo-y-dio-un-nuevo-paso-para-llegar-al-recinto/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "2Urbanos",
+     "url": "https://2urbanos.com/nota/50679/avanza-en-la-legislatura-bonaerense-el-proyecto-que-habilita-el-uso-de-pistolas-taser/",
+     "dominio": "2urbanos.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGJqZHI3NnBWdGtUWTNTX185bWtDMDlXaFI1NEdJMzBHVDlMYmNxUWoyLVVwbjVqUzF4bWpnRW9UTXRCWEVuX2UtU3Y4b0IyZXNGbnJ4bUhEVWhKWGV5cHROY01tOG5xOWpiamYyREhvcVlQYnNPTm5vR1hhWkV6TWtpd1RKOGFDdXFLN0Nxcl9rcVFuOTRIeFRLajJzQWJVbmZPWnJWcmRMN19FeDdJ?oc=5",
+     "dominio": "latecla.info"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "encuesta-massa-balotaje",
+   "titulo": "Encuesta: Massa por encima de Milei en un eventual balotaje",
+   "resumen": "InfoBAN informó que una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en una eventual segunda vuelta. Urgente24 publicó que se consolida el rechazo a Milei, que pierde indecisos también frente a Massa.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje",
+     "url": "https://www.infoban.com.ar/30/11/2026/una-nueva-encuesta-ubica-a-sergio-massa-por-encima-de-javier-milei-en-un-eventual-balotaje/",
+     "fecha": "2026-11-30T13:45-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Urgente24",
+     "titulo": "Se consolida el rechazo a Milei, que pierde indecisos también contra Massa",
+     "url": "https://urgente24.com/actualidad/se-consolida-el-rechazo-milei-que-pierde-indecisos-tambien-contra-massa-n637752/amp",
+     "fecha": "2026-11-30T17:03-03:00",
+     "dominio": "urgente24.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20600/encuesta-milei-registra-54-1-de-imagen-negativa-y-cae-la-aprobacion",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "ludopatia-senado",
+   "titulo": "Ley de ludopatía: el peronismo pide sesionar en el Senado bonaerense",
+   "resumen": "Quince senadores peronistas pidieron sesionar por la ley de ludopatía y Verónica Magario convocó para el jueves, según InfoPlatense. Infocielo describió una interna tensa en el Senado, con La Cámpora y el sector de Massa impulsando la sesión.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Infocielo",
+     "titulo": "Se tensa la interna en el Senado por la ley de ludopatía: La Cámpora y el massismo piden sesionar este jueves",
+     "url": "https://www.infocielo.com/politica-y-economia/se-tensa-la-interna-en-el-senado-por-la-ley-de-ludopatia-la-campora-y-el-massismo-piden-sesionar-este-jueves",
+     "fecha": "2026-11-30T16:10-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Ley de ludopatía: 15 senadores peronistas pidieron sesionar y Magario convocó para el jueves",
+     "url": "https://www.infoplatense.com.ar/ley-de-ludopatia-15-senadores-peronistas-pidieron-sesionar-y-magario-convoco-para-el-jueves/",
+     "fecha": "2026-11-30T19:17-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/30/11/2026/micaela-moran-celebro-que-la-provincia-empiece-a-tomar-el-toro-por-las-astas-con-la-ludopatia/",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "galmarini-tigre",
+   "titulo": "Tigre: cruce entre Malena Galmarini y Julio Zamora",
+   "resumen": "Cronos informó que Malena Galmarini puso a la Intendencia de Tigre en la mira de cara a 2027, lo que generó tensión con el intendente Julio Zamora. Según La Noticia Web, Zamora respondió con ironía a Galmarini por la polémica de los faroles.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Cronos noticias",
+     "titulo": "Malena Galmarini puso a la Intendencia de Tigre en la mira y tensiona con Zamora de cara a 2027",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlZFeUwxb3VYbHo2WUdjVDFCY2ZpWmx1RmtQQ0lCMUFGb2hORzlPNDhWb2VJbFMwajdEeERYN1lSMVk3UnRFcG9STjl1Uk5KZ3ZDUmw3azhwa3F2NFBYUlYweHJEQnlkVTgyai1CeWg5Qkp2OHEzU1Q0OXZnTDA1TW5QS1JZS3FTeDRDdDB6SjdVYk93bkI4VG1tano3RUk1MmxCM18zd1BEU2JwRl9wZUJ3cDFUczlIaDhpZ1hObERXa1R4dG50VTdZWTI2QQ?oc=5",
+     "fecha": "2026-11-30T15:06-03:00",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Tigre: Zamora respondió con ironía a Malena Galmarini por la polémica de los faroles",
+     "url": "https://www.lanoticiaweb.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/",
+     "fecha": "2026-11-30T20:22-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "bertolotto-massa",
+   "titulo": "Luca Bertolotto se reunió con Sergio Massa",
+   "resumen": "Luca Bertolotto se reunió con Sergio Massa para dialogar sobre los desafíos de la Argentina en el mundo, en el marco de la disputa entre Estados Unidos y China, según Avellaneda Hoy y Agencia El Vigía.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Avellaneda Hoy",
+     "titulo": "Luca Bertolotto se reunió con Sergio Massa para dialogar sobre los desafíos de la Argentina en el mundo",
+     "url": "https://avellanedahoy.com.ar/nota/24798/luca-bertolotto-se-reunio-con-sergio-massa-para-dialogar-sobre-los-desafios-de-la-argentina-en-el-mundo/",
+     "fecha": "2026-11-30T20:00-03:00",
+     "dominio": "avellanedahoy.com.ar"
+    },
+    {
+     "medio": "Agencia El Vigía",
+     "titulo": "Luca Bertolotto se reunió con Sergio Massa para analizar los desafíos de la Argentina ante la disputa entre Estados Unidos y China",
+     "url": "https://www.agenciaelvigia.com.ar/nota/7292/luca-bertolotto-se-reunio-con-sergio-massa-para-analizar-los-desafios-de-la-argentina-ante-la-disputa-entre-estados-unidos-y-china/",
+     "fecha": "2026-11-30T18:43-03:00",
+     "dominio": "agenciaelvigia.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía presentó nuevos móviles para seguridad y tránsito",
+   "resumen": "El intendente de Chacabuco, Darío Golía, presentó nuevos móviles para Seguridad, Tránsito y Desarrollo Social, según la Municipalidad y medios locales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "titulo": "Golía presentó nuevos móviles para Seguridad y Tránsito",
+     "url": "https://chacabuco.gob.ar/golia-presento-nuevos-moviles-para-seguridad-y-transito/",
+     "fecha": "2026-11-30T20:59-03:00",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Chacabuco incorporó nuevos móviles para Seguridad, Tránsito y Desarrollo Social",
+     "url": "https://infonoroeste.com.ar/nota/55789/chacabuco-incorporo-nuevos-moviles-para-seguridad-transito-y-desarrollo-social/",
+     "fecha": "2026-11-30T17:53-03:00",
+     "dominio": "infonoroeste.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-presento-moviles-para-reforzar-los-controles-de-transito-y-seguridad-en-chacabuco/",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "id": "massa-lula",
+   "titulo": "Massa sobre Lula: \"el Perón de este siglo\"",
+   "resumen": "Según LA17, Sergio Massa definió a Luiz Inácio Lula da Silva como \"el Perón de este siglo\" y le pidió al presidente Javier Milei que reconozca el triunfo electoral en Brasil.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "LA17",
+     "titulo": "Para Massa, Lula es \"el Perón de este siglo\" y pide a Milei que reconozca triunfo en Brasil",
+     "url": "https://lu17.com/contenido/159879/para-massa-lula-es-el-peron-de-este-siglo-y-pide-a-milei-que-reconozca-triunfo-e",
+     "fecha": "2026-11-30T12:19-03:00",
+     "dominio": "lu17.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "id": "fr-presupuesto-mdp",
+   "titulo": "Presupuesto 2027: el Frente Renovador revisa obras pendientes y gasto en seguridad",
+   "resumen": "La Tecla Mar del Plata informó que el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad en el debate del Presupuesto 2027.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Tecla Mar del Plata",
+     "titulo": "Presupuesto 2027: el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad",
+     "url": "https://www.lateclamardelplata.com.ar/67754-presupuesto-2027-el-frente-renovador-puso-la-lupa-sobre-las-obras-pendientes-y-el-gasto-en-seguridad",
+     "fecha": "2026-11-30T08:32-03:00",
+     "dominio": "lateclamardelplata.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "id": "auza-tandil",
+   "titulo": "Tandil: preguntas sobre el acercamiento de Auza al Frente Renovador",
+   "resumen": "El Diario de Tandil planteó si Auza ya juega con D'Alessandro y con Sergio Massa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El diario de Tandil",
+     "titulo": "¿Auza ya está jugando con D’Alessandro y Massa?",
+     "url": "https://www.eldiariodetandil.com/nota-auza-ya-esta-jugando-con-d%E2%80%99alessandro-y-massa--2168",
+     "fecha": "2026-11-30T06:56-03:00",
+     "dominio": "eldiariodetandil.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "id": "galmarini-malvinas",
+   "titulo": "Malvinas: el Frente Renovador pidió que Quirno explique en el Congreso el fallo del Tribunal del Mar",
+   "resumen": "El Frente Renovador cuestionó la estrategia del Gobierno nacional tras el rechazo del Tribunal Internacional del Derecho del Mar al reclamo argentino por la explotación petrolera en Malvinas, pidió que el canciller Pablo Quirno se presente en el Congreso y solicitó abrir una mesa de diálogo. La Nación informó que el kicillofismo y el Frente Renovador criticaron al Gobierno por el tema. Según Parlamentario, crecen en la oposición los pedidos de renuncia del canciller. Según Diario Río Negro, DataClave y Agencia Noticias Argentinas, La Libertad Avanza busca acuerdos para debatir en Diputados la ley de soberanía sobre Malvinas. Aries On Line informó que la oposición pidió la renuncia del canciller Quirno, y Diario Hoy, que La Libertad Avanza prepara el debate por la Ley Malvinas.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Marina Dorotea"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Malvinas: el Frente Renovador pidió que Pablo Quirno se presente en el Congreso y solicitó al Gobierno abrir una mesa de diálogo",
+     "url": "https://noticiasargentinas.com/politica/malvinas--el-frente-renovador-pidio-que-pablo-quirno-se-presente-en-el-congreso-y-solicito-al-gobierno-abrir-una-mesa-de-dialogo_a6b0b171d2650c851d70fdcde",
+     "fecha": "2026-11-28T15:41-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
+     "fecha": "2026-11-28T14:18-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "Malvinas: el Frente Renovador reclamó explicaciones a Quirno y pidió una mesa de diálogo",
+     "url": "https://www.diariopopular.com.ar/politica/malvinas-el-frente-renovador-reclamo-explicaciones-quirno-y-pidio-una-mesa-dialogo-n931538",
+     "fecha": "2026-11-28T16:20-03:00",
+     "dominio": "diariopopular.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Deuda Prometida",
+     "url": "https://deudaprometida.com/la-oposicion-cruzo-a-milei-por-el-fallo-sobre-malvinas-y-denuncio-el-abandono-de-la-soberania/",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/11/28/la-oposicion-salio-al-cruce-de-quirno-tras-el-fallo-sobre-malvinas-y-se-multiplican-los-pedidos-de-renuncia/",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/malvinas-los-acuerdos-que-busca-el-oficialismo-para-debatir-la-ley-de-soberania-en-diputados-luego-del-reves-del-tribunal-del-mar-4818462/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "DataClave",
+     "url": "https://www.dataclave.com.ar/poder/malvinas--la-libertad-avanza-busca-aliados-para-conseguir-quorum-y-debatir-su-ley-de-soberania_a6b0c503a6d7e7ecd73b7086e",
+     "dominio": "dataclave.com.ar"
+    },
+    {
+     "medio": "Diario San Rafael",
+     "url": "https://diariosanrafael.com.ar/malvinas-el-oficialismo-busca-acuerdos-para-aprobar-la-ley-de-defensa-de-la-soberania-nacional/",
+     "dominio": "diariosanrafael.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/diputados-busca-acuerdos-por-la-ley-de-soberania-malvinas/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "Mnews",
+     "url": "https://mnews.com.ar/politica/185746-Ley-Malvinas-el-oficialismo-negocia-con-aliados-para-tratarla-el-miercoles-en-Diputados",
+     "dominio": "mnews.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/diputados--la-libertad-avanza-busca-acuerdos-para-debatir-la-ley-de-soberania-sobre-malvinas_a6b0c2c717034804162329961",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/11/28/467095/",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/duras-criticas-de-la-oposicion-a-milei-y-festejos-en-el-reino-unido-tras-el-fallo-por-malvinas-politica-y-economia_1795928095",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "Aries On Line",
+     "url": "https://ariesonline.com.ar/contenido/217931/fallo-por-malvinas-la-oposicion-pidio-la-renuncia-del-canciller-quirno",
+     "dominio": "ariesonline.com.ar"
+    },
+    {
+     "medio": "Diario Hoy En la noticia",
+     "url": "https://diariohoy.net/politica/lla-prepara-el-debate-por-la-ley-malvinas-290792/amp",
+     "dominio": "diariohoy.net"
+    }
+   ],
+   "cantidad_notas": 15,
+   "vigente_desde": "2026-11-30T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-28T21:33-03:00"
+  },
+  {
+   "id": "massa-ia-cordoba",
+   "titulo": "Massa propuso en Córdoba una agenda de inteligencia artificial para la producción y el empleo",
+   "resumen": "Sergio Massa participó del cierre del foro «IA y políticas públicas» en la FAMAF de la Universidad Nacional de Córdoba y planteó una agenda de inteligencia artificial al servicio de la producción y el empleo. Según Infobae y Noticias Urbanas, anticipó que la propuesta electoral del peronismo incluirá un capítulo sobre IA, empleo y producción. Letra P informó que le pidió al gobernador Martín Llaryora que se encolumne contra Javier Milei. Diario Alfil analizó la repercusión de la visita en la vida interna de la UNC.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "En Córdoba, Massa anticipó que el peronismo incluirá un capítulo sobre IA, empleo y producción en su propuesta electoral",
+     "url": "https://www.infobae.com/politica/2026/11/27/en-cordoba-massa-anticipo-que-el-peronismo-incluira-un-capitulo-sobre-ia-empleo-y-produccion-en-su-propuesta-electoral/",
+     "fecha": "2026-11-27T07:47-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Sergio Massa pasó por Córdoba y le pidió a Martín Llaryora que se encolumne contra Javier Milei",
+     "url": "https://www.letrap.com.ar/politica/sergio-massa-paso-cordoba-y-le-pidio-martin-llaryora-que-se-encolumne-contra-javier-milei-n5428561",
+     "fecha": "2026-11-27T10:25-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Massa desembarcó en Córdoba para debatir sobre inteligencia artificial y reclamó por el presupuesto universitario",
+     "url": "https://perfil.com/cordoba/massa-desembarco-en-cordoba-para-debatir-sobre-inteligencia-artificial-y-reclamo-por-el-presupuesto-universitario-aOC4f0V85Qml",
+     "fecha": "2026-11-26T22:58-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Alfil",
+     "url": "https://diarioalfil.com.ar/contenido/24257/massa-en-la-unc-perez-mostro-musculo-e-incomoda-a-la-casa-de-trejo",
+     "dominio": "diarioalfil.com.ar"
+    },
+    {
+     "medio": "Fenix951",
+     "url": "https://fenix951.com.ar/noticia.php?id=362086",
+     "dominio": "fenix951.com.ar"
+    },
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-11-28/massa-desembarco-en-cordoba-y-apunto-contra-milei-por-las-paso-el-gobierno-se-apura-si-celebra-127376/",
+     "dominio": "laplata1.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47331_massa-aterriz-en-crdoba-y-apunt-al-presupuesto-y-las-paso.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/massa-viajo-a-cordoba-con-una-agenda-de-inteligencia-artificial-para-impulsar-el-empleo/",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "Tiempo de San Juan",
+     "url": "https://www.tiempodesanjuan.com/el-pais/massa-paso-por-cordoba-y-busco-acercar-a-llaryora-a-un-frente-contra-milei_1795806498",
+     "dominio": "tiempodesanjuan.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47319_massa-desembarc-en-crdoba-en-medio-de-la-tensin-por-el-presupuesto-y-las-paso.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "Nuevo Diario Web",
+     "url": "https://nuevodiarioweb.com.ar/el-pais/sergio-massa-comparo-al-peronismo-con-un-avion-y-defendio-la-movilidad-social-en-respuesta-a-un-nino.htm",
+     "dominio": "nuevodiarioweb.com.ar"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/ia-empleo-y-produccion-los-ejes-que-massa-sumara-al-programa-peronista",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "Política Argentina",
+     "url": "https://www.politicargentina.com/notas/202611/77351-massa-en-cordoba-propuso-una-agenda-de-inteligencia-artificial-en-pos-de-la-produccion-el-empleo-y-el-desarrollo.html",
+     "dominio": "politicargentina.com"
+    },
+    {
+     "medio": "Diario Lo Nuestro",
+     "url": "https://www.diariolonuestro.com.ar/single-post/massa-se-mostr%C3%B3-en-c%C3%B3rdoba-con-agenda-de-ia-puesta-al-servicio-de-la-producci%C3%B3n-el-empleo-y-el-desa",
+     "dominio": "diariolonuestro.com.ar"
+    },
+    {
+     "medio": "dataene.com.ar",
+     "url": "https://dataene.com.ar/nota/17306/massa-propuso-en-cordoba-usar-la-ia-para-la-produccion-y-el",
+     "dominio": "dataene.com.ar"
+    },
+    {
+     "medio": "Sin Filtro",
+     "url": "https://sinfiltro.ar/massa-participo-en-cordoba-de-un-foro-sobre-inteligencia-artificial-trabajo-y-desarrollo-productivo/",
+     "dominio": "sinfiltro.ar"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/ambito-nacional/sergio-massa-desembarco-cordoba-y-participo-un-foro-inteligencia-artificial-n6349783",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/massa-en-cordoba-necesitamos-ciencia-y-pensamiento-autonomo-para-que-tambien-la-ia-sea-argentina-aoW3o4d2wz8j",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/nacionales/massa-abordo-en-cordoba-el-debate-sobre-la-inteligencia-artificial-necesitamos-ciencia-y-pensamiento-autonomo-para-que-tambien-la-ia-sea-argentina_1795739580",
+     "dominio": "0343.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20157/massa-propuso-una-agenda-de-ia-para-impulsar-produccion-y-empleo",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/letrae/sergio-massa-llevo-cordoba-su-agenda-ia-y-planteo-una-disputa-el-modelo-productivo-n5428538",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/massa-cordoba-participa-actividad-ia-organizada-famaf_0_0zye6WzqAw.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "La Nueva Mañana",
+     "url": "https://lmdiario.com.ar/contenido/534646/sergio-massa-paso-por-cordoba-participo-del-cierre-del-foro-ia-y-politicas-publi",
+     "dominio": "lmdiario.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/sergio-massa-planteo-cordoba-agenda-inteligencia-artificial-servicio-produccion-empleo-desarrollo-20261126161932",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/sergio-massa-propuso-una-agenda-inteligencia-artificial-enfocada-el-empleo-y-la-produccion-n6349781",
+     "dominio": "minutouno.com"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/26/11/2026/sergio-massa-planteo-en-cordoba-una-agenda-de-ia-al-servicio-de-la-produccion-el-empleo-y-el-desarrollo/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "NorteOnline",
+     "url": "https://norteonline.com.ar/cordoba-sergio-massa-inteligencia-artificial-plataforma/",
+     "dominio": "norteonline.com.ar"
+    },
+    {
+     "medio": "Data Diario",
+     "url": "https://www.datadiario.com/politica/en-cordoba-sergio-massa-participo-de-un-foro-sobre-inteligencia-artificial-e-incorporara-la-herramienta-en-la-plataforma-de-su-espacio-politico-2026112616310",
+     "dominio": "datadiario.com"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/massa-participo-de-un-foro-sobre-inteligencia-artificial-y-reclamo-una-mirada-soberana-para-el-futuro-del-trabajo",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/sergio-massa-propuso-articular-la-ia-produccion-y-empleo-n637559",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-11-26/massa-en-cordoba-nuestra-fuerza-unida-volvera-a-poner-a-la-argentina-de-pie-252085/",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentinodiario.com.ar/politica/26/11/2026/massa-planteo-en-cordoba-una-agenda-de-ia-soberana-para-el-empleo/",
+     "dominio": "elargentinodiario.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/economia/massa-planteo-en-cordoba-una-agenda-de-inteligencia-artificial-para-la-produccion-y-el-empleo_a6b088828272556b8ed7eae11",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59076/massa-propuso-una-agenda-de-inteligencia-artificial-para-impulsar-la-produccion-y-proteger-el-empleo/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/26/11/2026/massa-propuso-incorporar-la-inteligencia-artificial-a-una-agenda-de-desarrollo-productivo-y-empleo/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Info del Estero",
+     "url": "https://infodelestero.com/2026/11/26/sergio-massa-propuso-en-cordoba-una-agenda-de-inteligencia-artificial-orientada-a-la-produccion",
+     "dominio": "infodelestero.com"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/massa-impulsa-en-cordoba-una-agenda-de-ia-para-el-trabajo/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/351075-sergio-massa-pidio-una-ia-argentina-en-cordoba-que-habia-propuesto-en-2023/",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "cantidad_notas": 38,
+   "vigente_desde": "2026-11-30T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-26T21:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2127542622977753248",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano, junto a gremios docentes, contra penalizar a quienes atraviesan enfermedades graves.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2127506536679547255",
+   "autor": "@marinadorotea",
+   "nota": "Marina Salzmann sobre la condena por el femicidio de Micaela García.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2127485067253444613",
+   "autor": "@RubenEslaiman",
+   "nota": "Eslaiman informa la aprobación en comisión del proyecto sobre dispositivos menos letales.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2127466705987240161",
+   "autor": "@felipemromeroo",
+   "nota": "A 25 años del 2001.",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-01T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2127460732904096137",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero sobre la formación de la juventud.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2127457863937474939",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau sobre la perpetua a Néstor Pavón.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2127455381995626708",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel sobre el sobreendeudamiento familiar y un fallo de la justicia entrerriana.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2127454884773708253",
+   "autor": "@MichelGuilleOK",
+   "nota": "Sobre el fallo por el femicidio de Micaela García.",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-01T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2127452068503867579",
+   "autor": "@FrenteRenovador",
+   "nota": "El FR difunde la participación de Felipe Romero en Diagonales.",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2127403586887844009",
+   "autor": "@marinadorotea",
+   "nota": "Marina Salzmann critica el Presupuesto 2027.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  },
+  {
+   "url": "https://twitter.com/QuintelaRicardo/status/2126837422587613382",
+   "autor": "@QuintelaRicardo",
+   "nota": "Ricardo Quintela tras su encuentro con la Juventud del Frente Renovador.",
+   "vigente_desde": "2026-11-30T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-30T06:09-03:00"
+  },
+  {
+   "url": "https://x.com/SergioMassa/status/2126815855384363306",
+   "autor": "@SergioMassa",
+   "nota": "Sergio Massa respalda a Pedro Sánchez.",
+   "vigente_desde": "2026-11-30T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T13:39-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "H2lxMFOIWbA",
+   "titulo": "FELI ROMERO JOVEN DEL FRENTE RENOVADOR CAYÓ A ALGUIEN CAE",
+   "canal": "ALGUIEN CAE",
+   "fecha_txt": "hace 59 min",
+   "duracion": "58:26",
+   "url": "https://www.youtube.com/watch?v=H2lxMFOIWbA",
+   "vigente_desde": "2026-12-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-29T21:34-03:00"
+  },
+  {
+   "youtube": "RjB13AYB8rI",
+   "titulo": "El Bunker I Programa con Malena Galmarini",
+   "canal": "221 Radio",
+   "fecha_txt": "",
+   "duracion": "1:01:28",
+   "url": "https://www.youtube.com/watch?v=RjB13AYB8rI",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
+  {
+   "youtube": "fUfcHNqw490",
+   "titulo": "Daniel Vila - Massa y el espacio para una alternativa de centro | Seremos Historia",
+   "canal": "Seremos Historia",
+   "fecha_txt": "hace 12 h",
+   "duracion": "46:37",
+   "url": "https://www.youtube.com/watch?v=fUfcHNqw490",
+   "vigente_desde": "2026-11-30T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-30T21:33-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 93,
+  "medios": 65,
+  "temas": 12
+ }
+}
