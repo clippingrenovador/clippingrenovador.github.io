@@ -1,32 +1,55 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Ante la posible suspensión de las PASO, el peronismo discute el formato de una interna para definir su candidatura presidencial, según Clarín e Infobae. Aries informó que Sergio Massa, Máximo Kirchner y el gobernador Axel Kicillof preparan una nueva cumbre sobre el tema.", "fuentes": ["408b12e12fd8", "3298ad26713c", "685912ce25db"]},
-    {"texto": "Según LA17, Sergio Massa definió a Luiz Inácio Lula da Silva como \"el Perón de este siglo\" y pidió al presidente Javier Milei que reconozca el triunfo electoral en Brasil.", "fuentes": ["15973af67b2d"]},
-    {"texto": "La Tecla Mar del Plata informó que el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad en el debate del Presupuesto 2027.", "fuentes": ["4533a7495369"]}
+    {"texto": "Avanzó en la Legislatura bonaerense el proyecto del Frente Renovador para habilitar el uso de pistolas Taser en la Policía de la Provincia, que quedó a un paso del tratamiento en el recinto.", "fuentes": ["b05b095b1539", "6ad37843ecf8", "644a7c7ac0a4"]},
+    {"texto": "En el Senado bonaerense, 15 senadores peronistas pidieron sesionar por la ley de ludopatía y la vicegobernadora Verónica Magario convocó para el jueves, según InfoPlatense e Infocielo.", "fuentes": ["e94102c45041", "e8856c4c7f05"]},
+    {"texto": "Continúa el debate del peronismo sobre cómo definir candidaturas sin PASO. Grupo La Provincia informó que el gobernador Axel Kicillof sostiene las PASO bonaerenses antes de negociar con Sergio Massa y Máximo Kirchner.", "fuentes": ["d9acbe6eeab2", "d0cfab3ef82a"]},
+    {"texto": "Según InfoBAN y Urgente24, una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje.", "fuentes": ["5952babde0b3", "362bbbc54527"]}
   ],
   "retirar": [],
   "temas": [
     {"id": "peronismo-sin-paso", "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
-     "resumen": "Clarín informó que el peronismo empieza a discutir el formato de una interna para evitar el \"dedo\" y el riesgo de ruptura, e Infobae repasó las alternativas en análisis, desde una mesa bonaerense hasta el reclamo del interior. Según Aries, Sergio Massa, Máximo Kirchner y Axel Kicillof preparan otra cumbre para frenar la suspensión de las PASO. TN había publicado que Massa, Kicillof y el PJ federal buscan acordar un mecanismo, y el ministro bonaerense Carlos Bianco afirmó que el PJ deberá acordar entre Kicillof y Massa.",
+     "resumen": "Urgente24 informó que, sin PASO, el peronismo empieza a discutir quién enfrentará a Milei en 2027. Grupo La Provincia publicó que el gobernador Axel Kicillof se planta por las PASO bonaerenses y marca posición antes de negociar con Sergio Massa y Máximo Kirchner, y Diagonales informó que evalúa mantenerlas más allá de lo que ocurra a nivel nacional. Letra P señaló que en Entre Ríos el dilema de una interna se observa en el espejo de Massa contra Kicillof.",
      "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["408b12e12fd8", "3298ad26713c", "cf043a099451"],
-     "otras": ["685912ce25db", "b00c2335e14b", "87366d4f9f0f", "b3d7a08a5056", "314d78c2a153", "2753583ed97a", "9f07719fa0fa", "5bafff4d21f7", "6ee40b337454", "97d33284b5b0", "708010517980", "a366679995f2", "a15cbca51aa9", "997406ec71e5", "9e1caba24d7d", "dafc60062fd8"]},
-    {"id": "massa-lula", "titulo": "Massa sobre Lula: \"el Perón de este siglo\"",
-     "resumen": "Según LA17, Sergio Massa definió a Luiz Inácio Lula da Silva como \"el Perón de este siglo\" y le pidió al presidente Javier Milei que reconozca el triunfo electoral en Brasil.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["15973af67b2d"], "otras": []},
-    {"id": "fr-presupuesto-mdp", "titulo": "Presupuesto 2027: el Frente Renovador revisa obras pendientes y gasto en seguridad",
-     "resumen": "La Tecla Mar del Plata informó que el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad en el debate del Presupuesto 2027.",
-     "tono": "neutro", "dirigentes": [], "principales": ["4533a7495369"], "otras": []},
-    {"id": "auza-tandil", "titulo": "Tandil: preguntas sobre el acercamiento de Auza al Frente Renovador",
-     "resumen": "El Diario de Tandil planteó si Auza ya juega con D'Alessandro y con Sergio Massa.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["ea2487759df4"], "otras": []}
+     "principales": ["d0cfab3ef82a", "d9acbe6eeab2", "f674d193f60e"],
+     "otras": ["09106476e8cd", "593c1dbcbc12", "ef84778a2812", "a2a9f2caea75", "891092fe4a42"]},
+    {"id": "fr-taser", "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
+     "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.",
+     "tono": "positivo", "dirigentes": ["Rubén Eslaiman"],
+     "principales": ["b05b095b1539", "644a7c7ac0a4", "6ad37843ecf8"],
+     "otras": ["089c80a4c013", "0d2ddf4d3db4"]},
+    {"id": "encuesta-massa-balotaje", "titulo": "Encuesta: Massa por encima de Milei en un eventual balotaje",
+     "resumen": "InfoBAN informó que una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en una eventual segunda vuelta. Urgente24 publicó que se consolida el rechazo a Milei, que pierde indecisos también frente a Massa.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["5952babde0b3", "362bbbc54527"], "otras": ["c4580ed89fdb"]},
+    {"id": "ludopatia-senado", "titulo": "Ley de ludopatía: el peronismo pide sesionar en el Senado bonaerense",
+     "resumen": "Quince senadores peronistas pidieron sesionar por la ley de ludopatía y Verónica Magario convocó para el jueves, según InfoPlatense. Infocielo describió una interna tensa en el Senado, con La Cámpora y el sector de Massa impulsando la sesión.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["e8856c4c7f05", "e94102c45041"], "otras": ["b7fa7b8b0b8c"]},
+    {"id": "galmarini-tigre", "titulo": "Tigre: cruce entre Malena Galmarini y Julio Zamora",
+     "resumen": "Cronos informó que Malena Galmarini puso a la Intendencia de Tigre en la mira de cara a 2027, lo que generó tensión con el intendente Julio Zamora. Según La Noticia Web, Zamora respondió con ironía a Galmarini por la polémica de los faroles.",
+     "tono": "mixto", "dirigentes": ["Malena Galmarini"],
+     "principales": ["a8b10dacaa65", "44a9e5dbde2e"], "otras": []},
+    {"id": "bertolotto-massa", "titulo": "Luca Bertolotto se reunió con Sergio Massa",
+     "resumen": "Luca Bertolotto se reunió con Sergio Massa para dialogar sobre los desafíos de la Argentina en el mundo, en el marco de la disputa entre Estados Unidos y China, según Avellaneda Hoy y Agencia El Vigía.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["8a4a20e835af", "414ff75ad011"], "otras": []},
+    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía presentó nuevos móviles para seguridad y tránsito",
+     "resumen": "El intendente de Chacabuco, Darío Golía, presentó nuevos móviles para Seguridad, Tránsito y Desarrollo Social, según la Municipalidad y medios locales.",
+     "tono": "positivo", "dirigentes": ["Darío Golía"],
+     "principales": ["65e23203645e", "1db9aecf41b1"], "otras": ["39e02f5b6b26"]}
   ],
   "redes": [
-    {"url": "https://x.com/marinadorotea/status/2127403586887844009", "autor": "@marinadorotea", "nota": "Marina Salzmann critica el Presupuesto 2027."},
-    {"url": "https://x.com/SergioMassa/status/2126815855384363306", "autor": "@SergioMassa", "nota": "Sergio Massa respalda a Pedro Sánchez."},
-    {"url": "https://x.com/FrenteRenovador/status/2126724601996603585", "autor": "@FrenteRenovador", "nota": "El Frente Renovador sobre el fallo por Malvinas."},
-    {"url": "https://x.com/SebasGalmarini/status/2126696117572173968", "autor": "@SebasGalmarini", "nota": "Sebastián Galmarini sobre el rechazo del Tribunal del Mar."}
+    {"url": "https://x.com/DiegoGiuliano/status/2127542622977753248", "autor": "@DiegoGiuliano", "nota": "Diego Giuliano, junto a gremios docentes, contra penalizar a quienes atraviesan enfermedades graves."},
+    {"url": "https://x.com/RubenEslaiman/status/2127485067253444613", "autor": "@RubenEslaiman", "nota": "Eslaiman informa la aprobación en comisión del proyecto sobre dispositivos menos letales."},
+    {"url": "https://x.com/marinadorotea/status/2127506536679547255", "autor": "@marinadorotea", "nota": "Marina Salzmann sobre la condena por el femicidio de Micaela García."},
+    {"url": "https://x.com/ceciliamoreauok/status/2127457863937474939", "autor": "@ceciliamoreauok", "nota": "Cecilia Moreau sobre la perpetua a Néstor Pavón."},
+    {"url": "https://x.com/MichelGuilleOK/status/2127455381995626708", "autor": "@MichelGuilleOK", "nota": "Guillermo Michel sobre el sobreendeudamiento familiar y un fallo de la justicia entrerriana."},
+    {"url": "https://x.com/FrenteRenovador/status/2127452068503867579", "autor": "@FrenteRenovador", "nota": "El FR difunde la participación de Felipe Romero en Diagonales."},
+    {"url": "https://x.com/felipemromeroo/status/2127460732904096137", "autor": "@felipemromeroo", "nota": "Felipe Romero sobre la formación de la juventud."}
   ],
-  "entrevistas": []
+  "entrevistas": [
+    {"video_id": "RjB13AYB8rI"},
+    {"video_id": "fUfcHNqw490"}
+  ]
 }
