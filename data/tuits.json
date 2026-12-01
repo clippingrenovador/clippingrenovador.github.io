@@ -1,7 +1,20 @@
 {
- "generado": "2026-11-30T21:10-03:00",
+ "generado": "2026-11-30T23:23-03:00",
  "total": 93,
  "tuits": [
+  {
+   "id": "2126472848457740753",
+   "usuario": "gkatopodis",
+   "visto": "2026-11-30T23:23-03:00",
+   "url": "https://twitter.com/gkatopodis/status/2126472848457740753",
+   "citado_en": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "“Coordinar para Ganar”: la oposición reunió a distintos sectores para construir una alternativa a Milei en 2027",
+     "nota_id": "e560e8fd92f2"
+    }
+   ]
+  },
   {
    "id": "2127485067253444613",
    "usuario": "RubenEslaiman",
@@ -1995,19 +2008,6 @@
      "medio": "Ambito",
      "titulo": "Charlas de quincho: Tesla apuró a Milei, Massa sorprendió con un ramo de flores, Perón volvió con IA y Darín de fogón",
      "nota_id": "cb709096d11a"
-    }
-   ]
-  },
-  {
-   "id": "2124977431627084013",
-   "usuario": "JuanManzurOK",
-   "visto": "2026-11-23T22:40-03:00",
-   "url": "https://twitter.com/JuanManzurOK/status/2124977431627084013",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Juan Manzur cuestionó las políticas de Milei y reclamó recuperar el poder adquisitivo",
-     "nota_id": "2eb2fae50666"
     }
    ]
   }
