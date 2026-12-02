@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02T06:55-03:00",
- "total": 87,
+ "generado": "2026-12-02T09:34-03:00",
+ "total": 86,
  "tuits": [
   {
    "id": "1978059508573225226",
@@ -52,6 +52,11 @@
    "visto": "2026-12-01T22:01-03:00",
    "url": "https://twitter.com/EstebanPaulon/status/2127740246762672522",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
+     "nota_id": "55fe8aaa99d6"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
@@ -1692,24 +1697,6 @@
      "medio": "Letra P",
      "titulo": "Tepp y Monteverde faltaron a la mesa Axel 2027 en Rosario y hacen equilibrio entre entre Kicillof y Massa",
      "nota_id": "d41263f5e6e7"
-    }
-   ]
-  },
-  {
-   "id": "2125246988111217050",
-   "usuario": "ayerasquetti",
-   "visto": "2026-11-25T08:21-03:00",
-   "url": "https://twitter.com/ayerasquetti/status/2125246988111217050",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combustibles: Rasquetti cruzó a las petroleras por los aumentos y defendió su proyecto",
-     "nota_id": "1db9e02ec4bf"
-    },
-    {
-     "medio": "La Noticia 1",
-     "titulo": "\"Le roban al consumidor\": Rasquetti cruzó a las petroleras y defendió su proyecto para regular los aumentos",
-     "nota_id": "5cad66ac8660"
     }
    ]
   }
