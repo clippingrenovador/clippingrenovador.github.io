@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-02T12:36-03:00",
- "total": 87,
+ "generado": "2026-12-02T15:15-03:00",
+ "total": 82,
  "tuits": [
+  {
+   "id": "2051985541948637186",
+   "usuario": "somoscorta",
+   "visto": "2026-12-02T15:15-03:00",
+   "url": "https://twitter.com/somoscorta/status/2051985541948637186",
+   "citado_en": [
+    {
+     "medio": "Agencia NOVA",
+     "titulo": "El plan B de Axel Kicillof: El sello que tiene bajo la manga para ir por afuera si el peronismo le vacía la candidatura",
+     "nota_id": "dc29d501505d"
+    }
+   ]
+  },
   {
    "id": "2127794854964888031",
    "usuario": "ImpuestosyE",
@@ -122,6 +135,11 @@
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
      "nota_id": "97057ef4eebf"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
     }
    ]
   },
@@ -131,6 +149,11 @@
    "visto": "2026-12-01T17:32-03:00",
    "url": "https://twitter.com/Letra_P/status/2123212158825631924",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
+    },
     {
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
@@ -1627,104 +1650,6 @@
      "medio": "Análisis Digital",
      "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
      "nota_id": "46151d666fd1"
-    }
-   ]
-  },
-  {
-   "id": "2125544906819027071",
-   "usuario": "ayerasquetti",
-   "visto": "2026-11-25T15:05-03:00",
-   "url": "https://twitter.com/ayerasquetti/status/2125544906819027071",
-   "citado_en": [
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Nueva ofensiva del Frente Renovador contra el plan de Caputo",
-     "nota_id": "a3f3e8dadeeb"
-    }
-   ]
-  },
-  {
-   "id": "2122117706228871482",
-   "usuario": "Kicillofok",
-   "visto": "2026-11-25T13:32-03:00",
-   "url": "https://twitter.com/Kicillofok/status/2122117706228871482",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Suspensión de las PASO: qué estrategias barajan Sergio Massa, Axel Kicillof y Cristina Kirchner para elegir candidatos",
-     "nota_id": "43835b940246"
-    }
-   ]
-  },
-  {
-   "id": "2125533523343806931",
-   "usuario": "sergiounac",
-   "visto": "2026-11-25T13:32-03:00",
-   "url": "https://twitter.com/sergiounac/status/2125533523343806931",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Suspensión de las PASO: qué estrategias barajan Sergio Massa, Axel Kicillof y Cristina Kirchner para elegir candidatos",
-     "nota_id": "43835b940246"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "“Seis superdomingos peronistas”: la propuesta de Sergio Uñac para definir los candidatos del PJ",
-     "nota_id": "17e356996cc7"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "El peronismo y el discreto encanto de la ruptura",
-     "nota_id": "c416da7a4152"
-    }
-   ]
-  },
-  {
-   "id": "2125363349219053918",
-   "usuario": "QuintelaRicardo",
-   "visto": "2026-11-25T13:32-03:00",
-   "url": "https://twitter.com/QuintelaRicardo/status/2125363349219053918",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Suspensión de las PASO: qué estrategias barajan Sergio Massa, Axel Kicillof y Cristina Kirchner para elegir candidatos",
-     "nota_id": "43835b940246"
-    }
-   ]
-  },
-  {
-   "id": "2116153158099497074",
-   "usuario": "Letra_P",
-   "visto": "2026-11-25T13:32-03:00",
-   "url": "https://twitter.com/Letra_P/status/2116153158099497074",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Tepp y Monteverde faltaron a la mesa Axel 2027 en Rosario y hacen equilibrio entre Kicillof y Massa",
-     "nota_id": "b7b5b1651ce6"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Tepp y Monteverde faltaron a la mesa Axel 2027 en Rosario y hacen equilibrio entre entre Kicillof y Massa",
-     "nota_id": "d41263f5e6e7"
-    }
-   ]
-  },
-  {
-   "id": "2122739058560376835",
-   "usuario": "Letra_P",
-   "visto": "2026-11-25T13:32-03:00",
-   "url": "https://twitter.com/Letra_P/status/2122739058560376835",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Tepp y Monteverde faltaron a la mesa Axel 2027 en Rosario y hacen equilibrio entre Kicillof y Massa",
-     "nota_id": "b7b5b1651ce6"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Tepp y Monteverde faltaron a la mesa Axel 2027 en Rosario y hacen equilibrio entre entre Kicillof y Massa",
-     "nota_id": "d41263f5e6e7"
     }
    ]
   }
