@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-02T17:26-03:00",
- "total": 81,
+ "generado": "2026-12-02T20:10-03:00",
+ "total": 83,
  "tuits": [
+  {
+   "id": "2128218758120636491",
+   "usuario": "CamaraAceites",
+   "visto": "2026-12-02T20:10-03:00",
+   "url": "https://twitter.com/CamaraAceites/status/2128218758120636491",
+   "citado_en": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
+     "nota_id": "f6d76c7bd340"
+    }
+   ]
+  },
+  {
+   "id": "2128108185080774838",
+   "usuario": "juanmmena",
+   "visto": "2026-12-02T20:10-03:00",
+   "url": "https://twitter.com/juanmmena/status/2128108185080774838",
+   "citado_en": [
+    {
+     "medio": "La Política Online",
+     "titulo": "La Cámpora presiona a Magario para que apruebe la ley contra las apuestas online",
+     "nota_id": "d2c98ef2fe70"
+    }
+   ]
+  },
+  {
+   "id": "2128171274702832097",
+   "usuario": "RubenEslaiman",
+   "visto": "2026-12-02T20:10-03:00",
+   "url": "https://twitter.com/RubenEslaiman/status/2128171274702832097",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "El Frente Renovador desempolvó un video de Massa con el empresario que repartió $350 millones",
+     "nota_id": "04500556a115"
+    }
+   ]
+  },
   {
    "id": "2128194991855935663",
    "usuario": "clarincom",
@@ -1589,19 +1628,6 @@
      "medio": "Diagonales",
      "titulo": "Desde el Frente Renovador postulan a Massa: “Es el único tipo que de verdad puede ordenar el país”",
      "nota_id": "d64309f75c82"
-    }
-   ]
-  },
-  {
-   "id": "2123365746730229760",
-   "usuario": "SebasGalmarini",
-   "visto": "2026-11-25T18:19-03:00",
-   "url": "https://twitter.com/SebasGalmarini/status/2123365746730229760",
-   "citado_en": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Sebastián Galmarini apuntó contra Patricia Bullrich por la reforma electoral: \"Solo hay que ver lo que decían hace poquito tiempo…\"",
-     "nota_id": "458ee4c5ad2a"
     }
    ]
   }
