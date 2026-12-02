@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02T00:40-03:00",
- "total": 89,
+ "generado": "2026-12-02T03:31-03:00",
+ "total": 87,
  "tuits": [
   {
    "id": "1978059508573225226",
@@ -52,6 +52,11 @@
    "visto": "2026-12-01T22:01-03:00",
    "url": "https://twitter.com/EstebanPaulon/status/2127740246762672522",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
+     "nota_id": "55fe8aaa99d6"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
@@ -1700,67 +1705,6 @@
      "medio": "La Noticia 1",
      "titulo": "\"Le roban al consumidor\": Rasquetti cruzó a las petroleras y defendió su proyecto para regular los aumentos",
      "nota_id": "5cad66ac8660"
-    }
-   ]
-  },
-  {
-   "id": "2125311205304619023",
-   "usuario": "alferdez",
-   "visto": "2026-11-25T03:20-03:00",
-   "url": "https://twitter.com/alferdez/status/2125311205304619023",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "La oposición disparó contra el Gobierno Nacional tras confirmarse la recesión técnica: \"Los bobos de Wall Street\"",
-     "nota_id": "b5e9c71c25f9"
-    }
-   ]
-  },
-  {
-   "id": "1552810853895835648",
-   "usuario": "UrtubeyJM",
-   "visto": "2026-11-25T01:34-03:00",
-   "url": "https://twitter.com/UrtubeyJM/status/1552810853895835648",
-   "citado_en": [
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "\"Peña Peronista\": se reunieron 70 dirigentes de la provincia cercanos a Juntos por el Cambio",
-     "nota_id": "8267ee935600"
     }
    ]
   }
