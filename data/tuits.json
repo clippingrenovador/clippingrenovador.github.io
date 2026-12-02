@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-02T15:15-03:00",
- "total": 82,
+ "generado": "2026-12-02T17:26-03:00",
+ "total": 81,
  "tuits": [
+  {
+   "id": "2128194991855935663",
+   "usuario": "clarincom",
+   "visto": "2026-12-02T17:26-03:00",
+   "url": "https://twitter.com/clarincom/status/2128194991855935663",
+   "citado_en": [
+    {
+     "medio": "Agencia NOVA",
+     "titulo": "Sin PASO y sin \"dedo\": La feroz danza de alternativas del peronismo para elegir candidato en 2027",
+     "nota_id": "950750f12dd1"
+    }
+   ]
+  },
   {
    "id": "2051985541948637186",
    "usuario": "somoscorta",
@@ -1589,67 +1602,6 @@
      "medio": "La Noticia Web",
      "titulo": "Sebastián Galmarini apuntó contra Patricia Bullrich por la reforma electoral: \"Solo hay que ver lo que decían hace poquito tiempo…\"",
      "nota_id": "458ee4c5ad2a"
-    }
-   ]
-  },
-  {
-   "id": "2125602950781219047",
-   "usuario": "apepe_bahia",
-   "visto": "2026-11-25T17:17-03:00",
-   "url": "https://twitter.com/apepe_bahia/status/2125602950781219047",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Kicillof suma: durante un acto en Bahía Blanca, Susbielles bendijo la carrera presidencial del gobernador",
-     "nota_id": "8fbbc3b694c8"
-    }
-   ]
-  },
-  {
-   "id": "2125606492606976185",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-11-25T17:17-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2125606492606976185",
-   "citado_en": [
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "El Papa designó a un cura paranaense en la Jefatura de Protocolo de la Secretaría de Estado del Vaticano",
-     "nota_id": "46151d666fd1"
     }
    ]
   }
