@@ -1,13 +1,44 @@
 {
- "generado": "2026-12-01T20:02-03:00",
- "total": 94,
+ "generado": "2026-12-01T22:01-03:00",
+ "total": 96,
  "tuits": [
+  {
+   "id": "2127383392425570754",
+   "usuario": "BornoroniG",
+   "visto": "2026-12-01T22:01-03:00",
+   "url": "https://twitter.com/BornoroniG/status/2127383392425570754",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Martín Llaryora propuso llamar a su espacio Córdoba Avanza\" y los libertarios respondieron: \"Una copia barata\"",
+     "nota_id": "0678353a341d"
+    }
+   ]
+  },
+  {
+   "id": "2127740246762672522",
+   "usuario": "EstebanPaulon",
+   "visto": "2026-12-01T22:01-03:00",
+   "url": "https://twitter.com/EstebanPaulon/status/2127740246762672522",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
+     "nota_id": "55fe8aaa99d6"
+    }
+   ]
+  },
   {
    "id": "2115869624613163445",
    "usuario": "Letra_P",
    "visto": "2026-12-01T17:32-03:00",
    "url": "https://twitter.com/Letra_P/status/2115869624613163445",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
+    },
     {
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
@@ -26,6 +57,11 @@
    "visto": "2026-12-01T17:32-03:00",
    "url": "https://twitter.com/Letra_P/status/2123212158825631924",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
+     "nota_id": "97057ef4eebf"
+    },
     {
      "medio": "Letra P",
      "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
