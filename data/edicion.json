@@ -1,8 +1,47 @@
 {
- "id": "2026-12-02-06",
- "generado": "2026-12-02T05:33-03:00",
- "hora": "06",
+ "id": "2026-12-02-14",
+ "generado": "2026-12-02T13:39-03:00",
+ "hora": "14",
  "claves": [
+  {
+   "texto": "Según Noticias Argentinas, una encuesta que midió la imagen de nueve dirigentes en la provincia de Buenos Aires registró más rechazo que apoyo para todos ellos.",
+   "fuentes": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/una-encuesta-midio-la-imagen-de-nueve-dirigentes-en-la-provincia-de-buenos-aires--todos-tienen-mas-rechazo-que-apoyo_a6b101116cd9527b1ac5bb958"
+    },
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52426"
+    }
+   ]
+  },
+  {
+   "texto": "Grupo La Provincia informó que el peronismo debate cómo ordenar su interna, con respaldos al gobernador Axel Kicillof y definiciones sobre su sucesión. Según La Voz 90.1, Diputados sesionaría el 15 o 16 de diciembre para tratar la suspensión de las PASO.",
+   "fuentes": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603943/el-peronismo-debate-como-ordenar-su-interna-respaldos-a-kicillof-y-definiciones-"
+    },
+    {
+     "medio": "La voz 90.1",
+     "url": "https://www.lavoz901.com/amp/diputados-sesionar-el-15-16-de-diciembre-para-tratar-la-suspensin-de-las-paso.htm"
+    }
+   ]
+  },
+  {
+   "texto": "En Tigre, la dirigente Micaela Ferraro expresó la expectativa de competir y ser gobierno. Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en el distrito.",
+   "fuentes": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/micaela-ferraro-tenemos-una-gran-expectativa-de-poder-competir-y-ser-gobierno-en-tigre/"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/"
+    }
+   ]
+  },
   {
    "texto": "El Frente Renovador realizó en Olavarría el plenario de cierre de año de su dirigencia, según Infoeme y En Línea Noticias.",
    "fuentes": [
@@ -15,44 +54,197 @@
      "url": "https://enlineanoticias.com.ar/tapa/el-frente-renovador-reunio-a-su-dirigencia-en-olavarria-y-empezo-a-proyectar-el-2027/"
     }
    ]
-  },
-  {
-   "texto": "Según Provincia Noticias, representantes del sector de las apuestas plantearon sus reclamos al gobernador Axel Kicillof en una reunión en la que también se mencionó a Sergio Massa, mientras avanza el debate de la ley de ludopatía en el Senado bonaerense.",
-   "fuentes": [
-    {
-     "medio": "Provincia Noticias",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWVlTUnMybHBXMVp0Z0RDSENDTHV5dFVlcUxURVNnZnplYzhVRzNaTThMZHZLYVFEaHZpTG5XcjJFYmpjdEFzY3BidXhDS3FBbmEzY25zVlJHOTF1elY1MEdlb1Q5WG1pZmVmWkNWSm1nR0tla2t2azFvLW1MdG43UmZrU0dBZFBsaDdSM01Edkd6Qk91M2xOd0pfSENkeENNUF9XXzMtaEtSZWpQaUZGUlVVTW54ZlJZNEQ0UlF0RFhfMDBDUVZRQmJuZXZDN2QyVGtlSjVTczdmTEJjVlBSVURvcEI?oc=5"
-    },
-    {
-     "medio": "Semanario de Junín",
-     "url": "https://semanariodejunin.com.ar/amp/77126/ante-la-presion-de-la-campora-y-el-massismo-magario-convoco-al-senado-para-tratar-la-ley-de-ludopatia/"
-    }
-   ]
-  },
-  {
-   "texto": "Guillermo Michel advirtió sobre el rumbo económico y sostuvo que \"el problema es el riesgo FMI\".",
-   "fuentes": [
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/01/guillermo-michel-advirtio-por-el-rumbo-economico-del-pais-el-problema-no-es-el-riesgo-kuka-el-problema-es-el-riesgo-fmi/"
-    }
-   ]
-  },
-  {
-   "texto": "Distintos medios replicaron la encuesta que ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje.",
-   "fuentes": [
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentinodiario.com.ar/politica/01/12/2026/encuesta-massa-le-ganaria-a-milei-un-balotaje-por-45-a-41/"
-    },
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/1/encuesta-massa-le-ganaria-a-milei-en-un-balotaje-y-crecen-los-votos-1999187.html"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "encuesta-bonaerense-imagen",
+   "titulo": "Encuesta bonaerense: nueve dirigentes con más rechazo que apoyo",
+   "resumen": "Según Noticias Argentinas, una encuesta midió la imagen de nueve dirigentes en la provincia de Buenos Aires y todos registran más rechazo que apoyo. Hoy Rojas replicó el relevamiento, que incluye a Sergio Massa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Una encuesta midió la imagen de nueve dirigentes en la provincia de Buenos Aires: todos tienen más rechazo que apoyo",
+     "url": "https://noticiasargentinas.com/politica/una-encuesta-midio-la-imagen-de-nueve-dirigentes-en-la-provincia-de-buenos-aires--todos-tienen-mas-rechazo-que-apoyo_a6b101116cd9527b1ac5bb958",
+     "fecha": "2026-12-02T10:24-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "HOY ROJAS",
+     "titulo": "Encuesta bonaerense: nueve dirigentes con más rechazo que apoyo",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52426",
+     "fecha": "2026-12-02T12:16-03:00",
+     "dominio": "hoyrojas.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/clarin/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T13:39-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
+   "resumen": "Grupo La Provincia informó que el peronismo debate cómo ordenar su interna, con respaldos a Axel Kicillof y definiciones sobre su sucesión. Infobae había señalado que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna. Según La Voz 90.1, Diputados sesionaría el 15 o 16 de diciembre para tratar la suspensión de las PASO.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "El peronismo debate cómo ordenar su interna: respaldos a Kicillof y definiciones sobre su sucesión",
+     "url": "https://grupolaprovincia.com/amp/603943/el-peronismo-debate-como-ordenar-su-interna-respaldos-a-kicillof-y-definiciones-",
+     "fecha": "2026-12-02T09:37-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El PJ necesita legitimar un candidato para evitar una ruptura y gana consenso la necesidad de una interna",
+     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/",
+     "fecha": "2026-12-01T03:22-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "La voz 90.1",
+     "titulo": "Diputados sesionará el 15 ó 16 de diciembre para tratar la suspensión de las PASO",
+     "url": "https://www.lavoz901.com/amp/diputados-sesionar-el-15-16-de-diciembre-para-tratar-la-suspensin-de-las-paso.htm",
+     "fecha": "2026-12-01T18:40-03:00",
+     "dominio": "lavoz901.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/opinion/seis-superdomingos-peronistas-para-construir-la-argentina-que-viene-aLnqj0q4CWw2",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Diagonales",
+     "url": "https://www.diagonales.com/provincia/kicillof-evalua-mantener-la-paso-provincial-mas-alla-de-lo-que-suceda-a-nivel-nacional_a6b0d88e9c34cf90c9c166b6d",
+     "dominio": "diagonales.com"
+    },
+    {
+     "medio": "Expresión del Sur",
+     "url": "https://expresiondelsur.com.ar/contenido/50262/sin-las-paso-el-peronismo-busca-ordenar-su-interna-y-los-gobernadores-reclaman-u",
+     "dominio": "expresiondelsur.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20583/el-pj-busca-una-cumbre-para-definir-candidaturas-sin-las-paso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/los-4-metodos-que-analiza-el-peronismo-para-definir-a-su-candidato-a-presidente_a6b0d6da7c34cf90c9c12c0aa",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/429948/suspension-de-las-paso-lla-asegura-que-tiene-los-apoyos-para-avanzar-manana-con-el-dictamen-en-diputados.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Aries On Line",
+     "url": "https://ariesonline.com.ar/contenido/218145/lla-acelera-en-diputados-para-dictaminar-manana-la-suspension-de-las-paso",
+     "dominio": "ariesonline.com.ar"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/diputados-realizara-mega-sesion-reforma-electoral-biocombustibles-ley-malvinas_0_8ykKje19Dc.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/borgini-interna-peronista-kicillof-candidato/",
+     "dominio": "diputadosbsas.com.ar"
+    }
+   ],
+   "cantidad_notas": 17,
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "galmarini-tigre",
+   "titulo": "Tigre: Malena Galmarini deslizó una posible candidatura",
+   "resumen": "Zona Norte Diario publicó declaraciones de Micaela Ferraro, quien expresó la expectativa de competir y ser gobierno en Tigre. Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en el distrito; según La Noticia Web, el intendente Julio Zamora respondió con ironía por la polémica de los faroles.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Malena Galmarini",
+    "Micaela Ferraro"
+   ],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Micaela Ferraro: “Tenemos una gran expectativa de poder competir y ser gobierno en Tigre”",
+     "url": "https://www.zonanortediario.com.ar/02/12/2026/micaela-ferraro-tenemos-una-gran-expectativa-de-poder-competir-y-ser-gobierno-en-tigre/",
+     "fecha": "2026-12-02T07:22-03:00",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "Galmarini deslizó una posible candidatura en Tigre",
+     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
+     "fecha": "2026-12-01T15:40-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Cronos noticias",
+     "titulo": "Malena Galmarini puso a la Intendencia de Tigre en la mira y tensiona con Zamora de cara a 2027",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlZFeUwxb3VYbHo2WUdjVDFCY2ZpWmx1RmtQQ0lCMUFGb2hORzlPNDhWb2VJbFMwajdEeERYN1lSMVk3UnRFcG9STjl1Uk5KZ3ZDUmw3azhwa3F2NFBYUlYweHJEQnlkVTgyai1CeWg5Qkp2OHEzU1Q0OXZnTDA1TW5QS1JZS3FTeDRDdDB6SjdVYk93bkI4VG1tano3RUk1MmxCM18zd1BEU2JwRl9wZUJ3cDFUczlIaDhpZ1hObERXa1R4dG50VTdZWTI2QQ?oc=5",
+     "fecha": "2026-11-30T15:06-03:00",
+     "dominio": "infocronos.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-11-30T21:33-03:00"
+  },
   {
    "id": "fr-olavarria",
    "titulo": "El Frente Renovador hizo en Olavarría su plenario de cierre de año",
@@ -298,109 +490,6 @@
    "sumado": "2026-12-01T22:08-03:00"
   },
   {
-   "id": "peronismo-sin-paso",
-   "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
-   "resumen": "Infobae informó que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna; MDZ describió el escenario entre Axel Kicillof, Sergio Massa y Máximo Kirchner como un rompecabezas. En paralelo, La Voz 90.1 informó que Diputados sesionaría el 15 o 16 de diciembre para tratar la suspensión de las PASO, y Contexto Tucumán publicó que La Libertad Avanza asegura tener los apoyos para el dictamen.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "El PJ necesita legitimar un candidato para evitar una ruptura y gana consenso la necesidad de una interna",
-     "url": "https://www.infobae.com/politica/2026/12/01/el-pj-necesita-legitimar-un-candidato-para-evitar-una-ruptura-y-gana-consenso-la-necesidad-de-una-interna/",
-     "fecha": "2026-12-01T03:22-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "El Destape",
-     "titulo": "Crece la expectativa por una cumbre peronista para definir cómo elegir candidatos",
-     "url": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp",
-     "fecha": "2026-12-01T00:06-03:00",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "La voz 90.1",
-     "titulo": "Diputados sesionará el 15 ó 16 de diciembre para tratar la suspensión de las PASO",
-     "url": "https://www.lavoz901.com/amp/diputados-sesionar-el-15-16-de-diciembre-para-tratar-la-suspensin-de-las-paso.htm",
-     "fecha": "2026-12-01T18:40-03:00",
-     "dominio": "lavoz901.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/opinion/seis-superdomingos-peronistas-para-construir-la-argentina-que-viene-aLnqj0q4CWw2",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Urgente24",
-     "url": "https://urgente24.com/actualidad/politica/sin-paso-y-internas-el-peronismo-empieza-discutir-quien-enfrentara-milei-2027-n637751/amp",
-     "dominio": "urgente24.com"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Diagonales",
-     "url": "https://www.diagonales.com/provincia/kicillof-evalua-mantener-la-paso-provincial-mas-alla-de-lo-que-suceda-a-nivel-nacional_a6b0d88e9c34cf90c9c166b6d",
-     "dominio": "diagonales.com"
-    },
-    {
-     "medio": "Expresión del Sur",
-     "url": "https://expresiondelsur.com.ar/contenido/50262/sin-las-paso-el-peronismo-busca-ordenar-su-interna-y-los-gobernadores-reclaman-u",
-     "dominio": "expresiondelsur.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/20583/el-pj-busca-una-cumbre-para-definir-candidaturas-sin-las-paso",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "Bardeo.news",
-     "url": "https://bardeo.news/politica/los-4-metodos-que-analiza-el-peronismo-para-definir-a-su-candidato-a-presidente_a6b0d6da7c34cf90c9c12c0aa",
-     "dominio": "bardeo.news"
-    },
-    {
-     "medio": "Contexto Tucumán",
-     "url": "https://www.contextotucuman.com/nota/429948/suspension-de-las-paso-lla-asegura-que-tiene-los-apoyos-para-avanzar-manana-con-el-dictamen-en-diputados.html",
-     "dominio": "contextotucuman.com"
-    },
-    {
-     "medio": "Aries On Line",
-     "url": "https://ariesonline.com.ar/contenido/218145/lla-acelera-en-diputados-para-dictaminar-manana-la-suspension-de-las-paso",
-     "dominio": "ariesonline.com.ar"
-    },
-    {
-     "medio": "La Voz del Interior",
-     "url": "https://www.lavoz.com.ar/politica/diputados-realizara-mega-sesion-reforma-electoral-biocombustibles-ley-malvinas_0_8ykKje19Dc.html",
-     "dominio": "lavoz.com.ar"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/borgini-interna-peronista-kicillof-candidato/",
-     "dominio": "diputadosbsas.com.ar"
-    }
-   ],
-   "cantidad_notas": 16,
-   "vigente_desde": "2026-12-01T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-22T06:10-03:00"
-  },
-  {
    "id": "chubut-fr-unidad",
    "titulo": "Chubut: el Frente Renovador responde al pedido de unidad de Massa",
    "resumen": "Según FM del Lago Esquel, desde el Frente Renovador señalaron que técnicamente pueden presentar un candidato a gobernador, pero que como partido nacional responden a Sergio Massa, quien les pidió consolidar la unidad.",
@@ -422,43 +511,6 @@
    "vigente_desde": "2026-12-01T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "id": "galmarini-tigre",
-   "titulo": "Tigre: Malena Galmarini deslizó una posible candidatura",
-   "resumen": "Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en Tigre. Cronos señaló que la Intendencia de Tigre está en su mira de cara a 2027, lo que generó tensión con el intendente Julio Zamora; según La Noticia Web, Zamora respondió con ironía por la polémica de los faroles.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Galmarini deslizó una posible candidatura en Tigre",
-     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
-     "fecha": "2026-12-01T15:40-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Cronos noticias",
-     "titulo": "Malena Galmarini puso a la Intendencia de Tigre en la mira y tensiona con Zamora de cara a 2027",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlZFeUwxb3VYbHo2WUdjVDFCY2ZpWmx1RmtQQ0lCMUFGb2hORzlPNDhWb2VJbFMwajdEeERYN1lSMVk3UnRFcG9STjl1Uk5KZ3ZDUmw3azhwa3F2NFBYUlYweHJEQnlkVTgyai1CeWg5Qkp2OHEzU1Q0OXZnTDA1TW5QS1JZS3FTeDRDdDB6SjdVYk93bkI4VG1tano3RUk1MmxCM18zd1BEU2JwRl9wZUJ3cDFUczlIaDhpZ1hObERXa1R4dG50VTdZWTI2QQ?oc=5",
-     "fecha": "2026-11-30T15:06-03:00",
-     "dominio": "infocronos.com.ar"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Tigre: Zamora respondió con ironía a Malena Galmarini por la polémica de los faroles",
-     "url": "https://www.lanoticiaweb.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/",
-     "fecha": "2026-11-30T20:22-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-01T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-30T21:33-03:00"
   },
   {
    "id": "fr-taser",
@@ -596,39 +648,17 @@
    "vigente_desde": "2026-12-01T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "id": "giuliano-licencias",
-   "titulo": "Giuliano: \"Enfermarse nunca debió ser una falta\"",
-   "resumen": "El diputado nacional Diego Giuliano sostuvo, junto a gremios docentes de Santa Fe, que \"enfermarse nunca debió ser una falta\" y que \"el dolor nunca debió castigarse\", según Aire de Santa Fe y Sin Mordaza.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Diego Giuliano"
-   ],
-   "principales": [
-    {
-     "medio": "Aire de Santa Fe",
-     "titulo": "Diego Giuliano: \"Enfermarse nunca debió ser una falta, el dolor nunca debió castigarse\"",
-     "url": "https://www.airedesantafe.com.ar/politica/diego-giuliano-enfermarse-nunca-debio-ser-una-falta-el-dolor-nunca-debio-castigarse-n678690",
-     "fecha": "2026-12-01T10:25-03:00",
-     "dominio": "airedesantafe.com.ar"
-    },
-    {
-     "medio": "Sin Mordaza",
-     "titulo": "Giuliano: \"Enfermarse nunca debió ser una falta, el dolor nunca debió castigarse\"",
-     "url": "https://sinmordaza.com/noticia/527248-giuliano-enfermarse-nunca-debio-ser-una-falta-el-dolor-nunca-debio-castigarse.html",
-     "fecha": "2026-12-01T08:14-03:00",
-     "dominio": "sinmordaza.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-01T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-01T13:39-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2128097664617071068",
+   "autor": "@MichelGuilleOK",
+   "nota": "",
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T13:39-03:00"
+  },
   {
    "url": "https://x.com/felipemromeroo/status/2127956658450210882",
    "autor": "@felipemromeroo",
@@ -644,6 +674,22 @@
    "vigente_desde": "2026-12-02T05:33-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-02T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2127873549402534162",
+   "autor": "@DiegoGiuliano",
+   "nota": "",
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2127853324376670325",
+   "autor": "@felipemromeroo",
+   "nota": "",
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T13:39-03:00"
   },
   {
    "url": "https://x.com/marinadorotea/status/2127826176777269459",
@@ -696,6 +742,17 @@
  ],
  "entrevistas": [
   {
+   "youtube": "EEARqLceQx4",
+   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
+   "canal": "C5N",
+   "fecha_txt": "hace 21 min",
+   "duracion": "5:51",
+   "url": "https://www.youtube.com/watch?v=EEARqLceQx4",
+   "vigente_desde": "2026-12-02T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T13:39-03:00"
+  },
+  {
    "youtube": "JxqoyF4ZGYg",
    "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
    "canal": "Diagonales Stream",
@@ -738,22 +795,11 @@
    "vigente_desde": "2026-12-01T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "youtube": "ElOFP9GCEXg",
-   "titulo": "#HoraPolitica - Lunes 30 de Noviembre - Bloque 3 / Diego Giuliano",
-   "canal": "#HoraPolitica",
-   "fecha_txt": "hace 1 h",
-   "duracion": "11:55",
-   "url": "https://www.youtube.com/watch?v=ElOFP9GCEXg",
-   "vigente_desde": "2026-12-01T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-01T13:39-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 84,
-  "medios": 65,
+  "notas_analizadas": 65,
+  "medios": 58,
   "temas": 12
  }
 }

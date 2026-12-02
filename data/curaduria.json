@@ -1,35 +1,31 @@
 {
- "hora": "06",
- "claves": [
-  {"texto": "El Frente Renovador realizó en Olavarría el plenario de cierre de año de su dirigencia, según Infoeme y En Línea Noticias.", "fuentes": ["e66c7c361564", "18e16b4041f9"]},
-  {"texto": "Según Provincia Noticias, representantes del sector de las apuestas plantearon sus reclamos al gobernador Axel Kicillof en una reunión en la que también se mencionó a Sergio Massa, mientras avanza el debate de la ley de ludopatía en el Senado bonaerense.", "fuentes": ["ba6293256bbc", "7e71af3e7af9"]},
-  {"texto": "Guillermo Michel advirtió sobre el rumbo económico y sostuvo que \"el problema es el riesgo FMI\".", "fuentes": ["219fb1e468a9"]},
-  {"texto": "Distintos medios replicaron la encuesta que ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje.", "fuentes": ["668e282f8a20", "618f2d95cbfc"]}
- ],
- "retirar": [],
- "temas": [
-  {"id": "fr-olavarria", "titulo": "El Frente Renovador hizo en Olavarría su plenario de cierre de año",
-   "resumen": "Según Infoeme, el Frente Renovador realizó en Olavarría el plenario de cierre de año. En Línea Noticias informó que la dirigencia reunida comenzó a proyectar el escenario de 2027.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["e66c7c361564", "18e16b4041f9"], "otras": []},
-  {"id": "ludopatia-senado", "titulo": "Ley de ludopatía: presión del sector de las apuestas y convocatoria al Senado bonaerense",
-   "resumen": "Ante el pedido de La Cámpora y del Frente Renovador, la vicegobernadora Verónica Magario convocó al Senado bonaerense para tratar la ley de ludopatía, según el Semanario de Junín. Provincia Noticias informó que referentes del sector de las apuestas presionaron al gobernador Axel Kicillof en un encuentro en el que también apareció el nombre de Sergio Massa.",
-   "tono": "neutro", "dirigentes": ["Sergio Massa"],
-   "principales": ["7e71af3e7af9", "ba6293256bbc", "e94102c45041"], "otras": ["e8856c4c7f05", "b7fa7b8b0b8c"]},
-  {"id": "golia-chacabuco", "titulo": "Chacabuco: nuevos móviles y Presupuesto 2027 sin aumento de tasas",
-   "resumen": "El intendente de Chacabuco, Darío Golía, presentó nuevos móviles para Seguridad, Tránsito y Desarrollo Social. Cuarto Político informó que el municipio presentó el Presupuesto 2027 y anunció que no aumentará las tasas generales. Golía también recibió a alumnos de tercer grado del Colegio Parroquial, según la Municipalidad.",
-   "tono": "positivo", "dirigentes": ["Darío Golía"],
-   "principales": ["65e23203645e", "8d194606fa25", "4816210746cf"], "otras": ["1db9aecf41b1", "39e02f5b6b26", "e6c3d44c6316", "0d553d21751a"]}
- ],
- "redes": [
-  {"url": "https://x.com/felipemromeroo/status/2127956658450210882", "autor": "@felipemromeroo"},
-  {"url": "https://x.com/MichelGuilleOK/status/2127899744324423799", "autor": "@MichelGuilleOK", "nota": "Respaldo al decano de Famaf tras la colación."},
-  {"url": "https://x.com/marinadorotea/status/2127826176777269459", "autor": "@marinadorotea"},
-  {"url": "https://x.com/DiegoGiuliano/status/2127809692676059606", "autor": "@DiegoGiuliano"},
-  {"url": "https://x.com/MichelGuilleOK/status/2127809338106421546", "autor": "@MichelGuilleOK", "nota": "Reunión con el embajador de China, Wang Wei."},
-  {"url": "https://x.com/DiegoGiuliano/status/2127795862524809469", "autor": "@DiegoGiuliano"},
-  {"url": "https://x.com/RubenEslaiman/status/2127485067253444613", "autor": "@RubenEslaiman"},
-  {"url": "https://x.com/FrenteRenovador/status/2127452068503867579", "autor": "@FrenteRenovador"}
- ],
- "entrevistas": []
+  "hora": "14",
+  "claves": [
+    {"texto": "Según Noticias Argentinas, una encuesta que midió la imagen de nueve dirigentes en la provincia de Buenos Aires registró más rechazo que apoyo para todos ellos.", "fuentes": ["b7f8a553ef1f", "e37a17a6407a"]},
+    {"texto": "Grupo La Provincia informó que el peronismo debate cómo ordenar su interna, con respaldos al gobernador Axel Kicillof y definiciones sobre su sucesión. Según La Voz 90.1, Diputados sesionaría el 15 o 16 de diciembre para tratar la suspensión de las PASO.", "fuentes": ["3da48021e232", "82c2447697ca"]},
+    {"texto": "En Tigre, la dirigente Micaela Ferraro expresó la expectativa de competir y ser gobierno. Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en el distrito.", "fuentes": ["1c3972cb705f", "8d5d7e73cc9e"]},
+    {"texto": "El Frente Renovador realizó en Olavarría el plenario de cierre de año de su dirigencia, según Infoeme y En Línea Noticias.", "fuentes": ["e66c7c361564", "18e16b4041f9"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "encuesta-bonaerense-imagen", "titulo": "Encuesta bonaerense: nueve dirigentes con más rechazo que apoyo",
+     "resumen": "Según Noticias Argentinas, una encuesta midió la imagen de nueve dirigentes en la provincia de Buenos Aires y todos registran más rechazo que apoyo. Hoy Rojas replicó el relevamiento, que incluye a Sergio Massa.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["b7f8a553ef1f", "e37a17a6407a"], "otras": ["0319d0e7d8ef"]},
+    {"id": "peronismo-sin-paso", "titulo": "Sin PASO, el peronismo busca un mecanismo para definir su candidato presidencial",
+     "resumen": "Grupo La Provincia informó que el peronismo debate cómo ordenar su interna, con respaldos a Axel Kicillof y definiciones sobre su sucesión. Infobae había señalado que el PJ necesita legitimar un candidato para evitar una ruptura y que gana consenso la necesidad de una interna. Según La Voz 90.1, Diputados sesionaría el 15 o 16 de diciembre para tratar la suspensión de las PASO.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["3da48021e232", "8b7a5730706a", "82c2447697ca"],
+     "otras": ["62f5d090f0d3", "834b990e1834", "11f4b91eaa8c", "d9acbe6eeab2", "d0cfab3ef82a", "f674d193f60e", "09106476e8cd", "b00c2335e14b", "a2a9f2caea75", "2753583ed97a", "c6dcb7fa41fd", "83124ee24240", "6268a1fb0dfa", "e9bd7a7eb1db"]},
+    {"id": "galmarini-tigre", "titulo": "Tigre: Malena Galmarini deslizó una posible candidatura",
+     "resumen": "Zona Norte Diario publicó declaraciones de Micaela Ferraro, quien expresó la expectativa de competir y ser gobierno en Tigre. Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en el distrito; según La Noticia Web, el intendente Julio Zamora respondió con ironía por la polémica de los faroles.",
+     "tono": "mixto", "dirigentes": ["Malena Galmarini", "Micaela Ferraro"],
+     "principales": ["1c3972cb705f", "8d5d7e73cc9e", "a8b10dacaa65"], "otras": ["44a9e5dbde2e"]}
+  ],
+  "redes": [
+    {"url": "https://x.com/MichelGuilleOK/status/2128097664617071068", "autor": "@MichelGuilleOK"},
+    {"url": "https://x.com/DiegoGiuliano/status/2127873549402534162", "autor": "@DiegoGiuliano"},
+    {"url": "https://x.com/felipemromeroo/status/2127853324376670325", "autor": "@felipemromeroo"}
+  ],
+  "entrevistas": [{"video_id": "EEARqLceQx4"}]
 }
