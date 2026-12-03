@@ -1,13 +1,57 @@
 {
- "generado": "2026-12-02T20:10-03:00",
- "total": 83,
+ "generado": "2026-12-02T22:18-03:00",
+ "total": 85,
  "tuits": [
+  {
+   "id": "2128290106985357640",
+   "usuario": "Canal12web",
+   "visto": "2026-12-02T22:18-03:00",
+   "url": "https://twitter.com/Canal12web/status/2128290106985357640",
+   "citado_en": [
+    {
+     "medio": "Canal 12 Web",
+     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
+     "nota_id": "6582e102ca44"
+    }
+   ]
+  },
+  {
+   "id": "2127533969998528572",
+   "usuario": "El_vengaK",
+   "visto": "2026-12-02T22:18-03:00",
+   "url": "https://twitter.com/El_vengaK/status/2127533969998528572",
+   "citado_en": [
+    {
+     "medio": "La Política Online",
+     "titulo": "El peronismo tantea al decano viral de la Universidad de Córdoba y hay fricciones con el rector",
+     "nota_id": "59ecbfaba061"
+    }
+   ]
+  },
+  {
+   "id": "2127820495009767544",
+   "usuario": "mariadelosamarq",
+   "visto": "2026-12-02T22:18-03:00",
+   "url": "https://twitter.com/mariadelosamarq/status/2127820495009767544",
+   "citado_en": [
+    {
+     "medio": "C5N",
+     "titulo": "Habló el empresario que le dio $1 millón a sus 300 empleados: la historia detrás de la decisión",
+     "nota_id": "aefd84ee93c1"
+    }
+   ]
+  },
   {
    "id": "2128218758120636491",
    "usuario": "CamaraAceites",
    "visto": "2026-12-02T20:10-03:00",
    "url": "https://twitter.com/CamaraAceites/status/2128218758120636491",
    "citado_en": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
+     "nota_id": "f6d76c7bd340"
+    },
     {
      "medio": "NewsDigitales",
      "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
@@ -1615,19 +1659,6 @@
      "medio": "Codigo Baires",
      "titulo": "Garate pidió \"competencia\" en el peronismo",
      "nota_id": "dc4d6f68f2ee"
-    }
-   ]
-  },
-  {
-   "id": "2125629350884036967",
-   "usuario": "diagonalesweb",
-   "visto": "2026-11-25T21:08-03:00",
-   "url": "https://twitter.com/diagonalesweb/status/2125629350884036967",
-   "citado_en": [
-    {
-     "medio": "Diagonales",
-     "titulo": "Desde el Frente Renovador postulan a Massa: “Es el único tipo que de verdad puede ordenar el país”",
-     "nota_id": "d64309f75c82"
     }
    ]
   }
