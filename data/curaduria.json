@@ -1,250 +1,34 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {
-      "texto": "Cecilia Moreau fue reelecta vicepresidenta de la Cámara de Diputados. Advirtió que el Gobierno buscará cerrar el Parlamento y cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura.",
-      "fuentes": [
-        "e99834669d9f",
-        "22c884bedc81",
-        "03ef44455332"
-      ]
-    },
-    {
-      "texto": "Según Perfil, el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia. Letra P informó que el gobernador Axel Kicillof propone una interna abierta para definir la candidatura presidencial del peronismo.",
-      "fuentes": [
-        "c8e3faad8943",
-        "6a825d694ab8"
-      ]
-    },
-    {
-      "texto": "Sergio Massa llega a Misiones con una agenda de reuniones de cara a 2027, según Radio Cataratas y MisionesOpina.",
-      "fuentes": [
-        "87c244561477",
-        "f0271029b3d2"
-      ]
-    },
-    {
-      "texto": "La Política Online informó que La Cámpora presiona a la vicegobernadora Verónica Magario para que se apruebe la ley contra las apuestas online. El ministro de Seguridad bonaerense advirtió que la norma hará crecer el juego clandestino, según InfoPlatense.",
-      "fuentes": [
-        "d2c98ef2fe70",
-        "10056b223fc5"
-      ]
-    }
+    {"texto": "Cecilia Moreau, reelecta vicepresidenta de la Cámara de Diputados, sostuvo que el presidente de la Cámara tiene que cumplir la ley, según El Destape. También cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura.", "fuentes": ["dbf39fbf9495", "22c884bedc81"]},
+    {"texto": "Con el dictamen firmado, la Cámara de Diputados votará la suspensión de las PASO el 16 de diciembre, según Diario Río Negro. Letra P informó que el gobernador Axel Kicillof propone una interna abierta para definir la candidatura presidencial del peronismo.", "fuentes": ["9a9071092794", "6a825d694ab8"]},
+    {"texto": "Infobae informó que un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo. El municipio recibirá el 10 de diciembre las llaves de la casa de Raúl Alfonsín, según Página|12.", "fuentes": ["8c01b92d2e22", "d15ed176f064"]},
+    {"texto": "Sergio Massa llega a Misiones con una agenda de reuniones de cara a 2027, según Radio Cataratas.", "fuentes": ["87c244561477"]}
   ],
   "retirar": [],
   "temas": [
-    {
-      "id": "moreau-vicepresidencia-diputados",
-      "titulo": "Cecilia Moreau, reelecta vicepresidenta de Diputados, advirtió que el Gobierno busca \"cerrar el Parlamento\"",
-      "resumen": "En la sesión preparatoria, Martín Menem fue reelecto presidente de la Cámara de Diputados y Cecilia Moreau fue reelecta vicepresidenta. Moreau advirtió que el Gobierno buscará cerrar el Parlamento y, según Infobae, cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura. La Política Online y Diario Río Negro informaron sospechas de un canje de lugares en la Magistratura por votos para la ley de Biocombustibles.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Cecilia Moreau"
-      ],
-      "principales": [
-        "22c884bedc81",
-        "03ef44455332",
-        "e99834669d9f"
-      ],
-      "otras": [
-        "0e48074a740b",
-        "e1f23308dc28",
-        "57f4d3eae0a9",
-        "13faf10da2a5",
-        "1d3a7fb1438f",
-        "e09c811f9353",
-        "0d988f4d03ca",
-        "297a6ac59217",
-        "321b34fea084",
-        "835db2114b6e",
-        "3755cc5b77ac",
-        "a5c478963da5"
-      ]
-    },
-    {
-      "id": "peronismo-sin-paso",
-      "titulo": "Dictamen para suspender las PASO y el peronismo busca cómo definir su candidato",
-      "resumen": "Perfil informó que el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia; según La Voz del Interior, contó con el apoyo de Córdoba. Letra P señaló que el gobernador Axel Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo, y Agencia NOVA describió las alternativas en debate. Grupo La Provincia había informado respaldos a Kicillof y definiciones sobre su sucesión.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "c8e3faad8943",
-        "6a825d694ab8",
-        "950750f12dd1"
-      ],
-      "otras": [
-        "75ad5ff40454",
-        "b1ee98225b56",
-        "2ab9825f44e2",
-        "3da48021e232",
-        "8b7a5730706a",
-        "82c2447697ca",
-        "62f5d090f0d3",
-        "834b990e1834",
-        "11f4b91eaa8c",
-        "d9acbe6eeab2"
-      ]
-    },
-    {
-      "id": "massa-misiones",
-      "titulo": "Sergio Massa viaja a Misiones con una agenda de reuniones",
-      "resumen": "Radio Cataratas y MisionesOpina informaron que Sergio Massa llega a Misiones, donde tendrá varias reuniones con miras a 2027.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "87c244561477",
-        "f0271029b3d2"
-      ],
-      "otras": []
-    },
-    {
-      "id": "ludopatia-senado",
-      "titulo": "Ley de apuestas online: presión sobre Magario y advertencia del ministro de Seguridad",
-      "resumen": "La Política Online informó que La Cámpora presiona a la vicegobernadora Verónica Magario para que se apruebe la ley contra las apuestas online. Según InfoPlatense, el ministro de Seguridad bonaerense advirtió que la ley hará crecer el juego clandestino, e Infocielo informó que el radicalismo busca interpelarlo. Ante el pedido de La Cámpora y del Frente Renovador, Magario había convocado al Senado bonaerense para tratar el tema, según el Semanario de Junín.",
-      "tono": "neutro",
-      "dirigentes": [],
-      "principales": [
-        "d2c98ef2fe70",
-        "10056b223fc5",
-        "7e71af3e7af9"
-      ],
-      "otras": [
-        "8b650f36ea9b",
-        "40905a49c361",
-        "ba6293256bbc",
-        "e94102c45041",
-        "e8856c4c7f05",
-        "b7fa7b8b0b8c"
-      ]
-    },
-    {
-      "id": "massa-video-empresario",
-      "titulo": "El Frente Renovador difundió un video de Massa con el empresario que repartió dinero entre sus empleados",
-      "resumen": "Según Código Baires, el Frente Renovador recuperó un video de Sergio Massa con el empresario que repartió 350 millones de pesos entre sus trabajadores. C5N informó que el empresario cordobés le regaló un millón de pesos a cada uno de sus más de 300 empleados para las fiestas.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "04500556a115",
-        "240a48abfe23"
-      ],
-      "otras": []
-    },
-    {
-      "id": "necochea-puerto-quequen",
-      "titulo": "Necochea: el representante municipal en Puerto Quequén será del Frente Renovador",
-      "resumen": "Confirmado Necochea informó que el intendente Rojas confirmó que el representante municipal en Puerto Quequén corresponderá al Frente Renovador.",
-      "tono": "positivo",
-      "dirigentes": [],
-      "principales": [
-        "06dfb7d6a6c1"
-      ],
-      "otras": []
-    },
-    {
-      "id": "encuesta-bonaerense-imagen",
-      "titulo": "Encuesta bonaerense: nueve dirigentes con más rechazo que apoyo",
-      "resumen": "Según Noticias Argentinas, una encuesta midió la imagen de nueve dirigentes en la provincia de Buenos Aires y todos registran más rechazo que apoyo. El relevamiento, que incluye a Sergio Massa, fue replicado por Hoy Rojas, Diario de Cuyo y Diario El Cordillerano.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "b7f8a553ef1f",
-        "ba7071890bb9"
-      ],
-      "otras": [
-        "e37a17a6407a",
-        "bbc783888844",
-        "0319d0e7d8ef"
-      ]
-    },
-    {
-      "id": "fr-taser",
-      "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
-      "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Rubén Eslaiman"
-      ],
-      "principales": [
-        "b05b095b1539",
-        "d04a6601e9a8",
-        "08329dda9fe2"
-      ],
-      "otras": [
-        "644a7c7ac0a4",
-        "6ad37843ecf8",
-        "5ef75a0b8dde",
-        "94cbc55cc0cb",
-        "089c80a4c013",
-        "10a920dcfa39",
-        "cd284b597593",
-        "f27b05ef9064"
-      ]
-    },
-    {
-      "id": "michel-economia",
-      "titulo": "Guillermo Michel: \"El problema es el riesgo FMI\"",
-      "resumen": "Guillermo Michel advirtió por el rumbo económico del país y afirmó que \"el problema no es el riesgo kuka, el problema es el riesgo FMI\", según Infobae. En declaraciones recogidas por El Intransigente, pidió una visión federal para el peronismo y sostuvo que \"dejó de ser un partido nacional\".",
-      "tono": "positivo",
-      "dirigentes": [
-        "Guillermo Michel"
-      ],
-      "principales": [
-        "219fb1e468a9",
-        "85a95ff19ec7"
-      ],
-      "otras": []
-    },
-    {
-      "id": "chubut-fr-unidad",
-      "titulo": "Chubut: el Frente Renovador responde al pedido de unidad de Massa",
-      "resumen": "Según FM del Lago Esquel, desde el Frente Renovador señalaron que técnicamente pueden presentar un candidato a gobernador, pero que como partido nacional responden a Sergio Massa, quien les pidió consolidar la unidad.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "549e5b59f826"
-      ],
-      "otras": []
-    }
+    {"id": "moreau-vicepresidencia-diputados",
+     "titulo": "Cecilia Moreau, reelecta vicepresidenta de Diputados, advirtió que el Gobierno busca \"cerrar el Parlamento\"",
+     "resumen": "En la sesión preparatoria, Martín Menem fue reelecto presidente de la Cámara de Diputados y Cecilia Moreau fue reelecta vicepresidenta. Moreau advirtió que el Gobierno buscará cerrar el Parlamento y, según Infobae, cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura. En declaraciones recogidas por El Destape, sostuvo que el presidente de la Cámara tiene que cumplir la ley.",
+     "tono": "positivo", "dirigentes": ["Cecilia Moreau"],
+     "principales": ["dbf39fbf9495", "22c884bedc81", "03ef44455332"],
+     "otras": ["e99834669d9f", "0e48074a740b", "e1f23308dc28", "57f4d3eae0a9", "13faf10da2a5", "1d3a7fb1438f", "e09c811f9353", "0d988f4d03ca", "297a6ac59217", "321b34fea084", "835db2114b6e", "3755cc5b77ac", "a5c478963da5"]},
+    {"id": "peronismo-sin-paso",
+     "titulo": "Diputados votará la suspensión de las PASO el 16 de diciembre y el peronismo busca cómo definir su candidato",
+     "resumen": "Perfil informó que el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia; según Diario Río Negro, la Cámara lo votará el 16 de diciembre, y La Voz del Interior señaló que contó con el apoyo de Córdoba. Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo, y Agencia NOVA describió las alternativas en debate.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["9a9071092794", "c8e3faad8943", "6a825d694ab8"],
+     "otras": ["950750f12dd1", "75ad5ff40454", "36589d4d6d0c", "c36ffe69a3d9", "b1ee98225b56"]},
+    {"id": "chascomus-democracia",
+     "titulo": "Chascomús: un encuentro por el aniversario de la democracia volverá a reunir al peronismo",
+     "resumen": "Infobae informó que un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo. Según Página|12, el municipio recibirá el 10 de diciembre las llaves de la casa de Raúl Alfonsín, que Infocielo señaló que será convertida en un museo de la democracia.",
+     "tono": "neutro", "dirigentes": ["Javier Gastón"],
+     "principales": ["8c01b92d2e22", "d15ed176f064"],
+     "otras": ["686515873a97"]}
   ],
   "redes": [
-    {
-      "url": "https://x.com/ceciliamoreauok/status/2128232927205159156",
-      "autor": "@ceciliamoreauok",
-      "nota": "Sesión preparatoria y plenario de comisiones en Diputados."
-    },
-    {
-      "url": "https://x.com/DiegoGiuliano/status/2128267482322333708",
-      "autor": "@DiegoGiuliano",
-      "nota": ""
-    },
-    {
-      "url": "https://x.com/RubenEslaiman/status/2128171274702832097",
-      "autor": "@RubenEslaiman",
-      "nota": ""
-    }
+    {"url": "https://x.com/ceciliamoreauok/status/2128302598708928668", "autor": "@ceciliamoreauok", "nota": "Moreau, sobre los estudios que advierten la profundización de la pobreza."}
   ],
-  "entrevistas": [
-    {
-      "video_id": "JxqoyF4ZGYg"
-    },
-    {
-      "video_id": "HfD6qDT0OYo"
-    },
-    {
-      "video_id": "g6M2f6m3bEA"
-    },
-    {
-      "video_id": "ouHwErVCoxo"
-    }
-  ]
+  "entrevistas": []
 }
