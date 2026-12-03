@@ -1,58 +1,250 @@
 {
- "id": "2026-12-03-06",
- "generado": "2026-12-03T06:09-03:00",
- "hora": "06",
+ "id": "2026-12-03-14",
+ "generado": "2026-12-03T13:33-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Cecilia Moreau, reelecta vicepresidenta de la Cámara de Diputados, sostuvo que el presidente de la Cámara tiene que cumplir la ley, según El Destape. También cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura.",
+   "texto": "Sergio Massa llega este jueves a Misiones para reunirse con el gobernador Hugo Passalacqua, con productores y con dirigentes del peronismo, según El Territorio. Revista Códigos enmarcó la visita en su proyección hacia 2027.",
    "fuentes": [
     {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/multimedia/NAWoWuCr164/el-dardo-de-cecilia-moreau-a-los-libertarios-el-presidente-de-la-camara-tiene-que-cumplir-la-ley"
+     "medio": "El Territorio",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/930971-massa-llega-este-jueves-a-misiones-para-reunirse-con-passalacqua-productores-y-dirigentes-del-peronismo"
     },
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/video/politica/cecilia-moreau-cuestiono-los-acuerdos-para-las-designaciones-en-el-consejo-de-la-magistratura/84rRzRSA/"
+     "medio": "Revista Códigos",
+     "url": "https://revistacodigos.com/massa-llega-hoy-a-misiones-y-se-reunira/"
     }
    ]
   },
   {
-   "texto": "Con el dictamen firmado, la Cámara de Diputados votará la suspensión de las PASO el 16 de diciembre, según Diario Río Negro. Letra P informó que el gobernador Axel Kicillof propone una interna abierta para definir la candidatura presidencial del peronismo.",
+   "texto": "Guillermo Michel afirmó que la gente quiere que se vayan Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital.",
+   "fuentes": [
+    {
+     "medio": "Análisis Digital",
+     "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/03/michel-la-gente-quiere-dar-vuelta-la-pagina-que-se-vayan-frigerio-y-milei-y-que-en-2027-haya-otro-gobierno"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado nacional Diego Giuliano defendió el servicio de tren Rosario-Cañada de Gómez y se refirió a 2027 en una entrevista con Radiofónica 100.7.",
+   "fuentes": [
+    {
+     "medio": "Radiofonica 100.7",
+     "url": "https://radiofonica.com/el-tren-te-lo-devuelve-giuliano-defendio-el-servicio-rosario-canada-de-gomez-y-hablo-de-2027/"
+    }
+   ]
+  },
+  {
+   "texto": "Con el dictamen firmado, la Cámara de Diputados votará la suspensión de las PASO el 16 de diciembre, según Diario Río Negro.",
    "fuentes": [
     {
      "medio": "Diario Río Negro",
      "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp"
-    }
-   ]
-  },
-  {
-   "texto": "Infobae informó que un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo. El municipio recibirá el 10 de diciembre las llaves de la casa de Raúl Alfonsín, según Página|12.",
-   "fuentes": [
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/"
-    },
-    {
-     "medio": "Página|12",
-     "url": "https://www.pagina12.com.ar/2026/12/03/chascomus-recibira-las-llaves-de-la-casa-de-alfonsin-el-10-de-diciembre/"
-    }
-   ]
-  },
-  {
-   "texto": "Sergio Massa llega a Misiones con una agenda de reuniones de cara a 2027, según Radio Cataratas.",
-   "fuentes": [
-    {
-     "medio": "Radio Cataratas",
-     "url": "https://radiocataratas.com/2026/12/02/sergio-massa-llega-a-misiones-con-una-agenda-de-reuniones-de-cara-a-2027/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "massa-misiones",
+   "titulo": "Sergio Massa llega a Misiones para reunirse con Passalacqua y productores",
+   "resumen": "Sergio Massa llega este jueves a Misiones para reunirse con el gobernador Hugo Passalacqua, productores y dirigentes del peronismo, según El Territorio y Canal Doce. Revista Códigos ubicó la visita en el marco de su proyección hacia 2027. NEA HOY informó que Passalacqua amplía su armado político con radicales y peronistas frente a La Libertad Avanza.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Territorio",
+     "titulo": "Massa llega este jueves a Misiones para reunirse con Passalacqua, productores y dirigentes del peronismo",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/930971-massa-llega-este-jueves-a-misiones-para-reunirse-con-passalacqua-productores-y-dirigentes-del-peronismo",
+     "fecha": "2026-12-03T08:55-03:00",
+     "dominio": "elterritorio.com.ar"
+    },
+    {
+     "medio": "Canal Doce Misiones",
+     "titulo": "Sergio Massa llega a Misiones para reunirse con Passalacqua y sectores productivos",
+     "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/sergio-massa-en-misiones-2026",
+     "fecha": "2026-12-03T10:08-03:00",
+     "dominio": "canal12misiones.com"
+    },
+    {
+     "medio": "Revista Códigos",
+     "titulo": "Massa llega hoy a Misiones y se reunirá con Passalacqua en medio de su proyección hacia 2027",
+     "url": "https://revistacodigos.com/massa-llega-hoy-a-misiones-y-se-reunira/",
+     "fecha": "2026-12-03T09:53-03:00",
+     "dominio": "revistacodigos.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "noticiasd.com",
+     "url": "https://noticiasd.com/argentina/misiones/sergio-massa-visita-misiones-y-se-reunira-con-passalacqua-y-productores-201347023",
+     "dominio": "noticiasd.com"
+    },
+    {
+     "medio": "Radio Cataratas",
+     "url": "https://radiocataratas.com/2026/12/02/sergio-massa-llega-a-misiones-con-una-agenda-de-reuniones-de-cara-a-2027/",
+     "dominio": "radiocataratas.com"
+    },
+    {
+     "medio": "MisionesOpina",
+     "url": "https://www.misionesopina.com.ar/massa-llega-a-misiones-y-tendra-varias-reuniones-con-miras-a-2027/",
+     "dominio": "misionesopina.com.ar"
+    },
+    {
+     "medio": "NEA HOY",
+     "url": "https://neahoy.com/2026/12/03/passalacqua-amplia-su-armado-politico-con-radicales-peronistas-y-martin-arjol-frente-a-la-libertad-avanza/",
+     "dominio": "neahoy.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T22:10-03:00"
+  },
+  {
+   "id": "michel-economia",
+   "titulo": "Guillermo Michel: \"La gente quiere dar vuelta la página\"",
+   "resumen": "Guillermo Michel sostuvo que la gente quiere que se vayan el gobernador Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital. Antes había advertido por el rumbo económico y afirmó que \"el problema es el riesgo FMI\", según Infobae.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Análisis Digital",
+     "titulo": "Michel: “La gente quiere dar vuelta la página, que se vayan Frigerio y Milei y que en 2027 haya otro gobierno”",
+     "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/03/michel-la-gente-quiere-dar-vuelta-la-pagina-que-se-vayan-frigerio-y-milei-y-que-en-2027-haya-otro-gobierno",
+     "fecha": "2026-12-03T12:36-03:00",
+     "dominio": "analisisdigital.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Guillermo Michel advirtió por el rumbo económico del país: “El problema no es el riesgo kuka, el problema es el riesgo FMI”",
+     "url": "https://www.infobae.com/politica/2026/12/01/guillermo-michel-advirtio-por-el-rumbo-economico-del-pais-el-problema-no-es-el-riesgo-kuka-el-problema-es-el-riesgo-fmi/",
+     "fecha": "2026-12-01T18:03-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObU1QLXBaNjQtN1FuRHp6a0NpcjN6YXJIRnR0TUxCOVFmSDhnbjUzc2dWOWpMZ01aRk11eUFKVHo2SEZZYjN0RWQtV210YWN3MlNzWmRpMllUSFluY2thMGNBWHVhdFBtVGRTalJMZkVscVN2Q3pSLVZDaTVCanItaUFvaTB0RUtXVjUtYXE1aFNOemt2Y01aMlRRcFAxdEJnQkpTb1dCVnQ5UU5mLTZNWFJFTQ?oc=5",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-01T22:08-03:00"
+  },
+  {
+   "id": "giuliano-tren-2027",
+   "titulo": "Diego Giuliano defendió el tren Rosario-Cañada de Gómez y habló de 2027",
+   "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano defendió el servicio de tren entre Rosario y Cañada de Gómez y se refirió al escenario de 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "Radiofonica 100.7",
+     "titulo": "«El tren te lo devuelve»: Giuliano defendió el servicio Rosario-Cañada de Gómez y habló de 2027",
+     "url": "https://radiofonica.com/el-tren-te-lo-devuelve-giuliano-defendio-el-servicio-rosario-canada-de-gomez-y-hablo-de-2027/",
+     "fecha": "2026-12-03T12:17-03:00",
+     "dominio": "radiofonica.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
+  },
+  {
+   "id": "massa-video-empresario",
+   "titulo": "El Frente Renovador difundió un video de Massa con el empresario que repartió dinero entre sus empleados",
+   "resumen": "Según Código Baires, el Frente Renovador recuperó un video de Sergio Massa con el empresario cordobés que repartió dinero entre sus trabajadores. C5N informó que le regaló un millón de pesos a cada uno de sus más de 300 empleados, y Data Gremial señaló que el empresario es peronista.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "El Frente Renovador desempolvó un video de Massa con el empresario que repartió $350 millones",
+     "url": "https://www.codigobaires.com.ar/2026-12-02/el-frente-renovador-desempolvo-un-video-de-campana-de-massa-con-el-empresario-que-repartio-350-millones-252199/",
+     "fecha": "2026-12-02T16:55-03:00",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "C5N",
+     "titulo": "Un empresario cordobés le regaló $1 millón a cada uno de sus más de 300 empleados \"para pasar las fiestas\"",
+     "url": "https://www.c5n.com/sociedad/un-empresario-cordobes-le-regalo-1-millon-cada-uno-sus-mas-300-empleados-para-pasar-las-fiestas-n255791/amp",
+     "fecha": "2026-12-01T19:48-03:00",
+     "dominio": "c5n.com"
+    },
+    {
+     "medio": "Data Gremial",
+     "titulo": "El empresario cordobés que repartió $300 millones entre sus trabajadores en reconocimiento a su esfuerzo es peronista",
+     "url": "https://www.datagremial.com/informacion-general/el-empresario-cordobes-que-repartio-300-millones-entre-sus-trabajadores-en-reconocimiento-a-su-esfuerzo-es-peronista-202612311540",
+     "fecha": "2026-12-03T12:10-03:00",
+     "dominio": "datagremial.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-02T22:10-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Darío Golía anunció incentivos para el comercio local",
+   "resumen": "El intendente de Chacabuco, Darío Golía, anunció sorteos y órdenes de compra por 5 millones de pesos para incentivar las compras en comercios locales durante las fiestas, según Diario Democracia. El municipio también participó del tercer foro regional de intendentes en General Alvear.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Golía anunció sorteos y órdenes de compra por $5 millones para incentivar las ventas locales",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/348897-golia-anuncio-sorteos-y-ordenes-de-compra-por-5-mi/",
+     "fecha": "2026-12-03T12:39-03:00",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Chacabuco participó de un foro regional de intendentes en General Alvear",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/348896-chacabuco-participo-de-un-foro-regional-de-intende/",
+     "fecha": "2026-12-03T11:58-03:00",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/golia-anuncio-beneficios-en-compras-locales-por-las-fiestas-sorteos-de-4-televisores-50-pulgadas-y-ordenes-de-compra-por-un-total-de-5-millones-de-pesos/",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/foro-regional-de-intendentes-chacabuco-participo-del-3-encuentro-fricde-en-general-alvear/",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Chacabuquero",
+     "url": "https://www.chacabuquero.com.ar/2026/12/habra-sorteos-para-los-que-compren.html",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
+  },
   {
    "id": "moreau-vicepresidencia-diputados",
    "titulo": "Cecilia Moreau, reelecta vicepresidenta de Diputados, advirtió que el Gobierno busca \"cerrar el Parlamento\"",
@@ -256,36 +448,6 @@
    "sumado": "2026-12-03T06:09-03:00"
   },
   {
-   "id": "massa-misiones",
-   "titulo": "Sergio Massa viaja a Misiones con una agenda de reuniones",
-   "resumen": "Radio Cataratas y MisionesOpina informaron que Sergio Massa llega a Misiones, donde tendrá varias reuniones con miras a 2027.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Radio Cataratas",
-     "titulo": "Sergio Massa llega a Misiones con una agenda de reuniones de cara a 2027",
-     "url": "https://radiocataratas.com/2026/12/02/sergio-massa-llega-a-misiones-con-una-agenda-de-reuniones-de-cara-a-2027/",
-     "fecha": "2026-12-02T17:12-03:00",
-     "dominio": "radiocataratas.com"
-    },
-    {
-     "medio": "MisionesOpina",
-     "titulo": "Massa llega a Misiones y tendrá varias reuniones con miras a 2027",
-     "url": "https://www.misionesopina.com.ar/massa-llega-a-misiones-y-tendra-varias-reuniones-con-miras-a-2027/",
-     "fecha": "2026-12-02T13:41-03:00",
-     "dominio": "misionesopina.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-02T22:10-03:00"
-  },
-  {
    "id": "ludopatia-senado",
    "titulo": "Ley de apuestas online: presión sobre Magario y advertencia del ministro de Seguridad",
    "resumen": "La Política Online informó que La Cámpora presiona a la vicegobernadora Verónica Magario para que se apruebe la ley contra las apuestas online. Según InfoPlatense, el ministro de Seguridad bonaerense advirtió que la ley hará crecer el juego clandestino, e Infocielo informó que el radicalismo busca interpelarlo. Ante el pedido de La Cámpora y del Frente Renovador, Magario había convocado al Senado bonaerense para tratar el tema, según el Semanario de Junín.",
@@ -350,36 +512,6 @@
    "vigente_desde": "2026-12-02T22:10-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-30T21:33-03:00"
-  },
-  {
-   "id": "massa-video-empresario",
-   "titulo": "El Frente Renovador difundió un video de Massa con el empresario que repartió dinero entre sus empleados",
-   "resumen": "Según Código Baires, el Frente Renovador recuperó un video de Sergio Massa con el empresario que repartió 350 millones de pesos entre sus trabajadores. C5N informó que el empresario cordobés le regaló un millón de pesos a cada uno de sus más de 300 empleados para las fiestas.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "El Frente Renovador desempolvó un video de Massa con el empresario que repartió $350 millones",
-     "url": "https://www.codigobaires.com.ar/2026-12-02/el-frente-renovador-desempolvo-un-video-de-campana-de-massa-con-el-empresario-que-repartio-350-millones-252199/",
-     "fecha": "2026-12-02T16:55-03:00",
-     "dominio": "codigobaires.com.ar"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "Un empresario cordobés le regaló $1 millón a cada uno de sus más de 300 empleados \"para pasar las fiestas\"",
-     "url": "https://www.c5n.com/sociedad/un-empresario-cordobes-le-regalo-1-millon-cada-uno-sus-mas-300-empleados-para-pasar-las-fiestas-n255791/amp",
-     "fecha": "2026-12-01T19:48-03:00",
-     "dominio": "c5n.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-02T22:10-03:00"
   },
   {
    "id": "necochea-puerto-quequen",
@@ -525,106 +657,25 @@
    "vigente_desde": "2026-12-02T22:10-03:00",
    "desde_hora": "22",
    "sumado": "2026-11-30T21:33-03:00"
-  },
-  {
-   "id": "michel-economia",
-   "titulo": "Guillermo Michel: \"El problema es el riesgo FMI\"",
-   "resumen": "Guillermo Michel advirtió por el rumbo económico del país y afirmó que \"el problema no es el riesgo kuka, el problema es el riesgo FMI\", según Infobae. En declaraciones recogidas por El Intransigente, pidió una visión federal para el peronismo y sostuvo que \"dejó de ser un partido nacional\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "Guillermo Michel advirtió por el rumbo económico del país: “El problema no es el riesgo kuka, el problema es el riesgo FMI”",
-     "url": "https://www.infobae.com/politica/2026/12/01/guillermo-michel-advirtio-por-el-rumbo-economico-del-pais-el-problema-no-es-el-riesgo-kuka-el-problema-es-el-riesgo-fmi/",
-     "fecha": "2026-12-01T18:03-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Guillermo Michel pidió una visión federal para el peronismo: \"Dejó de ser un partido nacional\"",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObU1QLXBaNjQtN1FuRHp6a0NpcjN6YXJIRnR0TUxCOVFmSDhnbjUzc2dWOWpMZ01aRk11eUFKVHo2SEZZYjN0RWQtV210YWN3MlNzWmRpMllUSFluY2thMGNBWHVhdFBtVGRTalJMZkVscVN2Q3pSLVZDaTVCanItaUFvaTB0RUtXVjUtYXE1aFNOemt2Y01aMlRRcFAxdEJnQkpTb1dCVnQ5UU5mLTZNWFJFTQ?oc=5",
-     "fecha": "2026-12-01T18:50-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "id": "chubut-fr-unidad",
-   "titulo": "Chubut: el Frente Renovador responde al pedido de unidad de Massa",
-   "resumen": "Según FM del Lago Esquel, desde el Frente Renovador señalaron que técnicamente pueden presentar un candidato a gobernador, pero que como partido nacional responden a Sergio Massa, quien les pidió consolidar la unidad.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "FM del Lago Esquel",
-     "titulo": "“Técnicamente podemos presentar un candidato a gobernador, pero como partido político nacional respondemos a Sergio Massa y él nos ha pedido la consolidación de la unidad”",
-     "url": "https://fmdellagoesquel.com.ar/tecnicamente-podemos-presentar-un-candidato-a-gobernador-pero-como-partido-politico-nacional-respondemos-a-sergio-massa-y-el-nos-ha-pedido-la-consolidacion-de-la-unidad/",
-     "fecha": "2026-12-01T13:02-03:00",
-     "dominio": "fmdellagoesquel.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "id": "galmarini-tigre",
-   "titulo": "Tigre: Malena Galmarini deslizó una posible candidatura",
-   "resumen": "Zona Norte Diario publicó declaraciones de Micaela Ferraro, quien expresó la expectativa de competir y ser gobierno en Tigre. Diputados Bonaerenses informó que Malena Galmarini deslizó una posible candidatura en el distrito; según La Noticia Web, el intendente Julio Zamora respondió con ironía por la polémica de los faroles.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Malena Galmarini",
-    "Micaela Ferraro"
-   ],
-   "principales": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "Micaela Ferraro: “Tenemos una gran expectativa de poder competir y ser gobierno en Tigre”",
-     "url": "https://www.zonanortediario.com.ar/02/12/2026/micaela-ferraro-tenemos-una-gran-expectativa-de-poder-competir-y-ser-gobierno-en-tigre/",
-     "fecha": "2026-12-02T07:22-03:00",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Galmarini deslizó una posible candidatura en Tigre",
-     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
-     "fecha": "2026-12-01T15:40-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Cronos noticias",
-     "titulo": "Malena Galmarini puso a la Intendencia de Tigre en la mira y tensiona con Zamora de cara a 2027",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlZFeUwxb3VYbHo2WUdjVDFCY2ZpWmx1RmtQQ0lCMUFGb2hORzlPNDhWb2VJbFMwajdEeERYN1lSMVk3UnRFcG9STjl1Uk5KZ3ZDUmw3azhwa3F2NFBYUlYweHJEQnlkVTgyai1CeWg5Qkp2OHEzU1Q0OXZnTDA1TW5QS1JZS3FTeDRDdDB6SjdVYk93bkI4VG1tano3RUk1MmxCM18zd1BEU2JwRl9wZUJ3cDFUczlIaDhpZ1hObERXa1R4dG50VTdZWTI2QQ?oc=5",
-     "fecha": "2026-11-30T15:06-03:00",
-     "dominio": "infocronos.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-02T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-30T21:33-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/marinadorotea/status/2128471427435331991",
+   "autor": "@marinadorotea",
+   "nota": "Situación de las pymes y propuestas de alivio en el Congreso.",
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2128449586381369545",
+   "autor": "@marinadorotea",
+   "nota": "Sobre la Autopista Presidente Perón.",
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
+  },
   {
    "url": "https://x.com/ceciliamoreauok/status/2128302598708928668",
    "autor": "@ceciliamoreauok",
@@ -632,6 +683,14 @@
    "vigente_desde": "2026-12-03T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-03T06:09-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2128285707168813368",
+   "autor": "@felipemromeroo",
+   "nota": "Cita de Perón sobre la juventud peronista.",
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
   },
   {
    "url": "https://x.com/DiegoGiuliano/status/2128267482322333708",
@@ -683,6 +742,17 @@
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "Bc8ntw2SPVQ",
+   "titulo": "Diego Giuliano, Dip. Nac.: trenes, escuela de oficios, gobernación, y más. Todo en Radiofonica 100.7",
+   "canal": "Radiofonica100.7",
+   "fecha_txt": "hace 57 min",
+   "duracion": "35:14",
+   "url": "https://www.youtube.com/watch?v=Bc8ntw2SPVQ",
+   "vigente_desde": "2026-12-03T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-03T13:33-03:00"
+  },
   {
    "youtube": "JxqoyF4ZGYg",
    "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
@@ -740,8 +810,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 101,
-  "medios": 74,
+  "notas_analizadas": 94,
+  "medios": 69,
   "temas": 12
  }
 }
