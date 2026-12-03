@@ -1,35 +1,40 @@
 {
- "id": "2026-12-02-22",
- "generado": "2026-12-02T22:10-03:00",
- "hora": "22",
+ "id": "2026-12-03-06",
+ "generado": "2026-12-03T05:33-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "Cecilia Moreau fue reelecta vicepresidenta de la Cámara de Diputados. Advirtió que el Gobierno buscará cerrar el Parlamento y cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura.",
+   "texto": "Cecilia Moreau, reelecta vicepresidenta de la Cámara de Diputados, sostuvo que el presidente de la Cámara tiene que cumplir la ley, según El Destape. También advirtió que el Gobierno buscará cerrar el Parlamento.",
    "fuentes": [
     {
-     "medio": "Diario Digital Conclusión",
-     "url": "https://www.conclusion.com.ar/politica/tras-ser-reelecta-como-vicepresidenta-en-diputados-cecilia-moreau-sostuvo-que-trataran-de-cerrar-el-parlamento/12/2026/"
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/multimedia/NAWoWuCr164/el-dardo-de-cecilia-moreau-a-los-libertarios-el-presidente-de-la-camara-tiene-que-cumplir-la-ley"
     },
     {
      "medio": "Infobae",
      "url": "https://www.infobae.com/video/politica/cecilia-moreau-cuestiono-los-acuerdos-para-las-designaciones-en-el-consejo-de-la-magistratura/84rRzRSA/"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176063&id_tiponota=22"
     }
    ]
   },
   {
-   "texto": "Según Perfil, el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia. Letra P informó que el gobernador Axel Kicillof propone una interna abierta para definir la candidatura presidencial del peronismo.",
+   "texto": "Con el dictamen firmado, la Cámara de Diputados votará la suspensión de las PASO el 16 de diciembre, según Diario Río Negro y Perfil.",
    "fuentes": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/"
+    },
     {
      "medio": "Perfil",
      "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q"
-    },
+    }
+   ]
+  },
+  {
+   "texto": "Infobae informó que un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo.",
+   "fuentes": [
     {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp"
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/"
     }
    ]
   },
@@ -45,44 +50,31 @@
      "url": "https://www.misionesopina.com.ar/massa-llega-a-misiones-y-tendra-varias-reuniones-con-miras-a-2027/"
     }
    ]
-  },
-  {
-   "texto": "La Política Online informó que La Cámpora presiona a la vicegobernadora Verónica Magario para que se apruebe la ley contra las apuestas online. El ministro de Seguridad bonaerense advirtió que la norma hará crecer el juego clandestino, según InfoPlatense.",
-   "fuentes": [
-    {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/provincia/la-campora-presiona-a-magario-para-que-apruebe-la-ley-contra-las-apuestas-online/"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/el-ministro-de-seguridad-de-kicillof-advirtio-que-la-ley-de-apuestas-online-hara-crecer-el-juego-clandestino/"
-    }
-   ]
   }
  ],
  "temas": [
   {
    "id": "moreau-vicepresidencia-diputados",
    "titulo": "Cecilia Moreau, reelecta vicepresidenta de Diputados, advirtió que el Gobierno busca \"cerrar el Parlamento\"",
-   "resumen": "En la sesión preparatoria, Martín Menem fue reelecto presidente de la Cámara de Diputados y Cecilia Moreau fue reelecta vicepresidenta. Moreau advirtió que el Gobierno buscará cerrar el Parlamento y, según Infobae, cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura. La Política Online y Diario Río Negro informaron sospechas de un canje de lugares en la Magistratura por votos para la ley de Biocombustibles.",
+   "resumen": "En la sesión preparatoria, Martín Menem fue reelecto presidente de la Cámara de Diputados y Cecilia Moreau fue reelecta vicepresidenta. Moreau advirtió que el Gobierno buscará cerrar el Parlamento y, según El Destape, sostuvo que el presidente de la Cámara tiene que cumplir la ley. Infobae informó que cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura.",
    "tono": "positivo",
    "dirigentes": [
     "Cecilia Moreau"
    ],
    "principales": [
     {
+     "medio": "El Destape",
+     "titulo": "El dardo de Cecilia Moreau a los libertarios: \"El presidente de la Cámara tiene que cumplir la ley\"",
+     "url": "https://www.eldestapeweb.com/multimedia/NAWoWuCr164/el-dardo-de-cecilia-moreau-a-los-libertarios-el-presidente-de-la-camara-tiene-que-cumplir-la-ley",
+     "fecha": "2026-12-03T02:30-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
      "medio": "Infobae",
      "titulo": "Cecilia Moreau cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura",
      "url": "https://www.infobae.com/video/politica/cecilia-moreau-cuestiono-los-acuerdos-para-las-designaciones-en-el-consejo-de-la-magistratura/84rRzRSA/",
      "fecha": "2026-12-02T16:44-03:00",
      "dominio": "infobae.com"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "VIDEO | Cecilia Moreau advirtió que el Gobierno busca \"cerrar el Parlamento\"",
-     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176063&id_tiponota=22",
-     "fecha": "2026-12-02T14:54-03:00",
-     "dominio": "agencianova.com"
     },
     {
      "medio": "Diario Digital Conclusión",
@@ -93,6 +85,11 @@
     }
    ],
    "otras": [
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176063&id_tiponota=22",
+     "dominio": "agencianova.com"
+    },
     {
      "medio": "Diagonales",
      "url": "https://www.diagonales.com/nacion/martin-menem-fue-reelecto-como-presidente-de-diputados-y-el-peronismo-se-quedo-con-la-vice_a6b10761759d8ba7b5a384ee4?output=amp",
@@ -154,43 +151,58 @@
      "dominio": "rionegro.com.ar"
     }
    ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 16,
+   "vigente_desde": "2026-12-03T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-02T22:10-03:00"
   },
   {
    "id": "peronismo-sin-paso",
-   "titulo": "Dictamen para suspender las PASO y el peronismo busca cómo definir su candidato",
-   "resumen": "Perfil informó que el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia; según La Voz del Interior, contó con el apoyo de Córdoba. Letra P señaló que el gobernador Axel Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo, y Agencia NOVA describió las alternativas en debate. Grupo La Provincia había informado respaldos a Kicillof y definiciones sobre su sucesión.",
+   "titulo": "Diputados votará la suspensión de las PASO el 16 de diciembre y el peronismo busca cómo definir su candidato",
+   "resumen": "Perfil informó que el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia; según Diario Río Negro, la Cámara lo votará el 16 de diciembre. Letra P señaló que el gobernador Axel Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo, y Agencia NOVA describió las alternativas en debate.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
+     "medio": "Diario Río Negro",
+     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "fecha": "2026-12-02T22:45-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Diputados: el Gobierno logró firmar dictamen para suspender las PASO y sancionar Ficha Limpia en diciembre",
+     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
+     "fecha": "2026-12-02T21:37-03:00",
+     "dominio": "perfil.com"
+    },
+    {
      "medio": "Perfil",
      "titulo": "Diputados: el Gobierno logró firmar dictamen para suspender las PASO y Ficha Limpia",
      "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
      "fecha": "2026-12-02T18:30-03:00",
      "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Vía País",
+     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
+     "dominio": "viapais.com.ar"
     },
     {
      "medio": "Letra P",
-     "titulo": "Sin PASO, Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo",
      "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
-     "fecha": "2026-12-02T16:15-03:00",
      "dominio": "letrap.com.ar"
     },
     {
      "medio": "Agencia NOVA",
-     "titulo": "Sin PASO y sin \"dedo\": La feroz danza de alternativas del peronismo para elegir candidato en 2027",
      "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
-     "fecha": "2026-12-02T17:00-03:00",
      "dominio": "agencianova.com"
-    }
-   ],
-   "otras": [
+    },
     {
      "medio": "La Voz del Interior",
      "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
@@ -242,10 +254,36 @@
      "dominio": "grupolaprovincia.com"
     }
    ],
-   "cantidad_notas": 13,
-   "vigente_desde": "2026-12-02T22:10-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 16,
+   "vigente_desde": "2026-12-03T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "chascomus-democracia",
+   "titulo": "Chascomús: un encuentro por el aniversario de la democracia volverá a reunir al peronismo",
+   "resumen": "Infobae informó que un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo. La nota menciona a Sergio Massa, Sebastián Galmarini, Guillermo Michel y al intendente Javier Gastón.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa",
+    "Sebastián Galmarini",
+    "Guillermo Michel",
+    "Javier Gastón"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo",
+     "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
+     "fecha": "2026-12-03T03:03-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-03T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-03T05:33-03:00"
   },
   {
    "id": "massa-misiones",
@@ -614,39 +652,17 @@
    "vigente_desde": "2026-12-02T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-11-30T21:33-03:00"
-  },
-  {
-   "id": "fr-olavarria",
-   "titulo": "El Frente Renovador hizo en Olavarría su plenario de cierre de año",
-   "resumen": "Según Infoeme, el Frente Renovador realizó en Olavarría el plenario de cierre de año. En Línea Noticias informó que la dirigencia reunida comenzó a proyectar el escenario de 2027.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infoeme",
-     "titulo": "El Frente Renovador realizó el plenario de cierre de año",
-     "url": "https://www.infoeme.com/informacion-general/2026-12-1-20-25-51-frente-renovador-realizo-su-plenario-de-cierre-de-ano",
-     "fecha": "2026-12-01T20:27-03:00",
-     "dominio": "infoeme.com"
-    },
-    {
-     "medio": "En Linea Noticias",
-     "titulo": "El Frente Renovador reunió a su dirigencia en Olavarría y empezó a proyectar el 2027",
-     "url": "https://enlineanoticias.com.ar/tapa/el-frente-renovador-reunio-a-su-dirigencia-en-olavarria-y-empezo-a-proyectar-el-2027/",
-     "fecha": "2026-12-01T18:02-03:00",
-     "dominio": "enlineanoticias.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-01T22:08-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2128302598708928668",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau cuestiona que el Gobierno priorice la reforma electoral frente a la pobreza.",
+   "vigente_desde": "2026-12-03T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-03T05:33-03:00"
+  },
   {
    "url": "https://x.com/DiegoGiuliano/status/2128267482322333708",
    "autor": "@DiegoGiuliano",
@@ -680,22 +696,6 @@
    "sumado": "2026-12-02T13:39-03:00"
   },
   {
-   "url": "https://x.com/felipemromeroo/status/2127956658450210882",
-   "autor": "@felipemromeroo",
-   "nota": "",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2127899744324423799",
-   "autor": "@MichelGuilleOK",
-   "nota": "Respaldo al decano de Famaf tras la colación.",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
-  },
-  {
    "url": "https://x.com/DiegoGiuliano/status/2127873549402534162",
    "autor": "@DiegoGiuliano",
    "nota": "",
@@ -710,38 +710,6 @@
    "vigente_desde": "2026-12-02T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-02T13:39-03:00"
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2127826176777269459",
-   "autor": "@marinadorotea",
-   "nota": "",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2127809692676059606",
-   "autor": "@DiegoGiuliano",
-   "nota": "",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2127809338106421546",
-   "autor": "@MichelGuilleOK",
-   "nota": "Reunión con el embajador de China, Wang Wei.",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2127795862524809469",
-   "autor": "@DiegoGiuliano",
-   "nota": "",
-   "vigente_desde": "2026-12-02T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-02T05:33-03:00"
   }
  ],
  "entrevistas": [
@@ -802,8 +770,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 79,
-  "medios": 60,
+  "notas_analizadas": 103,
+  "medios": 75,
   "temas": 12
  }
 }
