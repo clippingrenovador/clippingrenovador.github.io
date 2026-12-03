@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-03T09:41-03:00",
- "total": 79,
+ "generado": "2026-12-03T12:52-03:00",
+ "total": 81,
  "tuits": [
+  {
+   "id": "2128186976868184361",
+   "usuario": "LLA_juventudarg",
+   "visto": "2026-12-03T12:52-03:00",
+   "url": "https://twitter.com/LLA_juventudarg/status/2128186976868184361",
+   "citado_en": [
+    {
+     "medio": "Primer Plano Online",
+     "titulo": "El polémico video de Javier Milei golpeando periodistas",
+     "nota_id": "e04712dc4db3"
+    }
+   ]
+  },
+  {
+   "id": "2128278696641376385",
+   "usuario": "SPettovelloOK",
+   "visto": "2026-12-03T12:52-03:00",
+   "url": "https://twitter.com/SPettovelloOK/status/2128278696641376385",
+   "citado_en": [
+    {
+     "medio": "Primer Plano Online",
+     "titulo": "El polémico video de Javier Milei golpeando periodistas",
+     "nota_id": "e04712dc4db3"
+    }
+   ]
+  },
+  {
+   "id": "2118348283240177747",
+   "usuario": "ANDigitalOK",
+   "visto": "2026-12-03T12:52-03:00",
+   "url": "https://twitter.com/ANDigitalOK/status/2118348283240177747",
+   "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "El ranking de imagen de los políticos en Provincia: Karina Milei, al fondo de la tabla",
+     "nota_id": "372f31000aa8"
+    }
+   ]
+  },
   {
    "id": "2128177678205469075",
    "usuario": "adrianmisiones",
@@ -21,6 +60,11 @@
    "visto": "2026-12-02T22:18-03:00",
    "url": "https://twitter.com/Canal12web/status/2128290106985357640",
    "citado_en": [
+    {
+     "medio": "Canal 12 Web",
+     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
+     "nota_id": "6582e102ca44"
+    },
     {
      "medio": "Canal 12 Web",
      "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
@@ -80,6 +124,11 @@
    "visto": "2026-12-02T20:10-03:00",
    "url": "https://twitter.com/CamaraAceites/status/2128218758120636491",
    "citado_en": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
+     "nota_id": "f6d76c7bd340"
+    },
     {
      "medio": "NewsDigitales",
      "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
@@ -1593,19 +1642,6 @@
      "medio": "Letra P",
      "titulo": "Bronca con Tignanelli, a quien acusan de buscar quedarse con una parte del impuesto al juego",
      "nota_id": "dc9787b0a951"
-    }
-   ]
-  },
-  {
-   "id": "2125806872544620810",
-   "usuario": "martinredrado",
-   "visto": "2026-11-26T12:25-03:00",
-   "url": "https://twitter.com/martinredrado/status/2125806872544620810",
-   "citado_en": [
-    {
-     "medio": "La Política Online",
-     "titulo": "Caputo quiere reflotar el swap con China y el peronismo le aconseja: \"Tienen que ir a Beijing a besar las mano",
-     "nota_id": "d3ce0d28ba8f"
     }
    ]
   }
