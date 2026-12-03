@@ -1,7 +1,64 @@
 {
- "generado": "2026-12-03T17:25-03:00",
- "total": 81,
+ "generado": "2026-12-03T20:00-03:00",
+ "total": 80,
  "tuits": [
+  {
+   "id": "2128603779104719252",
+   "usuario": "passalacquaok",
+   "visto": "2026-12-03T20:00-03:00",
+   "url": "https://twitter.com/passalacquaok/status/2128603779104719252",
+   "citado_en": [
+    {
+     "medio": "Revista Códigos",
+     "titulo": "Passalacqua recibió a Sergio Massa con una agenda de diálogo federal",
+     "nota_id": "5d770943155c"
+    }
+   ]
+  },
+  {
+   "id": "2128605995404312647",
+   "usuario": "SergioMassa",
+   "visto": "2026-12-03T20:00-03:00",
+   "url": "https://twitter.com/SergioMassa/status/2128605995404312647",
+   "citado_en": [
+    {
+     "medio": "Primera Edición",
+     "titulo": "Massa respaldó a Passalacqua tras su ruptura con Rovira: “Sin ataduras ni fantasmas”",
+     "nota_id": "79526bd1e7e3"
+    },
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
+     "nota_id": "d2c1bfcb560c"
+    }
+   ]
+  },
+  {
+   "id": "2128606945326338244",
+   "usuario": "mdzol",
+   "visto": "2026-12-03T20:00-03:00",
+   "url": "https://twitter.com/mdzol/status/2128606945326338244",
+   "citado_en": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
+     "nota_id": "d2c1bfcb560c"
+    }
+   ]
+  },
+  {
+   "id": "2098042855784636865",
+   "usuario": "Letra_P",
+   "visto": "2026-12-03T20:00-03:00",
+   "url": "https://twitter.com/Letra_P/status/2098042855784636865",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
+     "nota_id": "631a111532c7"
+    }
+   ]
+  },
   {
    "id": "2128434008992206925",
    "usuario": "passalacquaok",
@@ -12,6 +69,11 @@
      "medio": "Ambito",
      "titulo": "Sergio Massa desembarcó en Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
      "nota_id": "7879ff78a9ee"
+    },
+    {
+     "medio": "DataClave",
+     "titulo": "Massa viajó a Misiones, se reunió con Passalacqua y mantuvo un encuentro con yerbateros",
+     "nota_id": "51d6854eeafe"
     }
    ]
   },
@@ -140,6 +202,11 @@
    "visto": "2026-12-02T22:18-03:00",
    "url": "https://twitter.com/Canal12web/status/2128290106985357640",
    "citado_en": [
+    {
+     "medio": "Canal 12 Web",
+     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
+     "nota_id": "6582e102ca44"
+    },
     {
      "medio": "Canal 12 Web",
      "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
@@ -1422,106 +1489,6 @@
      "medio": "Codigo Baires",
      "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
      "nota_id": "bb895d01949e"
-    }
-   ]
-  },
-  {
-   "id": "2126071697610527007",
-   "usuario": "PatoBullrich",
-   "visto": "2026-11-26T19:18-03:00",
-   "url": "https://twitter.com/PatoBullrich/status/2126071697610527007",
-   "citado_en": [
-    {
-     "medio": "La Noticia 1",
-     "titulo": "Reforma electoral con suspensión de las PASO: El senado le dio media sanción",
-     "nota_id": "523fdbcb6555"
-    }
-   ]
-  },
-  {
-   "id": "2126041305507828024",
-   "usuario": "taniakysha",
-   "visto": "2026-11-26T19:18-03:00",
-   "url": "https://twitter.com/taniakysha/status/2126041305507828024",
-   "citado_en": [
-    {
-     "medio": "NewsDigitales",
-     "titulo": "Sergio Massa pidió una IA argentina en Córdoba: qué había propuesto en 2023",
-     "nota_id": "e7e41659ba7e"
-    }
-   ]
-  },
-  {
-   "id": "2125965203502170563",
-   "usuario": "josenortesosa",
-   "visto": "2026-11-26T18:15-03:00",
-   "url": "https://twitter.com/josenortesosa/status/2125965203502170563",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "José Norte Sosa: \"La reelección de Javier Milei se juega en el bolsillo\"",
-     "nota_id": "2858aaa56716"
-    }
-   ]
-  },
-  {
-   "id": "2102873009858195956",
-   "usuario": "martorano_sonia",
-   "visto": "2026-11-26T18:15-03:00",
-   "url": "https://twitter.com/martorano_sonia/status/2102873009858195956",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Agustín Rossi abraza a Monteverde y confía en que el PJ no le pondrá rivales para la intendencia de Rosario",
-     "nota_id": "13cbab48d85b"
-    }
-   ]
-  },
-  {
-   "id": "2126006878962360445",
-   "usuario": "ceciliamoreauok",
-   "visto": "2026-11-26T18:15-03:00",
-   "url": "https://twitter.com/ceciliamoreauok/status/2126006878962360445",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Diputados: Cecilia Moreau criticó el rechazo al proyecto de endeudamiento familiar",
-     "nota_id": "2c224417cd7b"
     }
    ]
   }
