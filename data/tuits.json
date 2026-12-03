@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T07:04-03:00",
- "total": 80,
+ "generado": "2026-12-03T09:41-03:00",
+ "total": 79,
  "tuits": [
   {
    "id": "2128177678205469075",
@@ -21,6 +21,11 @@
    "visto": "2026-12-02T22:18-03:00",
    "url": "https://twitter.com/Canal12web/status/2128290106985357640",
    "citado_en": [
+    {
+     "medio": "Canal 12 Web",
+     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
+     "nota_id": "6582e102ca44"
+    },
     {
      "medio": "Canal 12 Web",
      "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
@@ -75,6 +80,11 @@
    "visto": "2026-12-02T20:10-03:00",
    "url": "https://twitter.com/CamaraAceites/status/2128218758120636491",
    "citado_en": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
+     "nota_id": "f6d76c7bd340"
+    },
     {
      "medio": "NewsDigitales",
      "titulo": "Con reclamos por las pymes y una polémica, la Ley de Biocombustibles avanzó en Diputados",
@@ -1596,19 +1606,6 @@
      "medio": "La Política Online",
      "titulo": "Caputo quiere reflotar el swap con China y el peronismo le aconseja: \"Tienen que ir a Beijing a besar las mano",
      "nota_id": "d3ce0d28ba8f"
-    }
-   ]
-  },
-  {
-   "id": "2123445929294368788",
-   "usuario": "RossiAgustinOk",
-   "visto": "2026-11-26T08:19-03:00",
-   "url": "https://twitter.com/RossiAgustinOk/status/2123445929294368788",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "El peronismo y el discreto encanto de la ruptura",
-     "nota_id": "c416da7a4152"
     }
    ]
   }
