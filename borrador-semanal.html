@@ -226,13 +226,11 @@ body[data-modo=semanal] .solo-diario{display:none}
 #intro svg{opacity:1}
 #intro .sol{animation:gira 2.2s .5s cubic-bezier(.2,.7,.2,1) both}
 /* Las letras se dibujan: primero el trazo del contorno, después se rellenan */
-#intro svg text{fill:transparent;stroke:var(--crema);stroke-width:1.6px;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traza 1.5s .55s cubic-bezier(.45,0,.25,1) forwards}
-#intro svg text.t2{animation-delay:.95s}
-/* Después del trazo, cada letra se pinta a lo largo de su recorrido, de una punta a la otra, como un pincel
-   (un trazo grueso recortado por la propia letra); todas a la vez, rápido al principio y más lento al final */
-#intro svg text.relleno{fill:transparent;stroke:var(--crema);stroke-width:36px;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:760;stroke-dashoffset:760;animation:pinta 1.7s 2.3s cubic-bezier(.4,.45,.3,1) forwards}
+#intro svg text{fill:var(--crema);fill-opacity:0;stroke:var(--crema);stroke-width:1.6px;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traza 1.5s .55s cubic-bezier(.45,0,.25,1) forwards,rellena 1.1s 1.8s ease-in-out forwards}
+#intro svg text.t2{animation-delay:.95s,2.2s}
+/* Primero se dibuja el contorno de cada letra; después el color aparece de a poco, fundiéndose */
 @keyframes traza{to{stroke-dashoffset:0}}
-@keyframes pinta{0%{stroke-dashoffset:760;fill:transparent}97%{fill:transparent}100%{stroke-dashoffset:0;fill:var(--crema)}}
+@keyframes rellena{from{fill-opacity:0}to{fill-opacity:1;stroke-width:0}}
 #intro .saltar{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:14px;font-weight:600;color:rgba(244,240,228,.75);opacity:0;animation:sube .4s 1s forwards}
 @keyframes sube{to{opacity:1;transform:none}}
 @keyframes abre{to{transform:scaleX(1)}}
@@ -545,14 +543,7 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
   intro.innerHTML='<div class="caja"><span class="hola">'+(semanal?"Bienvenidos al resumen de la semana":"Bienvenidos")+'</span></div><span class="saltar">Tocá para entrar</span>';
   var copia=marca.cloneNode(true);copia.removeAttribute("id");
   copia.querySelectorAll("[id]").forEach(function(n){n.removeAttribute("id");});
-  var textos=copia.querySelectorAll("text"),NS="http://www.w3.org/2000/svg",defs=copia.querySelector("defs");
-  textos.forEach(function(t,k){
-    if(k)t.classList.add("t2");
-    var cp=document.createElementNS(NS,"clipPath");cp.setAttribute("id","forma-"+k);
-    cp.appendChild(t.cloneNode(true));defs.appendChild(cp);
-    var r=t.cloneNode(true);r.setAttribute("class","relleno");r.setAttribute("clip-path","url(#forma-"+k+")");
-    t.parentNode.insertBefore(r,t.nextSibling);
-  });
+  copia.querySelectorAll("text").forEach(function(t,k){if(k)t.classList.add("t2");});
   intro.firstChild.appendChild(copia);
   document.body.appendChild(intro);
   var cerrado=false;
@@ -560,7 +551,7 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
     marca.classList.add("girar");setTimeout(function(){marca.classList.remove("girar");},1300);}
   intro.addEventListener("click",cerrar);intro.addEventListener("touchstart",cerrar,{passive:true});
   document.addEventListener("keydown",cerrar,{once:true});
-  setTimeout(cerrar,4500);
+  setTimeout(cerrar,3800);
 })();
 /* En el celular, tocar el encabezado hace girar los soles */
 document.querySelector(".cabecera").addEventListener("click",function(e){if(e.target.closest("a"))return;var m=document.getElementById("marca");m.classList.add("girar");setTimeout(function(){m.classList.remove("girar");},1300);});
