@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T04:52-03:00",
- "total": 80,
+ "generado": "2026-12-04T06:37-03:00",
+ "total": 79,
  "tuits": [
   {
    "id": "2128471329963724954",
@@ -8,6 +8,11 @@
    "visto": "2026-12-03T22:30-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
+     "nota_id": "91dff7857842"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
@@ -1471,19 +1476,6 @@
      "medio": "La Nación",
      "titulo": "Hugo Passalacqua contó las razones de su ruptura con Carlos Rovira y anunció que irá por la reelección en Misiones",
      "nota_id": "0460691b4b32"
-    }
-   ]
-  },
-  {
-   "id": "2125989168736035323",
-   "usuario": "CarolinaMoises",
-   "visto": "2026-11-27T06:34-03:00",
-   "url": "https://twitter.com/CarolinaMoises/status/2125989168736035323",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Carolina Moisés sacó del temario del Senado el proyecto de Falsas Denuncias",
-     "nota_id": "94255649fc78"
     }
    ]
   }

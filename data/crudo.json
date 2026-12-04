@@ -1,9 +1,40 @@
 {
- "generado": "2026-12-04T04:53-03:00",
- "total": 767,
- "nuevas_ultima_corrida": 22,
+ "generado": "2026-12-04T06:38-03:00",
+ "total": 765,
+ "nuevas_ultima_corrida": 17,
  "errores": [],
  "notas": [
+  {
+   "id": "4c9d90384e03",
+   "titulo": "\"En San Fernando con Perón, ahora con Alfonsín\": Massa se muestra cada vez más activo y tendrá otro acto a su medida en Chascomús el 10 de diciembre",
+   "medio": "Clarín",
+   "medio_url": "https://www.clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGlOSlpsQm8xMHR1WUhvUkVEQ0dzV3pkZ3hWbjY2WE11MjRnSnBmYWpOMXRRMm9ldTdIQ0lfMndVOGpFNk0weHZrcUhzODlSUTBTWWVRSk5QUUUwR19pTmhJVjN4anlHVExYN2o4cE5KUVdQYjBXRF9zR1F1LXlOWlhyWXI4R2w1MFhtSTlRMnU5OUk0ZVUxR3BFU2JzUk1sU0toS3hvenJRVVN3RkRpYW9ueFNmN0lqN0hBSVVLa3FqZ2RLWXQwUGtvQWxMQnRPbTd5WE5CVjNDYmc?oc=5",
+   "fecha": "2026-12-04T06:01-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Sebastián Galmarini\"",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-04T06:36-03:00",
+   "url_original": "https://www.clarin.com/politica/san-fernando-peron-ahora-alfonsin-massa-muestra-vez-activo-acto-medida-chascomus-10-diciembre_0_fmzI962SV7.html",
+   "revisada": true
+  },
+  {
+   "id": "3c7e68d7d151",
+   "titulo": "La pregunta que todos se hacen: ¿Qué hay detrás de la aparición de Stevanato en Los Personajes del Año de Gent",
+   "medio": "Diario Mendoza Today",
+   "medio_url": "https://mendozatoday.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQV9QRnE5a0VLUXlfU1lBRzdtNVVoRjlYRjlSOUZlTFZaaEk3VnRCRWwxYnVkV1VWRTdCRW5PV25Eenh6MW96bUxGYm5RajE2MTUtR1ZXTHZoUkdfM2hMSDBma1dNcG5MdjRZbDhuNkJDWW8xZ1VuNXBXckkwSmwwUmdmZktfUno5YlRJRkdlaDJiOUMxZWNlUDlqOTNSb1I5eTZ6bldZTmUxMDRjaUxEM0poZXBuMmNyUGw1Q1JodG5kdzB6bHFUUURmLW92WXlvNFljOUNwTzVSdXlrVEZhS9IB2gFBVV95cUxOamdUTHFURmF0Q0pCa0l2a252QVlJT3FremphN05fZ1d2UUhhVXRLRFBkUGJHcm5fT3RGV19zMUpUNlFpNTZvcFAtUHhvXzUtd25QZHA0UGZrMHAtbjZTa19pbDFQYXZsa09nN1RVWko0UE1oVVJ2RzNIU1JCVTdzMUNvaV9RSUZ5Ql9FYmNoTk5jTW0xRDBwaVczb0J2bjJHdEdDU20tc3V2RUZTQXlKOThmN2o3clduUmE3Z0VwVWt6Y2o5Uk5Ed0FzcDFNTGo5a3ZPdDNwMzAtUQ?oc=5",
+   "fecha": "2026-12-04T06:00-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-04T06:36-03:00",
+   "url_original": "https://mendozatoday.com.ar/politica/la-pregunta-que-todos-se-hacen-que-hay-detras-de-la-aparicion-de-stevanato-en-los-personajes-del-ano-de-gente/",
+   "revisada": true
+  },
   {
    "id": "ae9c21997319",
    "titulo": "Sin PASO en 2027, el peronismo analiza siete alternativas para elegir candidato y evitar una ruptura",
@@ -28,7 +59,8 @@
    "fecha": "2026-12-04T02:19-03:00",
    "busquedas": [
     "\"Sergio Massa\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "massismo"
    ],
    "visto": "2026-12-04T02:31-03:00",
    "url_original": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
@@ -55,7 +87,8 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPajM2TmZWbFRyVGdvMjZSSmZLc0ZFRndER0pGcThNRzZtS0tzZmNiaDBqa0dob3JxaHJsdWVHSWJsNW5DTTZtTWthVTlDMDh5dV9pRVEzQmxZR0E3d2psTWlISXRzSnhDNGFUdzBzME1jSGN3a2NjSUtlN2gyOHVqdFAwajl5WDFxOERQUWFST0puY2hwWUhlOVRmTjNtcjVIQ3dYUTVn0gG6AUFVX3lxTE9jVkNoeVFxQ2YyenQwVW9XeFlKMWR0VXZrM2llSjJHLXRUQ2lpTGhoUVMtcXRfVFN6NGxGZ0xtY2xCQ3JHRVFGaUZiNlZpVkdiMnlNVTR5ZHNsZmhyd3YtcjYwTnloWG9TMzRlYmZGTWZ0eUh0cnU1elpka1ZrVWItWnNDSUJnTlo0OS1HalVDbVhJSDJZbTNfYm1UekxtVUJ2RE1SOHU4SkhOQkFKa3RFOXl0Ym9LWXdZZw?oc=5",
    "fecha": "2026-12-04T00:06-03:00",
    "busquedas": [
-    "\"Sergio Massa\""
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
    ],
    "visto": "2026-12-04T00:50-03:00",
    "url_original": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
@@ -86,7 +119,8 @@
    "busquedas": [
     "\"Sebastián Galmarini\"",
     "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Frente Renovador\""
    ],
    "visto": "2026-12-04T00:50-03:00",
    "url_original": "https://elfuertediario.com.ar/es-el-acto-en-la-casa-de-raul-alfonsin-infobae-un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
@@ -745,7 +779,9 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GS3VZbjlQUkdHWGZsZjFybFhLaUhHQWkzODFVWTdhc1REcEFqcWpSOGprQURmeWR1b3BQdlk4bVFCbkR6T0F0bnl4YjFfRGFVS0UtZFNQQVhDMzRGVzhWVWZHVUZZWGc?oc=5",
    "fecha": "2026-12-03T18:48-03:00",
    "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Frente Renovador\"",
+    "massismo"
    ],
    "visto": "2026-12-04T04:51-03:00",
    "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52268",
@@ -1768,6 +1804,20 @@
    "revisada": true
   },
   {
+   "id": "9ece5bb77d69",
+   "titulo": "Córdoba logró avanzar con la Ley de Biocombustibles en medio de una polémica política",
+   "medio": "Página|12",
+   "medio_url": "https://www.pagina12.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeW9yUWxnRkUtczNTRW1HaDNTUm9LOUc0Z3lPT1R0M2lPYkFQMXpkTjUta0pBQ2hPMUlLR3hWcml6aDJ4c0FFQ0RjUFNBUEQ4Q0dYZjdrUjlKVGlqel8tc2N4dEZNa0xwcFJIQkhsZ044clV2NkJlbmUweC1WRjB1TE5tV0F3UDNKcHA1OHlGbjB4bmNXbk5UT2FnUFFFT2QyYTVPTkJHczQta1prX0V6SUJEQjdFU0xfVUpLVmIxUkt0TUU?oc=5",
+   "fecha": "2026-12-03T11:32-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-04T06:36-03:00",
+   "url_original": "https://www.pagina12.com.ar/2026/12/03/cordoba-logro-avanzar-con-la-ley-de-biocombustibles-en-medio-de-una-polemica-politica/",
+   "revisada": true
+  },
+  {
    "id": "91677adde69b",
    "titulo": "Empeora la economía familiar y crece el pesimismo electoral",
    "medio": "Impacto Castex",
@@ -1946,6 +1996,20 @@
    ],
    "visto": "2026-12-03T09:39-03:00",
    "url_original": "https://www.losprimeros.tv/politica/polemico-video-libertario-hecho-con-ia--javier-milei-aparece-golpeando-a-periodistas--incluida-una-mujer_a6b11580659d8ba7b5a4217ed",
+   "revisada": true
+  },
+  {
+   "id": "cd672471bc93",
+   "titulo": "Diputados: sospechan que Menem negoció un lugar en la Magistratura a cambio de apoyo a la ley de Biocombustibles",
+   "medio": "Punto Capital Noticias",
+   "medio_url": "https://www.puntocapitalnoticias.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOWlLNWg2RGtWX05rdHpMSHpjSkhNWTk4clNNRE16by1xbXh1a3o3TVBQVWtFMDFBbkJkWHlfSHYxLUx2dDEwSS1jc0RLZ1dLbkZsaEhwU05TNFpCRGp6U3FPeHJURmNDamRiR21ITVhJQ1RseGN0MllIdjdWdXc2T0o2V1htZEFzbkdRdTRGMDFqWW93RDFNNkpKSkJtekdjRktYSHR5OWxvb21kd2RKUEVFQ1BEX0FhcVlVMmEzNXluX1NXVFVNa0VPbUE1Z0dfaVY0OWZYZ3MyYWwxekZEV3EwWQ?oc=5",
+   "fecha": "2026-12-03T08:59-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-04T06:36-03:00",
+   "url_original": "https://www.puntocapitalnoticias.com/diputados-sospechan-que-menem-negocio-un-lugar-en-la-magistratura-a-cambio-de-apoyo-a-la-ley-de-biocombustibles/",
    "revisada": true
   },
   {
@@ -10881,93 +10945,6 @@
    ],
    "visto": "2026-11-27T08:13-03:00",
    "url_original": "https://mediosrioja.com.ar/kicillof-rumbo-al-2027-puentes-con-el-radicalismo-y-cuentas-pendientes-en-el-peronismo/",
-   "revisada": true
-  },
-  {
-   "id": "7e48984395e4",
-   "titulo": "Las 62 Organizaciones activan su agenda política rumbo a 2027 y reciben a Sergio Uñac para debatir el futuro del peronismo",
-   "medio": "DeGremiales.com",
-   "medio_url": "https://www.degremiales.com",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0lXZjlCX25VeTU5X0UtSDNOdUhkU3kwR3BEZzBMVEx3VExIdU9rWGdlNGcxbXh4VzBZbG1CQUtjU2QwcHpwa2xxSDNIWEJsVGx4b2VoMmcwekFLc3pPNzlkbzZybUpNMUd1T3RSYWFSOWROUmxEbnRnUmVEXzVJZXRHdEtnS1BHQmxJbHU4by1DcUlWZ3ZBRzU3NlNqc0hvZGEwUjdUTEQzTDNENFNpOUp3NWladl83SFJ1TThHTENPMU9aWk93OWFaWnFZZFlfd2hWbEJCdU5abEFTUUJyUmVzc2VlQU5kdEZn?oc=5",
-   "fecha": "2026-11-27T06:10-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-27T06:33-03:00",
-   "url_original": "https://www.degremiales.com/Las-62-Organizaciones-activan-su-agenda-politica-rumbo-a-2027-y-reciben-a-Sergio-Unac-para-debatir-el-futuro-del-peronismo-5597",
-   "revisada": true
-  },
-  {
-   "id": "8a4a9a754ff5",
-   "titulo": "Sin PASO, el peronismo acelera la interna y mira una encuesta",
-   "medio": "Impacto Castex",
-   "medio_url": "https://impactocastex.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWU5xMWRfb2I3YkY4YVd5ZnNJLTdzM1dCWm13cXY3OTQ4VlYyQ3ZLOXp3WThuVmhZWFdVcGxBNHJKSHFHN2NEcXM0eWVSM2hWNUs2Qml2U3l3ZDJCM2prQWtIQlJsZkJTd2JGSzdsRFBLTEoyUHlMRkxmZkhQSTVIMkoyZlNqZjY0UjdMUUE3Y2ViR3VTVnJKTmJpZF9uYWY4RUpBa1lGMA?oc=5",
-   "fecha": "2026-11-27T06:00-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "encuesta \"Sergio Massa\"",
-    "encuesta \"Frente Renovador\""
-   ],
-   "visto": "2026-11-27T06:33-03:00",
-   "url_original": "https://impactocastex.com.ar/politica/20189/sin-paso-el-peronismo-acelera-la-interna-y-mira-una-encuesta",
-   "revisada": true
-  },
-  {
-   "id": "1dd2d17c29d7",
-   "titulo": "Qué cambiaría sin las primarias",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1FZaEVraXE2a0JuNi1hVndhWFV1cVJDNTc3MXY3UTFoV2dlbjhUdURWeEhKM3J0cEZpdFdTOUxpMERQajZpNFpVS0lSc1RfYVNLMi1fVzdHSWFjNThaUlNRMFVCaUtBRTJsTGRIRlhKUFRmdEI0NEM1dlBIcm5Ncy1B?oc=5",
-   "fecha": "2026-11-27T05:37-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-27T06:33-03:00",
-   "url_original": "https://www.perfil.com/politica/que-cambiaria-sin-las-primarias-a0OWy3F4YYJ8",
-   "revisada": true
-  },
-  {
-   "id": "dbd94a75fe5f",
-   "titulo": "La recesión es parte del plan",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWDhnWDVqVFZCQUtCVzUtQW9qSkkzYlZuRkRWSHk3WmR4MlAtNUpTTzdLXzdzcllCTXdCZ1d6RE1LVklWU25tRkpHLWs1QlhWMjNaMHZINGo2aGZTRmRJTjFwUGxvV1k3OVQyanNXVjBTUVZsWi1heWR3ZlFVUEU?oc=5",
-   "fecha": "2026-11-27T05:37-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-27T08:13-03:00",
-   "url_original": "https://www.perfil.com/politica/la-recesion-es-parte-del-plan-a6oJD7v8aMia",
-   "revisada": true
-  },
-  {
-   "id": "3e7de866ebdd",
-   "titulo": "Sergio Dolce archivos",
-   "medio": "Parlamentario",
-   "medio_url": "https://www.parlamentario.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OWVTdG5kLVVYQjNRV0FsNXdIS20xeS01YUlEd0J1NlJoczdEUzRnWEhJNE1zdnU1bFlPNUo1cTYzODdFd3RGRFBwRXBTekFpQVJqT20wQnY3VEE?oc=5",
-   "fecha": "2026-11-27T05:00-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-11-27T13:26-03:00",
-   "url_original": "https://www.parlamentario.com/tag/sergio-dolce/",
-   "revisada": true
-  },
-  {
-   "id": "a4c421fcdc06",
-   "titulo": "Emotivo homenaje en Diputados tras el fallecimiento de la madre de un diputado",
-   "medio": "Parlamentario",
-   "medio_url": "https://www.parlamentario.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV3U5OHRIeVV3Y1d1SUs5QlRmRzZrdTRhMDJlYkV4WTNVNWpQWDQzSUJNYlRRMnZnNkI1VlY4S2U2NWtLMHg5MGdCX1ItUHJtcThodEloUi1mNk01WTNJREpSUFhLRVRFaXo3VlgtRm9jNk00X3JReXNUd2ZqTkdvLW9vWlpDcGhoQnpzcEt4QnJRbVNxZ1pLTGdFcE9nY3JiNlNQZkhUQ3hFUXNJQWZONk9KMi0yQnZtLTdfQw?oc=5",
-   "fecha": "2026-11-27T04:57-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-11-27T06:33-03:00",
-   "url_original": "https://www.parlamentario.com/2026/11/27/emotivo-homenaje-en-diputados-tras-el-fallecimiento-de-la-madre-de-un-diputado/",
    "revisada": true
   }
  ]
