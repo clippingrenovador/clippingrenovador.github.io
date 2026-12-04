@@ -1,9 +1,24 @@
 {
- "generado": "2026-12-04T00:53-03:00",
- "total": 764,
- "nuevas_ultima_corrida": 29,
+ "generado": "2026-12-04T02:34-03:00",
+ "total": 762,
+ "nuevas_ultima_corrida": 17,
  "errores": [],
  "notas": [
+  {
+   "id": "28dcb96442ea",
+   "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
+   "medio": "Infobae",
+   "medio_url": "https://www.infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOFJCM0JaSXJXZzliTWN1ZFVYOWtRVHZ1UHVBQWh0MjR0MWZCRHQ4MmJrTVZxM2RDSTNCVTcyRGg4eDV0UE5RVEtjWFdZX0ltTlRqMlR6VkFTU2E5UHFsT0tOLVhjeS1ZR1d4clhPMk1DTzhMYUhyNHlSV1FxSVVKVFVOdDc0RGplVS1WOWhSTENUaW1tcWJrUmVXY2VZSHo1WEJXSm5valh5TjA2aElnVWFRLVE4RG5UaHJldFp2bVFMM1RTTVJjUXROZ25OYmlXQUVVVWFtY9IB8gFBVV95cUxQS210V09mVndJM0VLRzNfVDBaOXZncTdocWh2SE1KNF9LWW1CMmxvR0VUOHBTOVNFR0E1aXNZX2JjV25mVFJJZ2RVcVBRbWtlLTlSdEU1U1I4X3gwX2p6dW5NQWI1ZjJCT3cwdlNEYmhTNkFWcmtqSk9ITk5CcDE0RENaekxlaUVSelRoOFZfOVhkMmpFZlA3SDFiX1Uwb2M3UDhPajREZTg4c1NQZjBJbWtxNEprcGZaVFE0NDBPZFhlX2VFSEQtUTBqRFVaa2MzNG1LUDdTRmllUklBa0NoU1VvUS1xdmdJVmFUaC1RVDh4Zw?oc=5",
+   "fecha": "2026-12-04T02:19-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-04T02:31-03:00",
+   "url_original": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
+   "revisada": true
+  },
   {
    "id": "6c4bf70fe9f5",
    "titulo": "Massa respaldó a Passalacqua en su ruptura con Rovira y cuestionó al “fantasma” que manejaba el poder desde las sombras",
@@ -680,6 +695,20 @@
    "revisada": true
   },
   {
+   "id": "045a129d78d8",
+   "titulo": "La UCA advierte que el gobierno oculta indicadores que darían aún más alta la pobreza",
+   "medio": "La Política Online",
+   "medio_url": "https://www.lapoliticaonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXh3Y0NfTnVrblFxY0xfRF9lUEVtWU1wRGtxblZVZmcyY2tvOVQ4LU0xVnFqd0lITzBPd2JPcGpLWFNPcXVrbFFxWVFGTHhtN0dyX1ByMEpaZ3E5RmtXRVVXQWZWSktCMS1IbWE2Q2VKQzR2VWw0c1ViaEtUVVBwS0RqT2ZzWlhjb0k0X1gzNmxGcE01bmJ5bXByVElZenNEX3BYWXFvbzFxa09LOU1yT0ZyLXp6V2JIVnfSAcoBQVVfeXFMTkwtVnJIZEVFOGtfWnllekhmVTRudWw1aTBHNWJENTdDOXZJT3pHalEza0R0UE5lYkJmWGlrQk9KQzkwOTEzSE5NaXJDd1pHdWRCOHpSWURydFhaMkE3alplTU9UZ2RjX29FZFRtWXZJU2liajU2LTBudjF1QUs5VVptTHRQWkF6YkQwbHp0YzAxX0ZyZV93eXpXMzRSQUNIM1Q1X0U1bF9DRVZIM2wtcEI3cW5wTE0xcXllODdnaHJnR3VxWnBmbVJ6dw?oc=5",
+   "fecha": "2026-12-03T18:38-03:00",
+   "busquedas": [
+    "encuesta \"Frente Renovador\""
+   ],
+   "visto": "2026-12-04T02:32-03:00",
+   "url_original": "https://www.lapoliticaonline.com/politica/en-la-uca-advierten-que-el-gobierno-tiene-indicadores-de-pobreza-que-oculta/",
+   "revisada": true
+  },
+  {
    "id": "2b7e8c6f63ce",
    "titulo": "Sergio Massa salió a respaldar a Hugo Passalacqua en su pelea política con Rovira",
    "medio": "MDZ Online",
@@ -1029,7 +1058,8 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRll3QnZWUXBFX3llRmJIc3BZSG1OWk4tZmFrMVFwVHlKeWM3M0tZM2dmYUVpa2dfRU4tZDhRUzJRWW84UWZZTU1RLWdMaTNoWVAxQWREWnFneEVFN3F3bVI2R21mWi15c2Q4MUVZOUNxTXpWRUk1OFQ5OEFhTFpjWFBkX0FKMWN0VmZ1T2RHSllLdG85Tm52N2FmVEZFSTBZV3RwYmFGVnVKLXUwalJKSTBB0gG3AUFVX3lxTE0wTV8wRVZiSTM1aGxDVUctX2pkTFdESmFCUFp5VlVPY2pQbTRfTU1iNGxmdmMyejBSS0U2QVFzM2YzbmhWUWdsWHZSeFZZWWNzTnFUVVVfVkprMXVtT0hkdTJDLVJoRlJRdlN2bEp4dmFTM0ZoMjhWdjRweW1hMHJlWkZ1TjJoMXYzbWc2ZmIzTmxaWVhPUmVQZG5UUnRiOVhxMnV2dHpfN1djYlRUZDVWRGV4MXRWcw?oc=5",
    "fecha": "2026-12-03T16:03-03:00",
    "busquedas": [
-    "\"Sergio Massa\""
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
    ],
    "visto": "2026-12-03T22:29-03:00",
    "url_original": "https://www.ambito.com/sergio-massa-desembarco-misiones-reunion-hugo-passalacqua-y-encuentro-yerbateros-n6352266",
@@ -1442,6 +1472,20 @@
    "revisada": true
   },
   {
+   "id": "d6073ba01678",
+   "titulo": "La pobreza llegó al 43,4% y subió 7,1 puntos en un año",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2tXNXlPV1dZX3dOc2hBd1JZcDBNR0JtalBtVnRxN0FMSnRWeS1xX3pUVjItd29RZDNMdjFfWTlZNXp2UjVYcGN5TGttcGVSX2xqak9YRnRfNUVwWTBxZnE5NXJUYVhiTlNraFUtTGtCNFI1ZUJLajlWN0pId1BleXZKZkZWaHlLWDV3aTVNcmpMT2xjOFNIWHBYQVNDQQ?oc=5",
+   "fecha": "2026-12-03T13:00-03:00",
+   "busquedas": [
+    "encuesta \"Frente Renovador\""
+   ],
+   "visto": "2026-12-04T02:32-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/20936/la-pobreza-llego-al-43-4-y-subio-7-1-puntos-en-un-ano",
+   "revisada": true
+  },
+  {
    "id": "5bae57245adf",
    "titulo": "Golía anunció sorteos y órdenes de compra por $5 millones para incentivar las ventas locales",
    "medio": "Diario Democracia",
@@ -1788,6 +1832,20 @@
    ],
    "visto": "2026-12-03T12:51-03:00",
    "url_original": "https://www.letrap.com.ar/politica/el-pj-santa-fe-exhibio-su-interna-y-solo-algunas-tribus-acompanaron-la-visita-axel-kicillof-n5428712/amp",
+   "revisada": true
+  },
+  {
+   "id": "4de6c2fd9887",
+   "titulo": "Menem canjeó un lugar en la Magistratura para garantizar la suspensión de las PASO",
+   "medio": "El Ágora Digital",
+   "medio_url": "https://elagora.digital",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk9aeWhkM3ZtWkZDMkdmODNLU0ZUbVFyREVQWUtpbHpXZXNLWWhzU09XYjlWTVRiSFl5Nm1ONEg1S2xna2MwTllXTVpQaVF4eXNvZ3dzZ0VHZXgxSWh6QVNqMGxxUFowYU9LRlV1LWRpNFQxbHNJUEZnSVluM0pkamhEOWFtV2ZOTUxHVzNQV09qNzY4bk9yZElvYmhRRGR0eUhVTG1iekhXTEx6QWJteVNvUGlvZ0d6?oc=5",
+   "fecha": "2026-12-03T09:20-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-04T02:31-03:00",
+   "url_original": "https://elagora.digital/argentina/menem-canjeo-un-lugar-en-la-magistratura-para-garantizar-la-suspension-de-las-paso/",
    "revisada": true
   },
   {
@@ -10838,92 +10896,6 @@
    ],
    "visto": "2026-11-27T09:18-03:00",
    "url_original": "https://www.infobae.com/politica/2026/11/27/consenso-en-el-pj-para-mantener-las-paso-bonaerenses-tras-la-casi-segura-eliminacion-a-nivel-nacional/",
-   "revisada": true
-  },
-  {
-   "id": "a811687eda74",
-   "titulo": "Máximo Kirchner, en clave electoral: “Será un problema para Milei, Kicillof, Massa o Cristina”",
-   "medio": "MDZ Online",
-   "medio_url": "https://www.mdzol.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWdObzM1eFRoejR0c1pfd0k4VEdNWk5EbTJFTWhRVTRFems1TW5HM3VSQ2FnVHdwN2d0SXRmU3JCUzlVLTM3bkZTMi01RllrcGFFOWdzRHhKNk82eGU4RWI2QzJLcGRaT0pRZ0Y1S1ZGeE1vNVNmdmx3dmVVSWFveWV1aFVsX0NxRWxNWExVSWszRUNsMmUtSWp4VldPRzc4MVN6VzdxdElnb083MjVMbEVEU20zWkJWS0twVk5VVmlHRzlMVDVXV2pSaUhiMUwtS1hUOFJjQ3doNkU?oc=5",
-   "fecha": "2026-11-27T02:20-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-27T03:23-03:00",
-   "url_original": "https://www.mdzol.com/politica/2026/11/27/maximo-kirchner-en-clave-electoral-sera-un-problema-para-milei-kicillof-massa-o-cristina-1998241.html",
-   "revisada": true
-  },
-  {
-   "id": "9437ed5e6679",
-   "titulo": "Michel explicó su voto en contra del Presupuesto 2027 y apuntó contra el gobierno: \"está incumpliendo con todas las leyes que se aprueban\"",
-   "medio": "0343.com.ar",
-   "medio_url": "https://0343.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ0tTMnpOVHFhQjFKUldzY0VfNzdYR25GQ2dRTGc4VkstN3lhNldxTUtURHI4dVNTa3NzN1kwRmd5d09DRzFFTDkyUTVlVUtHSGtLc1RyRG1VUUxtYS03bktrek53TWVOY2s3eFhBbTFoNUhZMzM4ZjlJVS0wWkRXdF85X3NOQXpDZzYxRGY2SUdBWTVQbzFzQmVma2dGdEJoUHBqQ3VYaUw1QmxUaHNnQkdOMVVjSW95Y085Z3RTaXV2SFVSMVUtM09oLTA4ZXhJWnBiQkk0eHpDbzBRQnJoMU80c2podlUyM0ZFNGhMUkh4V1liSV92UGp4QWdIZkZPMEVuVEtPajM?oc=5",
-   "fecha": "2026-11-27T02:10-03:00",
-   "busquedas": [
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-27T06:33-03:00",
-   "url_original": "https://0343.com.ar/nacionales/michel-explico-su-voto-en-contra-del-presupuesto-2027-y-apunto-contra-el-gobierno-esta-incumpliendo-con-todas-las-leyes-que-se-aprueban_1795756200",
-   "revisada": true
-  },
-  {
-   "id": "ab9ec5e09f26",
-   "titulo": "Micaela Morán celebró la ley contra la ludopatía: “Se podrá actuar desde el Estado, la sociedad civil y las familias”",
-   "medio": "Parlamentario",
-   "medio_url": "https://www.parlamentario.com",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc3JCNlhuV05hcU5MSGkweXdKSWM3cVFlS1Q5YThEOEFmbVBQcGxMNFRldVVzeWI3NHMzTUx0U3hWNjk3U1NCNEVpaXJJZ1VMbDZnM1pNOFAyLVE3cUtkU3RDakdEeXd3dk96cXcyTE1OTmpfVlp1TFZFMUl5anVyT2psM1gybVlMeWNvR0xoYXVSSXFfWXRaYU9HRXZJMU9fR2xDQ3pPaE5ja2pKZWprYXpFRWxYSm1JYVBLR0xYYzJYekkzem5uSzBRV3NvMUUycklXQmtPR2VZTDBwZVNUTG93R241YVF1VEtJ?oc=5",
-   "fecha": "2026-11-27T02:07-03:00",
-   "busquedas": [
-    "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-27T03:23-03:00",
-   "url_original": "https://www.parlamentario.com/2026/11/27/micaela-moran-celebro-la-ley-contra-la-ludopatia-se-podra-actuar-desde-el-estado-la-sociedad-civil-y-las-familias/",
-   "revisada": true
-  },
-  {
-   "id": "199ba0c423fe",
-   "titulo": "Massa tantea Córdoba y presiona por el apoyo de Llaryora",
-   "medio": "Alfil",
-   "medio_url": "https://diarioalfil.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFFLVTV4WVdWVWJQbGR1aWlBUmtZSzlwUWkxSDJCLXdFNVdYQmVJYThMSXAteHlGbW5WdXhUbmx1NmJoODFRZ2RnZFBtWEpJRkxnM2hwRk5pNHZnYVlEbmZOS0xEOEltdXRsZjRmcjdlb255d1Q3V0JNRHlyTDJCMGx4M0t2a0U0eDlMMWQ4Q3llazJUNUQ4VNIBmAFBVV95cUxORFFLVTV4WVdWVWJQbGR1aWlBUmtZSzlwUWkxSDJCLXdFNVdYQmVJYThMSXAteHlGbW5WdXhUbmx1NmJoODFRZ2RnZFBtWEpJRkxnM2hwRk5pNHZnYVlEbmZOS0xEOEltdXRsZjRmcjdlb255d1Q3V0JNRHlyTDJCMGx4M0t2a0U0eDlMMWQ4Q3llazJUNUQ4VA?oc=5",
-   "fecha": "2026-11-27T01:57-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-27T08:13-03:00",
-   "url_original": "https://diarioalfil.com.ar/amp/24242/massa-tantea-cordoba-y-presiona-por-el-apoyo-de-llaryora",
-   "revisada": true
-  },
-  {
-   "id": "2437b2818bfd",
-   "titulo": "Llaryora redobla su campaña en el interior frente a las crisis en Capital",
-   "medio": "Alfil",
-   "medio_url": "https://diarioalfil.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzh6Sy1lQ0p4c21MYVc0ZmRoVUJSREZDV0tCMVFySXhBZlhSZ0NSYThybmwxNGlTczl0am8tS0tIOVViS3VxMVU3eUhCalp0bVRTc1FxUm9MZUd6a1gtRTBkTXRUZk8ySUVrUTdoUC1WbjZfdzA4c2JQOU5hcHc2NGNiUkpWbFZ2UTJpdUF3NVJnOFAyd2ZzYjBJSzNTeEk0TWFmVThsR1NPWHhBTnI4YUowd2xjYjTSAa8BQVVfeXFMT0NVcG1VVWllXy1ieFdWeExEVmNUcjNJY0l2LTRUQkVtNWtVSjFXb0pEbWFlenJVaVpEdXc2Mldodk9CM3pOSjM3RDlEZTRDS1BmbVhKYWt4cF8tbU1EMmgwZmF0b2s3QWN5d0tiZzY5UVVNaVcwWDEzZFZRZnVGRkhFTnZFLVo4bnJJb0ExTTBvc25pVDFBRmVtZGt3czIxX0Jxa3oyVW1IN3dtOVJLYw?oc=5",
-   "fecha": "2026-11-27T01:55-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-27T19:16-03:00",
-   "url_original": "https://diarioalfil.com.ar/contenido/24240/llaryora-redobla-su-campana-en-el-interior-frente-a-las-crisis-en-capital",
-   "revisada": true
-  },
-  {
-   "id": "a207ef31d5a3",
-   "titulo": "El intendente de Villarino respaldó a Massa para 2027",
-   "medio": "elsello.info",
-   "medio_url": "https://elsello.info",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2NxU29RRjdqRzNsa0dzNi0zWFdKbjBpdVFicVlYcklVWjRPdE5PTXJzME9uVDFEZW5SMnlweWc5YndFdEdJUmNnQjFfTE1odW5WRFBGQUQ3RUJWVVpDT2R3ZFpySEVhYTJSakZWcWhuQ0x0bndIZGljd1JKd1QyRFlJYnJReldKdUQ5YUk5cw?oc=5",
-   "fecha": "2026-11-27T01:04-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-27T01:32-03:00",
-   "url_original": "https://elsello.info/2026/11/27/el-intendente-de-villarino-respaldo-a-massa-para-2027/",
    "revisada": true
   }
  ]
