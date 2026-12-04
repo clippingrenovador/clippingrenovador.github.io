@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-03T20:00-03:00",
- "total": 80,
+ "generado": "2026-12-03T22:30-03:00",
+ "total": 81,
  "tuits": [
+  {
+   "id": "2128471329963724954",
+   "usuario": "ANDigitalOK",
+   "visto": "2026-12-03T22:30-03:00",
+   "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
+   "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
+     "nota_id": "91dff7857842"
+    }
+   ]
+  },
+  {
+   "id": "2128573837293867098",
+   "usuario": "radiolaplata909",
+   "visto": "2026-12-03T22:30-03:00",
+   "url": "https://twitter.com/radiolaplata909/status/2128573837293867098",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Massa salió a jugar en Misiones: respaldó a Passalacqua y apuntó contra el poder de Rovira",
+     "nota_id": "88b6764ccf71"
+    }
+   ]
+  },
   {
    "id": "2128603779104719252",
    "usuario": "passalacquaok",
@@ -30,6 +56,21 @@
      "medio": "NewsDigitales",
      "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
      "nota_id": "d2c1bfcb560c"
+    },
+    {
+     "medio": "dataene.com.ar",
+     "titulo": "Massa respaldó a Passalacqua en Misiones y cuestionó la desregulación",
+     "nota_id": "67faee556661"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sergio Massa respaldó la reelección de Hugo Passalacqua y cuestionó la desregulación",
+     "nota_id": "8a1527e0c4e4"
+    },
+    {
+     "medio": "Ambito",
+     "titulo": "Sergio Massa viajó a Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
+     "nota_id": "1009a76e4c6b"
     }
    ]
   },
@@ -1441,54 +1482,6 @@
      "medio": "La Letra Chica",
      "titulo": "Fuerte enfrentamiento entre Eslaiman y Rovello: “No defiendas a Angelici”",
      "nota_id": "a7aef6ee568d"
-    }
-   ]
-  },
-  {
-   "id": "2126004798709199260",
-   "usuario": "RubenEslaiman",
-   "visto": "2026-11-26T20:18-03:00",
-   "url": "https://twitter.com/RubenEslaiman/status/2126004798709199260",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
-    },
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la ley de apuestas online y Tignanelli reclamó saber quiénes manejan el negocio",
-     "nota_id": "bb895d01949e"
     }
    ]
   }
