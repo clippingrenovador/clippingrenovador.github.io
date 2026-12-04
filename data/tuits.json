@@ -1,13 +1,31 @@
 {
- "generado": "2026-12-04T09:27-03:00",
- "total": 79,
+ "generado": "2026-12-04T11:39-03:00",
+ "total": 78,
  "tuits": [
+  {
+   "id": "2128493841850188032",
+   "usuario": "alfreserramanci",
+   "visto": "2026-12-04T11:39-03:00",
+   "url": "https://twitter.com/alfreserramanci/status/2128493841850188032",
+   "citado_en": [
+    {
+     "medio": "El Ágora Digital",
+     "titulo": "Kicillof es el candidato favorito de la oposición con 30 puntos de diferencia",
+     "nota_id": "4b5096637286"
+    }
+   ]
+  },
   {
    "id": "2128508709722583486",
    "usuario": "RadioDelPlata",
    "visto": "2026-12-04T09:27-03:00",
    "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
    "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
+     "nota_id": "f6df0e0e422f"
+    },
     {
      "medio": "Cuestión Entrerriana",
      "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
@@ -21,6 +39,11 @@
    "visto": "2026-12-03T22:30-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
+     "nota_id": "91dff7857842"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
@@ -140,6 +163,11 @@
      "medio": "Letra P",
      "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
      "nota_id": "631a111532c7"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Sergio Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
+     "nota_id": "b0429399e191"
     }
    ]
   },
@@ -1455,32 +1483,6 @@
      "medio": "Letra P",
      "titulo": "Sergio Massa pasó por Córdoba y le pidió a Martín Llaryora que se encolumne contra Javier Milei",
      "nota_id": "b3615104d63d"
-    }
-   ]
-  },
-  {
-   "id": "2126065402681934321",
-   "usuario": "SofiaVannelli",
-   "visto": "2026-11-27T10:41-03:00",
-   "url": "https://twitter.com/SofiaVannelli/status/2126065402681934321",
-   "citado_en": [
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "IA, empleo y producción: los ejes que Massa sumará al programa peronista",
-     "nota_id": "34a243120da4"
-    }
-   ]
-  },
-  {
-   "id": "2126288789027061996",
-   "usuario": "MariaVaz_Falco",
-   "visto": "2026-11-27T10:41-03:00",
-   "url": "https://twitter.com/MariaVaz_Falco/status/2126288789027061996",
-   "citado_en": [
-    {
-     "medio": "ANDigital",
-     "titulo": "Fuerte mensaje político de Máximo Kirchner: anotó a varios en la carrera electoral",
-     "nota_id": "864ef0dc9730"
     }
    ]
   }
