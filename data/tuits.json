@@ -1,7 +1,98 @@
 {
- "generado": "2026-12-04T16:33-03:00",
- "total": 77,
+ "generado": "2026-12-04T18:14-03:00",
+ "total": 84,
  "tuits": [
+  {
+   "id": "2128608975897665920",
+   "usuario": "radioconvos899",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/radioconvos899/status/2128608975897665920",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cristian Jerónimo defendióel paro de cuatro horas convocado por la CGT y explicó porqué su corta duración",
+     "nota_id": "187cd0fafb68"
+    }
+   ]
+  },
+  {
+   "id": "2128845644173304241",
+   "usuario": "ceciliamoreauok",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/ceciliamoreauok/status/2128845644173304241",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
+     "nota_id": "a7d3ac72689e"
+    }
+   ]
+  },
+  {
+   "id": "2128891287625519292",
+   "usuario": "JMilei",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/JMilei/status/2128891287625519292",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
+     "nota_id": "ee5629812d75"
+    }
+   ]
+  },
+  {
+   "id": "2128849336305868869",
+   "usuario": "JMilei",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/JMilei/status/2128849336305868869",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
+     "nota_id": "ee5629812d75"
+    }
+   ]
+  },
+  {
+   "id": "2128480512255676682",
+   "usuario": "JMilei",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/JMilei/status/2128480512255676682",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
+     "nota_id": "ee5629812d75"
+    }
+   ]
+  },
+  {
+   "id": "2128684691641213155",
+   "usuario": "PJEntreRios",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/PJEntreRios/status/2128684691641213155",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El PJ de Entre Ríos le puso fecha a una interna para dirimir candidaturas: 21 de febrero",
+     "nota_id": "e1b8079b12c5"
+    }
+   ]
+  },
+  {
+   "id": "2128226606703693924",
+   "usuario": "frigeriorogelio",
+   "visto": "2026-12-04T18:14-03:00",
+   "url": "https://twitter.com/frigeriorogelio/status/2128226606703693924",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El PJ de Entre Ríos le puso fecha a una interna para dirimir candidaturas: 21 de febrero",
+     "nota_id": "e1b8079b12c5"
+    }
+   ]
+  },
   {
    "id": "2128843381514076344",
    "usuario": "NAagencia",
@@ -47,6 +138,11 @@
    "visto": "2026-12-04T09:27-03:00",
    "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
    "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
+     "nota_id": "f6df0e0e422f"
+    },
     {
      "medio": "Cuestión Entrerriana",
      "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
@@ -188,6 +284,11 @@
      "medio": "El Cronista",
      "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia de Kicillof para 2027 y los nombres en disputa",
      "nota_id": "1ba2d94d0fdf"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "Elecciones 2027| Un PERONISMO sin PASO: la hipótesis de MASSA, la estrategia de Kicillof y los nombres en disputa",
+     "nota_id": "98f20aba1489"
     }
    ]
   },
