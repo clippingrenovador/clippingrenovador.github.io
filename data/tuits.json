@@ -1,13 +1,31 @@
 {
- "generado": "2026-12-04T08:22-03:00",
+ "generado": "2026-12-04T09:27-03:00",
  "total": 79,
  "tuits": [
+  {
+   "id": "2128508709722583486",
+   "usuario": "RadioDelPlata",
+   "visto": "2026-12-04T09:27-03:00",
+   "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
+   "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
+     "nota_id": "f6df0e0e422f"
+    }
+   ]
+  },
   {
    "id": "2128471329963724954",
    "usuario": "ANDigitalOK",
    "visto": "2026-12-03T22:30-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
+     "nota_id": "91dff7857842"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
@@ -1463,24 +1481,6 @@
      "medio": "ANDigital",
      "titulo": "Fuerte mensaje político de Máximo Kirchner: anotó a varios en la carrera electoral",
      "nota_id": "864ef0dc9730"
-    }
-   ]
-  },
-  {
-   "id": "2126258644987543825",
-   "usuario": "passalacquaok",
-   "visto": "2026-11-27T09:19-03:00",
-   "url": "https://twitter.com/passalacquaok/status/2126258644987543825",
-   "citado_en": [
-    {
-     "medio": "Radio Cataratas",
-     "titulo": "Passalacqua anunció su candidatura a gobernador por el Movimiento por lo que Viene: “Es un paso al frente sin vuelta atrás” – Radio Cataratas",
-     "nota_id": "d1f7d0bef0a5"
-    },
-    {
-     "medio": "La Nación",
-     "titulo": "Hugo Passalacqua contó las razones de su ruptura con Carlos Rovira y anunció que irá por la reelección en Misiones",
-     "nota_id": "0460691b4b32"
     }
    ]
   }
