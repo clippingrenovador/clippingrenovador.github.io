@@ -226,10 +226,13 @@ body[data-modo=semanal] .solo-diario{display:none}
 #intro svg{opacity:1}
 #intro .sol{animation:gira 2.2s .5s cubic-bezier(.2,.7,.2,1) both}
 /* Las letras se dibujan: primero el trazo del contorno, después se rellenan */
-#intro svg text{fill:transparent;stroke:var(--crema);stroke-width:1.6px;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traza 1.5s .55s cubic-bezier(.45,0,.25,1) forwards,rellena .45s 1.85s ease-out forwards}
-#intro svg text:last-of-type{animation-delay:.95s,2.2s}
+#intro svg text{fill:transparent;stroke:var(--crema);stroke-width:1.6px;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:traza 1.5s .55s cubic-bezier(.45,0,.25,1) forwards}
+#intro svg text.t2{animation-delay:.95s}
+/* Después del trazo, el color sube desde abajo hasta llenar cada letra */
+#intro svg text.relleno{stroke:none;stroke-dasharray:none;fill:var(--crema);clip-path:inset(100% 0 0 0);animation:llena .9s 1.85s cubic-bezier(.55,0,.25,1) forwards}
+#intro svg text.relleno.t2{animation-delay:2.25s}
 @keyframes traza{to{stroke-dashoffset:0}}
-@keyframes rellena{to{fill:var(--crema);stroke-width:0}}
+@keyframes llena{to{clip-path:inset(0 0 0 0)}}
 #intro .saltar{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:14px;font-weight:600;color:rgba(244,240,228,.75);opacity:0;animation:sube .4s 1s forwards}
 @keyframes sube{to{opacity:1;transform:none}}
 @keyframes abre{to{transform:scaleX(1)}}
@@ -540,6 +543,12 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
   intro.innerHTML='<div class="caja"><span class="hola">'+(semanal?"Bienvenidos al resumen de la semana":"Bienvenidos")+'</span></div><span class="saltar">Tocá para entrar</span>';
   var copia=marca.cloneNode(true);copia.removeAttribute("id");
   copia.querySelectorAll("[id]").forEach(function(n){n.removeAttribute("id");});
+  var textos=copia.querySelectorAll("text");
+  textos.forEach(function(t,k){
+    if(k)t.classList.add("t2");
+    var r=t.cloneNode(true);r.classList.add("relleno");if(k)r.classList.add("t2");
+    t.parentNode.insertBefore(r,t.nextSibling);
+  });
   intro.firstChild.appendChild(copia);
   document.body.appendChild(intro);
   var cerrado=false;
@@ -547,7 +556,7 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
     marca.classList.add("girar");setTimeout(function(){marca.classList.remove("girar");},1300);}
   intro.addEventListener("click",cerrar);intro.addEventListener("touchstart",cerrar,{passive:true});
   document.addEventListener("keydown",cerrar,{once:true});
-  setTimeout(cerrar,3300);
+  setTimeout(cerrar,3700);
 })();
 /* En el celular, tocar el encabezado hace girar los soles */
 document.querySelector(".cabecera").addEventListener("click",function(e){if(e.target.closest("a"))return;var m=document.getElementById("marca");m.classList.add("girar");setTimeout(function(){m.classList.remove("girar");},1300);});
