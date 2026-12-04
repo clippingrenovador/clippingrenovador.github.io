@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T11:39-03:00",
- "total": 78,
+ "generado": "2026-12-04T13:26-03:00",
+ "total": 76,
  "tuits": [
   {
    "id": "2128493841850188032",
@@ -21,6 +21,11 @@
    "visto": "2026-12-04T09:27-03:00",
    "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
    "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
+     "nota_id": "f6df0e0e422f"
+    },
     {
      "medio": "Cuestión Entrerriana",
      "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
@@ -104,6 +109,11 @@
      "medio": "Revista Códigos",
      "titulo": "Passalacqua recibió a Sergio Massa con una agenda de diálogo federal",
      "nota_id": "5d770943155c"
+    },
+    {
+     "medio": "Ambito",
+     "titulo": "Sergio Massa tendrá una foto política transversal en la casa de Raúl Alfonsín en Chascomús",
+     "nota_id": "9e389cbe26c4"
     }
    ]
   },
@@ -1422,67 +1432,6 @@
      "medio": "NorteOnline",
      "titulo": "Tigre: Malena Galmarini dijo que está pensando “seriamente” en volver a ser candidata a intendenta",
      "nota_id": "36b249a73a0a"
-    }
-   ]
-  },
-  {
-   "id": "2126008086292836863",
-   "usuario": "El_Prensero",
-   "visto": "2026-11-27T12:20-03:00",
-   "url": "https://twitter.com/El_Prensero/status/2126008086292836863",
-   "citado_en": [
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "VIDEO | El lobby empresario ablandó la ley de regulación de ludopatía y apuntan a Angelici",
-     "nota_id": "6669a1156f64"
-    }
-   ]
-  },
-  {
-   "id": "2126043678204449122",
-   "usuario": "Letra_P",
-   "visto": "2026-11-27T12:20-03:00",
-   "url": "https://twitter.com/Letra_P/status/2126043678204449122",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sergio Massa pasó por Córdoba y le pidió a Martín Llaryora que se encolumne contra Javier Milei",
-     "nota_id": "b3615104d63d"
     }
    ]
   }
