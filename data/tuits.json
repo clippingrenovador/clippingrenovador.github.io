@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T22:30-03:00",
- "total": 81,
+ "generado": "2026-12-04T00:52-03:00",
+ "total": 80,
  "tuits": [
   {
    "id": "2128471329963724954",
@@ -8,6 +8,11 @@
    "visto": "2026-12-03T22:30-03:00",
    "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
    "citado_en": [
+    {
+     "medio": "ANDigital",
+     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
+     "nota_id": "91dff7857842"
+    },
     {
      "medio": "ANDigital",
      "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
@@ -1469,19 +1474,6 @@
      "medio": "El Intransigente",
      "titulo": "Carolina Moisés sacó del temario del Senado el proyecto de Falsas Denuncias",
      "nota_id": "94255649fc78"
-    }
-   ]
-  },
-  {
-   "id": "2125998596814479505",
-   "usuario": "pipoaravena",
-   "visto": "2026-11-27T00:23-03:00",
-   "url": "https://twitter.com/pipoaravena/status/2125998596814479505",
-   "citado_en": [
-    {
-     "medio": "La Letra Chica",
-     "titulo": "Fuerte enfrentamiento entre Eslaiman y Rovello: “No defiendas a Angelici”",
-     "nota_id": "a7aef6ee568d"
     }
    ]
   }
