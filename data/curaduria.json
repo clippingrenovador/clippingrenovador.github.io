@@ -1,39 +1,255 @@
 {
-  "hora": "14",
-  "claves": [
-    {"texto": "Sergio Massa llega este jueves a Misiones para reunirse con el gobernador Hugo Passalacqua, con productores y con dirigentes del peronismo, según El Territorio. Revista Códigos enmarcó la visita en su proyección hacia 2027.", "fuentes": ["1ef8afd5e07c", "9b9bb3aabd5b"]},
-    {"texto": "Guillermo Michel afirmó que la gente quiere que se vayan Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital.", "fuentes": ["cb6021c39416"]},
-    {"texto": "El diputado nacional Diego Giuliano defendió el servicio de tren Rosario-Cañada de Gómez y se refirió a 2027 en una entrevista con Radiofónica 100.7.", "fuentes": ["4f6b0a6c5904"]},
-    {"texto": "Con el dictamen firmado, la Cámara de Diputados votará la suspensión de las PASO el 16 de diciembre, según Diario Río Negro.", "fuentes": ["9a9071092794"]}
-  ],
-  "retirar": [],
-  "temas": [
-    {"id": "massa-misiones", "titulo": "Sergio Massa llega a Misiones para reunirse con Passalacqua y productores",
-     "resumen": "Sergio Massa llega este jueves a Misiones para reunirse con el gobernador Hugo Passalacqua, productores y dirigentes del peronismo, según El Territorio y Canal Doce. Revista Códigos ubicó la visita en el marco de su proyección hacia 2027. NEA HOY informó que Passalacqua amplía su armado político con radicales y peronistas frente a La Libertad Avanza.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["1ef8afd5e07c", "b876c76d6f30", "9b9bb3aabd5b"],
-     "otras": ["2229cf406bfb", "87c244561477", "f0271029b3d2", "a1704707e90a"]},
-    {"id": "michel-economia", "titulo": "Guillermo Michel: \"La gente quiere dar vuelta la página\"",
-     "resumen": "Guillermo Michel sostuvo que la gente quiere que se vayan el gobernador Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital. Antes había advertido por el rumbo económico y afirmó que \"el problema es el riesgo FMI\", según Infobae.",
-     "tono": "positivo", "dirigentes": ["Guillermo Michel"],
-     "principales": ["cb6021c39416", "219fb1e468a9"], "otras": ["85a95ff19ec7"]},
-    {"id": "giuliano-tren-2027", "titulo": "Diego Giuliano defendió el tren Rosario-Cañada de Gómez y habló de 2027",
-     "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano defendió el servicio de tren entre Rosario y Cañada de Gómez y se refirió al escenario de 2027.",
-     "tono": "positivo", "dirigentes": ["Diego Giuliano"],
-     "principales": ["4f6b0a6c5904"], "otras": []},
-    {"id": "massa-video-empresario", "titulo": "El Frente Renovador difundió un video de Massa con el empresario que repartió dinero entre sus empleados",
-     "resumen": "Según Código Baires, el Frente Renovador recuperó un video de Sergio Massa con el empresario cordobés que repartió dinero entre sus trabajadores. C5N informó que le regaló un millón de pesos a cada uno de sus más de 300 empleados, y Data Gremial señaló que el empresario es peronista.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["04500556a115", "240a48abfe23", "9df02884b3ec"], "otras": []},
-    {"id": "golia-chacabuco", "titulo": "Chacabuco: Darío Golía anunció incentivos para el comercio local",
-     "resumen": "El intendente de Chacabuco, Darío Golía, anunció sorteos y órdenes de compra por 5 millones de pesos para incentivar las compras en comercios locales durante las fiestas, según Diario Democracia. El municipio también participó del tercer foro regional de intendentes en General Alvear.",
-     "tono": "positivo", "dirigentes": ["Darío Golía"],
-     "principales": ["5bae57245adf", "5478e59568c9"], "otras": ["564e66685a9e", "c8ee4ce61b33", "f5fcaeb24403"]}
-  ],
-  "redes": [
-    {"url": "https://x.com/marinadorotea/status/2128471427435331991", "autor": "@marinadorotea", "nota": "Situación de las pymes y propuestas de alivio en el Congreso."},
-    {"url": "https://x.com/marinadorotea/status/2128449586381369545", "autor": "@marinadorotea", "nota": "Sobre la Autopista Presidente Perón."},
-    {"url": "https://x.com/felipemromeroo/status/2128285707168813368", "autor": "@felipemromeroo", "nota": "Cita de Perón sobre la juventud peronista."}
-  ],
-  "entrevistas": [{"video_id": "Bc8ntw2SPVQ"}]
+ "hora": "22",
+ "claves": [
+  {
+   "texto": "Sergio Massa se reunió en Misiones con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae.",
+   "fuentes": [
+    "a988210d1bd5",
+    "79526bd1e7e3"
+   ]
+  },
+  {
+   "texto": "En Guaraní, Sergio Massa escuchó a productores yerbateros y cuestionó la desregulación del sector, según Noticias Argentinas y El Territorio. También se reunió con jóvenes de la provincia.",
+   "fuentes": [
+    "0ab98586607f",
+    "f27300f7c29f",
+    "834f453ba50e"
+   ]
+  },
+  {
+   "texto": "El diputado nacional Diego Giuliano confirmó en Radiofónica 100.7 su candidatura a gobernador de Santa Fe para 2027.",
+   "fuentes": [
+    "dfec90d66534"
+   ]
+  },
+  {
+   "texto": "Guillermo Michel cuestionó el Presupuesto 2027 y los fondos discrecionales, según Radio LV11. Cecilia Moreau también cuestionó el Presupuesto y denunció recortes de fondos para La Rioja, según Medios Provincia.",
+   "fuentes": [
+    "7446973a3d63",
+    "2cb8ed94b47b"
+   ]
+  }
+ ],
+ "retirar": [],
+ "temas": [
+  {
+   "id": "massa-misiones",
+   "titulo": "En Misiones, Sergio Massa respaldó a Passalacqua y se reunió con productores yerbateros",
+   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". En una chacra de Guaraní escuchó a productores yerbateros y, según La Nación, dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos. También dialogó con jóvenes de la provincia; Letra P describió la visita como la de un dirigente \"con traje de candidato\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "a988210d1bd5",
+    "cf30c840dd7e",
+    "631a111532c7"
+   ],
+   "otras": [
+    "58e60dac8a4f",
+    "b3d82f28a725",
+    "79526bd1e7e3",
+    "f27300f7c29f",
+    "834f453ba50e",
+    "7879ff78a9ee",
+    "0ab98586607f",
+    "08ddc9ab955c",
+    "a745b7aed831",
+    "d25ee47216c3",
+    "5d770943155c",
+    "2b7e8c6f63ce",
+    "808720fa9857",
+    "8fb1280572bf",
+    "96c133738175",
+    "c04276bda9fd",
+    "6ad70a8963d1",
+    "51d6854eeafe",
+    "f4e9a145f58b",
+    "c6356c121b69",
+    "530c4012355f",
+    "f80cd864d302",
+    "997f47fe4fa7",
+    "1ef8afd5e07c",
+    "9b9bb3aabd5b"
+   ]
+  },
+  {
+   "id": "giuliano-tren-2027",
+   "titulo": "Diego Giuliano confirmó que será candidato a gobernador de Santa Fe en 2027",
+   "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano confirmó su candidatura a gobernador de Santa Fe para 2027. En la misma entrevista defendió el servicio de tren entre Rosario y Cañada de Gómez.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    "dfec90d66534",
+    "4f6b0a6c5904"
+   ],
+   "otras": []
+  },
+  {
+   "id": "michel-economia",
+   "titulo": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó contra Frigerio y Milei",
+   "resumen": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó a los fondos discrecionales, según Radio LV11. También sostuvo que la gente quiere que se vayan el gobernador Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital y Plaza Web.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    "7446973a3d63",
+    "cb6021c39416"
+   ],
+   "otras": [
+    "865216b7bd8e",
+    "219fb1e468a9",
+    "85a95ff19ec7"
+   ]
+  },
+  {
+   "id": "moreau-presupuesto-la-rioja",
+   "titulo": "Cecilia Moreau cuestionó el Presupuesto y denunció recortes para La Rioja",
+   "resumen": "Según Medios Provincia, Cecilia Moreau cuestionó el Presupuesto nacional y denunció recortes de fondos para La Rioja.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    "2cb8ed94b47b"
+   ],
+   "otras": []
+  },
+  {
+   "id": "encuesta-balotaje-massa",
+   "titulo": "Encuesta: de dónde saldrían los votos para que Massa le gane un balotaje a Milei",
+   "resumen": "El Destape publicó una nueva encuesta rumbo a 2027 que analiza de dónde saldrían los votos para que Sergio Massa le gane un balotaje a Javier Milei.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "6fbe933713df"
+   ],
+   "otras": []
+  },
+  {
+   "id": "ludopatia-senado",
+   "titulo": "Ley de apuestas online: el proyecto no prosperó y La Cámpora pidió otra sesión especial",
+   "resumen": "Según Letra P, la interna peronista y la oposición voltearon el proyecto de ludopatía en la Legislatura bonaerense. Infocielo informó que Sergio Berni apuntó a la \"terquedad\" de la vicegobernadora Verónica Magario y que La Cámpora pidió otra sesión especial. Antes, La Política Online había informado que La Cámpora presionaba a Magario para que se aprobara la ley.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "339823e9a213",
+    "7fdd29c6e0de",
+    "d2c98ef2fe70"
+   ],
+   "otras": [
+    "2bc77675f34d",
+    "10056b223fc5",
+    "7e71af3e7af9",
+    "8b650f36ea9b",
+    "40905a49c361"
+   ]
+  },
+  {
+   "id": "fr-taser",
+   "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
+   "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense obtuvo un nuevo despacho de comisión en Diputados y quedó a un paso del tratamiento en el recinto. La comisión de Legislación General, que preside Rubén Eslaiman, aprobó la modificación de la ley de policías sobre dispositivos menos letales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    "b05b095b1539",
+    "d04a6601e9a8",
+    "08329dda9fe2"
+   ],
+   "otras": [
+    "644a7c7ac0a4",
+    "6ad37843ecf8",
+    "5ef75a0b8dde",
+    "94cbc55cc0cb",
+    "089c80a4c013",
+    "10a920dcfa39",
+    "cd284b597593",
+    "f27b05ef9064"
+   ]
+  },
+  {
+   "id": "necochea-puerto-quequen",
+   "titulo": "Necochea: el representante municipal en Puerto Quequén será del Frente Renovador",
+   "resumen": "Confirmado Necochea informó que el intendente Rojas confirmó que el representante municipal en Puerto Quequén corresponderá al Frente Renovador.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    "06dfb7d6a6c1"
+   ],
+   "otras": []
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/SergioMassa/status/2128605995404312647",
+   "autor": "@SergioMassa",
+   "nota": "Respaldo a Hugo Passalacqua tras la reunión en Misiones."
+  },
+  {
+   "tuit_id": "2128603779104719252",
+   "nota": "El gobernador Passalacqua sobre la visita de Massa, citado por Revista Códigos."
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2128614047083847917",
+   "autor": "@DiegoGiuliano",
+   "nota": "Crítica a la suspensión de las PASO."
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2128613102417477904",
+   "autor": "@ceciliamoreauok",
+   "nota": "Economías regionales y Misiones."
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2128596403190387109",
+   "autor": "@felipemromeroo",
+   "nota": "Economías regionales, a partir de la visita de Massa a Misiones."
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2128574281479016708",
+   "autor": "@marinadorotea",
+   "nota": "Situación de la Ley de Discapacidad."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2128562263082631314",
+   "autor": "@MichelGuilleOK",
+   "nota": "Críticas a Frigerio y al modelo económico."
+  }
+ ],
+ "entrevistas": [
+  {
+   "video_id": "yerbI6laMYQ"
+  },
+  {
+   "video_id": "JxqoyF4ZGYg",
+   "titulo": "¿QUÉ PLANEA SERGIO MASSA? La contundente respuesta del Frente Renovador",
+   "canal": "Diagonales Stream"
+  },
+  {
+   "video_id": "HfD6qDT0OYo",
+   "titulo": "Federico Guibaud concejal de Luján y referente local del Frente Renovador | Vox Audiovisual",
+   "canal": "VOX AUDIOVISUAL"
+  },
+  {
+   "video_id": "g6M2f6m3bEA",
+   "titulo": "“Con PASO o sin PASO el peronismo va a ir unido a la elección”, Cecilia Moreau #NoSeDesesperen",
+   "canal": "Radio10"
+  },
+  {
+   "video_id": "ouHwErVCoxo",
+   "titulo": "\"Este es un Gobierno completamente inhumano” Marina Salzmann a Juan Amorín",
+   "canal": "Radio10"
+  },
+  {
+   "video_id": "EEARqLceQx4",
+   "titulo": "\"VUELVEN a AJUSTAR sobre los MÁS VULNERABLES\" | Marina SALZMANN en DURO DE DOMAR desde el CONGRESO",
+   "canal": "C5N"
+  }
+ ]
 }
