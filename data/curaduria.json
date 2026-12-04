@@ -1,33 +1,83 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Según Infobae, sin elecciones primarias en 2027 el peronismo analiza siete opciones para definir su candidatura presidencial y busca evitar una ruptura.",
+   "texto": "Sergio Massa afirmó que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\".",
    "fuentes": [
-    "28dcb96442ea",
-    "ae9c21997319"
+    "3503b230b6a2",
+    "99c83375c056"
    ]
   },
   {
-   "texto": "Durante su visita a Misiones, Sergio Massa afirmó que \"con o sin PASO, va a haber unidad en el peronismo\", según La Voz de Misiones.",
+   "texto": "Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia.",
    "fuentes": [
-    "71e370becadb"
+    "9e389cbe26c4",
+    "4c9d90384e03"
    ]
   },
   {
-   "texto": "La Tecla y Bichos de Campo publicaron lecturas críticas sobre el encuentro de Sergio Massa con productores yerbateros en Guaraní.",
+   "texto": "En Misiones, Massa respaldó al gobernador Hugo Passalacqua y se reunió con productores yerbateros en Guaraní.",
    "fuentes": [
-    "eb760efc2869",
-    "b64b1c2d225c"
+    "a988210d1bd5",
+    "dcced6810575"
+   ]
+  },
+  {
+   "texto": "Según La Tecla, el tablero presidencial del peronismo empieza a moverse entre el gobernador Axel Kicillof y Massa.",
+   "fuentes": [
+    "44d6d1135975"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
+   "id": "massa-con-o-sin-paso",
+   "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\"",
+   "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Infocielo recogió su frase de que \"el gobierno se hace los rulos equivocadamente\" con la suspensión de las primarias. Según El Argentino Diario, planteó además la búsqueda de un frente amplio.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "3503b230b6a2",
+    "99c83375c056",
+    "8b3358c0cf75"
+   ],
+   "otras": [
+    "ca90cbdd5fdf",
+    "815144c50336",
+    "3e71b3c22af9",
+    "8bd19ef73376",
+    "ecdebd5355b3",
+    "c3319f752c7e",
+    "cc5ed47fe3a0",
+    "c031af944e80",
+    "fcbe6fd57f25"
+   ]
+  },
+  {
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Massa encabezará un acto en la casa de Raúl Alfonsín en Chascomús",
+   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal, y Clarín lo vinculó con el acto de San Fernando y señaló que Massa se muestra cada vez más activo. Según NorteOnline, busca ampliar la convocatoria.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "9e389cbe26c4",
+    "4c9d90384e03"
+   ],
+   "otras": [
+    "015ed59bbafb",
+    "bdec3a5da358",
+    "a8be03ffb8b9"
+   ]
+  },
+  {
    "id": "massa-misiones",
    "titulo": "En Misiones, Sergio Massa respaldó a Passalacqua y se reunió con productores yerbateros",
-   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". En una chacra de Guaraní escuchó a productores yerbateros y, según La Nación, dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos. También dialogó con jóvenes de la provincia; Letra P describió la visita como la de un dirigente \"con traje de candidato\". Según La Voz de Misiones, afirmó que \"con o sin PASO, va a haber unidad en el peronismo\". Bichos de Campo y La Tecla publicaron miradas críticas sobre su encuentro con los yerbateros.",
+   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". En una chacra de Guaraní escuchó a productores yerbateros y, según La Nación, dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos. También dialogó con jóvenes de la provincia; Letra P describió la visita como la de un dirigente \"con traje de candidato\". Según La Voz de Misiones, afirmó que \"con o sin PASO, va a haber unidad en el peronismo\". Infober destacó que, en Guaraní, subrayó la importancia de pensar la Argentina de manera federal. Bichos de Campo y La Tecla publicaron miradas críticas sobre su encuentro con los yerbateros, y Noticias de Acá señaló que llegó a Oberá en un jet privado.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -35,10 +85,22 @@
    "principales": [
     "a988210d1bd5",
     "cf30c840dd7e",
-    "71e370becadb"
+    "b624667edc8a"
    ],
    "otras": [
-    "631a111532c7",
+    "71e370becadb",
+    "dcced6810575",
+    "1e479148867b",
+    "b3b88b54e054",
+    "2c17fd5fb3c8",
+    "e5bfb0b16b06",
+    "70af258ff826",
+    "6c4bf70fe9f5",
+    "c5f055cbc032",
+    "2a3168717079",
+    "0e6c00590a88",
+    "a456efe710a7",
+    "b0429399e191",
     "58e60dac8a4f",
     "b3d82f28a725",
     "79526bd1e7e3",
@@ -64,10 +126,6 @@
     "997f47fe4fa7",
     "1ef8afd5e07c",
     "9b9bb3aabd5b",
-    "6c4bf70fe9f5",
-    "c5f055cbc032",
-    "2a3168717079",
-    "0e6c00590a88",
     "0ad19de3c03d",
     "b20092179e1f",
     "13effb30c8ba",
@@ -83,44 +141,141 @@
   {
    "id": "peronismo-sin-paso",
    "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
-   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, tras el dictamen informado por Perfil. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y busca evitar una ruptura; Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta. El Destape informó que se aceleran los movimientos de campaña de Kicillof y Sergio Massa.",
+   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, tras el dictamen informado por Perfil. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y busca evitar una ruptura; Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta. El Destape informó que se aceleran los movimientos de campaña de Kicillof y Sergio Massa. Según La Tecla, el tablero presidencial del peronismo empieza a moverse entre Kicillof y Massa.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     "28dcb96442ea",
-    "9a9071092794",
-    "05076ca40705"
+    "44d6d1135975",
+    "9a9071092794"
    ],
    "otras": [
-    "9a9071092794",
+    "05076ca40705",
+    "c26b5f4b92fe",
+    "ef8f07559831",
+    "e323e2334762",
+    "16865f1d0f08",
+    "ae9c21997319",
     "c8e3faad8943",
     "6a825d694ab8",
     "950750f12dd1",
     "75ad5ff40454",
     "36589d4d6d0c",
-    "b1ee98225b56",
-    "ae9c21997319",
-    "05076ca40705"
+    "b1ee98225b56"
    ]
+  },
+  {
+   "id": "giuliano-tren-2027",
+   "titulo": "Diego Giuliano confirmó que será candidato a gobernador de Santa Fe en 2027",
+   "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano confirmó su candidatura a gobernador de Santa Fe para 2027. En la misma entrevista defendió el servicio de tren entre Rosario y Cañada de Gómez. Sin Mordaza recogió su afirmación: \"Voy a ser gobernador de Santa Fe\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    "dfec90d66534",
+    "4f6b0a6c5904"
+   ],
+   "otras": [
+    "ce447160b2cc"
+   ]
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Darío Golía anunció incentivos para el comercio local",
+   "resumen": "El intendente de Chacabuco, Darío Golía, anunció sorteos y órdenes de compra por 5 millones de pesos para incentivar las compras en comercios locales durante las fiestas, según Diario Democracia. El municipio también participó del tercer foro regional de intendentes en General Alvear.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    "c5ccbd2f17cb",
+    "5bae57245adf",
+    "5478e59568c9"
+   ],
+   "otras": [
+    "4302e1bc60f3",
+    "564e66685a9e",
+    "c8ee4ce61b33",
+    "f5fcaeb24403"
+   ]
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Nuevas encuestas miden a Kicillof y Massa rumbo a 2027",
+   "resumen": "Según El Ágora Digital, una encuesta ubica a Axel Kicillof como el candidato favorito de la oposición, con 30 puntos de diferencia. Info Blanco Sobre Negro señaló que Javier Milei, Kicillof y Sergio Massa compiten en las últimas encuestas por la Presidencia, y Radio Mitre difundió un nuevo sondeo sobre el Gobierno y la oposición en la provincia de Buenos Aires.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "4b5096637286",
+    "5c19d9291448",
+    "86cbca62d15e"
+   ],
+   "otras": []
+  },
+  {
+   "id": "garate-claromeco",
+   "titulo": "Tres Arroyos: Garate detalló el destino de lo recaudado por los loteos de Claromecó",
+   "resumen": "El intendente de Tres Arroyos, Pablo Garate, detalló en qué se invirtieron los 900 millones de pesos recaudados por los loteos de Claromecó, según Diario 3. LU24 informó sobre una nueva obra de iluminación en la localidad balnearia.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    "4aa23ad555f1",
+    "c9cdd73d8824"
+   ],
+   "otras": [
+    "543a55696f15"
+   ]
+  },
+  {
+   "id": "katia-blanc-aula-movil",
+   "titulo": "Katia Blanc impulsa un Aula Móvil de la escuela de oficios en los barrios",
+   "resumen": "Un informe describió el funcionamiento del Aula Móvil de la escuela de oficios que impulsa Katia Blanc, que lleva cursos a los barrios.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Katia Blanc"
+   ],
+   "principales": [
+    "cf23dbf1c497"
+   ],
+   "otras": []
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/DiegoGiuliano/status/2128605193155534953",
+   "url": "https://x.com/DiegoGiuliano/status/2128853022881038443",
    "autor": "@DiegoGiuliano",
-   "nota": "Sobre el crecimiento del trabajo informal."
+   "nota": "Giuliano preguntó dónde está la plata del ajuste."
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2128571689848222118",
-   "autor": "@DiegoGiuliano",
-   "nota": "Sobre la navegación sin bandera nacional."
+   "url": "https://x.com/FrenteRenovador/status/2128852255847964756",
+   "autor": "@FrenteRenovador",
+   "nota": "El FR destacó a los pequeños y medianos productores."
   },
   {
-   "url": "https://x.com/felipemromeroo/status/2128604770076110890",
+   "url": "https://x.com/ceciliamoreauok/status/2128845644173304241",
+   "autor": "@ceciliamoreauok"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2128820360779088303",
+   "autor": "@FrenteRenovador",
+   "nota": "Mensaje por el INTA."
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2128813108789661789",
+   "autor": "@marinadorotea",
+   "nota": "Salzmann responsabilizó al Gobierno nacional por el abandono de la autopista."
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2128690044219052270",
    "autor": "@felipemromeroo",
-   "nota": "Sobre la caída de la actividad económica."
+   "nota": "Sobre el respaldo de Massa a Passalacqua."
   }
  ],
  "entrevistas": []
