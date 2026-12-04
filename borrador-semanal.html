@@ -230,7 +230,7 @@ body[data-modo=semanal] .solo-diario{display:none}
 #intro svg text.t2{animation-delay:.95s}
 /* Después del trazo, cada letra se pinta a lo largo de su recorrido, de una punta a la otra, como un pincel
    (un trazo grueso recortado por la propia letra); todas a la vez, rápido al principio y más lento al final */
-#intro svg text.relleno{fill:transparent;stroke:var(--crema);stroke-width:36px;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:760;stroke-dashoffset:760;animation:pinta 1.3s 2.3s cubic-bezier(.2,.7,.3,1) forwards}
+#intro svg text.relleno{fill:transparent;stroke:var(--crema);stroke-width:36px;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:760;stroke-dashoffset:760;animation:pinta 1.7s 2.3s cubic-bezier(.4,.45,.3,1) forwards}
 @keyframes traza{to{stroke-dashoffset:0}}
 @keyframes pinta{0%{stroke-dashoffset:760;fill:transparent}97%{fill:transparent}100%{stroke-dashoffset:0;fill:var(--crema)}}
 #intro .saltar{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:14px;font-weight:600;color:rgba(244,240,228,.75);opacity:0;animation:sube .4s 1s forwards}
@@ -558,7 +558,7 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
     marca.classList.add("girar");setTimeout(function(){marca.classList.remove("girar");},1300);}
   intro.addEventListener("click",cerrar);intro.addEventListener("touchstart",cerrar,{passive:true});
   document.addEventListener("keydown",cerrar,{once:true});
-  setTimeout(cerrar,4200);
+  setTimeout(cerrar,4500);
 })();
 /* En el celular, tocar el encabezado hace girar los soles */
 document.querySelector(".cabecera").addEventListener("click",function(e){if(e.target.closest("a"))return;var m=document.getElementById("marca");m.classList.add("girar");setTimeout(function(){m.classList.remove("girar");},1300);});
