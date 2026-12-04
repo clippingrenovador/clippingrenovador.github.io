@@ -236,7 +236,7 @@ body[data-modo=semanal] .solo-diario{display:none}
 @keyframes sube{to{opacity:1;transform:none}}
 @keyframes abre{to{transform:scaleX(1)}}
 @keyframes gira{from{transform:rotate(-180deg)}to{transform:rotate(0)}}
-@media (prefers-reduced-motion:reduce){#intro{display:none}.afiche .sol,.tema,.tarjeta{transition:none}}
+@media (prefers-reduced-motion:reduce){body:not(.forzar-intro) #intro{display:none}.afiche .sol,.tema,.tarjeta{transition:none}}
 
 .copiar{display:inline-flex;align-items:center;gap:10px;margin-top:10px;border:1.5px solid var(--linea);background:var(--hoja);color:var(--tinta);border-radius:30px;padding:8px 8px 8px 14px;font:600 15px var(--sans);cursor:pointer;max-width:100%}
 .copiar svg{width:20px;height:20px;color:var(--azul);flex:none}
@@ -531,10 +531,11 @@ setInterval(function(){json("data/crudo.json").then(pintarCable).catch(function(
 
 /* Bienvenida: una vez por día, se saltea con un toque */
 (function(){
-  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches&&!/[?&]bienvenida/.test(location.search))return;
   var hoy=new Date().toDateString(),visto=null;
   try{visto=localStorage.getItem("cr-intro");}catch(e){}
-  if(visto===hoy)return;
+  var forzar=/[?&]bienvenida/.test(location.search);
+  if(visto===hoy&&!forzar)return;
   try{localStorage.setItem("cr-intro",hoy);}catch(e){}
   var marca=document.getElementById("marca");if(!marca)return;
   var intro=document.createElement("div");intro.id="intro";intro.setAttribute("aria-hidden","true");
