@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T18:14-03:00",
- "total": 84,
+ "generado": "2026-12-04T19:15-03:00",
+ "total": 79,
  "tuits": [
   {
    "id": "2128608975897665920",
@@ -138,6 +138,11 @@
    "visto": "2026-12-04T09:27-03:00",
    "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
    "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
+     "nota_id": "f6df0e0e422f"
+    },
     {
      "medio": "Cuestión Entrerriana",
      "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
@@ -1461,106 +1466,6 @@
      "medio": "Eduardo German",
      "titulo": "Panorama político | Quintela, rumbo a 2027: «Yo sí aspiro, algún día, a que los argentinos me den la posibilidad de gobernarlos",
      "nota_id": "82379cf355e4"
-    }
-   ]
-  },
-  {
-   "id": "2126112969067307428",
-   "usuario": "ANDigitalOK",
-   "visto": "2026-11-27T18:17-03:00",
-   "url": "https://twitter.com/ANDigitalOK/status/2126112969067307428",
-   "citado_en": [
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Cascallares respaldó la regulación de las apuestas online en la provincia de Buenos Aires",
-     "nota_id": "e88617bf7bb8"
-    }
-   ]
-  },
-  {
-   "id": "2126283718289399878",
-   "usuario": "LuisCaputoAR",
-   "visto": "2026-11-27T18:17-03:00",
-   "url": "https://twitter.com/LuisCaputoAR/status/2126283718289399878",
-   "citado_en": [
-    {
-     "medio": "Filo News",
-     "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador",
-     "nota_id": "0b524ee99e8b"
-    }
-   ]
-  },
-  {
-   "id": "2126115134812950760",
-   "usuario": "agustinpcoto",
-   "visto": "2026-11-27T18:17-03:00",
-   "url": "https://twitter.com/agustinpcoto/status/2126115134812950760",
-   "citado_en": [
-    {
-     "medio": "Filo News",
-     "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador",
-     "nota_id": "0b524ee99e8b"
-    }
-   ]
-  },
-  {
-   "id": "2113460459923791938",
-   "usuario": "Libertadores",
-   "visto": "2026-11-27T18:17-03:00",
-   "url": "https://twitter.com/Libertadores/status/2113460459923791938",
-   "citado_en": [
-    {
-     "medio": "Filo News",
-     "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador",
-     "nota_id": "0b524ee99e8b"
-    }
-   ]
-  },
-  {
-   "id": "2126301709966196891",
-   "usuario": "EdelpOficial",
-   "visto": "2026-11-27T18:17-03:00",
-   "url": "https://twitter.com/EdelpOficial/status/2126301709966196891",
-   "citado_en": [
-    {
-     "medio": "Filo News",
-     "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador",
-     "nota_id": "0b524ee99e8b"
     }
    ]
   }
