@@ -1,57 +1,40 @@
 {
- "id": "2026-12-03-22",
- "generado": "2026-12-03T22:14-03:00",
- "hora": "22",
+ "id": "2026-12-04-06",
+ "generado": "2026-12-04T05:33-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "Sergio Massa se reunió en Misiones con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae.",
+   "texto": "Según Infobae, sin elecciones primarias en 2027 el peronismo analiza siete opciones para definir su candidatura presidencial y busca evitar una ruptura.",
    "fuentes": [
     {
      "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/"
+     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/"
     },
     {
-     "medio": "Primera Edición",
-     "url": "https://www.primeraedicion.com.ar/nota/101166238/massa-respaldo-a-passalacqua-tras-su-ruptura-con-rovira-sin-ataduras-ni-fantasmas/"
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura"
     }
    ]
   },
   {
-   "texto": "En Guaraní, Sergio Massa escuchó a productores yerbateros y cuestionó la desregulación del sector, según Noticias Argentinas y El Territorio. También se reunió con jóvenes de la provincia.",
+   "texto": "Durante su visita a Misiones, Sergio Massa afirmó que \"con o sin PASO, va a haber unidad en el peronismo\", según La Voz de Misiones.",
    "fuentes": [
     {
-     "medio": "Agencia Noticias Argentinas",
-     "url": "https://noticiasargentinas.com/politica/massa-escucho-a-productores-yerbateros-en-misiones-y-cuestiono-la-desregulacion-del-sector_a6b11c2867b3c238227ca725d"
-    },
-    {
-     "medio": "El Territorio",
-     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/931055-massa-se-reunio-con-productores-en-guarani-y-escucho-reclamos-por-la-desregulacion-yerbatera"
-    },
-    {
-     "medio": "El Territorio",
-     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/931103-massa-fue-recibido-por-passalacqua-y-tambien-se-reunio-con-jovenes-de-la-provincia"
+     "medio": "La Voz de Misiones",
+     "url": "https://lavozdemisiones.com/politica/massa-en-misiones-con-o-sin-paso-va-a-haber-unidad-en-el-peronismo"
     }
    ]
   },
   {
-   "texto": "El diputado nacional Diego Giuliano confirmó en Radiofónica 100.7 su candidatura a gobernador de Santa Fe para 2027.",
+   "texto": "La Tecla y Bichos de Campo publicaron lecturas críticas sobre el encuentro de Sergio Massa con productores yerbateros en Guaraní.",
    "fuentes": [
     {
-     "medio": "Radiofonica 100.7",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDNreDRqZTBXalFGUGJoTU1ubVA1dEpINU1hUmt2UWtZc2J4Vi1Va2ktZ0RJQWlvaExnaHloRTRpcWVHbXhvSHJtTExCc0VmdEJMWFlDcF9CWEZOeGE2WkVvcFVVYURHU3BBOXZWbjZXYUdUdUphNlgyMDZOeXNHcE1pb1c5NlZUV3hQSVFYWWw4WWtTZlVrX0RVa0k3c3doYVF5eE5PNWZ6QQ?oc=5"
-    }
-   ]
-  },
-  {
-   "texto": "Guillermo Michel cuestionó el Presupuesto 2027 y los fondos discrecionales, según Radio LV11. Cecilia Moreau también cuestionó el Presupuesto y denunció recortes de fondos para La Rioja, según Medios Provincia.",
-   "fuentes": [
-    {
-     "medio": "Radio LV11",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2xmWGxvS2haS3V2SnpkOUNRaU1FOXFqaHVGMkxMd3kzR0RhQWI2YkUyWmNOeXY2MzV5N2VEd3VpWGg4eDBHdmdvYWRxOEdkUFBUNGJ2OVRYSnBpWk1CQnF6R3BkNW0yT0RjVzVtQ0RfSVZHZnZqRE5pM2ljZlpwOXJGMlpmNXRlZlhlbm5QV2NfZ2JhakNhN1l4M2NmNFVSdVhvU1U3ZU1pdFQwek00VkxHYjhZdmV5R0VhWA?oc=5"
+     "medio": "La Tecla",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVdaUnFfWVR4U2psdVh1VTF6ZV9hZ0pHVTVicjBPZkxJQkM2QnVEb1YwWkl6dlA5d2lVeFBGS1pVUXhubURhUUFQY1c4NkdwdXphLXBGdkZfdzZ2elhTTHNMRWJOMmtIZG9GTUFtU3RINUF6NUZLNWs2VXJ2cWlaS2FEdWVyOHJGNlNZU2VvSjRNQ1ZGZEFwNUlzZGJ5cVk0N3U4MFdUTi1CcjZJYVZRNkstRVE?oc=5"
     },
     {
-     "medio": "Medios Provincia",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTnBmQzRHc3pqYnJxRm1sSUF0UnpCLVNQcDZDODRYSkdrZndSbmVSZGJRRVdQcHNwSmJyQjcyYlZXLS15Sk91aDQwOWZMdjk3ME1xVHJhajFoeEVDbUFIT0MzQWsyWmpBRkg1bWphT1Q3ZEdoTXdHLVZqdGtMd09NTEpJVDZxZHd6MXBia2VqSFJlMHI5TDdPWWxSd2V5OVhmQ0xtVHM5eFZNLVo1MUprMlB2b1JNYzhpQl92c2lhNGNDVGlvRk1RREFkalNTNldiNWhv?oc=5"
+     "medio": "Bichos de Campo",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSGZjNnphbThwUW1ncTVZdWJ1RUZGR25zQjZJTnRGaDMtWWV5OGIweURtVllzUzhJSS1henBXR2R3WGd6YzZJWHllX05ZTDhpam9NYjF5akh2QTV3WC1NcHRSVFdIMmVjZWwtWmpwdHptWmNoMDlXUGxpS0U5S2dJQ3ZwQ3l4UTVIUkZaOHlzSzhYS3o4R0N4b3ZpME5waXd6LWx0THRaTmYtQnJleDlPY0NsSm80Rkc4SlRSSUtlY2dxcVhlRlhlTFZIQXR3a0ZxV280YWpJUXkzb24zdFJVREV6cS1SM2thOVgzdUYxUVVKVXl3NDBXbVA5MWd0TE04dTItQzUzNTd2eU1kMDlNbWRJVDBUc25vN2s3ZF9zTGxUZw?oc=5"
     }
    ]
   }
@@ -60,8 +43,8 @@
   {
    "id": "massa-misiones",
    "titulo": "En Misiones, Sergio Massa respaldó a Passalacqua y se reunió con productores yerbateros",
-   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". En una chacra de Guaraní escuchó a productores yerbateros y, según La Nación, dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos. También dialogó con jóvenes de la provincia; Letra P describió la visita como la de un dirigente \"con traje de candidato\".",
-   "tono": "positivo",
+   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". En una chacra de Guaraní escuchó a productores yerbateros y, según La Nación, dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos. También dialogó con jóvenes de la provincia; Letra P describió la visita como la de un dirigente \"con traje de candidato\". Según La Voz de Misiones, afirmó que \"con o sin PASO, va a haber unidad en el peronismo\". Bichos de Campo y La Tecla publicaron miradas críticas sobre su encuentro con los yerbateros.",
+   "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
@@ -81,14 +64,19 @@
      "dominio": "lanacion.com.ar"
     },
     {
-     "medio": "Letra P",
-     "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
-     "url": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
-     "fecha": "2026-12-03T19:13-03:00",
-     "dominio": "letrap.com.ar"
+     "medio": "La Voz de Misiones",
+     "titulo": "Massa en Misiones: “Con o sin PASO, va a haber unidad en el peronismo\"",
+     "url": "https://lavozdemisiones.com/politica/massa-en-misiones-con-o-sin-paso-va-a-haber-unidad-en-el-peronismo",
+     "fecha": "2026-12-03T21:14-03:00",
+     "dominio": "lavozdemisiones.com"
     }
    ],
    "otras": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "El Destape",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMyd9IB8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMydw?oc=5",
@@ -213,12 +201,165 @@
      "medio": "Revista Códigos",
      "url": "https://revistacodigos.com/massa-llega-hoy-a-misiones-y-se-reunira/",
      "dominio": "revistacodigos.com"
+    },
+    {
+     "medio": "Revista Códigos",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85RTNneVYxZ0JPcHNKUzR0NUlOdHRqdUlacF8xZUtKdl9rZTE0RW5HbFByOE0wQW9XQnFISmFseHVxLVN2OTlKaENmVlB1VHNpaGk5dDQ3NmZyV3RiVkhobjVHZmRZX01pX3IzZWdISmRRcTFyQURfbG1R?oc=5",
+     "dominio": "revistacodigos.com"
+    },
+    {
+     "medio": "Deuda Prometida",
+     "url": "https://deudaprometida.com/massa-visito-misiones-y-recogio-reclamos-de-productores-yerbateros-por-la-crisis-del-sector/",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/20983/massa-respaldo-la-reeleccion-de-passalacqua-y-critico-a-rovira",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Noticias de acá",
+     "url": "https://www.noticiasdeacanda.com/2026/12/03/sergio-massa-llego-a-obera-en-un-jet-privado-y-se-reunio-con-productores-de-guarani/",
+     "dominio": "noticiasdeacanda.com"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/politica/massa-recorrio-misiones/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "De la Tribuna TV",
+     "url": "https://delatribunatv.com/politica/politica-en-misiones/massa-se-reunio-con-passalacqua-y-defendio-el-reclamo-yerbatero/",
+     "dominio": "delatribunatv.com"
+    },
+    {
+     "medio": "MisionesOpina",
+     "url": "https://www.misionesopina.com.ar/massa-hay-un-gobernador-que-quiere-gobernar-y-dejo-de-haber-un-fantasma-atras/",
+     "dominio": "misionesopina.com.ar"
+    },
+    {
+     "medio": "revistaenterate.com.ar",
+     "url": "https://revistaenterate.com.ar/passalacqua-massa/",
+     "dominio": "revistaenterate.com.ar"
+    },
+    {
+     "medio": "Canal Doce Misiones",
+     "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/massa-misiones-passalacqua",
+     "dominio": "canal12misiones.com"
+    },
+    {
+     "medio": "Bichos de Campo",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSGZjNnphbThwUW1ncTVZdWJ1RUZGR25zQjZJTnRGaDMtWWV5OGIweURtVllzUzhJSS1henBXR2R3WGd6YzZJWHllX05ZTDhpam9NYjF5akh2QTV3WC1NcHRSVFdIMmVjZWwtWmpwdHptWmNoMDlXUGxpS0U5S2dJQ3ZwQ3l4UTVIUkZaOHlzSzhYS3o4R0N4b3ZpME5waXd6LWx0THRaTmYtQnJleDlPY0NsSm80Rkc4SlRSSUtlY2dxcVhlRlhlTFZIQXR3a0ZxV280YWpJUXkzb24zdFJVREV6cS1SM2thOVgzdUYxUVVKVXl3NDBXbVA5MWd0TE04dTItQzUzNTd2eU1kMDlNbWRJVDBUc25vN2s3ZF9zTGxUZw?oc=5",
+     "dominio": "bichosdecampo.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVdaUnFfWVR4U2psdVh1VTF6ZV9hZ0pHVTVicjBPZkxJQkM2QnVEb1YwWkl6dlA5d2lVeFBGS1pVUXhubURhUUFQY1c4NkdwdXphLXBGdkZfdzZ2elhTTHNMRWJOMmtIZG9GTUFtU3RINUF6NUZLNWs2VXJ2cWlaS2FEdWVyOHJGNlNZU2VvSjRNQ1ZGZEFwNUlzZGJ5cVk0N3U4MFdUTi1CcjZJYVZRNkstRVE?oc=5",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "revistaenterate.com.ar",
+     "url": "https://revistaenterate.com.ar/massa-en-misiones/",
+     "dominio": "revistaenterate.com.ar"
+    },
+    {
+     "medio": "dataene.com.ar",
+     "url": "https://dataene.com.ar/nota/17365/massa-respaldo-a-passalacqua-en-misiones-y-cuestiono-la-desregulacion",
+     "dominio": "dataene.com.ar"
+    },
+    {
+     "medio": "Radio Cataratas",
+     "url": "https://radiocataratas.com/2026/12/03/massa-se-reunio-con-passalacqua-y-visito-una-chacra-con-colonos-y-dirigentes-del-pays-en-guarani/",
+     "dominio": "radiocataratas.com"
     }
    ],
-   "cantidad_notas": 28,
-   "vigente_desde": "2026-12-03T22:14-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 43,
+   "vigente_desde": "2026-12-04T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-02T22:10-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
+   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, tras el dictamen informado por Perfil. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y busca evitar una ruptura; Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta. El Destape informó que se aceleran los movimientos de campaña de Kicillof y Sergio Massa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
+     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
+     "fecha": "2026-12-04T02:19-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "fecha": "2026-12-02T22:45-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "A días del 2027, se aceleran los movimientos de campaña de Kicillof y Massa",
+     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
+     "fecha": "2026-12-04T00:06-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
+     "dominio": "agencianova.com"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Vía País",
+     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
+     "dominio": "viapais.com.ar"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
+     "dominio": "qpaso.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-04T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-22T06:10-03:00"
   },
   {
    "id": "giuliano-tren-2027",
@@ -687,69 +828,6 @@
    "vigente_desde": "2026-12-03T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-02T22:10-03:00"
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Diputados votará la suspensión de las PASO el 16 de diciembre y el peronismo busca cómo definir su candidato",
-   "resumen": "Perfil informó que el oficialismo logró firmar en Diputados el dictamen para suspender las PASO y Ficha Limpia; según Diario Río Negro, la Cámara lo votará el 16 de diciembre, y La Voz del Interior señaló que contó con el apoyo de Córdoba. Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo, y Agencia NOVA describió las alternativas en debate.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Río Negro",
-     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
-     "fecha": "2026-12-02T22:45-03:00",
-     "dominio": "rionegro.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "titulo": "Diputados: el Gobierno logró firmar dictamen para suspender las PASO y Ficha Limpia",
-     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
-     "fecha": "2026-12-02T18:30-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Sin PASO, Kicillof quiere una interna abierta para definir la candidatura presidencial del peronismo",
-     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
-     "fecha": "2026-12-02T16:15-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Agencia NOVA",
-     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
-     "dominio": "agencianova.com"
-    },
-    {
-     "medio": "La Voz del Interior",
-     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
-     "dominio": "lavoz.com.ar"
-    },
-    {
-     "medio": "Vía País",
-     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
-     "dominio": "viapais.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
-     "dominio": "qpaso.ar"
-    }
-   ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-03T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-11-22T06:10-03:00"
   }
  ],
  "redes": [
@@ -778,6 +856,22 @@
    "sumado": "2026-12-03T22:14-03:00"
   },
   {
+   "url": "https://x.com/DiegoGiuliano/status/2128605193155534953",
+   "autor": "@DiegoGiuliano",
+   "nota": "Sobre el crecimiento del trabajo informal.",
+   "vigente_desde": "2026-12-04T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2128604770076110890",
+   "autor": "@felipemromeroo",
+   "nota": "Sobre la caída de la actividad económica.",
+   "vigente_desde": "2026-12-04T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T05:33-03:00"
+  },
+  {
    "url": "https://twitter.com/passalacquaok/status/2128603779104719252",
    "autor": "@passalacquaok",
    "nota": "El gobernador Passalacqua sobre la visita de Massa, citado por Revista Códigos.",
@@ -802,6 +896,14 @@
    "sumado": "2026-12-03T22:14-03:00"
   },
   {
+   "url": "https://x.com/DiegoGiuliano/status/2128571689848222118",
+   "autor": "@DiegoGiuliano",
+   "nota": "Sobre la navegación sin bandera nacional.",
+   "vigente_desde": "2026-12-04T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T05:33-03:00"
+  },
+  {
    "url": "https://x.com/MichelGuilleOK/status/2128562263082631314",
    "autor": "@MichelGuilleOK",
    "nota": "Críticas a Frigerio y al modelo económico.",
@@ -821,22 +923,6 @@
    "url": "https://x.com/marinadorotea/status/2128449586381369545",
    "autor": "@marinadorotea",
    "nota": "Sobre la Autopista Presidente Perón.",
-   "vigente_desde": "2026-12-03T13:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-03T13:33-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2128302598708928668",
-   "autor": "@ceciliamoreauok",
-   "nota": "Moreau, sobre los estudios que advierten la profundización de la pobreza.",
-   "vigente_desde": "2026-12-03T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-03T06:09-03:00"
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2128285707168813368",
-   "autor": "@felipemromeroo",
-   "nota": "Cita de Perón sobre la juventud peronista.",
    "vigente_desde": "2026-12-03T13:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-03T13:33-03:00"
@@ -922,8 +1008,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 102,
-  "medios": 76,
+  "notas_analizadas": 147,
+  "medios": 103,
   "temas": 12
  }
 }
