@@ -1,4 +1,19 @@
 {
- "actualizado": "2026-11-28T09:30-03:00",
- "eventos": []
+ "actualizado": "2026-12-04T15:20-03:00",
+ "eventos": [
+  {
+   "fecha": "2026-12-10",
+   "hora": "",
+   "titulo": "Massa encabeza un encuentro en la casa de Raúl Alfonsín",
+   "detalle": "Acto en Chascomús por el aniversario del retorno a la democracia, el día en que la casa de Alfonsín se entrega al Municipio.",
+   "lugar": "Chascomús, provincia de Buenos Aires",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "fuente": {
+    "medio": "Infobae",
+    "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/"
+   }
+  }
+ ]
 }

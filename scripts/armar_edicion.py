@@ -41,6 +41,7 @@ def segundos(duracion):
 
 
 VIGENCIA_HORAS = 24
+VIGENCIA_ENTREVISTAS = 48
 TOPES = {"temas": 12, "redes": 12, "entrevistas": 8}
 
 
@@ -95,6 +96,13 @@ def continuidad(nuevo, anterior, ahora, retirar=()):
                 x.pop("destacado", None)
                 arrastre.append(x)
         arrastre.sort(key=lambda x: x.get("vigente_desde", ""), reverse=True)
+        if seccion == "entrevistas":
+            # Las entrevistas salen 48 h despues de haber entrado al clipping, aunque se las vuelva a incluir.
+            todos = [x for x in nuevo[seccion] + arrastre
+                     if ahora - datetime.fromisoformat(x.get("sumado") or x.get("vigente_desde") or ahora.isoformat())
+                     < timedelta(hours=VIGENCIA_ENTREVISTAS)]
+            nuevo[seccion] = todos[:TOPES[seccion]]
+            continue
         if seccion == "redes":
             # Los tuits salen 24 h despues de haber entrado al clipping, aunque se los vuelva a incluir,
             # y se ordenan por fecha de publicacion (el mas nuevo arriba).
