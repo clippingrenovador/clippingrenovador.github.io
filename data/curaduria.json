@@ -1,53 +1,121 @@
 {
- "hora": "22",
+ "hora": "06",
  "claves": [
-  {"texto": "Sergio Massa sostuvo en Misiones que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y llamó a organizar una coalición amplia para enfrentar a Javier Milei.", "fuentes": ["6ad2e1a2aba8", "4a0676a102f2", "99c83375c056"]},
-  {"texto": "Según Perfil, Massa asistirá al homenaje en la casa de Raúl Alfonsín en Chascomús, al que no irá el gobernador Axel Kicillof.", "fuentes": ["a9429a0f0a2f", "9e389cbe26c4"]},
-  {"texto": "Según Primera Página e InfoPlatense, Santiago Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo electoral con Massa.", "fuentes": ["4e45e827dc87", "48cea69ea706"]},
-  {"texto": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador.", "fuentes": ["e4b391181036", "4a63362a3010"]}
+  {
+   "texto": "Sergio Massa sostuvo en Misiones que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y llamó a organizar una coalición amplia para enfrentar a Javier Milei.",
+   "fuentes": [
+    "6ad2e1a2aba8",
+    "4a0676a102f2",
+    "99c83375c056"
+   ]
+  },
+  {
+   "texto": "Según Perfil, Massa asume un rol de armador y estira las definiciones sobre su candidatura. Infobae analizó los movimientos del gobernador Axel Kicillof, Massa y Sergio Uñac en la discusión de candidaturas del peronismo.",
+   "fuentes": [
+    "9e9f376e43d6",
+    "fd1d989f4bf4"
+   ]
+  },
+  {
+   "texto": "Según Perfil, Massa asistirá al homenaje en la casa de Raúl Alfonsín en Chascomús, al que no irá el gobernador Axel Kicillof.",
+   "fuentes": [
+    "a9429a0f0a2f",
+    "9e389cbe26c4"
+   ]
+  },
+  {
+   "texto": "Según Primera Página e InfoPlatense, Santiago Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo electoral con Massa.",
+   "fuentes": [
+    "4e45e827dc87",
+    "48cea69ea706"
+   ]
+  }
  ],
  "retirar": [],
  "temas": [
-  {"id": "massa-con-o-sin-paso", "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso una coalición amplia contra Milei",
+  {
+   "id": "massa-con-o-sin-paso",
+   "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso una coalición amplia contra Milei",
    "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Telefe Rosario informó que cuestionó el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei; según Diario Neuquino, reclamó internas para definir las candidaturas del PJ. Urgente24 señaló que convocó a un frente con peronistas, radicales y otros sectores.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["3503b230b6a2", "99c83375c056", "4a0676a102f2"],
-   "otras": ["6ad2e1a2aba8", "f777fa3efe01", "2ec0c31a3e18", "8b3358c0cf75", "d11d8b592426", "d204aff51fb7", "db6306691c1b", "d098c90335f9", "17a7e4475456", "5a8ab46ec169", "ab15e39abbe5", "1b177365548d", "ca90cbdd5fdf", "815144c50336", "3e71b3c22af9", "8bd19ef73376", "ecdebd5355b3", "c3319f752c7e", "cc5ed47fe3a0", "c031af944e80", "fcbe6fd57f25"]},
-  {"id": "massa-chascomus-alfonsin", "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "3503b230b6a2",
+    "99c83375c056",
+    "4a0676a102f2"
+   ],
+   "otras": [
+    "6ad2e1a2aba8",
+    "f777fa3efe01",
+    "2ec0c31a3e18",
+    "8b3358c0cf75",
+    "d11d8b592426",
+    "d204aff51fb7",
+    "db6306691c1b",
+    "d098c90335f9",
+    "17a7e4475456",
+    "5a8ab46ec169",
+    "ab15e39abbe5",
+    "1b177365548d",
+    "ca90cbdd5fdf",
+    "815144c50336",
+    "3e71b3c22af9",
+    "8bd19ef73376",
+    "ecdebd5355b3",
+    "c3319f752c7e",
+    "cc5ed47fe3a0",
+    "c031af944e80",
+    "fcbe6fd57f25",
+    "a2d09254663e",
+    "8fd51e59310a"
+   ]
+  },
+  {
+   "id": "massa-armador-candidaturas",
+   "titulo": "Kicillof, Massa y Uñac aceleran la discusión de candidaturas en el peronismo",
+   "resumen": "Según Perfil, Sergio Massa sale a escena como armador y estira las definiciones sobre su candidatura. Infobae analizó los movimientos de Axel Kicillof, Massa y Sergio Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado. HolaSalta Noticias informó que el peronismo debate el método para elegir a sus candidatos.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "9e9f376e43d6",
+    "fd1d989f4bf4"
+   ],
+   "otras": [
+    "0808bb703c67",
+    "0dacd8319c2c"
+   ]
+  },
+  {
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
    "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló cómo será el homenaje, al que irá Massa y no el gobernador Axel Kicillof. Según Diario Textual, la casa se convertirá en museo.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa"],
-   "principales": ["a9429a0f0a2f", "9e389cbe26c4", "4c9d90384e03"],
-   "otras": ["a6b963713505", "015ed59bbafb", "bdec3a5da358", "a8be03ffb8b9"]},
-  {"id": "kikuchi-acuerdo-2023", "titulo": "Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo con Massa",
-   "resumen": "Según Primera Página, Santiago Kikuchi, exarmador político de Javier Milei, reveló un acuerdo con Sergio Massa vinculado al triunfo electoral de Milei en 2023. InfoPlatense recogió su frase de que en 2023 \"cerraron la elección con Massa\".",
-   "tono": "negativo", "dirigentes": ["Sergio Massa"],
-   "principales": ["4e45e827dc87", "48cea69ea706"], "otras": []},
-  {"id": "peronismo-sin-paso", "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
-   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y El Cronista analizó la hipótesis de Sergio Massa y la estrategia del gobernador Axel Kicillof para 2027. Según Política y Medios, ambos aceleran sus recorridas federales.",
-   "tono": "neutro", "dirigentes": ["Sergio Massa"],
-   "principales": ["28dcb96442ea", "1ba2d94d0fdf", "9a9071092794"],
-   "otras": ["423b236dff94", "7cf25fc9cf59", "44d6d1135975", "05076ca40705", "c26b5f4b92fe", "ef8f07559831", "e323e2334762", "16865f1d0f08", "ae9c21997319", "c8e3faad8943", "6a825d694ab8", "950750f12dd1", "75ad5ff40454", "36589d4d6d0c", "b1ee98225b56"]},
-  {"id": "galmarini-villa-adelina", "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina",
-   "resumen": "Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina, junto a concejales del Frente Renovador, según Zona Norte Diario y Gazeta Norte.",
-   "tono": "positivo", "dirigentes": ["Sebastián Galmarini"],
-   "principales": ["e4b391181036", "4a63362a3010"], "otras": ["8a757789b48c"]},
-  {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas miden a Kicillof y Massa rumbo a 2027",
-   "resumen": "Según El Ágora Digital, una encuesta ubica a Axel Kicillof como el candidato favorito de la oposición. Info Blanco Sobre Negro señaló que Javier Milei, Kicillof y Sergio Massa compiten en las últimas encuestas por la Presidencia. Semanario de Junín informó que en la provincia de Buenos Aires todos los candidatos medidos tienen más rechazo que apoyo, y qpasó, que La Libertad Avanza lidera la intención de voto bonaerense.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa"],
-   "principales": ["4b5096637286", "5c19d9291448", "f630c8adf00e"], "otras": ["86cbca62d15e", "e729d2e95025"]},
-  {"id": "bertolotto-china", "titulo": "Luca Bertolotto: \"Con Massa hablamos de una inserción inteligente con China\"",
-   "resumen": "En Urbana BA, Luca Bertolotto contó que conversó con Sergio Massa sobre la necesidad de que la Argentina tenga una inserción inteligente con China, según La Noticia Web y elconurbano.com.ar.",
-   "tono": "neutro", "dirigentes": ["Sergio Massa"],
-   "principales": ["e96ed2dc69d7", "59e3964fb38b"], "otras": []},
-  {"id": "moreau-prensa", "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa",
-   "resumen": "Según El Intransigente, Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad.",
-   "tono": "positivo", "dirigentes": ["Cecilia Moreau"],
-   "principales": ["a7d3ac72689e"], "otras": []}
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "a9429a0f0a2f",
+    "9e389cbe26c4",
+    "4c9d90384e03"
+   ],
+   "otras": [
+    "a6b963713505",
+    "015ed59bbafb",
+    "bdec3a5da358",
+    "a8be03ffb8b9",
+    "4908bcc09e8c"
+   ]
+  }
  ],
  "redes": [
-  {"url": "https://x.com/RubenEslaiman/status/2128979928439734368", "autor": "@RubenEslaiman"},
-  {"url": "https://x.com/ceciliamoreauok/status/2128915917337686422", "autor": "@ceciliamoreauok", "nota": "Sobre el trabajo del Equipo Argentino de Antropología Forense."},
-  {"url": "https://x.com/marinadorotea/status/2128909181105451409", "autor": "@marinadorotea"}
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2128935806803075496",
+   "autor": "@DiegoGiuliano"
+  }
  ],
- "entrevistas": [{"video_id": "VjWqGjZAy1Y"}]
+ "entrevistas": []
 }
