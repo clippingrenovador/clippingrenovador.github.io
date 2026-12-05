@@ -1,121 +1,56 @@
 {
- "hora": "06",
- "claves": [
-  {
-   "texto": "Sergio Massa sostuvo en Misiones que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y llamó a organizar una coalición amplia para enfrentar a Javier Milei.",
-   "fuentes": [
-    "6ad2e1a2aba8",
-    "4a0676a102f2",
-    "99c83375c056"
-   ]
-  },
-  {
-   "texto": "Según Perfil, Massa asume un rol de armador y estira las definiciones sobre su candidatura. Infobae analizó los movimientos del gobernador Axel Kicillof, Massa y Sergio Uñac en la discusión de candidaturas del peronismo.",
-   "fuentes": [
-    "9e9f376e43d6",
-    "fd1d989f4bf4"
-   ]
-  },
-  {
-   "texto": "Según Perfil, Massa asistirá al homenaje en la casa de Raúl Alfonsín en Chascomús, al que no irá el gobernador Axel Kicillof.",
-   "fuentes": [
-    "a9429a0f0a2f",
-    "9e389cbe26c4"
-   ]
-  },
-  {
-   "texto": "Según Primera Página e InfoPlatense, Santiago Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo electoral con Massa.",
-   "fuentes": [
-    "4e45e827dc87",
-    "48cea69ea706"
-   ]
-  }
- ],
- "retirar": [],
- "temas": [
-  {
-   "id": "massa-con-o-sin-paso",
-   "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso una coalición amplia contra Milei",
-   "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Telefe Rosario informó que cuestionó el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei; según Diario Neuquino, reclamó internas para definir las candidaturas del PJ. Urgente24 señaló que convocó a un frente con peronistas, radicales y otros sectores.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "3503b230b6a2",
-    "99c83375c056",
-    "4a0676a102f2"
-   ],
-   "otras": [
-    "6ad2e1a2aba8",
-    "f777fa3efe01",
-    "2ec0c31a3e18",
-    "8b3358c0cf75",
-    "d11d8b592426",
-    "d204aff51fb7",
-    "db6306691c1b",
-    "d098c90335f9",
-    "17a7e4475456",
-    "5a8ab46ec169",
-    "ab15e39abbe5",
-    "1b177365548d",
-    "ca90cbdd5fdf",
-    "815144c50336",
-    "3e71b3c22af9",
-    "8bd19ef73376",
-    "ecdebd5355b3",
-    "c3319f752c7e",
-    "cc5ed47fe3a0",
-    "c031af944e80",
-    "fcbe6fd57f25",
-    "a2d09254663e",
-    "8fd51e59310a"
-   ]
-  },
-  {
-   "id": "massa-armador-candidaturas",
-   "titulo": "Kicillof, Massa y Uñac aceleran la discusión de candidaturas en el peronismo",
-   "resumen": "Según Perfil, Sergio Massa sale a escena como armador y estira las definiciones sobre su candidatura. Infobae analizó los movimientos de Axel Kicillof, Massa y Sergio Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado. HolaSalta Noticias informó que el peronismo debate el método para elegir a sus candidatos.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "9e9f376e43d6",
-    "fd1d989f4bf4"
-   ],
-   "otras": [
-    "0808bb703c67",
-    "0dacd8319c2c"
-   ]
-  },
-  {
-   "id": "massa-chascomus-alfonsin",
-   "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
-   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló cómo será el homenaje, al que irá Massa y no el gobernador Axel Kicillof. Según Diario Textual, la casa se convertirá en museo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "a9429a0f0a2f",
-    "9e389cbe26c4",
-    "4c9d90384e03"
-   ],
-   "otras": [
-    "a6b963713505",
-    "015ed59bbafb",
-    "bdec3a5da358",
-    "a8be03ffb8b9",
-    "4908bcc09e8c"
-   ]
-  }
- ],
- "redes": [
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2128935806803075496",
-   "autor": "@DiegoGiuliano"
-  }
- ],
- "entrevistas": []
+  "hora": "14",
+  "claves": [
+    {"texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO, y planteó la conformación de un frente más amplio.", "fuentes": ["5cb379e4e5ab", "880014561937"]},
+    {"texto": "Según Clarín, un simulacro de interna del peronismo reunió 26.010 votos; Impacto Castex informó que el gobernador Axel Kicillof lo encabezó con el 48,9%.", "fuentes": ["94a899e1fd88", "c92dc654f03f"]},
+    {"texto": "Punto Capital informó que Kicillof y Massa intensifican sus recorridas por el país rumbo a 2027. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora entre los nombres de una lista de síntesis del peronismo.", "fuentes": ["6834378c855e", "0b5b3023c5c4"]},
+    {"texto": "El diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y su candidatura a gobernador de Santa Fe, según Aire de Santa Fe.", "fuentes": ["aea8654e1917"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "massa-con-o-sin-paso",
+     "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso un frente más amplio contra Milei",
+     "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Revista Noticias recogió que el peronismo \"va a ir unido\" y \"en un frente más grande\", y Telefe Rosario informó que cuestionó el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["3503b230b6a2", "5cb379e4e5ab", "4a0676a102f2"],
+     "otras": ["99c83375c056", "880014561937", "297963a51508", "eac04d2ad7c4", "a8b9658c1fe0", "b19cd63f9ed2", "582568f48553", "6ad2e1a2aba8", "f777fa3efe01", "2ec0c31a3e18", "d11d8b592426", "d204aff51fb7", "db6306691c1b", "d098c90335f9", "17a7e4475456", "5a8ab46ec169", "ab15e39abbe5", "6c19b2469ae6", "cc5ed47fe3a0", "a2d09254663e", "8fd51e59310a"]},
+    {"id": "massa-armador-candidaturas",
+     "titulo": "Kicillof, Massa y Uñac aceleran sus recorridas mientras el peronismo discute candidaturas",
+     "resumen": "Según Perfil, Sergio Massa sale a escena como armador y estira las definiciones sobre su candidatura. Punto Capital y Diario Neuquino informaron que el gobernador Axel Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ debate cómo elegir a su candidato. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora como nombres de una posible lista de síntesis, y MDZ analizó las tensiones del armado opositor.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["9e9f376e43d6", "fd1d989f4bf4", "6834378c855e"],
+     "otras": ["652f40084e29", "0b5b3023c5c4", "54acd96a39e0", "08dda7ac8953", "0808bb703c67", "0dacd8319c2c", "eb2cd47b90eb"]},
+    {"id": "encuestas-2027-kicillof-massa",
+     "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
+     "resumen": "Clarín informó sobre un simulacro de interna del peronismo con 26.010 votos; según Impacto Castex, el gobernador Axel Kicillof lo encabezó con el 48,9%, e InfoPlatense precisó que se realizó entre quienes no votarían a Javier Milei en 2027. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli y preocupa al peronismo. Semanario de Junín señaló que en la provincia todos los candidatos medidos tienen más rechazo que apoyo.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["94a899e1fd88", "c92dc654f03f", "509686cfb01f"],
+     "otras": ["8f462f52307a", "763160f52049", "f630c8adf00e", "4b5096637286", "5c19d9291448", "86cbca62d15e", "e729d2e95025"]},
+    {"id": "massa-chascomus-alfonsin",
+     "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
+     "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló que irá Massa y no el gobernador Axel Kicillof. La Noticia 1 informó que, a 43 años de la recuperación democrática, la casa abrirá sus puertas.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"],
+     "principales": ["a9429a0f0a2f", "9e389cbe26c4", "1a4d14d31037"],
+     "otras": ["4c9d90384e03", "a6b963713505", "015ed59bbafb", "bdec3a5da358", "a8be03ffb8b9", "4908bcc09e8c"]},
+    {"id": "giuliano-tren-2027",
+     "titulo": "Diego Giuliano ratificó la unidad del peronismo y su candidatura a gobernador de Santa Fe",
+     "resumen": "Según Aire de Santa Fe, el diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y afirmó: \"Voy a ser candidato a gobernador\". En Radiofónica 100.7 había confirmado esa candidatura y defendido el servicio de tren entre Rosario y Cañada de Gómez.",
+     "tono": "positivo", "dirigentes": ["Diego Giuliano"],
+     "principales": ["aea8654e1917", "dfec90d66534"],
+     "otras": ["4f6b0a6c5904", "ce447160b2cc"]},
+    {"id": "gaston-chascomus-seguridad",
+     "titulo": "Chascomús: Javier Gastón firmó un convenio para capacitar personal de seguridad",
+     "resumen": "El Cronista de Chascomús informó que Javier Gastón firmó un convenio para capacitar al personal de seguridad de locales y eventos de la ciudad.",
+     "tono": "positivo", "dirigentes": ["Javier Gastón"],
+     "principales": ["eaea4aca24c1"], "otras": []},
+    {"id": "garate-tasas",
+     "titulo": "Pablo Garate anticipó cambios en las tasas municipales",
+     "resumen": "Según Diario 3, Pablo Garate anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
+     "tono": "neutro", "dirigentes": ["Pablo Garate"],
+     "principales": ["be180b2a3b57"], "otras": []}
+  ],
+  "redes": [
+    {"url": "https://x.com/DiegoGiuliano/status/2129244413373403600", "autor": "@DiegoGiuliano"}
+  ],
+  "entrevistas": []
 }
