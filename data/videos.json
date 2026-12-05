@@ -1,24 +1,38 @@
 {
- "generado": "2026-12-05T12:02-03:00",
- "total": 163,
- "errores": [
-  "YouTube Sergio Massa: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Frente Renovador: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Malena Galmarini: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Sebastián Galmarini: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Cecilia Moreau: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Diego Giuliano: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Juan Andreotti: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Natalia de la Sota: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Marina Salzmann: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Katia Blanc: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Rubén Eslaiman: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Micaela Morán: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Felipe Romero: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Feli Romero: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Jóvenes FR: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
- ],
+ "generado": "2026-12-05T13:06-03:00",
+ "total": 164,
+ "errores": [],
  "videos": [
+  {
+   "id": "y1uEflVDVeE",
+   "titulo": "Sergio Massa visitó Misiones y escuchó los reclamos de productores y empresarios",
+   "canal": "El Territorio",
+   "publicado": "hace 1 h",
+   "duracion": "2:28",
+   "busqueda": "Sergio Massa",
+   "url": "https://www.youtube.com/watch?v=y1uEflVDVeE",
+   "visto": "2026-12-05T13:06-03:00"
+  },
+  {
+   "id": "UYoab824kq8",
+   "titulo": "Echarren afirmó que en el peronismo hay coincidencia de ideas y destacó a CFK, Massa y Kicillof.",
+   "canal": "Francisco Echarren",
+   "publicado": "hace 2 h",
+   "duracion": "1:02",
+   "busqueda": "Sergio Massa",
+   "url": "https://www.youtube.com/watch?v=UYoab824kq8",
+   "visto": "2026-12-05T13:06-03:00"
+  },
+  {
+   "id": "6ERYwKeCHC8",
+   "titulo": "BLANCA ROMERO DESATA EL CAOS EN DE VIERNES Y DEJA A TODOS BOQUIABIERTOS",
+   "canal": "Vuestro Lugar Favorito",
+   "publicado": "hace 7 min",
+   "duracion": "13:26",
+   "busqueda": "Felipe Romero",
+   "url": "https://www.youtube.com/watch?v=6ERYwKeCHC8",
+   "visto": "2026-12-05T13:06-03:00"
+  },
   {
    "id": "qMnMmROP2d0",
    "titulo": "Sergio Massa anticipó lo que pasaría con Milei y destacó la defensa bonaerense de Axel Kicillof.",
@@ -1628,26 +1642,6 @@
    "busqueda": "Felipe Romero",
    "url": "https://www.youtube.com/watch?v=iJWkE0s-d48",
    "visto": "2026-11-28T15:01-03:00"
-  },
-  {
-   "id": "aZC-9Mn2O_k",
-   "titulo": "LECHO MORTAL",
-   "canal": "FELIPE RAFAEL RAMOS ROMERO",
-   "publicado": "hace 37 min",
-   "duracion": "4:37",
-   "busqueda": "Felipe Romero",
-   "url": "https://www.youtube.com/watch?v=aZC-9Mn2O_k",
-   "visto": "2026-11-28T12:06-03:00"
-  },
-  {
-   "id": "38vHreYCQA0",
-   "titulo": "LECHO MORTAL",
-   "canal": "FELIPE RAFAEL RAMOS ROMERO",
-   "publicado": "hace 28 min",
-   "duracion": "4:37",
-   "busqueda": "Felipe Romero",
-   "url": "https://www.youtube.com/watch?v=38vHreYCQA0",
-   "visto": "2026-11-28T12:06-03:00"
   }
  ]
 }
