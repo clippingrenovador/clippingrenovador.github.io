@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T15:05-03:00",
- "total": 64,
+ "generado": "2026-12-05T16:20-03:00",
+ "total": 62,
  "tuits": [
   {
    "id": "2129175322641711525",
@@ -1170,37 +1170,6 @@
      "medio": "El Intransigente",
      "titulo": "El Frente Renovador pidió explicaciones a Pablo Quirno tras el fallo sobre Malvinas y pidió abrir una \"mesa de diálogo\"",
      "nota_id": "6151f36e58c7"
-    }
-   ]
-  },
-  {
-   "id": "2126696423815078198",
-   "usuario": "pabloquirno",
-   "visto": "2026-11-28T16:19-03:00",
-   "url": "https://twitter.com/pabloquirno/status/2126696423815078198",
-   "citado_en": [
-    {
-     "medio": "Todo Provincial",
-     "titulo": "Ex Combatientes piden interpelar a Quirno y Santilli tras el revés judicial por la explotación petrolera en Malvinas",
-     "nota_id": "72ede7b31e7b"
-    },
-    {
-     "medio": "Todo Provincial",
-     "titulo": "Massa en modo candidato: Recorrió Misiones y dialogó con productores yerbateros",
-     "nota_id": "3bd63cd989ea"
-    }
-   ]
-  },
-  {
-   "id": "2122845649448149356",
-   "usuario": "AlexisGuerrera",
-   "visto": "2026-11-28T16:19-03:00",
-   "url": "https://twitter.com/AlexisGuerrera/status/2122845649448149356",
-   "citado_en": [
-    {
-     "medio": "Todo Provincial",
-     "titulo": "Ex Combatientes piden interpelar a Quirno y Santilli tras el revés judicial por la explotación petrolera en Malvinas",
-     "nota_id": "72ede7b31e7b"
     }
    ]
   }
