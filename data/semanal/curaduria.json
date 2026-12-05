@@ -2,104 +2,348 @@
  "desde": "2026-11-29",
  "hasta": "2026-12-05",
  "claves": [
-  {"texto": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y con productores yerbateros y, según Infobae, respaldó su proyecto de reelección y su quiebre con Carlos Rovira. Durante la visita afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo».",
-   "fuentes": ["a988210d1bd5", "1009a76e4c6b", "3503b230b6a2"]},
-  {"texto": "El oficialismo firmó en la Cámara de Diputados el dictamen para suspender las PASO; según Diario Río Negro, la votación será el 16 de diciembre. Infobae informó que el peronismo negocia entre siete opciones para elegir a su candidato.",
-   "fuentes": ["c36ffe69a3d9", "9a9071092794", "28dcb96442ea"]},
-  {"texto": "Cecilia Moreau fue reelecta vicepresidenta de la Cámara de Diputados y sostuvo que «tratarán de cerrar el Parlamento». En la Legislatura bonaerense, el proyecto del Frente Renovador para habilitar pistolas Taser en la Policía quedó a un paso del tratamiento en el recinto.",
-   "fuentes": ["e99834669d9f", "b05b095b1539", "08329dda9fe2"]},
-  {"texto": "Según una encuesta difundida por El Argentino Diario, Sergio Massa le ganaría a Javier Milei un eventual balotaje por 45% a 41%.",
-   "fuentes": ["668e282f8a20", "618f2d95cbfc"]},
-  {"texto": "Sergio Massa encabezará el 10 de diciembre un acto en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia.",
-   "fuentes": ["015ed59bbafb", "4c9d90384e03", "8c01b92d2e22"]}
+  {
+   "texto": "Sergio Massa visitó Misiones: se reunió con el gobernador Hugo Passalacqua y con productores yerbateros, y afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO». Según Infobae, respaldó la reelección de Passalacqua y su distanciamiento de Carlos Rovira.",
+   "fuentes": [
+    "a988210d1bd5",
+    "1009a76e4c6b",
+    "3503b230b6a2"
+   ]
+  },
+  {
+   "texto": "El oficialismo firmó en Diputados el dictamen para suspender las PASO, que según Diario Río Negro se votará el 16 de diciembre. Según Infobae, el peronismo negocia entre siete opciones para elegir a su candidato.",
+   "fuentes": [
+    "c36ffe69a3d9",
+    "9a9071092794",
+    "28dcb96442ea"
+   ]
+  },
+  {
+   "texto": "Cecilia Moreau fue reelecta vicepresidenta de la Cámara de Diputados y sostuvo que «tratarán de cerrar el Parlamento». En la Legislatura bonaerense, el proyecto del Frente Renovador para habilitar pistolas Taser en la Policía quedó a un paso del tratamiento en el recinto.",
+   "fuentes": [
+    "e99834669d9f",
+    "b05b095b1539",
+    "08329dda9fe2"
+   ]
+  },
+  {
+   "texto": "Según una encuesta difundida por El Argentino Diario, Sergio Massa le ganaría a Javier Milei un eventual balotaje por 45% a 41%.",
+   "fuentes": [
+    "668e282f8a20",
+    "618f2d95cbfc"
+   ]
+  },
+  {
+   "texto": "Sergio Massa encabezará el 10 de diciembre un acto en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia.",
+   "fuentes": [
+    "015ed59bbafb",
+    "4c9d90384e03",
+    "8c01b92d2e22"
+   ]
+  }
  ],
  "temas": [
-  {"id": "semanal-misiones",
+  {
+   "id": "semanal-misiones",
    "titulo": "Massa en Misiones: respaldo a Passalacqua, reunión con yerbateros y llamado a la unidad",
-   "resumen": "Sergio Massa viajó a Misiones, donde se reunió con el gobernador Hugo Passalacqua y, según Infobae, respaldó su proyecto de reelección y su quiebre con Carlos Rovira; El Destape recogió su frase de que «dejó de haber un fantasma que manejaba a todos como títeres». También se reunió con productores yerbateros: La Nación informó que dijo que la desregulación de Javier Milei impacta en los sectores productivos, y El Destape, que advirtió que los productores «están trabajando a pérdida». Durante la visita sostuvo que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo», según Infobae y Perfil; Telefe Rosario informó que llamó a organizar una coalición para enfrentar a Milei. Letra P describió la recorrida como la de un dirigente «con traje de candidato», mientras Bichos de Campo y La Tecla publicaron miradas críticas sobre el encuentro con los yerbateros.",
+   "resumen": "Sergio Massa se reunió en Misiones con el gobernador Hugo Passalacqua y, según Infobae, respaldó su reelección y su distanciamiento de Carlos Rovira. Con productores yerbateros cuestionó la desregulación del sector impulsada por Javier Milei, según La Nación y El Destape, y también se reunió con jóvenes. Durante la visita afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo». Letra P describió la recorrida como la de un dirigente «con traje de candidato»; Bichos de Campo y La Tecla publicaron miradas críticas sobre el encuentro con los yerbateros.",
    "tono": "mixto",
-   "dirigentes": ["Sergio Massa"],
-   "principales": ["a988210d1bd5", "cf30c840dd7e", "3503b230b6a2"],
-   "otras": ["99c83375c056", "4a0676a102f2", "58e60dac8a4f", "96c133738175", "631a111532c7", "1009a76e4c6b", "dcced6810575", "71e370becadb", "c3319f752c7e", "2ec0c31a3e18", "ca90cbdd5fdf", "b64b1c2d225c", "eb760efc2869"]},
-  {"id": "semanal-paso",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "a988210d1bd5",
+    "cf30c840dd7e",
+    "3503b230b6a2"
+   ],
+   "otras": [
+    "99c83375c056",
+    "4a0676a102f2",
+    "58e60dac8a4f",
+    "96c133738175",
+    "631a111532c7",
+    "1009a76e4c6b",
+    "dcced6810575",
+    "71e370becadb",
+    "c3319f752c7e",
+    "2ec0c31a3e18",
+    "ca90cbdd5fdf",
+    "b64b1c2d225c",
+    "eb760efc2869",
+    "f4e9a145f58b",
+    "a745b7aed831",
+    "08ddc9ab955c",
+    "b3d82f28a725",
+    "0ad19de3c03d",
+    "6ad2e1a2aba8"
+   ]
+  },
+  {
+   "id": "semanal-paso",
    "titulo": "Suspensión de las PASO: dictamen en Diputados y debate sobre cómo elegir al candidato del peronismo",
-   "resumen": "El oficialismo firmó en la Cámara de Diputados el dictamen para suspender las PASO, según Perfil, y Diario Río Negro informó que la votación será el 16 de diciembre. Al comienzo de la semana, 2Urbanos informó que Sergio Massa, Axel Kicillof y Máximo Kirchner preparaban una nueva cumbre del PJ, y Visión Política señaló que los gobernadores peronistas empujan un encuentro entre Massa y Kicillof. Infobae informó que el peronismo negocia entre siete opciones para elegir a su candidato y Letra P, que Kicillof quiere una interna abierta. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura.",
+   "resumen": "El oficialismo firmó en Diputados el dictamen para suspender las PASO, según Perfil, y Diario Río Negro informó que la votación será el 16 de diciembre. Según TN, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato, e Infobae informó que el peronismo negocia entre siete opciones. Carlos Bianco sostuvo que, sin PASO, solo hay dos opciones: Axel Kicillof o Sergio Massa. Letra P informó que Kicillof quiere una interna abierta y, según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura.",
    "tono": "neutro",
-   "dirigentes": ["Sergio Massa"],
-   "principales": ["9a9071092794", "28dcb96442ea", "9e9f376e43d6"],
-   "otras": ["c36ffe69a3d9", "292304bb3330", "43af9282ced6", "6a825d694ab8", "98f20aba1489", "fd1d989f4bf4", "408b12e12fd8", "b3d7a08a5056", "62f5d090f0d3", "ce15366172d9"]},
-  {"id": "semanal-encuestas",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "9a9071092794",
+    "28dcb96442ea",
+    "9e9f376e43d6"
+   ],
+   "otras": [
+    "cf043a099451",
+    "ca90df6f2cfb",
+    "314d78c2a153",
+    "d9acbe6eeab2",
+    "c36ffe69a3d9",
+    "292304bb3330",
+    "43af9282ced6",
+    "6a825d694ab8",
+    "98f20aba1489",
+    "fd1d989f4bf4",
+    "408b12e12fd8",
+    "b3d7a08a5056",
+    "62f5d090f0d3",
+    "ce15366172d9"
+   ]
+  },
+  {
+   "id": "semanal-encuestas",
    "titulo": "Encuestas: Massa, por delante de Milei en un eventual balotaje",
    "resumen": "Según una encuesta difundida por El Argentino Diario, Sergio Massa le ganaría a Javier Milei un eventual balotaje por 45% a 41%; MDZ e InfoBAN también informaron esa ventaja. El Destape publicó otro relevamiento que analiza de dónde saldrían los votos para que Massa gane una segunda vuelta. En la provincia de Buenos Aires, una encuesta midió la imagen de nueve dirigentes y todos registran más rechazo que apoyo, según Noticias Argentinas, y El Ágora Digital informó que otro estudio ubica a Axel Kicillof como el candidato favorito de la oposición.",
    "tono": "mixto",
-   "dirigentes": ["Sergio Massa"],
-   "principales": ["668e282f8a20", "6fbe933713df", "b7f8a553ef1f"],
-   "otras": ["618f2d95cbfc", "5952babde0b3", "41fadaaa7682", "4b5096637286", "5c19d9291448", "f630c8adf00e"]},
-  {"id": "semanal-chascomus",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "668e282f8a20",
+    "6fbe933713df",
+    "b7f8a553ef1f"
+   ],
+   "otras": [
+    "618f2d95cbfc",
+    "5952babde0b3",
+    "41fadaaa7682",
+    "4b5096637286",
+    "5c19d9291448",
+    "f630c8adf00e"
+   ]
+  },
+  {
+   "id": "semanal-chascomus",
    "titulo": "Massa encabezará el 10 de diciembre un acto en la casa de Raúl Alfonsín",
    "resumen": "Según Impacto Castex, Sergio Massa encabezará un acto en Chascomús por la casa de Raúl Alfonsín; Infobae informó que el encuentro, por el aniversario del retorno a la democracia, volverá a reunir al peronismo. Página|12 informó que el municipio recibirá las llaves de la casa el 10 de diciembre, e Infocielo, que será convertida en un museo de la democracia. Ámbito describió el encuentro como una foto política transversal; Perfil detalló cómo será el homenaje, al que irá Massa y no el gobernador Axel Kicillof, y Clarín lo presentó como «otro acto a su medida».",
    "tono": "positivo",
-   "dirigentes": ["Sergio Massa"],
-   "principales": ["9e389cbe26c4", "a9429a0f0a2f", "4c9d90384e03"],
-   "otras": ["8c01b92d2e22", "015ed59bbafb", "d15ed176f064", "686515873a97", "4908bcc09e8c", "c9e9747d4242"]},
-  {"id": "semanal-moreau",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "9e389cbe26c4",
+    "a9429a0f0a2f",
+    "4c9d90384e03"
+   ],
+   "otras": [
+    "8c01b92d2e22",
+    "015ed59bbafb",
+    "d15ed176f064",
+    "686515873a97",
+    "4908bcc09e8c",
+    "c9e9747d4242"
+   ]
+  },
+  {
+   "id": "semanal-moreau",
    "titulo": "Cecilia Moreau, reelecta vicepresidenta de Diputados, advirtió que el Gobierno busca «cerrar el Parlamento»",
    "resumen": "En la sesión preparatoria, Martín Menem fue reelecto presidente de la Cámara de Diputados y Cecilia Moreau fue reelecta vicepresidenta. Moreau advirtió que el Gobierno busca «cerrar el Parlamento», según Agencia NOVA y Diario Digital Conclusión, y cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura, según Infobae. En declaraciones recogidas por El Destape sostuvo que «el presidente de la Cámara tiene que cumplir la ley». En la semana también cuestionó el Presupuesto nacional por los recortes de fondos para La Rioja, según Medios Provincia, y repudió el condicionamiento a la prensa, según El Intransigente.",
    "tono": "positivo",
-   "dirigentes": ["Cecilia Moreau"],
-   "principales": ["e99834669d9f", "22c884bedc81", "dbf39fbf9495"],
-   "otras": ["03ef44455332", "e09c811f9353", "0e48074a740b", "2cb8ed94b47b", "a7d3ac72689e"]},
-  {"id": "semanal-taser",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    "e99834669d9f",
+    "22c884bedc81",
+    "dbf39fbf9495"
+   ],
+   "otras": [
+    "03ef44455332",
+    "e09c811f9353",
+    "0e48074a740b",
+    "2cb8ed94b47b",
+    "a7d3ac72689e"
+   ]
+  },
+  {
+   "id": "semanal-taser",
    "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
    "resumen": "El proyecto del Frente Renovador que habilita el uso de pistolas Taser en la Policía bonaerense dio un nuevo paso en la Cámara de Diputados de la provincia y quedó a un paso de su tratamiento en el recinto, según Desalambrar, ANDigital y Deuda Prometida. Grupo La Provincia señaló que el avance pone a prueba los acuerdos por la seguridad.",
    "tono": "positivo",
    "dirigentes": [],
-   "principales": ["b05b095b1539", "08329dda9fe2", "b4d6f7d819bf"],
-   "otras": ["644a7c7ac0a4", "089c80a4c013", "6ad37843ecf8", "d04a6601e9a8", "5ef75a0b8dde", "10a920dcfa39", "8e89bba2bae0"]},
-  {"id": "semanal-giuliano",
+   "principales": [
+    "b05b095b1539",
+    "08329dda9fe2",
+    "b4d6f7d819bf"
+   ],
+   "otras": [
+    "644a7c7ac0a4",
+    "089c80a4c013",
+    "6ad37843ecf8",
+    "d04a6601e9a8",
+    "5ef75a0b8dde",
+    "10a920dcfa39",
+    "8e89bba2bae0"
+   ]
+  },
+  {
+   "id": "semanal-giuliano",
    "titulo": "Diego Giuliano confirmó que será candidato a gobernador de Santa Fe",
    "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano confirmó su candidatura a gobernador de Santa Fe para 2027 y defendió el servicio de tren entre Rosario y Cañada de Gómez. Aire de Santa Fe informó que ratificó la unidad del peronismo hacia 2027. A comienzos de la semana, en referencia al régimen de Asistencia Perfecta, sostuvo que «enfermarse nunca debió ser una falta», según Telefe y Aire de Santa Fe.",
    "tono": "positivo",
-   "dirigentes": ["Diego Giuliano"],
-   "principales": ["dfec90d66534", "aea8654e1917", "52e25d5da8c3"],
-   "otras": ["4f6b0a6c5904", "ce447160b2cc", "0b58ecff50f3", "15ea58aa0c97"]},
-  {"id": "semanal-michel",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    "dfec90d66534",
+    "aea8654e1917",
+    "52e25d5da8c3"
+   ],
+   "otras": [
+    "4f6b0a6c5904",
+    "ce447160b2cc",
+    "0b58ecff50f3",
+    "15ea58aa0c97"
+   ]
+  },
+  {
+   "id": "semanal-michel",
    "titulo": "Guillermo Michel: riesgo FMI, Presupuesto 2027 y críticas a Frigerio y Milei",
    "resumen": "Guillermo Michel advirtió por el rumbo económico y sostuvo que «el problema no es el riesgo kuka, el problema es el riesgo FMI», según Infobae. También pidió una visión federal para el peronismo, según El Intransigente, y cuestionó el Presupuesto 2027 por los fondos discrecionales, según Radio LV11. En declaraciones recogidas por Análisis Digital afirmó que la gente quiere que se vayan el gobernador Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno; ese medio informó además que, al inicio de la semana, reivindicó la gestión de Gustavo Bordet tras la habilitación del gasoducto en el norte entrerriano.",
    "tono": "positivo",
-   "dirigentes": ["Guillermo Michel"],
-   "principales": ["219fb1e468a9", "7446973a3d63", "cb6021c39416"],
-   "otras": ["85a95ff19ec7", "865216b7bd8e", "5d16baa0ecd2", "64a4c2b9b145", "0c215828dcff"]},
-  {"id": "semanal-territorio",
-   "titulo": "El Frente Renovador en el territorio: Tigre, Olavarría, Chubut y Necochea",
-   "resumen": "En Tigre, Malena Galmarini analiza volver a competir por la Intendencia, según La Plata 1, y Diputados Bonaerenses informó que deslizó una posible candidatura; Micaela Ferraro expresó la expectativa de «competir y ser gobierno» en el distrito, según Zona Norte Diario. El Frente Renovador realizó en Olavarría su plenario de cierre de año, según Infoeme, y En Línea Noticias informó que la dirigencia empezó a proyectar 2027. En Chubut, referentes del espacio señalaron a FM del Lago Esquel que, como partido nacional, responden a Sergio Massa, quien les pidió consolidar la unidad. En Necochea, Arturo Rojas confirmó que el representante municipal en Puerto Quequén corresponderá al Frente Renovador, según Confirmado Necochea. Además, el gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la Juventud del Frente Renovador, según Eduardo German.",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    "219fb1e468a9",
+    "7446973a3d63",
+    "cb6021c39416"
+   ],
+   "otras": [
+    "85a95ff19ec7",
+    "865216b7bd8e",
+    "5d16baa0ecd2",
+    "64a4c2b9b145",
+    "0c215828dcff"
+   ]
+  },
+  {
+   "id": "semanal-territorio",
+   "titulo": "El Frente Renovador en el territorio: Tigre, Tres Arroyos, Chacabuco, Olavarría y Chubut",
+   "resumen": "En Tigre, Malena Galmarini analiza volver a competir por la Intendencia y cruzó al intendente Julio Zamora por la polémica de los faroles: «15 años de intendente, son tuyos los problemas», según Flipr. En Tres Arroyos, Leonardo Nardini visitó a Pablo Garate y compartió una jornada de trabajo, según Cronos Noticias. Darío Golía presentó nuevos móviles para seguridad y tránsito en Chacabuco, y Luca Bertolotto se reunió con Sergio Massa, según Agencia El Vigía. Micaela Morán celebró que la Provincia aborde la ludopatía, según InfoBAN. El Frente Renovador hizo su plenario de cierre de año en Olavarría, y en Chubut sus referentes señalaron a FM del Lago Esquel que, como partido nacional, responden a Massa.",
    "tono": "positivo",
-   "dirigentes": ["Malena Galmarini", "Micaela Ferraro", "Sergio Massa"],
-   "principales": ["8d5d7e73cc9e", "18e16b4041f9", "549e5b59f826"],
-   "otras": ["5f81928d3f62", "1c3972cb705f", "a8b10dacaa65", "e66c7c361564", "06dfb7d6a6c1", "831f97e9ee77"]},
-  {"id": "semanal-criticas",
+   "dirigentes": [
+    "Darío Golía",
+    "Malena Galmarini",
+    "Micaela Ferraro",
+    "Micaela Morán",
+    "Pablo Garate",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "5f81928d3f62",
+    "9fd23c187f69",
+    "1b2de33e60e8"
+   ],
+   "otras": [
+    "7eebda0db80e",
+    "93fc9f0a0e4a",
+    "414ff75ad011",
+    "b7fa7b8b0b8c",
+    "18e16b4041f9",
+    "549e5b59f826",
+    "8d5d7e73cc9e",
+    "1c3972cb705f",
+    "a8b10dacaa65",
+    "e66c7c361564",
+    "06dfb7d6a6c1",
+    "831f97e9ee77"
+   ]
+  },
+  {
+   "id": "semanal-criticas",
    "titulo": "La cobertura crítica de la semana",
-   "resumen": "Según Primera Página, Kikuchi, exarmador de Javier Milei, reveló un acuerdo con Sergio Massa para el triunfo electoral de Milei en 2023; InfoPlatense recogió su frase de que en 2023 «cerraron la elección con Massa». Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial por problemas con los pagos. Sobre la visita a Misiones, Noticias de Acá señaló que Massa llegó a Oberá en un jet privado.",
+   "resumen": "Carlos Kikuchi, exarmador de Javier Milei, afirmó que en 2023 «cerraron la elección con Massa», según InfoPlatense y Primera Página. Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial. Sobre la visita a Misiones, Noticias de Acá señaló que Massa llegó a Oberá en un jet privado.",
    "tono": "negativo",
-   "dirigentes": ["Sergio Massa", "Javier Faroni"],
-   "principales": ["4e45e827dc87", "48cea69ea706", "a9a4e3138d0f"],
-   "otras": ["0e6c00590a88"]}
+   "dirigentes": [
+    "Sergio Massa",
+    "Javier Faroni"
+   ],
+   "principales": [
+    "48cea69ea706",
+    "4e45e827dc87",
+    "a9a4e3138d0f"
+   ],
+   "otras": [
+    "0e6c00590a88"
+   ]
+  }
  ],
  "redes": [
-  {"url": "https://x.com/SergioMassa/status/2128605995404312647", "autor": "@SergioMassa", "nota": "Respaldo a Hugo Passalacqua tras la reunión en Misiones."},
-  {"url": "https://x.com/FrenteRenovador/status/2127452068503867579", "autor": "@FrenteRenovador", "nota": "El FR difundió la participación de Felipe Romero en Diagonales."},
-  {"url": "https://x.com/felipemromeroo/status/2128596403190387109", "autor": "@felipemromeroo", "nota": "Felipe Romero sobre las economías regionales, a partir de la visita de Massa a Misiones."},
-  {"url": "https://x.com/ceciliamoreauok/status/2128232927205159156", "autor": "@ceciliamoreauok", "nota": "Cecilia Moreau sobre la sesión preparatoria y el plenario de comisiones en Diputados."},
-  {"url": "https://x.com/RubenEslaiman/status/2127485067253444613", "autor": "@RubenEslaiman", "nota": "Rubén Eslaiman informó la aprobación en comisión del proyecto sobre dispositivos menos letales."},
-  {"url": "https://x.com/MichelGuilleOK/status/2128097664617071068", "autor": "@MichelGuilleOK", "nota": "Guillermo Michel sobre el riesgo FMI."},
-  {"url": "https://x.com/DiegoGiuliano/status/2128614047083847917", "autor": "@DiegoGiuliano", "nota": "Diego Giuliano sobre la suspensión de las PASO."},
-  {"url": "https://x.com/marinadorotea/status/2127403586887844009", "autor": "@marinadorotea", "nota": "Marina Salzmann sobre el Presupuesto 2027."}
+  {
+   "url": "https://x.com/SergioMassa/status/2128605995404312647",
+   "autor": "@SergioMassa",
+   "nota": "Respaldo a Hugo Passalacqua tras la reunión en Misiones."
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2127452068503867579",
+   "autor": "@FrenteRenovador",
+   "nota": "El FR difundió la participación de Felipe Romero en Diagonales."
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2128596403190387109",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero sobre las economías regionales, a partir de la visita de Massa a Misiones."
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2128232927205159156",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau sobre la sesión preparatoria y el plenario de comisiones en Diputados."
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2127485067253444613",
+   "autor": "@RubenEslaiman",
+   "nota": "Rubén Eslaiman informó la aprobación en comisión del proyecto sobre dispositivos menos letales."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2128097664617071068",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel sobre el riesgo FMI."
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2128614047083847917",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano sobre la suspensión de las PASO."
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2127403586887844009",
+   "autor": "@marinadorotea",
+   "nota": "Marina Salzmann sobre el Presupuesto 2027."
+  }
  ],
  "entrevistas": [
-  {"video_id": "Bc8ntw2SPVQ"},
-  {"video_id": "yerbI6laMYQ"},
-  {"video_id": "iIIpb5_FKcQ"},
-  {"video_id": "c_Q73C9Ku2o"},
-  {"video_id": "VjWqGjZAy1Y"}
+  {
+   "video_id": "Bc8ntw2SPVQ"
+  },
+  {
+   "video_id": "yerbI6laMYQ"
+  },
+  {
+   "video_id": "iIIpb5_FKcQ"
+  },
+  {
+   "video_id": "c_Q73C9Ku2o"
+  },
+  {
+   "video_id": "VjWqGjZAy1Y"
+  }
  ]
 }

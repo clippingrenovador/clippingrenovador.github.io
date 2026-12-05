@@ -1,12 +1,12 @@
 {
  "id": "2026-12-05",
- "generado": "2026-12-05T08:38-03:00",
+ "generado": "2026-12-05T15:00-03:00",
  "titulo_semana": "Semana del 29 de noviembre al 5 de diciembre",
  "rango_dias": "29/11–5/12",
  "rango_mes": "",
  "claves": [
   {
-   "texto": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y con productores yerbateros y, según Infobae, respaldó su proyecto de reelección y su quiebre con Carlos Rovira. Durante la visita afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo».",
+   "texto": "Sergio Massa visitó Misiones: se reunió con el gobernador Hugo Passalacqua y con productores yerbateros, y afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO». Según Infobae, respaldó la reelección de Passalacqua y su distanciamiento de Carlos Rovira.",
    "fuentes": [
     {
      "medio": "Infobae",
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "texto": "El oficialismo firmó en la Cámara de Diputados el dictamen para suspender las PASO; según Diario Río Negro, la votación será el 16 de diciembre. Infobae informó que el peronismo negocia entre siete opciones para elegir a su candidato.",
+   "texto": "El oficialismo firmó en Diputados el dictamen para suspender las PASO, que según Diario Río Negro se votará el 16 de diciembre. Según Infobae, el peronismo negocia entre siete opciones para elegir a su candidato.",
    "fuentes": [
     {
      "medio": "Perfil",
@@ -91,7 +91,7 @@
   {
    "id": "semanal-misiones",
    "titulo": "Massa en Misiones: respaldo a Passalacqua, reunión con yerbateros y llamado a la unidad",
-   "resumen": "Sergio Massa viajó a Misiones, donde se reunió con el gobernador Hugo Passalacqua y, según Infobae, respaldó su proyecto de reelección y su quiebre con Carlos Rovira; El Destape recogió su frase de que «dejó de haber un fantasma que manejaba a todos como títeres». También se reunió con productores yerbateros: La Nación informó que dijo que la desregulación de Javier Milei impacta en los sectores productivos, y El Destape, que advirtió que los productores «están trabajando a pérdida». Durante la visita sostuvo que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo», según Infobae y Perfil; Telefe Rosario informó que llamó a organizar una coalición para enfrentar a Milei. Letra P describió la recorrida como la de un dirigente «con traje de candidato», mientras Bichos de Campo y La Tecla publicaron miradas críticas sobre el encuentro con los yerbateros.",
+   "resumen": "Sergio Massa se reunió en Misiones con el gobernador Hugo Passalacqua y, según Infobae, respaldó su reelección y su distanciamiento de Carlos Rovira. Con productores yerbateros cuestionó la desregulación del sector impulsada por Javier Milei, según La Nación y El Destape, y también se reunió con jóvenes. Durante la visita afirmó que el peronismo llegará unido a 2027 «con PASO o sin PASO» y rechazó las candidaturas «a dedo». Letra P describió la recorrida como la de un dirigente «con traje de candidato»; Bichos de Campo y La Tecla publicaron miradas críticas sobre el encuentro con los yerbateros.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -184,14 +184,44 @@
      "medio": "La Tecla",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVdaUnFfWVR4U2psdVh1VTF6ZV9hZ0pHVTVicjBPZkxJQkM2QnVEb1YwWkl6dlA5d2lVeFBGS1pVUXhubURhUUFQY1c4NkdwdXphLXBGdkZfdzZ2elhTTHNMRWJOMmtIZG9GTUFtU3RINUF6NUZLNWs2VXJ2cWlaS2FEdWVyOHJGNlNZU2VvSjRNQ1ZGZEFwNUlzZGJ5cVk0N3U4MFdUTi1CcjZJYVZRNkstRVE?oc=5",
      "dominio": "latecla.info"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/sergio-massa-se-reunio-con-productores-yerbateros-y-jovenes-en-misiones",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/sergio-massa-escucho-los-reclamos-de-productores-yerbateros-y-dialogo-con-jovenes-en-misiones-aUrs83q1Ix84",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/sergio-massa-visito-misiones-se-reunio-productores-yerbateros-y-cuestiono-la-desregulacion-del-sector-n6352283",
+     "dominio": "minutouno.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/nea/massa-demolio-a-rovira-un-fantasma-en-las-sombras-que-manejaba-a-todos-como-titeres-aP4rQ2o8ooSz",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/politica/massa-recorrio-misiones/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/sergio-massa-misiones-con-paso-o-paso-el-peronismo-va-estar-unido-n6352829",
+     "dominio": "minutouno.com"
     }
    ],
-   "cantidad_notas": 16
+   "cantidad_notas": 22
   },
   {
    "id": "semanal-paso",
    "titulo": "Suspensión de las PASO: dictamen en Diputados y debate sobre cómo elegir al candidato del peronismo",
-   "resumen": "El oficialismo firmó en la Cámara de Diputados el dictamen para suspender las PASO, según Perfil, y Diario Río Negro informó que la votación será el 16 de diciembre. Al comienzo de la semana, 2Urbanos informó que Sergio Massa, Axel Kicillof y Máximo Kirchner preparaban una nueva cumbre del PJ, y Visión Política señaló que los gobernadores peronistas empujan un encuentro entre Massa y Kicillof. Infobae informó que el peronismo negocia entre siete opciones para elegir a su candidato y Letra P, que Kicillof quiere una interna abierta. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura.",
+   "resumen": "El oficialismo firmó en Diputados el dictamen para suspender las PASO, según Perfil, y Diario Río Negro informó que la votación será el 16 de diciembre. Según TN, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato, e Infobae informó que el peronismo negocia entre siete opciones. Carlos Bianco sostuvo que, sin PASO, solo hay dos opciones: Axel Kicillof o Sergio Massa. Letra P informó que Kicillof quiere una interna abierta y, según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
@@ -220,6 +250,26 @@
     }
    ],
    "otras": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Fenix951",
+     "url": "https://fenix951.com.ar/noticia.php?id=362133",
+     "dominio": "fenix951.com.ar"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/amp/603874/kicillof-se-planta-por-las-paso-bonaerenses-y-marca-posicion-antes-de-negociar-c",
+     "dominio": "grupolaprovincia.com"
+    },
     {
      "medio": "Perfil",
      "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
@@ -271,7 +321,7 @@
      "dominio": "mdzol.com"
     }
    ],
-   "cantidad_notas": 13
+   "cantidad_notas": 17
   },
   {
    "id": "semanal-encuestas",
@@ -648,42 +698,75 @@
   },
   {
    "id": "semanal-territorio",
-   "titulo": "El Frente Renovador en el territorio: Tigre, Olavarría, Chubut y Necochea",
-   "resumen": "En Tigre, Malena Galmarini analiza volver a competir por la Intendencia, según La Plata 1, y Diputados Bonaerenses informó que deslizó una posible candidatura; Micaela Ferraro expresó la expectativa de «competir y ser gobierno» en el distrito, según Zona Norte Diario. El Frente Renovador realizó en Olavarría su plenario de cierre de año, según Infoeme, y En Línea Noticias informó que la dirigencia empezó a proyectar 2027. En Chubut, referentes del espacio señalaron a FM del Lago Esquel que, como partido nacional, responden a Sergio Massa, quien les pidió consolidar la unidad. En Necochea, Arturo Rojas confirmó que el representante municipal en Puerto Quequén corresponderá al Frente Renovador, según Confirmado Necochea. Además, el gobernador de La Rioja, Ricardo Quintela, participó de un encuentro con la Juventud del Frente Renovador, según Eduardo German.",
+   "titulo": "El Frente Renovador en el territorio: Tigre, Tres Arroyos, Chacabuco, Olavarría y Chubut",
+   "resumen": "En Tigre, Malena Galmarini analiza volver a competir por la Intendencia y cruzó al intendente Julio Zamora por la polémica de los faroles: «15 años de intendente, son tuyos los problemas», según Flipr. En Tres Arroyos, Leonardo Nardini visitó a Pablo Garate y compartió una jornada de trabajo, según Cronos Noticias. Darío Golía presentó nuevos móviles para seguridad y tránsito en Chacabuco, y Luca Bertolotto se reunió con Sergio Massa, según Agencia El Vigía. Micaela Morán celebró que la Provincia aborde la ludopatía, según InfoBAN. El Frente Renovador hizo su plenario de cierre de año en Olavarría, y en Chubut sus referentes señalaron a FM del Lago Esquel que, como partido nacional, responden a Massa.",
    "tono": "positivo",
    "dirigentes": [
+    "Darío Golía",
     "Malena Galmarini",
     "Micaela Ferraro",
+    "Micaela Morán",
+    "Pablo Garate",
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Galmarini deslizó una posible candidatura en Tigre",
-     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
-     "fecha": "2026-12-01T15:40-03:00",
-     "dominio": "diputadosbsas.com.ar"
+     "medio": "La Plata 1",
+     "titulo": "Malena Galmarini analiza volver a competir por la Intendencia de Tigre: “Si llevás 15 años, los problemas son tuyos”",
+     "url": "https://www.laplata1.com/2026-11-29/malena-galmarini-analiza-volver-a-competir-por-la-intendencia-de-tigre-si-llevas-15-anos-los-problemas-son-tuyos-127378/",
+     "fecha": "2026-11-29T07:46-03:00",
+     "dominio": "laplata1.com"
     },
     {
-     "medio": "En Linea Noticias",
-     "titulo": "El Frente Renovador reunió a su dirigencia en Olavarría y empezó a proyectar el 2027",
-     "url": "https://enlineanoticias.com.ar/tapa/el-frente-renovador-reunio-a-su-dirigencia-en-olavarria-y-empezo-a-proyectar-el-2027/",
-     "fecha": "2026-12-01T18:02-03:00",
-     "dominio": "enlineanoticias.com.ar"
+     "medio": "infocronos.com.ar",
+     "titulo": "Nardini visitó a Pablo Garate en Tres Arroyos y compartió una jornada de trabajo en conjunto",
+     "url": "https://infocronos.com.ar/nota/59107/nardini-visito-a-pablo-garate-en-tres-arroyos-y-compartio-una-jornada-de-trabajo-en-conjunto/",
+     "fecha": "2026-11-30T11:02-03:00",
+     "dominio": "infocronos.com.ar"
     },
     {
-     "medio": "FM del Lago Esquel",
-     "titulo": "“Técnicamente podemos presentar un candidato a gobernador, pero como partido político nacional respondemos a Sergio Massa y él nos ha pedido la consolidación de la unidad”",
-     "url": "https://fmdellagoesquel.com.ar/tecnicamente-podemos-presentar-un-candidato-a-gobernador-pero-como-partido-politico-nacional-respondemos-a-sergio-massa-y-el-nos-ha-pedido-la-consolidacion-de-la-unidad/",
-     "fecha": "2026-12-01T13:02-03:00",
-     "dominio": "fmdellagoesquel.com.ar"
+     "medio": "Grupo La Provincia",
+     "titulo": "Golía presentó una nueva flota para operativos, prevención y control en Chacabuco",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbVMtVHVjR1RueEg5RlpPRFRHQ0dlMHlTS0xTcnV6RURKRGZpYVJCZGFqOF9kVnlIVi13QldrMEhrWGhaSU9nQTJZRjFSNWY4X0JFaUF0dDN3VE5GWXJyZG9TQ0M2b1JTNkdfTzBLdDF2a3RJbmdjeFNrUW9RdGdWcElYZTNzMlhoOGEyNUprY2tXTWRyeTBsMHEyQWxscnJBbmg2SHpZbEF1N2ozd1FzZmNXQ2V4RlJ4VmJGaNIBvAFBVV95cUxNbVMtVHVjR1RueEg5RlpPRFRHQ0dlMHlTS0xTcnV6RURKRGZpYVJCZGFqOF9kVnlIVi13QldrMEhrWGhaSU9nQTJZRjFSNWY4X0JFaUF0dDN3VE5GWXJyZG9TQ0M2b1JTNkdfTzBLdDF2a3RJbmdjeFNrUW9RdGdWcElYZTNzMlhoOGEyNUprY2tXTWRyeTBsMHEyQWxscnJBbmg2SHpZbEF1N2ozd1FzZmNXQ2V4RlJ4VmJGaA?oc=5",
+     "fecha": "2026-12-01T15:56-03:00",
+     "dominio": "grupolaprovincia.com"
     }
    ],
    "otras": [
     {
-     "medio": "La Plata 1",
-     "url": "https://www.laplata1.com/2026-11-29/malena-galmarini-analiza-volver-a-competir-por-la-intendencia-de-tigre-si-llevas-15-anos-los-problemas-son-tuyos-127378/",
-     "dominio": "laplata1.com"
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/nacionales/politica/laletrachica/15-anos-de-intendente-son-tuyos-los-problemas-galmarini-cargo-contra-zamora/",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "elconurbano.com.ar",
+     "url": "https://elconurbano.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/86484/",
+     "dominio": "elconurbano.com.ar"
+    },
+    {
+     "medio": "Agencia El Vigía",
+     "url": "https://www.agenciaelvigia.com.ar/nota/7292/luca-bertolotto-se-reunio-con-sergio-massa-para-analizar-los-desafios-de-la-argentina-ante-la-disputa-entre-estados-unidos-y-china/",
+     "dominio": "agenciaelvigia.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/30/11/2026/micaela-moran-celebro-que-la-provincia-empiece-a-tomar-el-toro-por-las-astas-con-la-ludopatia/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "En Linea Noticias",
+     "url": "https://enlineanoticias.com.ar/tapa/el-frente-renovador-reunio-a-su-dirigencia-en-olavarria-y-empezo-a-proyectar-el-2027/",
+     "dominio": "enlineanoticias.com.ar"
+    },
+    {
+     "medio": "FM del Lago Esquel",
+     "url": "https://fmdellagoesquel.com.ar/tecnicamente-podemos-presentar-un-candidato-a-gobernador-pero-como-partido-politico-nacional-respondemos-a-sergio-massa-y-el-nos-ha-pedido-la-consolidacion-de-la-unidad/",
+     "dominio": "fmdellagoesquel.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
+     "dominio": "diputadosbsas.com.ar"
     },
     {
      "medio": "Zona Norte Diario Online",
@@ -711,12 +794,12 @@
      "dominio": "eduardogerman.com"
     }
    ],
-   "cantidad_notas": 9
+   "cantidad_notas": 15
   },
   {
    "id": "semanal-criticas",
    "titulo": "La cobertura crítica de la semana",
-   "resumen": "Según Primera Página, Kikuchi, exarmador de Javier Milei, reveló un acuerdo con Sergio Massa para el triunfo electoral de Milei en 2023; InfoPlatense recogió su frase de que en 2023 «cerraron la elección con Massa». Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial por problemas con los pagos. Sobre la visita a Misiones, Noticias de Acá señaló que Massa llegó a Oberá en un jet privado.",
+   "resumen": "Carlos Kikuchi, exarmador de Javier Milei, afirmó que en 2023 «cerraron la elección con Massa», según InfoPlatense y Primera Página. Clarín informó sobre otro negocio de Javier Faroni con la AFA en Miami que terminó en una demanda judicial. Sobre la visita a Misiones, Noticias de Acá señaló que Massa llegó a Oberá en un jet privado.",
    "tono": "negativo",
    "dirigentes": [
     "Sergio Massa",
@@ -724,18 +807,18 @@
    ],
    "principales": [
     {
-     "medio": "Primera Página",
-     "titulo": "Kikuchi reveló un acuerdo con Massa para el triunfo electoral de Milei en 2023",
-     "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667",
-     "fecha": "2026-12-04T15:41-03:00",
-     "dominio": "primerapagina.info"
-    },
-    {
      "medio": "InfoPlatense",
      "titulo": "El exarmador de Milei dijo que en 2023 «cerraron la elección con Massa»",
      "url": "https://www.infoplatense.com.ar/el-exarmador-de-milei-dijo-que-en-2023-cerraron-la-eleccion-con-massa/",
      "fecha": "2026-12-04T17:27-03:00",
      "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "Kikuchi reveló un acuerdo con Massa para el triunfo electoral de Milei en 2023",
+     "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667",
+     "fecha": "2026-12-04T15:41-03:00",
+     "dominio": "primerapagina.info"
     },
     {
      "medio": "Clarin.com",
@@ -840,8 +923,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 692,
-  "medios": 273,
+  "notas_analizadas": 716,
+  "medios": 282,
   "temas": 10
  }
 }
