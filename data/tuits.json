@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-05T18:10-03:00",
- "total": 60,
+ "generado": "2026-12-05T19:08-03:00",
+ "total": 61,
  "tuits": [
+  {
+   "id": "2129320823022362766",
+   "usuario": "MichelGuilleOK",
+   "visto": "2026-12-05T19:08-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2129320823022362766",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+     "nota_id": "c326b51b3c74"
+    }
+   ]
+  },
+  {
+   "id": "2129029236946002188",
+   "usuario": "RPN_Oficial",
+   "visto": "2026-12-05T19:08-03:00",
+   "url": "https://twitter.com/RPN_Oficial/status/2129029236946002188",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
+     "nota_id": "d193f62dbc6f"
+    }
+   ]
+  },
   {
    "id": "2129175322641711525",
    "usuario": "javier_chgaston",
@@ -1121,19 +1147,6 @@
      "medio": "Letra P",
      "titulo": "Juntos por el Cambio: ensayos para ganarle a Javier Milei (en el balotaje)",
      "nota_id": "28885cdb7ac6"
-    }
-   ]
-  },
-  {
-   "id": "2126745893772607679",
-   "usuario": "NataliaDLSok",
-   "visto": "2026-11-28T19:06-03:00",
-   "url": "https://twitter.com/NataliaDLSok/status/2126745893772607679",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Natalia de la Sota cuestionó el rechazo del tribunal a frenar el proyecto petrolero",
-     "nota_id": "6add92515e97"
     }
    ]
   }
