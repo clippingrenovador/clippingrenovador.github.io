@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-05T10:32-03:00",
- "total": 72,
+ "generado": "2026-12-05T12:05-03:00",
+ "total": 73,
  "tuits": [
+  {
+   "id": "2129175322641711525",
+   "usuario": "javier_chgaston",
+   "visto": "2026-12-05T12:05-03:00",
+   "url": "https://twitter.com/javier_chgaston/status/2129175322641711525",
+   "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "A 43 años de la recuperación democrática, la casa de Raúl Alfonsín abrirá sus puertas en Chascomús",
+     "nota_id": "1a4d14d31037"
+    }
+   ]
+  },
   {
    "id": "2128608975897665920",
    "usuario": "radioconvos899",
