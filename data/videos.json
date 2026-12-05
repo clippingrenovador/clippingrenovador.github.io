@@ -1,24 +1,28 @@
 {
- "generado": "2026-12-05T09:11-03:00",
- "total": 162,
- "errores": [
-  "YouTube Sergio Massa: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Frente Renovador: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Malena Galmarini: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Sebastián Galmarini: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Cecilia Moreau: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Diego Giuliano: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Juan Andreotti: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Natalia de la Sota: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Marina Salzmann: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Katia Blanc: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Rubén Eslaiman: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Micaela Morán: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Felipe Romero: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Feli Romero: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
-  "YouTube Jóvenes FR: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
- ],
+ "generado": "2026-12-05T10:29-03:00",
+ "total": 163,
+ "errores": [],
  "videos": [
+  {
+   "id": "qMnMmROP2d0",
+   "titulo": "Sergio Massa anticipó lo que pasaría con Milei y destacó la defensa bonaerense de Axel Kicillof.",
+   "canal": "Francisco Echarren",
+   "publicado": "hace 1 h",
+   "duracion": "0:37",
+   "busqueda": "Sergio Massa",
+   "url": "https://www.youtube.com/watch?v=qMnMmROP2d0",
+   "visto": "2026-12-05T10:29-03:00"
+  },
+  {
+   "id": "lyquGJ_1sSA",
+   "titulo": "Javier Milei gobierna por culpa de Cristina Fernández, Sergio Massa y Alberto. Juan Manuel Urtubey",
+   "canal": "Meridiano64",
+   "publicado": "hace 1 h",
+   "duracion": "0:48",
+   "busqueda": "Sergio Massa",
+   "url": "https://www.youtube.com/watch?v=lyquGJ_1sSA",
+   "visto": "2026-12-05T10:29-03:00"
+  },
   {
    "id": "9C75sllwQ5c",
    "titulo": "Sergio Massa es...",
@@ -1628,16 +1632,6 @@
    "busqueda": "Felipe Romero",
    "url": "https://www.youtube.com/watch?v=38vHreYCQA0",
    "visto": "2026-11-28T12:06-03:00"
-  },
-  {
-   "id": "axcsQd05j2I",
-   "titulo": "Despedida de año del Frente Renovador",
-   "canal": "Guille Argüello",
-   "publicado": "hace 10 min",
-   "duracion": "36:41",
-   "busqueda": "Frente Renovador",
-   "url": "https://www.youtube.com/watch?v=axcsQd05j2I",
-   "visto": "2026-11-28T10:25-03:00"
   }
  ]
 }
