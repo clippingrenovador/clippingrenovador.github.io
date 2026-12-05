@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T16:20-03:00",
- "total": 62,
+ "generado": "2026-12-05T17:14-03:00",
+ "total": 60,
  "tuits": [
   {
    "id": "2129175322641711525",
@@ -1134,42 +1134,6 @@
      "medio": "El Intransigente",
      "titulo": "Natalia de la Sota cuestionó el rechazo del tribunal a frenar el proyecto petrolero",
      "nota_id": "6add92515e97"
-    }
-   ]
-  },
-  {
-   "id": "2126300013265653772",
-   "usuario": "PatoBullrich",
-   "visto": "2026-11-28T17:12-03:00",
-   "url": "https://twitter.com/PatoBullrich/status/2126300013265653772",
-   "citado_en": [
-    {
-     "medio": "El Argentino Diario",
-     "titulo": "El Frente Renovador pide que Quirno explique la estrategia por Malvinas",
-     "nota_id": "b0fce60499ff"
-    },
-    {
-     "medio": "El Argentino Diario",
-     "titulo": "Sin PASO, Kicillof pierde su mejor carta y el peronismo busca otra salida",
-     "nota_id": "0c807e251bc2"
-    }
-   ]
-  },
-  {
-   "id": "2126724601996603585",
-   "usuario": "FrenteRenovador",
-   "visto": "2026-11-28T17:12-03:00",
-   "url": "https://twitter.com/FrenteRenovador/status/2126724601996603585",
-   "citado_en": [
-    {
-     "medio": "Diario Popular",
-     "titulo": "Malvinas: el Frente Renovador reclamó explicaciones a Quirno y pidió una mesa de diálogo",
-     "nota_id": "703edace44bc"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "El Frente Renovador pidió explicaciones a Pablo Quirno tras el fallo sobre Malvinas y pidió abrir una \"mesa de diálogo\"",
-     "nota_id": "6151f36e58c7"
     }
    ]
   }
