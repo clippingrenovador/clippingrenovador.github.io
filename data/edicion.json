@@ -1,14 +1,18 @@
 {
- "id": "2026-12-04-14",
- "generado": "2026-12-04T15:05-03:00",
- "hora": "14",
+ "id": "2026-12-04-22",
+ "generado": "2026-12-04T21:33-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Sergio Massa afirmó que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\".",
+   "texto": "Sergio Massa sostuvo en Misiones que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y llamó a organizar una coalición amplia para enfrentar a Javier Milei.",
    "fuentes": [
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/04/con-paso-o-sin-paso-sergio-massa-aseguro-que-el-pj-llegara-unido-y-rechazo-las-candidaturas-a-dedo/"
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/sergio-massa-misiones-con-paso-o-paso-el-peronismo-va-estar-unido-n6352829"
+    },
+    {
+     "medio": "Telefe Rosario",
+     "url": "https://rosario.mitelefe.com/informacion-general/massa-apunto-contra-el-cambio-de-reglas-electorales-y-llamo-a-organizar-una-coalicion-para-enfrentar-a-milei-pid2573865"
     },
     {
      "medio": "Perfil",
@@ -17,37 +21,41 @@
    ]
   },
   {
-   "texto": "Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia.",
+   "texto": "Según Perfil, Massa asistirá al homenaje en la casa de Raúl Alfonsín en Chascomús, al que no irá el gobernador Axel Kicillof.",
    "fuentes": [
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/modo-fontevecchia/como-sera-el-homenaje-en-la-casa-de-alfonsin-en-chascomus-al-que-ira-massa-y-no-kicillof-a5dHG0r9JRcY"
+    },
     {
      "medio": "Ambito",
      "url": "https://www.ambito.com/sergio-massa-tendra-una-foto-politica-transversal-la-casa-raul-alfonsin-chascomus-n6352572"
-    },
-    {
-     "medio": "Clarín",
-     "url": "https://www.clarin.com/politica/san-fernando-peron-ahora-alfonsin-massa-muestra-vez-activo-acto-medida-chascomus-10-diciembre_0_fmzI962SV7.html"
     }
    ]
   },
   {
-   "texto": "En Misiones, Massa respaldó al gobernador Hugo Passalacqua y se reunió con productores yerbateros en Guaraní.",
+   "texto": "Según Primera Página e InfoPlatense, Santiago Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo electoral con Massa.",
    "fuentes": [
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/"
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667"
     },
     {
-     "medio": "INFOBER",
-     "url": "https://infoberdigital.com/2026/12/04/massa-en-guarani-compartio-mates-con-productores-y-subrayo-la-importancia-de-pensar-la-argentina-de-manera-federal/"
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/el-exarmador-de-milei-dijo-que-en-2023-cerraron-la-eleccion-con-massa/"
     }
    ]
   },
   {
-   "texto": "Según La Tecla, el tablero presidencial del peronismo empieza a moverse entre el gobernador Axel Kicillof y Massa.",
+   "texto": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador.",
    "fuentes": [
     {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa"
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/"
+    },
+    {
+     "medio": "Gazeta Norte",
+     "url": "https://www.gazetanorte.com.ar/2026/12/san-isidro-sebastian-galmarini-visito-choolf-emprendimiento-villa-adelina/"
     }
    ]
   }
@@ -55,8 +63,8 @@
  "temas": [
   {
    "id": "massa-con-o-sin-paso",
-   "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\"",
-   "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Infocielo recogió su frase de que \"el gobierno se hace los rulos equivocadamente\" con la suspensión de las primarias. Según El Argentino Diario, planteó además la búsqueda de un frente amplio.",
+   "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso una coalición amplia contra Milei",
+   "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Telefe Rosario informó que cuestionó el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei; según Diario Neuquino, reclamó internas para definir las candidaturas del PJ. Urgente24 señaló que convocó a un frente con peronistas, radicales y otros sectores.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -77,14 +85,74 @@
      "dominio": "perfil.com"
     },
     {
-     "medio": "Infocielo",
-     "titulo": "\"El gobierno se hace los rulos equivocadamente\": Sergio Massa prometió un peronismo unido con o sin PASO",
-     "url": "https://www.infocielo.com/politica-y-economia/el-gobierno-se-hace-los-rulos-de-manera-equivocada-sergio-massa-prometio-un-peronismo-unido-con-o-sin-paso",
-     "fecha": "2026-12-04T10:11-03:00",
-     "dominio": "infocielo.com"
+     "medio": "Telefe Rosario",
+     "titulo": "Massa apuntó contra el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Milei",
+     "url": "https://rosario.mitelefe.com/informacion-general/massa-apunto-contra-el-cambio-de-reglas-electorales-y-llamo-a-organizar-una-coalicion-para-enfrentar-a-milei-pid2573865",
+     "fecha": "2026-12-04T16:37-03:00",
+     "dominio": "rosario.mitelefe.com"
     }
    ],
    "otras": [
+    {
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/sergio-massa-misiones-con-paso-o-paso-el-peronismo-va-estar-unido-n6352829",
+     "dominio": "minutouno.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/massa-reclamo-internas-para-definir-las-candidaturas-del-pj-y-propuso-ampliar-la-coalicion-opositora-para-2027/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/en-misiones-sergio-massa-convoco-un-frente-peronistas-radicales-peluca-y-otros-n638077",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/el-gobierno-se-hace-los-rulos-de-manera-equivocada-sergio-massa-prometio-un-peronismo-unido-con-o-sin-paso",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/sergio-massa-aseguro-que-el-peronismo-llegara-unido-a-2027-con-paso-o-sin-paso/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Agenda Salta",
+     "url": "https://www.agendasalta.com.ar/noticias/politica-1/massa-aseguro-que-el-peronismo-estara-unido-para-enfrentar-a-milei-en-2027-73591",
+     "dominio": "agendasalta.com.ar"
+    },
+    {
+     "medio": "Diario Mendoza Today",
+     "url": "https://mendozatoday.com.ar/nacionales/sergio-massa-se-envalentono-y-aseguro-que-el-peronismo-va-a-estar-unido-para-ganarle-a-milei/",
+     "dominio": "mendozatoday.com.ar"
+    },
+    {
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/actualidad/massa-le-marca-la-cancha-al-pj-unidad-contra-milei-pero-sin-candidatos-elegidos-a-dedo/",
+     "dominio": "borderperiodismo.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/04/reaparecio-segio-massa-misiones-sin-paso-peronismo-va-estar-unido/",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "QZ | Noticias",
+     "url": "https://www.qznoticias.com/el-pais/sergio-massa-de-gira-en-misiones-con-paso-o-sin-paso-el-peronismo-va-ir-unido",
+     "dominio": "qznoticias.com"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/massa-hablo-sobre-el-armado-opositor-para-2027-y-anticipo-una-coalicion-amplia-contra-milei",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/massa-unidad-peronismo-elecciones-2027/",
+     "dominio": "diputadosbsas.com.ar"
+    },
     {
      "medio": "El Destape",
      "url": "https://www.eldestapeweb.com/politica/sergio-massa-paso-paso-peronismo-va-ir-unido-202612410465",
@@ -131,20 +199,27 @@
      "dominio": "infobae.com"
     }
    ],
-   "cantidad_notas": 12,
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 24,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-04T15:05-03:00"
   },
   {
    "id": "massa-chascomus-alfonsin",
-   "titulo": "Massa encabezará un acto en la casa de Raúl Alfonsín en Chascomús",
-   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal, y Clarín lo vinculó con el acto de San Fernando y señaló que Massa se muestra cada vez más activo. Según NorteOnline, busca ampliar la convocatoria.",
+   "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
+   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló cómo será el homenaje, al que irá Massa y no el gobernador Axel Kicillof. Según Diario Textual, la casa se convertirá en museo.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Cómo será el homenaje en la casa de Alfonsín en Chascomús al que irá Massa y no Kicillof",
+     "url": "https://www.perfil.com/modo-fontevecchia/como-sera-el-homenaje-en-la-casa-de-alfonsin-en-chascomus-al-que-ira-massa-y-no-kicillof-a5dHG0r9JRcY",
+     "fecha": "2026-12-04T17:34-03:00",
+     "dominio": "perfil.com"
+    },
     {
      "medio": "Ambito",
      "titulo": "Sergio Massa tendrá una foto política transversal en la casa de Raúl Alfonsín en Chascomús",
@@ -162,6 +237,11 @@
    ],
    "otras": [
     {
+     "medio": "Diario Textual",
+     "url": "https://diariotextual.com/inicio/index.php/2026/12/04/la-casa-de-raul-alfonsin-en-chascomus-se-convertira-en-museo/",
+     "dominio": "diariotextual.com"
+    },
+    {
      "medio": "Impacto Castex",
      "url": "https://impactocastex.com.ar/politica/21013/massa-encabezara-un-acto-en-chascomus-por-la-casa-de-alfonsin",
      "dominio": "impactocastex.com.ar"
@@ -177,10 +257,290 @@
      "dominio": "norteonline.com.ar"
     }
    ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "kikuchi-acuerdo-2023",
+   "titulo": "Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo con Massa",
+   "resumen": "Según Primera Página, Santiago Kikuchi, exarmador político de Javier Milei, reveló un acuerdo con Sergio Massa vinculado al triunfo electoral de Milei en 2023. InfoPlatense recogió su frase de que en 2023 \"cerraron la elección con Massa\".",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Primera Página",
+     "titulo": "Kikuchi reveló un acuerdo con Massa para el triunfo electoral de Milei en 2023",
+     "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667",
+     "fecha": "2026-12-04T15:41-03:00",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "El exarmador de Milei dijo que en 2023 «cerraron la elección con Massa»",
+     "url": "https://www.infoplatense.com.ar/el-exarmador-de-milei-dijo-que-en-2023-cerraron-la-eleccion-con-massa/",
+     "fecha": "2026-12-04T17:27-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
+   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y El Cronista analizó la hipótesis de Sergio Massa y la estrategia del gobernador Axel Kicillof para 2027. Según Política y Medios, ambos aceleran sus recorridas federales.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
+     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
+     "fecha": "2026-12-04T02:19-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia de Kicillof para 2027 y los nombres en disputa",
+     "url": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+     "fecha": "2026-12-04T13:20-03:00",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "fecha": "2026-12-02T22:45-03:00",
+     "dominio": "rionegro.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25062/despliegue-federal-y-ventaja-en-los-sondeos-kicillof-y-massa-aceleran-sus-recorridas-rumbo-a-2027/",
+     "dominio": "politicaymedios.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeUJwWDhTMEVUNEdoZThTcUhxTFZoZFNCLVB4a0h2TG5JeWtPVDdPOEVBZmpXdVJLTGZweDhfY0E4UmR2MXhWQjdkRUxqeFhaYklLOFpLRGZSOHd5OXdwT3FPbEpMc2NkR2REU2dBRmlNQ0JsdlQ3NWRsU25ST2tvNUYwM0NFVHAtTV9JZ0tlejAyb2t1bHJxTkEyYmJhWFhhODU5SzhjYzJpdjRHcUpSb1ZYbTJyYWdCQkFyYklISzdtNWpwdlZ5R2ZEeWkyTkFPUDBuUmNZZGVKZmpyQWhZeThkUFZFcmN1bDl3Yw?oc=5",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/opinion/milei-excluye-a-los-reprobos-mientras-el-peronismo-suma-incognitas-nid04122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21023/kicillof-y-massa-aceleran-sus-movimientos-rumbo-a-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/elecciones-2027-kicillof-massa-bullrich-peronismo-paso-candidaturas/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/milei-busca-retener-a-bullrich-para-la-formula-de-2027-mientras-el-peronismo-sigue-dividido-entre-cristina-kicillof-y-massa/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
+     "dominio": "agencianova.com"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Vía País",
+     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
+     "dominio": "viapais.com.ar"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 18,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "galmarini-villa-adelina",
+   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina",
+   "resumen": "Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina, junto a concejales del Frente Renovador, según Zona Norte Diario y Gazeta Norte.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
+     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
+     "fecha": "2026-12-04T15:44-03:00",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Gazeta Norte",
+     "titulo": "Sebastián Galmarini visitó Choolf, la pyme familiar de Villa Adelina creadora del pan de pancho doble",
+     "url": "https://www.gazetanorte.com.ar/2026/12/san-isidro-sebastian-galmarini-visito-choolf-emprendimiento-villa-adelina/",
+     "fecha": "2026-12-04T15:59-03:00",
+     "dominio": "gazetanorte.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Nuevas encuestas miden a Kicillof y Massa rumbo a 2027",
+   "resumen": "Según El Ágora Digital, una encuesta ubica a Axel Kicillof como el candidato favorito de la oposición. Info Blanco Sobre Negro señaló que Javier Milei, Kicillof y Sergio Massa compiten en las últimas encuestas por la Presidencia. Semanario de Junín informó que en la provincia de Buenos Aires todos los candidatos medidos tienen más rechazo que apoyo, y qpasó, que La Libertad Avanza lidera la intención de voto bonaerense.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Ágora Digital",
+     "titulo": "Kicillof es el candidato favorito de la oposición con 30 puntos de diferencia",
+     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
+     "fecha": "2026-12-04T09:30-03:00",
+     "dominio": "elagora.digital"
+    },
+    {
+     "medio": "Info Blanco Sobre Negro",
+     "titulo": "Milei, Kicillof y Massa ya pelean en las últimas encuestas por la Presidencia en 2027",
+     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
+     "fecha": "2026-12-03T21:11-03:00",
+     "dominio": "infoblancosobrenegro.com"
+    },
+    {
+     "medio": "Semanario de Junín",
+     "titulo": "Encuesta de candidatos: En la provincia de Buenos Aires todos tienen más rechazo que apoyo",
+     "url": "https://semanariodejunin.com.ar/nota/77186/encuesta-de-candidatos-en-la-provincia-de-buenos-aires-todos-tienen-mas-rechazo-que-apoyo/",
+     "fecha": "2026-12-04T18:42-03:00",
+     "dominio": "semanariodejunin.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/libertad-avanza-lidera-intencion-voto-en-pba-saca-casi-13-puntos-peronismo",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "bertolotto-china",
+   "titulo": "Luca Bertolotto: \"Con Massa hablamos de una inserción inteligente con China\"",
+   "resumen": "En Urbana BA, Luca Bertolotto contó que conversó con Sergio Massa sobre la necesidad de que la Argentina tenga una inserción inteligente con China, según La Noticia Web y elconurbano.com.ar.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Luca Bertolotto en Urbana BA: \"Con Massa hablamos de que la Argentina tiene que hacer una inserción inteligente con China\"",
+     "url": "https://www.lanoticiaweb.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/",
+     "fecha": "2026-12-04T16:40-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "elconurbano.com.ar",
+     "titulo": "Bertolotto habló con Massa sobre la inserción de Argentina en China",
+     "url": "https://elconurbano.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/87328/",
+     "fecha": "2026-12-04T16:11-03:00",
+     "dominio": "elconurbano.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
+  {
+   "id": "moreau-prensa",
+   "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa",
+   "resumen": "Según El Intransigente, Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
+     "url": "https://elintransigente.com/2026/12/04/cecilia-moreau-repudio-condicionamiento-prensa-expreso-solidaridad/",
+     "fecha": "2026-12-04T17:19-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
   },
   {
    "id": "massa-misiones",
@@ -461,104 +821,6 @@
    "sumado": "2026-12-02T22:10-03:00"
   },
   {
-   "id": "peronismo-sin-paso",
-   "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
-   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, tras el dictamen informado por Perfil. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y busca evitar una ruptura; Letra P indicó que el gobernador Axel Kicillof quiere una interna abierta. El Destape informó que se aceleran los movimientos de campaña de Kicillof y Sergio Massa. Según La Tecla, el tablero presidencial del peronismo empieza a moverse entre Kicillof y Massa.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
-     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
-     "fecha": "2026-12-04T02:19-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "La Tecla",
-     "titulo": "El tablero presidencial del peronismo empieza a moverse entre Kicillof y Massa",
-     "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa",
-     "fecha": "2026-12-04T11:27-03:00",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
-     "fecha": "2026-12-02T22:45-03:00",
-     "dominio": "rionegro.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/opinion/milei-excluye-a-los-reprobos-mientras-el-peronismo-suma-incognitas-nid04122026/",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/21023/kicillof-y-massa-aceleran-sus-movimientos-rumbo-a-2027",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/elecciones-2027-kicillof-massa-bullrich-peronismo-paso-candidaturas/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/milei-busca-retener-a-bullrich-para-la-formula-de-2027-mientras-el-peronismo-sigue-dividido-entre-cristina-kicillof-y-massa/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
-     "dominio": "agencianova.com"
-    },
-    {
-     "medio": "La Voz del Interior",
-     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
-     "dominio": "lavoz.com.ar"
-    },
-    {
-     "medio": "Vía País",
-     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
-     "dominio": "viapais.com.ar"
-    },
-    {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
-     "dominio": "qpaso.ar"
-    }
-   ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-22T06:10-03:00"
-  },
-  {
    "id": "giuliano-tren-2027",
    "titulo": "Diego Giuliano confirmó que será candidato a gobernador de Santa Fe en 2027",
    "resumen": "En Radiofónica 100.7, el diputado nacional Diego Giuliano confirmó su candidatura a gobernador de Santa Fe para 2027. En la misma entrevista defendió el servicio de tren entre Rosario y Cañada de Gómez. Sin Mordaza recogió su afirmación: \"Voy a ser gobernador de Santa Fe\".",
@@ -653,43 +915,6 @@
    "sumado": "2026-12-03T13:33-03:00"
   },
   {
-   "id": "encuestas-2027-kicillof-massa",
-   "titulo": "Nuevas encuestas miden a Kicillof y Massa rumbo a 2027",
-   "resumen": "Según El Ágora Digital, una encuesta ubica a Axel Kicillof como el candidato favorito de la oposición, con 30 puntos de diferencia. Info Blanco Sobre Negro señaló que Javier Milei, Kicillof y Sergio Massa compiten en las últimas encuestas por la Presidencia, y Radio Mitre difundió un nuevo sondeo sobre el Gobierno y la oposición en la provincia de Buenos Aires.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "El Ágora Digital",
-     "titulo": "Kicillof es el candidato favorito de la oposición con 30 puntos de diferencia",
-     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
-     "fecha": "2026-12-04T09:30-03:00",
-     "dominio": "elagora.digital"
-    },
-    {
-     "medio": "Info Blanco Sobre Negro",
-     "titulo": "Milei, Kicillof y Massa ya pelean en las últimas encuestas por la Presidencia en 2027",
-     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
-     "fecha": "2026-12-03T21:11-03:00",
-     "dominio": "infoblancosobrenegro.com"
-    },
-    {
-     "medio": "Radio Mitre",
-     "titulo": "Nueva encuesta sobre el gobierno de Javier Milei y la oposición: los resultados en la Provincia de Buenos Aires",
-     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
-     "fecha": "2026-12-04T07:30-03:00",
-     "dominio": "radiomitre.cienradios.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
    "id": "garate-claromeco",
    "titulo": "Tres Arroyos: Garate detalló el destino de lo recaudado por los loteos de Claromecó",
    "resumen": "El intendente de Tres Arroyos, Pablo Garate, detalló en qué se invirtieron los 900 millones de pesos recaudados por los loteos de Claromecó, según Diario 3. LU24 informó sobre una nueva obra de iluminación en la localidad balnearia.",
@@ -724,124 +949,33 @@
    "vigente_desde": "2026-12-04T15:05-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "id": "katia-blanc-aula-movil",
-   "titulo": "Katia Blanc impulsa un Aula Móvil de la escuela de oficios en los barrios",
-   "resumen": "Un informe describió el funcionamiento del Aula Móvil de la escuela de oficios que impulsa Katia Blanc, que lleva cursos a los barrios.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Katia Blanc"
-   ],
-   "principales": [
-    {
-     "medio": "noticiero9.com.ar",
-     "titulo": "\"La escuela de oficio va al barrio\": así funciona el Aula Móvil que impulsa Katia Blanc",
-     "url": "https://www.noticiero9.com.ar/36743-la-escuela-de-oficio-va-al-barrio-asi-funciona-el-aula-movil-que-impulsa-katia-blanc",
-     "fecha": "2026-12-04T12:29-03:00",
-     "dominio": "noticiero9.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "id": "michel-economia",
-   "titulo": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó contra Frigerio y Milei",
-   "resumen": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó a los fondos discrecionales, según Radio LV11. También sostuvo que la gente quiere que se vayan el gobernador Rogelio Frigerio y Javier Milei y que en 2027 haya otro gobierno, según Análisis Digital y Plaza Web.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "Radio LV11",
-     "titulo": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó a los fondos discrecionales",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2xmWGxvS2haS3V2SnpkOUNRaU1FOXFqaHVGMkxMd3kzR0RhQWI2YkUyWmNOeXY2MzV5N2VEd3VpWGg4eDBHdmdvYWRxOEdkUFBUNGJ2OVRYSnBpWk1CQnF6R3BkNW0yT0RjVzVtQ0RfSVZHZnZqRE5pM2ljZlpwOXJGMlpmNXRlZlhlbm5QV2NfZ2JhakNhN1l4M2NmNFVSdVhvU1U3ZU1pdFQwek00VkxHYjhZdmV5R0VhWA?oc=5",
-     "fecha": "2026-12-03T13:44-03:00",
-     "dominio": "radiolv11.com.ar"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "Michel: “La gente quiere dar vuelta la página, que se vayan Frigerio y Milei y que en 2027 haya otro gobierno”",
-     "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/03/michel-la-gente-quiere-dar-vuelta-la-pagina-que-se-vayan-frigerio-y-milei-y-que-en-2027-haya-otro-gobierno",
-     "fecha": "2026-12-03T12:36-03:00",
-     "dominio": "analisisdigital.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Plaza Web",
-     "url": "https://plazaweb.com.ar/michel-la-gente-lo-que-quiere-es-que-se-vayan-frigerio-y-milei-que-empeoran-la-calidad-de-vida-de-la-gente/",
-     "dominio": "plazaweb.com.ar"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/01/guillermo-michel-advirtio-por-el-rumbo-economico-del-pais-el-problema-no-es-el-riesgo-kuka-el-problema-es-el-riesgo-fmi/",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "El Intransigente",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObU1QLXBaNjQtN1FuRHp6a0NpcjN6YXJIRnR0TUxCOVFmSDhnbjUzc2dWOWpMZ01aRk11eUFKVHo2SEZZYjN0RWQtV210YWN3MlNzWmRpMllUSFluY2thMGNBWHVhdFBtVGRTalJMZkVscVN2Q3pSLVZDaTVCanItaUFvaTB0RUtXVjUtYXE1aFNOemt2Y01aMlRRcFAxdEJnQkpTb1dCVnQ5UU5mLTZNWFJFTQ?oc=5",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-03T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-01T22:08-03:00"
-  },
-  {
-   "id": "moreau-presupuesto-la-rioja",
-   "titulo": "Cecilia Moreau cuestionó el Presupuesto y denunció recortes para La Rioja",
-   "resumen": "Según Medios Provincia, Cecilia Moreau cuestionó el Presupuesto nacional y denunció recortes de fondos para La Rioja.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "Medios Provincia",
-     "titulo": "Cecilia Moreau cuestionó el Presupuesto nacional y denunció recortes de fondos para La Rioja",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTnBmQzRHc3pqYnJxRm1sSUF0UnpCLVNQcDZDODRYSkdrZndSbmVSZGJRRVdQcHNwSmJyQjcyYlZXLS15Sk91aDQwOWZMdjk3ME1xVHJhajFoeEVDbUFIT0MzQWsyWmpBRkg1bWphT1Q3ZEdoTXdHLVZqdGtMd09NTEpJVDZxZHd6MXBia2VqSFJlMHI5TDdPWWxSd2V5OVhmQ0xtVHM5eFZNLVo1MUprMlB2b1JNYzhpQl92c2lhNGNDVGlvRk1RREFkalNTNldiNWhv?oc=5",
-     "fecha": "2026-12-03T19:45-03:00",
-     "dominio": "tiempopopular.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-03T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-03T22:14-03:00"
-  },
-  {
-   "id": "encuesta-balotaje-massa",
-   "titulo": "Encuesta: de dónde saldrían los votos para que Massa le gane un balotaje a Milei",
-   "resumen": "El Destape publicó una nueva encuesta rumbo a 2027 que analiza de dónde saldrían los votos para que Sergio Massa le gane un balotaje a Javier Milei.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "El Destape",
-     "titulo": "Nueva encuesta rumbo a 2027: de dónde salen los votos a Massa para ganarle un balotaje a Milei",
-     "url": "https://www.eldestapeweb.com/politica/nueva-encuesta-rumbo-2027-donde-salen-votos-massa-ganarle-balotaje-milei-2026123135024",
-     "fecha": "2026-12-03T13:50-03:00",
-     "dominio": "eldestapeweb.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-03T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-03T22:14-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/RubenEslaiman/status/2128979928439734368",
+   "autor": "@RubenEslaiman",
+   "nota": "",
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2128915917337686422",
+   "autor": "@ceciliamoreauok",
+   "nota": "Sobre el trabajo del Equipo Argentino de Antropología Forense.",
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2128909181105451409",
+   "autor": "@marinadorotea",
+   "nota": "",
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
   {
    "url": "https://x.com/DiegoGiuliano/status/2128853022881038443",
    "autor": "@DiegoGiuliano",
@@ -913,33 +1047,20 @@
    "vigente_desde": "2026-12-03T22:14-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-03T22:14-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2128605193155534953",
-   "autor": "@DiegoGiuliano",
-   "nota": "Sobre el crecimiento del trabajo informal.",
-   "vigente_desde": "2026-12-04T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-04T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2128604770076110890",
-   "autor": "@felipemromeroo",
-   "nota": "Sobre la caída de la actividad económica.",
-   "vigente_desde": "2026-12-04T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-04T05:33-03:00"
-  },
-  {
-   "url": "https://twitter.com/passalacquaok/status/2128603779104719252",
-   "autor": "@passalacquaok",
-   "nota": "El gobernador Passalacqua sobre la visita de Massa, citado por Revista Códigos.",
-   "vigente_desde": "2026-12-03T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-03T22:14-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "VjWqGjZAy1Y",
+   "titulo": "Héctor \"Cacho\" Bárbaro. Massa se reunió con productores en Misiones",
+   "canal": "Otro Aire FM Universidad",
+   "fecha_txt": "hace 7 min",
+   "duracion": "22:27",
+   "url": "https://www.youtube.com/watch?v=VjWqGjZAy1Y",
+   "vigente_desde": "2026-12-04T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T21:33-03:00"
+  },
   {
    "youtube": "Bc8ntw2SPVQ",
    "titulo": "Diego Giuliano, Dip. Nac.: trenes, escuela de oficios, gobernación, y más. Todo en Radiofonica 100.7",
@@ -986,8 +1107,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 145,
-  "medios": 94,
+  "notas_analizadas": 121,
+  "medios": 87,
   "temas": 12
  }
 }
