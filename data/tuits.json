@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-06T16:21-03:00",
- "total": 69,
+ "generado": "2026-12-06T17:14-03:00",
+ "total": 70,
  "tuits": [
+  {
+   "id": "2129547477405581416",
+   "usuario": "DamianSelci",
+   "visto": "2026-12-06T17:14-03:00",
+   "url": "https://twitter.com/DamianSelci/status/2129547477405581416",
+   "citado_en": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Hurlingham duplicó su Cuerpo de Prevención Comunitaria e incorporó armas Byrna: qué son y cómo funcionan",
+     "nota_id": "20c240c52741"
+    }
+   ]
+  },
   {
    "id": "2128784579439833553",
    "usuario": "todonoticias",
@@ -225,6 +238,11 @@
      "medio": "Elentrerios",
      "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
      "nota_id": "27f8f0437e19"
+    },
+    {
+     "medio": "Elonce.com",
+     "titulo": "Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+     "nota_id": "8170513c4e6b"
     }
    ]
   },
