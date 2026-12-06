@@ -1,211 +1,36 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {
-      "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO.",
-      "fuentes": [
-        "880014561937"
-      ]
-    },
-    {
-      "texto": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo.",
-      "fuentes": [
-        "c37718e57ae7",
-        "670e35bc13c3"
-      ]
-    },
-    {
-      "texto": "Según La Prensa Digital, el intendente de San Fernando, Juan Andreotti, es el elegido de Massa para suceder a Kicillof en la provincia de Buenos Aires.",
-      "fuentes": [
-        "7233ae3a7df2"
-      ]
-    },
-    {
-      "texto": "La Nación informó que en el peronismo se evalúan alternativas para definir el candidato sin PASO, aunque todavía no hay acuerdo.",
-      "fuentes": [
-        "1d486f465d26"
-      ]
-    }
+    {"texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO, y planteó la conformación de un frente más amplio.", "fuentes": ["880014561937", "5cb379e4e5ab"]},
+    {"texto": "Según Tiempo Argentino, el gobernador Axel Kicillof espera la definición sobre las PASO mientras Massa prepara una nueva foto transversal. Letra P describió el encuentro de Chascomús en la casa de Raúl Alfonsín como una oportunidad para una foto opositora.", "fuentes": ["42af88d4640a", "7aea381d9012"]},
+    {"texto": "elDiarioAR analizó el distanciamiento de Massa respecto de Carlos Rovira tras su visita a Misiones y señaló que en la provincia comienza la discusión sucesoria.", "fuentes": ["db4eba4f2947"]},
+    {"texto": "Un simulacro de interna peronista ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos, según Clarín y Diario Neuquino.", "fuentes": ["94a899e1fd88", "0e48223e5e52"]}
   ],
-  "retirar": [
-    "https://x.com/DiegoGiuliano/status/2128853022881038443"
-  ],
+  "retirar": [],
   "temas": [
-    {
-      "id": "massa-armador-candidaturas",
-      "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
-      "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "c37718e57ae7",
-        "9e9f376e43d6",
-        "fd1d989f4bf4"
-      ],
-      "otras": [
-        "670e35bc13c3",
-        "d522c718f9b0",
-        "b4768a62b6bf",
-        "9bf1949a9c98",
-        "6834378c855e",
-        "652f40084e29",
-        "0b5b3023c5c4",
-        "54acd96a39e0",
-        "08dda7ac8953",
-        "0808bb703c67",
-        "0dacd8319c2c",
-        "eb2cd47b90eb"
-      ]
-    },
-    {
-      "id": "andreotti-sucesion",
-      "titulo": "Juan Andreotti, señalado como el candidato de Massa para suceder a Kicillof",
-      "resumen": "La Prensa Digital publicó que el intendente de San Fernando, Juan Andreotti, es el elegido de Sergio Massa para suceder al gobernador Axel Kicillof en la provincia de Buenos Aires.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Juan Andreotti",
-        "Sergio Massa"
-      ],
-      "principales": [
-        "7233ae3a7df2"
-      ],
-      "otras": []
-    },
-    {
-      "id": "massa-frente-sin-kicillof",
-      "titulo": "Según Confirmado, Massa reunió a sectores del peronismo sin invitar a Kicillof",
-      "resumen": "Confirmado publicó que Sergio Massa reunió al peronismo en un frente contra Javier Milei sin invitar al gobernador Axel Kicillof, y que eso reavivó la interna.",
-      "tono": "negativo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "301bdfa4d18d"
-      ],
-      "otras": []
-    },
-    {
-      "id": "encuestas-2027-kicillof-massa",
-      "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
-      "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "c741f6f6e500",
-        "94a899e1fd88",
-        "2672d135d47d"
-      ],
-      "otras": [
-        "5fe6e3f50fae",
-        "0e48223e5e52",
-        "c92dc654f03f",
-        "509686cfb01f",
-        "8f462f52307a",
-        "763160f52049",
-        "f630c8adf00e",
-        "4b5096637286",
-        "5c19d9291448",
-        "86cbca62d15e",
-        "e729d2e95025"
-      ]
-    },
-    {
-      "id": "peronismo-sin-paso",
-      "titulo": "Sin PASO en 2027, el peronismo evalúa alternativas para definir su candidato",
-      "resumen": "La Nación informó que en el peronismo ya evalúan alternativas para definir el candidato sin PASO, aunque están lejos de un acuerdo. Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, e Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "1d486f465d26",
-        "28dcb96442ea",
-        "98f20aba1489"
-      ],
-      "otras": [
-        "9a9071092794",
-        "423b236dff94",
-        "7cf25fc9cf59",
-        "44d6d1135975",
-        "05076ca40705",
-        "c26b5f4b92fe",
-        "ef8f07559831",
-        "e323e2334762",
-        "16865f1d0f08",
-        "ae9c21997319",
-        "c8e3faad8943",
-        "6a825d694ab8",
-        "950750f12dd1",
-        "75ad5ff40454",
-        "36589d4d6d0c",
-        "b1ee98225b56"
-      ]
-    },
-    {
-      "id": "garate-tasas",
-      "titulo": "Pablo Garate anticipó el presupuesto 2027 y cambios en las tasas municipales",
-      "resumen": "Según Onda Uno, el intendente Pablo Garate anticipó los principales lineamientos del presupuesto 2027 y respondió sobre obras en Claromecó. Diario 3 informó que también anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Pablo Garate"
-      ],
-      "principales": [
-        "d419f12c2825",
-        "be180b2a3b57"
-      ],
-      "otras": []
-    },
-    {
-      "id": "michel-capellania",
-      "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
-      "resumen": "Según El Intransigente, Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal en las fuerzas de seguridad.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Guillermo Michel"
-      ],
-      "principales": [
-        "c326b51b3c74"
-      ],
-      "otras": []
-    }
+    {"id": "massa-chascomus-alfonsin", "titulo": "Massa prepara el encuentro en la casa de Raúl Alfonsín en Chascomús",
+     "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia; Perfil detalló que irá Massa y no el gobernador Axel Kicillof. Tiempo Argentino informó que Massa arma una nueva foto transversal y Letra P la describió como una oportunidad para una foto opositora con Alfonsín como puente. El Fuerte Diario recogió la preocupación de sectores radicales por el perfil partidario del acto ante la ausencia de Kicillof.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa", "Javier Gastón"],
+     "principales": ["7aea381d9012", "42af88d4640a", "a9429a0f0a2f"],
+     "otras": ["9e389cbe26c4", "1a4d14d31037", "4c9d90384e03", "a6b963713505", "015ed59bbafb", "bdec3a5da358", "a8be03ffb8b9", "4908bcc09e8c", "8f8ea883d2e1"]},
+    {"id": "massa-misiones", "titulo": "Tras la visita de Massa a Misiones, se abre la discusión sobre la sucesión de Rovira",
+     "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". elDiarioAR publicó que Massa le soltó la mano al \"fantasma\" de Rovira y que Misiones empieza a discutir su sucesión. Según La Nación, ante productores yerbateros dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos; Bichos de Campo y La Tecla publicaron miradas críticas sobre ese encuentro.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["db4eba4f2947", "a988210d1bd5", "cf30c840dd7e"],
+     "otras": ["c6f92caa7ec1", "58e60dac8a4f", "b0429399e191", "71e370becadb", "f27300f7c29f", "b64b1c2d225c", "eb760efc2869"]},
+    {"id": "encuestas-2027-kicillof-massa", "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
+     "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. Junín 24 informó una amplia ventaja de Kicillof sobre Cristina Kirchner en esa medición, e iProfesional señaló que una encuesta bonaerense pone en carrera a Diego Santilli.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["c741f6f6e500", "94a899e1fd88", "2672d135d47d"],
+     "otras": ["5fe6e3f50fae", "0e48223e5e52", "0991696ce250", "c92dc654f03f", "509686cfb01f", "8f462f52307a", "763160f52049", "f630c8adf00e", "4b5096637286", "5c19d9291448", "86cbca62d15e", "e729d2e95025"]},
+    {"id": "massa-armador-candidaturas", "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
+     "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas; C5N planteó el debate entre un frente \"anti-Milei\" o un \"gran frente amplio\".",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["c37718e57ae7", "9e9f376e43d6", "fd1d989f4bf4"],
+     "otras": ["969f1a9a2279", "e09decda2362", "670e35bc13c3", "d522c718f9b0", "b4768a62b6bf", "9bf1949a9c98", "6834378c855e", "652f40084e29", "0b5b3023c5c4", "54acd96a39e0", "08dda7ac8953", "0808bb703c67", "0dacd8319c2c", "eb2cd47b90eb"]}
   ],
   "redes": [
-    {
-      "url": "https://x.com/DiegoGiuliano/status/2129362088912957875",
-      "autor": "@DiegoGiuliano",
-      "nota": "Desempleo juvenil en el Gran Rosario durante la visita de Milei."
-    },
-    {
-      "url": "https://x.com/MichelGuilleOK/status/2129320823022362766",
-      "autor": "@MichelGuilleOK",
-      "nota": "Proyecto de Capellanía Evangélica en las fuerzas federales."
-    },
-    {
-      "tuit_id": "2129175322641711525",
-      "nota": "Javier Gastón anticipa la apertura de la casa de Raúl Alfonsín en Chascomús."
-    },
-    {
-      "url": "https://x.com/ceciliamoreauok/status/2129334280157348170",
-      "autor": "@ceciliamoreauok",
-      "nota": "Despedida a Roberto Salvarezza, exministro de Ciencia."
-    }
+    {"url": "https://x.com/MichelGuilleOK/status/2129377371543445875", "autor": "@MichelGuilleOK", "nota": "Crítica a la agenda de inauguraciones del gobierno provincial actual."}
   ],
-  "entrevistas": [
-    {
-      "video_id": "yS-wfNQYEN0"
-    },
-    {
-      "video_id": "VjWqGjZAy1Y"
-    },
-    {
-      "video_id": "c_Q73C9Ku2o"
-    },
-    {
-      "video_id": "iIIpb5_FKcQ"
-    }
-  ]
+  "entrevistas": [{"video_id": "yerbI6laMYQ"}]
 }

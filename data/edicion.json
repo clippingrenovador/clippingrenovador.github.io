@@ -1,54 +1,317 @@
 {
- "id": "2026-12-05-22",
- "generado": "2026-12-05T21:34-03:00",
- "hora": "22",
+ "id": "2026-12-06-06",
+ "generado": "2026-12-06T05:34-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO.",
+   "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO, y planteó la conformación de un frente más amplio.",
    "fuentes": [
     {
      "medio": "Diario UNO",
      "url": "https://www.diariouno.com.ar/politica/sergio-massa-aseguro-que-con-o-paso-el-peronismo-va-ir-unido-las-elecciones-2027-n1623057"
-    }
-   ]
-  },
-  {
-   "texto": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo.",
-   "fuentes": [
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/"
     },
     {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html"
+     "medio": "Revista Noticias",
+     "url": "https://noticias.perfil.com/noticias/politica/massa-dijo-que-el-peronismo-va-a-ir-unido-y-en-un-frente-mas-grande.phtml"
     }
    ]
   },
   {
-   "texto": "Según La Prensa Digital, el intendente de San Fernando, Juan Andreotti, es el elegido de Massa para suceder a Kicillof en la provincia de Buenos Aires.",
+   "texto": "Según Tiempo Argentino, el gobernador Axel Kicillof espera la definición sobre las PASO mientras Massa prepara una nueva foto transversal. Letra P describió el encuentro de Chascomús en la casa de Raúl Alfonsín como una oportunidad para una foto opositora.",
    "fuentes": [
     {
-     "medio": "La Prensa Digital",
-     "url": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx"
+     "medio": "Tiempo Argentino",
+     "url": "https://www.tiempoar.com.ar/ta_article/kicillof-espera-la-definicion-de-las-paso-y-massa-arma-una-nueva-foto-transversal/"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/encuentro-chascomus-sergio-massa-y-la-oportunidad-una-foto-opositora-raul-alfonsin-como-puente-n5428785"
     }
    ]
   },
   {
-   "texto": "La Nación informó que en el peronismo se evalúan alternativas para definir el candidato sin PASO, aunque todavía no hay acuerdo.",
+   "texto": "elDiarioAR analizó el distanciamiento de Massa respecto de Carlos Rovira tras su visita a Misiones y señaló que en la provincia comienza la discusión sucesoria.",
    "fuentes": [
     {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/"
+     "medio": "elDiarioAR.com",
+     "url": "https://www.eldiarioar.com/politica/massa-le-suelta-mano-fantasma-rovira-misiones-empieza-discutir-sucesion_1_13717857.html"
+    }
+   ]
+  },
+  {
+   "texto": "Un simulacro de interna peronista ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos, según Clarín y Diario Neuquino.",
+   "fuentes": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/kicillof-lidero-un-simulacro-de-interna-opositora-con-el-489-y-aventajo-por-casi-30-puntos-a-cristina-kirchner/"
     }
    ]
   }
  ],
  "temas": [
   {
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Massa prepara el encuentro en la casa de Raúl Alfonsín en Chascomús",
+   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia; Perfil detalló que irá Massa y no el gobernador Axel Kicillof. Tiempo Argentino informó que Massa arma una nueva foto transversal y Letra P la describió como una oportunidad para una foto opositora con Alfonsín como puente. El Fuerte Diario recogió la preocupación de sectores radicales por el perfil partidario del acto ante la ausencia de Kicillof.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa",
+    "Javier Gastón"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Encuentro en Chascomús: Sergio Massa y la oportunidad de una foto opositora con Raúl Alfonsín como puente",
+     "url": "https://www.letrap.com.ar/encuentro-chascomus-sergio-massa-y-la-oportunidad-una-foto-opositora-raul-alfonsin-como-puente-n5428785",
+     "fecha": "2026-12-05T21:41-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Tiempo Argentino",
+     "titulo": "Kicillof espera la definición de las PASO y Massa arma una nueva foto transversal",
+     "url": "https://www.tiempoar.com.ar/ta_article/kicillof-espera-la-definicion-de-las-paso-y-massa-arma-una-nueva-foto-transversal/",
+     "fecha": "2026-12-05T21:45-03:00",
+     "dominio": "tiempoar.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Cómo será el homenaje en la casa de Alfonsín en Chascomús al que irá Massa y no Kicillof",
+     "url": "https://www.perfil.com/modo-fontevecchia/como-sera-el-homenaje-en-la-casa-de-alfonsin-en-chascomus-al-que-ira-massa-y-no-kicillof-a5dHG0r9JRcY",
+     "fecha": "2026-12-04T17:34-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/sergio-massa-tendra-una-foto-politica-transversal-la-casa-raul-alfonsin-chascomus-n6352572",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/a-43-anos-de-la-recuperacion-democratica-la-casa-de-raul-alfonsin-abrira-sus-puertas-en-chascomus",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Clarín",
+     "url": "https://www.clarin.com/politica/san-fernando-peron-ahora-alfonsin-massa-muestra-vez-activo-acto-medida-chascomus-10-diciembre_0_fmzI962SV7.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Diario Textual",
+     "url": "https://diariotextual.com/inicio/index.php/2026/12/04/la-casa-de-raul-alfonsin-en-chascomus-se-convertira-en-museo/",
+     "dominio": "diariotextual.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21013/massa-encabezara-un-acto-en-chascomus-por-la-casa-de-alfonsin",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/es-el-acto-en-la-casa-de-raul-alfonsin-infobae-un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
+     "dominio": "elfuertediario.com.ar"
+    },
+    {
+     "medio": "NorteOnline",
+     "url": "https://norteonline.com.ar/milei-pilar-massa-chascomus-10-diciembre/",
+     "dominio": "norteonline.com.ar"
+    },
+    {
+     "medio": "Infomiba",
+     "url": "https://infomiba.com.ar/nota/60043/massa-busca-la-foto-transversal-en-la-historica-casa-de-alfonsin/",
+     "dominio": "infomiba.com.ar"
+    },
+    {
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/ausencia-del-gobernador-kicillof-preocupacion-de-sectores-radicales-por-cariz-massista-del-acto-en-el-que-entregaran-las-llaves-de-la-casa-de-raul-alfonsin/",
+     "dominio": "elfuertediario.com.ar"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "massa-misiones",
+   "titulo": "Tras la visita de Massa a Misiones, se abre la discusión sobre la sucesión de Rovira",
+   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". elDiarioAR publicó que Massa le soltó la mano al \"fantasma\" de Rovira y que Misiones empieza a discutir su sucesión. Según La Nación, ante productores yerbateros dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos; Bichos de Campo y La Tecla publicaron miradas críticas sobre ese encuentro.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
+     "url": "https://www.eldiarioar.com/politica/massa-le-suelta-mano-fantasma-rovira-misiones-empieza-discutir-sucesion_1_13717857.html",
+     "fecha": "2026-12-06T00:02-03:00",
+     "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Sergio Massa respaldó en Misiones el proyecto de reelección de Hugo Passalacqua y el quiebre con Carlos Rovira",
+     "url": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/",
+     "fecha": "2026-12-03T19:02-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "Massa viajó a Misiones, respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
+     "url": "https://www.lanacion.com.ar/politica/massa-viajo-a-misiones-respaldo-a-passalacqua-y-dijo-que-la-desregulacion-de-milei-impacta-en-nid03122026/",
+     "fecha": "2026-12-03T18:06-03:00",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/massa-visito-misiones-se-reunio-con-yerbateros-y-cuestiono-la-desregulacion-del-sector/",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMyd9IB8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMydw?oc=5",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Voz de Misiones",
+     "url": "https://lavozdemisiones.com/politica/massa-en-misiones-con-o-sin-paso-va-a-haber-unidad-en-el-peronismo",
+     "dominio": "lavozdemisiones.com"
+    },
+    {
+     "medio": "El Territorio",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/931055-massa-se-reunio-con-productores-en-guarani-y-escucho-reclamos-por-la-desregulacion-yerbatera",
+     "dominio": "elterritorio.com.ar"
+    },
+    {
+     "medio": "Bichos de Campo",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSGZjNnphbThwUW1ncTVZdWJ1RUZGR25zQjZJTnRGaDMtWWV5OGIweURtVllzUzhJSS1henBXR2R3WGd6YzZJWHllX05ZTDhpam9NYjF5akh2QTV3WC1NcHRSVFdIMmVjZWwtWmpwdHptWmNoMDlXUGxpS0U5S2dJQ3ZwQ3l4UTVIUkZaOHlzSzhYS3o4R0N4b3ZpME5waXd6LWx0THRaTmYtQnJleDlPY0NsSm80Rkc4SlRSSUtlY2dxcVhlRlhlTFZIQXR3a0ZxV280YWpJUXkzb24zdFJVREV6cS1SM2thOVgzdUYxUVVKVXl3NDBXbVA5MWd0TE04dTItQzUzNTd2eU1kMDlNbWRJVDBUc25vN2s3ZF9zTGxUZw?oc=5",
+     "dominio": "bichosdecampo.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVdaUnFfWVR4U2psdVh1VTF6ZV9hZ0pHVTVicjBPZkxJQkM2QnVEb1YwWkl6dlA5d2lVeFBGS1pVUXhubURhUUFQY1c4NkdwdXphLXBGdkZfdzZ2elhTTHNMRWJOMmtIZG9GTUFtU3RINUF6NUZLNWs2VXJ2cWlaS2FEdWVyOHJGNlNZU2VvSjRNQ1ZGZEFwNUlzZGJ5cVk0N3U4MFdUTi1CcjZJYVZRNkstRVE?oc=5",
+     "dominio": "latecla.info"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-06T05:34-03:00"
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
+   "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. Junín 24 informó una amplia ventaja de Kicillof sobre Cristina Kirchner en esa medición, e iProfesional señaló que una encuesta bonaerense pone en carrera a Diego Santilli.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El 50% del electorado opositor ya tiene elegido a su candidato y, entre ellos, la mitad elige a Kicillof",
+     "url": "https://www.perfil.com/politica/casi-el-50-del-electorado-opositor-tiene-elegido-a-su-candidato-a4MHT6x4GR7S",
+     "fecha": "2026-12-05T14:37-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
+     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html",
+     "fecha": "2026-12-05T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "titulo": "Interna peronista: un simulacro para 2027 midió a sus principales figuras y dejó un dato inesperado",
+     "url": "https://www.mdzol.com/politica/2026/12/5/interna-peronista-un-simulacro-para-2027-midio-a-sus-principales-figuras-y-dejo-un-dato-inesperado-2000189.html",
+     "fecha": "2026-12-05T13:30-03:00",
+     "dominio": "mdzol.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Ancasti",
+     "url": "https://www.elancasti.com.ar/politica-y-economia/un-simulacro-internas-del-peronismo-ubico-axel-kicillof-al-frente-casi-el-49-los-votos-n627432",
+     "dominio": "elancasti.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/kicillof-lidero-un-simulacro-de-interna-opositora-con-el-489-y-aventajo-por-casi-30-puntos-a-cristina-kirchner/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Junín 24",
+     "url": "https://junin24.com/politica/amplia-ventaja-de-kicillof-sobre-cristina-en-una-encuesta-para-definir-la-interna-del-peronismo/",
+     "dominio": "junin24.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21133/kicillof-lidero-un-simulacro-de-interna-peronista-con-el-48-9",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo.amp",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/simulacro-de-primarias-kicillof-celag-2027-oposicion-milei/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Diario Nuevo Día",
+     "url": "https://www.eldiarionuevodia.com.ar/nacionales/milei-recupera-apoyo-en-las-encuestas-pero-el-balance-de-la-imagen-negativa-complica-la-pelea-por-2027/",
+     "dominio": "eldiarionuevodia.com.ar"
+    },
+    {
+     "medio": "Semanario de Junín",
+     "url": "https://semanariodejunin.com.ar/nota/77186/encuesta-de-candidatos-en-la-provincia-de-buenos-aires-todos-tienen-mas-rechazo-que-apoyo/",
+     "dominio": "semanariodejunin.com.ar"
+    },
+    {
+     "medio": "El Ágora Digital",
+     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
+     "dominio": "elagora.digital"
+    },
+    {
+     "medio": "Info Blanco Sobre Negro",
+     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
+     "dominio": "infoblancosobrenegro.com"
+    },
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/libertad-avanza-lidera-intencion-voto-en-pba-saca-casi-13-puntos-peronismo",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 15,
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
    "id": "massa-armador-candidaturas",
    "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
-   "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas.",
+   "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas; C5N planteó el debate entre un frente \"anti-Milei\" o un \"gran frente amplio\".",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -77,6 +340,16 @@
     }
    ],
    "otras": [
+    {
+     "medio": "C5N",
+     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
+     "dominio": "c5n.com"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
+     "dominio": "ambito.com"
+    },
     {
      "medio": "» Cholila Online",
      "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
@@ -138,9 +411,9 @@
      "dominio": "diariomendoza.com.ar"
     }
    ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 17,
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-05T06:08-03:00"
   },
   {
@@ -189,99 +462,6 @@
    "vigente_desde": "2026-12-05T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "id": "encuestas-2027-kicillof-massa",
-   "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
-   "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "El 50% del electorado opositor ya tiene elegido a su candidato y, entre ellos, la mitad elige a Kicillof",
-     "url": "https://www.perfil.com/politica/casi-el-50-del-electorado-opositor-tiene-elegido-a-su-candidato-a4MHT6x4GR7S",
-     "fecha": "2026-12-05T14:37-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
-     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html",
-     "fecha": "2026-12-05T06:00-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "MDZ Online",
-     "titulo": "Interna peronista: un simulacro para 2027 midió a sus principales figuras y dejó un dato inesperado",
-     "url": "https://www.mdzol.com/politica/2026/12/5/interna-peronista-un-simulacro-para-2027-midio-a-sus-principales-figuras-y-dejo-un-dato-inesperado-2000189.html",
-     "fecha": "2026-12-05T13:30-03:00",
-     "dominio": "mdzol.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Ancasti",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/un-simulacro-internas-del-peronismo-ubico-axel-kicillof-al-frente-casi-el-49-los-votos-n627432",
-     "dominio": "elancasti.com.ar"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/kicillof-lidero-un-simulacro-de-interna-opositora-con-el-489-y-aventajo-por-casi-30-puntos-a-cristina-kirchner/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/21133/kicillof-lidero-un-simulacro-de-interna-peronista-con-el-48-9",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "iProfesional",
-     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo.amp",
-     "dominio": "iprofesional.com"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/simulacro-de-primarias-kicillof-celag-2027-oposicion-milei/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Diario Nuevo Día",
-     "url": "https://www.eldiarionuevodia.com.ar/nacionales/milei-recupera-apoyo-en-las-encuestas-pero-el-balance-de-la-imagen-negativa-complica-la-pelea-por-2027/",
-     "dominio": "eldiarionuevodia.com.ar"
-    },
-    {
-     "medio": "Semanario de Junín",
-     "url": "https://semanariodejunin.com.ar/nota/77186/encuesta-de-candidatos-en-la-provincia-de-buenos-aires-todos-tienen-mas-rechazo-que-apoyo/",
-     "dominio": "semanariodejunin.com.ar"
-    },
-    {
-     "medio": "El Ágora Digital",
-     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
-     "dominio": "elagora.digital"
-    },
-    {
-     "medio": "Info Blanco Sobre Negro",
-     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
-     "dominio": "infoblancosobrenegro.com"
-    },
-    {
-     "medio": "Radio Mitre",
-     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
-     "dominio": "radiomitre.cienradios.com"
-    },
-    {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/derechadiario/politica/libertad-avanza-lidera-intencion-voto-en-pba-saca-casi-13-puntos-peronismo",
-     "dominio": "qpaso.ar"
-    }
-   ],
-   "cantidad_notas": 14,
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T15:05-03:00"
   },
   {
    "id": "peronismo-sin-paso",
@@ -598,75 +778,6 @@
    "sumado": "2026-12-04T15:05-03:00"
   },
   {
-   "id": "massa-chascomus-alfonsin",
-   "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
-   "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló que irá Massa y no el gobernador Axel Kicillof. La Noticia 1 informó que, a 43 años de la recuperación democrática, la casa abrirá sus puertas.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Javier Gastón"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "Cómo será el homenaje en la casa de Alfonsín en Chascomús al que irá Massa y no Kicillof",
-     "url": "https://www.perfil.com/modo-fontevecchia/como-sera-el-homenaje-en-la-casa-de-alfonsin-en-chascomus-al-que-ira-massa-y-no-kicillof-a5dHG0r9JRcY",
-     "fecha": "2026-12-04T17:34-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Ambito",
-     "titulo": "Sergio Massa tendrá una foto política transversal en la casa de Raúl Alfonsín en Chascomús",
-     "url": "https://www.ambito.com/sergio-massa-tendra-una-foto-politica-transversal-la-casa-raul-alfonsin-chascomus-n6352572",
-     "fecha": "2026-12-04T12:24-03:00",
-     "dominio": "ambito.com"
-    },
-    {
-     "medio": "La Noticia 1",
-     "titulo": "A 43 años de la recuperación democrática, la casa de Raúl Alfonsín abrirá sus puertas en Chascomús",
-     "url": "https://www.lanoticia1.com/noticia/a-43-anos-de-la-recuperacion-democratica-la-casa-de-raul-alfonsin-abrira-sus-puertas-en-chascomus",
-     "fecha": "2026-12-05T11:46-03:00",
-     "dominio": "lanoticia1.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Clarín",
-     "url": "https://www.clarin.com/politica/san-fernando-peron-ahora-alfonsin-massa-muestra-vez-activo-acto-medida-chascomus-10-diciembre_0_fmzI962SV7.html",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Diario Textual",
-     "url": "https://diariotextual.com/inicio/index.php/2026/12/04/la-casa-de-raul-alfonsin-en-chascomus-se-convertira-en-museo/",
-     "dominio": "diariotextual.com"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/21013/massa-encabezara-un-acto-en-chascomus-por-la-casa-de-alfonsin",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "EL FUERTE DIARIO",
-     "url": "https://elfuertediario.com.ar/es-el-acto-en-la-casa-de-raul-alfonsin-infobae-un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
-     "dominio": "elfuertediario.com.ar"
-    },
-    {
-     "medio": "NorteOnline",
-     "url": "https://norteonline.com.ar/milei-pilar-massa-chascomus-10-diciembre/",
-     "dominio": "norteonline.com.ar"
-    },
-    {
-     "medio": "Infomiba",
-     "url": "https://infomiba.com.ar/nota/60043/massa-busca-la-foto-transversal-en-la-historica-casa-de-alfonsin/",
-     "dominio": "infomiba.com.ar"
-    }
-   ],
-   "cantidad_notas": 9,
-   "vigente_desde": "2026-12-05T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
    "id": "giuliano-tren-2027",
    "titulo": "Diego Giuliano ratificó la unidad del peronismo y su candidatura a gobernador de Santa Fe",
    "resumen": "Según Aire de Santa Fe, el diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y afirmó: \"Voy a ser candidato a gobernador\". En Radiofónica 100.7 había confirmado esa candidatura y defendido el servicio de tren entre Rosario y Cañada de Gómez.",
@@ -733,6 +844,14 @@
  ],
  "redes": [
   {
+   "url": "https://x.com/MichelGuilleOK/status/2129377371543445875",
+   "autor": "@MichelGuilleOK",
+   "nota": "Crítica a la agenda de inauguraciones del gobierno provincial actual.",
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-06T05:34-03:00"
+  },
+  {
    "url": "https://x.com/DiegoGiuliano/status/2129362088912957875",
    "autor": "@DiegoGiuliano",
    "nota": "Desempleo juvenil en el Gran Rosario durante la visita de Milei.",
@@ -783,6 +902,17 @@
  ],
  "entrevistas": [
   {
+   "youtube": "yerbI6laMYQ",
+   "titulo": "\"Deben dar tan mal los números que el tema es terminar con las PASO\" Diego Giuliano a Lucas Mella",
+   "canal": "Radio10",
+   "fecha_txt": "hace 2 h",
+   "duracion": "16:52",
+   "url": "https://www.youtube.com/watch?v=yerbI6laMYQ",
+   "vigente_desde": "2026-12-06T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-06T05:34-03:00"
+  },
+  {
    "youtube": "yS-wfNQYEN0",
    "titulo": "ENTREVISTA CON DIEGO GIULIANO - PANORAMA CFPJ#29 - 08/12 | NOS STREAMING",
    "canal": "NOS STREAMING",
@@ -828,8 +958,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 64,
-  "medios": 51,
-  "temas": 11
+  "notas_analizadas": 68,
+  "medios": 54,
+  "temas": 12
  }
 }
