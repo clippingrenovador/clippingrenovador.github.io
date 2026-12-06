@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-06T01:24-03:00",
- "total": 73,
+ "generado": "2026-12-06T02:29-03:00",
+ "total": 74,
  "tuits": [
+  {
+   "id": "2125378936192348290",
+   "usuario": "Letra_P",
+   "visto": "2026-12-06T02:29-03:00",
+   "url": "https://twitter.com/Letra_P/status/2125378936192348290",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Las PASO, salvadoras del peronismo",
+     "nota_id": "67e0d7897ee8"
+    }
+   ]
+  },
   {
    "id": "2128603254053335246",
    "usuario": "X",
