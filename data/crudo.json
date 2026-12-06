@@ -1,8 +1,34 @@
 {
- "generado": "2026-12-06T14:11-03:00",
- "total": 727,
- "nuevas_ultima_corrida": 15,
- "errores": [],
+ "generado": "2026-12-06T15:07-03:00",
+ "total": 722,
+ "nuevas_ultima_corrida": 0,
+ "errores": [
+  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "massismo: HTTP Error 503: Service Unavailable",
+  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
+  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
+  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
+  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
+ ],
  "notas": [
   {
    "id": "577cd324e927",
@@ -10403,77 +10429,6 @@
    ],
    "visto": "2026-11-29T16:20-03:00",
    "url_original": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
-   "revisada": true
-  },
-  {
-   "id": "2cbaf5dae5e5",
-   "titulo": "Felicitaciones oficiales para futbolistas de Chacabuco",
-   "medio": "Chacabuquero",
-   "medio_url": "https://www.chacabuquero.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxeTFZQkZXdEVsdXF1R1VGeFZQSGN5a2pwcGdNenRfY2FvXzRRZmF0QmNuNFhTR29fZDRCckstNXU4dGVsV3FabWJkanZlX3FUQjdOa0Q5X1dUeTZMcnFaRWNQaTd0N1JtemNHRUxCX3UyTlNKUXM1aVl6ZGlEUlE?oc=5",
-   "fecha": "2026-11-29T15:04-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-29T16:21-03:00",
-   "url_original": "https://www.chacabuquero.com.ar/2026/11/felicitaciones-oficiales-para.html",
-   "revisada": true
-  },
-  {
-   "id": "dafc60062fd8",
-   "titulo": "Cristina como primera opción, Massa por su experiencia y Kicillof en carrera: Freites analizó el futuro del peronismo",
-   "medio": "Red 23 Noticias",
-   "medio_url": "https://red23noticias.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYW92eDhENHlkSEJ2RURFTnpOdm1qRkl1WXNLYWJsQ3dqWGVmc0FDWnZhMzhXNjRONWJUdTg0TGNyUHdyYWctdnZ4UGhFaGZXakVBX0NUcEVENGxHbDBUMzZkNGZySHk0S0t3bmdiSkkxUVB1N3N1bmpsNmMtQmcxYVQxQ1hDeVBtUHUzWVFPYmdpNWhGb0hTSWI4N3dJbHhUUzBjOUV3V01pLVJ4Y1N4VGJmdzh2RjBHaVctdGxwSGN3RXpwbExfSFVXdUwtUkRzUDFRSFRTM3hoMmRkdHJMbjgxTDhHSjgwbGNPdQ?oc=5",
-   "fecha": "2026-11-29T14:57-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-30T00:26-03:00",
-   "url_original": "https://red23noticias.com.ar/nota/20707/cristina-como-primera-opcion-massa-por-su-experiencia-y-kicillof-en-carrera-freites-analizo-el-futuro-del-peronismo/",
-   "revisada": true
-  },
-  {
-   "id": "6ee40b337454",
-   "titulo": "Sin PASO, el kicillofismo quiere una interna peronista para elegir la candidatura presidencial",
-   "medio": "Diagonales",
-   "medio_url": "https://www.diagonales.com",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRTRWLVZabERERXVodDVvM2dvQ1IxV1R1Snh3SXFJbnI5Z2UtalBjWjlvcjI0eWJaWlpBdUVQNk5NTWplN0dJQUNveFZ5NWhXR3ktLUpGSkQ0dURabzZacmFFTVhOM1hZWTliWGI1NXhBM0thYVpmRmhWa2thX0FVNUFDdHJNM2tWSi1kRl9BMFVreEV5SDZPOVB2T0ZyRUQtLWpZOXJ5cWdYSkhhV1dOYkg2WlBsdE9MdkRvLWMtRDZFSlBPekp0YnR2X1czakNfREtSVzJNLUlJYkhXME03eklXMVpqRnotQnfSAfgBQVVfeXFMTUd3cklHTUhfZHVGNjlRenhndnZGajRnUllUTnBEalU4RmF6ekJLY3p1RHhDbWtvemgyOGdrTndVNlpSQUxSVDRhY2JPVERqeFpLa2x1UmdkSkdPZ3JkZzlmcjdiV0NIdlUyN3UzcEF6VUxsdVVLMEVQdmp1SHpmdU9HYVJXWXdfR2FlbWFQaFp1cWVwS3huVU90Um1IZGdiRDZ2d0VoOHVhUVRsTnBiUHZuNjFJQm15ZUJ4VVZoc2FBakZxYUk2aENUWEhBSThrOUpwM2VDTEZPNy15eTVtTUdfMWxtYnc3MmlHanBJRDhXcXlYc1BPM2E?oc=5",
-   "fecha": "2026-11-29T14:50-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-30T06:47-03:00",
-   "url_original": "https://www.diagonales.com/nacion/sin-paso--el-kicillofismo-quiere-una-interna-peronista-para-elegir-la-candidatura-presidencial_a6b0c37d8c34cf90c9c067b87",
-   "revisada": true
-  },
-  {
-   "id": "97994fb752c4",
-   "titulo": "El Senado, extraordinarias y el armado peronista rumbo a 2027",
-   "medio": "El Liberal",
-   "medio_url": "https://www.elliberal.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFdoQ1hNRkFsYlQ5blVLUzdkekVaY1VnMDFkSDUwNHYxdmgxQlJtSzlDZWZiSzZyaEt1TXRUVzFmY3gzZU9uUC14U2FvajhVVW5ELWpITlFHeG84YTBwcWxZMDExbmoyWWZDMk9LeHJPUFEzVkF0S09aUjM2TERPb05OV0hEVi1aMUtXTFZwWjkyR081ejFDaVY2aDVmdlA1UWx1NHB5NzB2MEdYQ3hhQkNWbVIyd9IBtgFBVV95cUxQNFdoQ1hNRkFsYlQ5blVLUzdkekVaY1VnMDFkSDUwNHYxdmgxQlJtSzlDZWZiSzZyaEt1TXRUVzFmY3gzZU9uUC14U2FvajhVVW5ELWpITlFHeG84YTBwcWxZMDExbmoyWWZDMk9LeHJPUFEzVkF0S09aUjM2TERPb05OV0hEVi1aMUtXTFZwWjkyR081ejFDaVY2aDVmdlA1UWx1NHB5NzB2MEdYQ3hhQkNWbVIydw?oc=5",
-   "fecha": "2026-11-29T14:46-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-29T16:20-03:00",
-   "url_original": "https://www.elliberal.com.ar/amp/2026/11/29/99482-el-senado-extraordinarias-y-el-armado-peronista-rumbo-a-2027.html",
-   "revisada": true
-  },
-  {
-   "id": "a0a00ddacbc6",
-   "titulo": "¿Santiago del Estero sede de una cumbre del peronismo a mediados de diciembre?",
-   "medio": "Info del Estero",
-   "medio_url": "https://infodelestero.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmREUUN4MWhHemtkN1RETFJLZ2ZoYWZpbGZHSXNyV0VPVEhYeG0zcEVBOGlfb0hSRS1PQmpfdlljLXBBNm0zWElOWjg3REJ2WWs2WmdDOXhCMHZLdXhMQXRXSFZ0RkVJMkFqX256UHJmbmJOdzMtNDg1YmNKWERKUFhTR2dSOC1mYjhtVnlkQTV5NGYyc3QySXZxYWl6MnNMTGV6VGJSanBDckUweW9EeDJ3MA?oc=5",
-   "fecha": "2026-11-29T14:14-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-30T10:46-03:00",
-   "url_original": "https://infodelestero.com/2026/11/29/santiago-del-estero-sede-de-una-cumbre-del-peronismo-a-mediados-de-diciembre",
    "revisada": true
   }
  ]
