@@ -1,56 +1,211 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO, y planteó la conformación de un frente más amplio.", "fuentes": ["5cb379e4e5ab", "880014561937"]},
-    {"texto": "Según Clarín, un simulacro de interna del peronismo reunió 26.010 votos; Impacto Castex informó que el gobernador Axel Kicillof lo encabezó con el 48,9%.", "fuentes": ["94a899e1fd88", "c92dc654f03f"]},
-    {"texto": "Punto Capital informó que Kicillof y Massa intensifican sus recorridas por el país rumbo a 2027. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora entre los nombres de una lista de síntesis del peronismo.", "fuentes": ["6834378c855e", "0b5b3023c5c4"]},
-    {"texto": "El diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y su candidatura a gobernador de Santa Fe, según Aire de Santa Fe.", "fuentes": ["aea8654e1917"]}
+    {
+      "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO.",
+      "fuentes": [
+        "880014561937"
+      ]
+    },
+    {
+      "texto": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo.",
+      "fuentes": [
+        "c37718e57ae7",
+        "670e35bc13c3"
+      ]
+    },
+    {
+      "texto": "Según La Prensa Digital, el intendente de San Fernando, Juan Andreotti, es el elegido de Massa para suceder a Kicillof en la provincia de Buenos Aires.",
+      "fuentes": [
+        "7233ae3a7df2"
+      ]
+    },
+    {
+      "texto": "La Nación informó que en el peronismo se evalúan alternativas para definir el candidato sin PASO, aunque todavía no hay acuerdo.",
+      "fuentes": [
+        "1d486f465d26"
+      ]
+    }
   ],
-  "retirar": [],
+  "retirar": [
+    "https://x.com/DiegoGiuliano/status/2128853022881038443"
+  ],
   "temas": [
-    {"id": "massa-con-o-sin-paso",
-     "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso un frente más amplio contra Milei",
-     "resumen": "Sergio Massa sostuvo que el peronismo llegará unido a 2027 \"con PASO o sin PASO\" y rechazó las candidaturas \"a dedo\", según Infobae y Perfil. Revista Noticias recogió que el peronismo \"va a ir unido\" y \"en un frente más grande\", y Telefe Rosario informó que cuestionó el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["3503b230b6a2", "5cb379e4e5ab", "4a0676a102f2"],
-     "otras": ["99c83375c056", "880014561937", "297963a51508", "eac04d2ad7c4", "a8b9658c1fe0", "b19cd63f9ed2", "582568f48553", "6ad2e1a2aba8", "f777fa3efe01", "2ec0c31a3e18", "d11d8b592426", "d204aff51fb7", "db6306691c1b", "d098c90335f9", "17a7e4475456", "5a8ab46ec169", "ab15e39abbe5", "6c19b2469ae6", "cc5ed47fe3a0", "a2d09254663e", "8fd51e59310a"]},
-    {"id": "massa-armador-candidaturas",
-     "titulo": "Kicillof, Massa y Uñac aceleran sus recorridas mientras el peronismo discute candidaturas",
-     "resumen": "Según Perfil, Sergio Massa sale a escena como armador y estira las definiciones sobre su candidatura. Punto Capital y Diario Neuquino informaron que el gobernador Axel Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ debate cómo elegir a su candidato. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora como nombres de una posible lista de síntesis, y MDZ analizó las tensiones del armado opositor.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["9e9f376e43d6", "fd1d989f4bf4", "6834378c855e"],
-     "otras": ["652f40084e29", "0b5b3023c5c4", "54acd96a39e0", "08dda7ac8953", "0808bb703c67", "0dacd8319c2c", "eb2cd47b90eb"]},
-    {"id": "encuestas-2027-kicillof-massa",
-     "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
-     "resumen": "Clarín informó sobre un simulacro de interna del peronismo con 26.010 votos; según Impacto Castex, el gobernador Axel Kicillof lo encabezó con el 48,9%, e InfoPlatense precisó que se realizó entre quienes no votarían a Javier Milei en 2027. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli y preocupa al peronismo. Semanario de Junín señaló que en la provincia todos los candidatos medidos tienen más rechazo que apoyo.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["94a899e1fd88", "c92dc654f03f", "509686cfb01f"],
-     "otras": ["8f462f52307a", "763160f52049", "f630c8adf00e", "4b5096637286", "5c19d9291448", "86cbca62d15e", "e729d2e95025"]},
-    {"id": "massa-chascomus-alfonsin",
-     "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
-     "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló que irá Massa y no el gobernador Axel Kicillof. La Noticia 1 informó que, a 43 años de la recuperación democrática, la casa abrirá sus puertas.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"],
-     "principales": ["a9429a0f0a2f", "9e389cbe26c4", "1a4d14d31037"],
-     "otras": ["4c9d90384e03", "a6b963713505", "015ed59bbafb", "bdec3a5da358", "a8be03ffb8b9", "4908bcc09e8c"]},
-    {"id": "giuliano-tren-2027",
-     "titulo": "Diego Giuliano ratificó la unidad del peronismo y su candidatura a gobernador de Santa Fe",
-     "resumen": "Según Aire de Santa Fe, el diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y afirmó: \"Voy a ser candidato a gobernador\". En Radiofónica 100.7 había confirmado esa candidatura y defendido el servicio de tren entre Rosario y Cañada de Gómez.",
-     "tono": "positivo", "dirigentes": ["Diego Giuliano"],
-     "principales": ["aea8654e1917", "dfec90d66534"],
-     "otras": ["4f6b0a6c5904", "ce447160b2cc"]},
-    {"id": "gaston-chascomus-seguridad",
-     "titulo": "Chascomús: Javier Gastón firmó un convenio para capacitar personal de seguridad",
-     "resumen": "El Cronista de Chascomús informó que Javier Gastón firmó un convenio para capacitar al personal de seguridad de locales y eventos de la ciudad.",
-     "tono": "positivo", "dirigentes": ["Javier Gastón"],
-     "principales": ["eaea4aca24c1"], "otras": []},
-    {"id": "garate-tasas",
-     "titulo": "Pablo Garate anticipó cambios en las tasas municipales",
-     "resumen": "Según Diario 3, Pablo Garate anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
-     "tono": "neutro", "dirigentes": ["Pablo Garate"],
-     "principales": ["be180b2a3b57"], "otras": []}
+    {
+      "id": "massa-armador-candidaturas",
+      "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
+      "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "c37718e57ae7",
+        "9e9f376e43d6",
+        "fd1d989f4bf4"
+      ],
+      "otras": [
+        "670e35bc13c3",
+        "d522c718f9b0",
+        "b4768a62b6bf",
+        "9bf1949a9c98",
+        "6834378c855e",
+        "652f40084e29",
+        "0b5b3023c5c4",
+        "54acd96a39e0",
+        "08dda7ac8953",
+        "0808bb703c67",
+        "0dacd8319c2c",
+        "eb2cd47b90eb"
+      ]
+    },
+    {
+      "id": "andreotti-sucesion",
+      "titulo": "Juan Andreotti, señalado como el candidato de Massa para suceder a Kicillof",
+      "resumen": "La Prensa Digital publicó que el intendente de San Fernando, Juan Andreotti, es el elegido de Sergio Massa para suceder al gobernador Axel Kicillof en la provincia de Buenos Aires.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Juan Andreotti",
+        "Sergio Massa"
+      ],
+      "principales": [
+        "7233ae3a7df2"
+      ],
+      "otras": []
+    },
+    {
+      "id": "massa-frente-sin-kicillof",
+      "titulo": "Según Confirmado, Massa reunió a sectores del peronismo sin invitar a Kicillof",
+      "resumen": "Confirmado publicó que Sergio Massa reunió al peronismo en un frente contra Javier Milei sin invitar al gobernador Axel Kicillof, y que eso reavivó la interna.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "301bdfa4d18d"
+      ],
+      "otras": []
+    },
+    {
+      "id": "encuestas-2027-kicillof-massa",
+      "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
+      "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "c741f6f6e500",
+        "94a899e1fd88",
+        "2672d135d47d"
+      ],
+      "otras": [
+        "5fe6e3f50fae",
+        "0e48223e5e52",
+        "c92dc654f03f",
+        "509686cfb01f",
+        "8f462f52307a",
+        "763160f52049",
+        "f630c8adf00e",
+        "4b5096637286",
+        "5c19d9291448",
+        "86cbca62d15e",
+        "e729d2e95025"
+      ]
+    },
+    {
+      "id": "peronismo-sin-paso",
+      "titulo": "Sin PASO en 2027, el peronismo evalúa alternativas para definir su candidato",
+      "resumen": "La Nación informó que en el peronismo ya evalúan alternativas para definir el candidato sin PASO, aunque están lejos de un acuerdo. Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, e Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "1d486f465d26",
+        "28dcb96442ea",
+        "98f20aba1489"
+      ],
+      "otras": [
+        "9a9071092794",
+        "423b236dff94",
+        "7cf25fc9cf59",
+        "44d6d1135975",
+        "05076ca40705",
+        "c26b5f4b92fe",
+        "ef8f07559831",
+        "e323e2334762",
+        "16865f1d0f08",
+        "ae9c21997319",
+        "c8e3faad8943",
+        "6a825d694ab8",
+        "950750f12dd1",
+        "75ad5ff40454",
+        "36589d4d6d0c",
+        "b1ee98225b56"
+      ]
+    },
+    {
+      "id": "garate-tasas",
+      "titulo": "Pablo Garate anticipó el presupuesto 2027 y cambios en las tasas municipales",
+      "resumen": "Según Onda Uno, el intendente Pablo Garate anticipó los principales lineamientos del presupuesto 2027 y respondió sobre obras en Claromecó. Diario 3 informó que también anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Pablo Garate"
+      ],
+      "principales": [
+        "d419f12c2825",
+        "be180b2a3b57"
+      ],
+      "otras": []
+    },
+    {
+      "id": "michel-capellania",
+      "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+      "resumen": "Según El Intransigente, Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal en las fuerzas de seguridad.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Guillermo Michel"
+      ],
+      "principales": [
+        "c326b51b3c74"
+      ],
+      "otras": []
+    }
   ],
   "redes": [
-    {"url": "https://x.com/DiegoGiuliano/status/2129244413373403600", "autor": "@DiegoGiuliano"}
+    {
+      "url": "https://x.com/DiegoGiuliano/status/2129362088912957875",
+      "autor": "@DiegoGiuliano",
+      "nota": "Desempleo juvenil en el Gran Rosario durante la visita de Milei."
+    },
+    {
+      "url": "https://x.com/MichelGuilleOK/status/2129320823022362766",
+      "autor": "@MichelGuilleOK",
+      "nota": "Proyecto de Capellanía Evangélica en las fuerzas federales."
+    },
+    {
+      "tuit_id": "2129175322641711525",
+      "nota": "Javier Gastón anticipa la apertura de la casa de Raúl Alfonsín en Chascomús."
+    },
+    {
+      "url": "https://x.com/ceciliamoreauok/status/2129334280157348170",
+      "autor": "@ceciliamoreauok",
+      "nota": "Despedida a Roberto Salvarezza, exministro de Ciencia."
+    }
   ],
-  "entrevistas": []
+  "entrevistas": [
+    {
+      "video_id": "yS-wfNQYEN0"
+    },
+    {
+      "video_id": "VjWqGjZAy1Y"
+    },
+    {
+      "video_id": "c_Q73C9Ku2o"
+    },
+    {
+      "video_id": "iIIpb5_FKcQ"
+    }
+  ]
 }

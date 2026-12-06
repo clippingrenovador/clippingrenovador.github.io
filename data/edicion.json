@@ -1,15 +1,11 @@
 {
- "id": "2026-12-05-14",
- "generado": "2026-12-05T13:39-03:00",
- "hora": "14",
+ "id": "2026-12-05-22",
+ "generado": "2026-12-05T21:34-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO, y planteó la conformación de un frente más amplio.",
+   "texto": "Sergio Massa reiteró que el peronismo irá unido a las elecciones de 2027, con o sin PASO.",
    "fuentes": [
-    {
-     "medio": "Revista Noticias",
-     "url": "https://noticias.perfil.com/noticias/politica/massa-dijo-que-el-peronismo-va-a-ir-unido-y-en-un-frente-mas-grande.phtml"
-    },
     {
      "medio": "Diario UNO",
      "url": "https://www.diariouno.com.ar/politica/sergio-massa-aseguro-que-con-o-paso-el-peronismo-va-ir-unido-las-elecciones-2027-n1623057"
@@ -17,42 +13,447 @@
    ]
   },
   {
-   "texto": "Según Clarín, un simulacro de interna del peronismo reunió 26.010 votos; Impacto Castex informó que el gobernador Axel Kicillof lo encabezó con el 48,9%.",
+   "texto": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo.",
    "fuentes": [
     {
-     "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html"
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/"
     },
     {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/21133/kicillof-lidero-un-simulacro-de-interna-peronista-con-el-48-9"
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html"
     }
    ]
   },
   {
-   "texto": "Punto Capital informó que Kicillof y Massa intensifican sus recorridas por el país rumbo a 2027. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora entre los nombres de una lista de síntesis del peronismo.",
+   "texto": "Según La Prensa Digital, el intendente de San Fernando, Juan Andreotti, es el elegido de Massa para suceder a Kicillof en la provincia de Buenos Aires.",
    "fuentes": [
     {
-     "medio": "www.puntocapitalnoticias.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObS1zOGRmc0ExLWZGbUhPTkpPYWI4ZDBJWmw1VkpTTVhuckpOUzNiTWZPbmc4UFBLLVVZT3RPMFNBQ1JpV2lOaFotVERBX2lWUTIwQzZHSzJUZ05tZEpEQm1iazB4a1N3MzMyaGhJWVBNTEZSN3BWRXhsQkxoZlc1U2Y1LVZTSzV1cUhuZmN3cXlmTjZEaHl2UVNoVnYwTWZLZWNnSGw3UmhLdGlMRktRMldaY2VsSWZ4dmdNd1JmMDZ4RV9FenEtVGlqbFNMMTg?oc=5"
-    },
-    {
-     "medio": "Mundo Gremial",
-     "url": "https://mundogremial.com/massa-kicillof-zamora-los-nombres-de-una-lista-de-sintesis-del-peronismo/"
+     "medio": "La Prensa Digital",
+     "url": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx"
     }
    ]
   },
   {
-   "texto": "El diputado nacional Diego Giuliano ratificó la unidad del peronismo hacia 2027 y su candidatura a gobernador de Santa Fe, según Aire de Santa Fe.",
+   "texto": "La Nación informó que en el peronismo se evalúan alternativas para definir el candidato sin PASO, aunque todavía no hay acuerdo.",
    "fuentes": [
     {
-     "medio": "Aire de Santa Fe",
-     "url": "https://www.airedesantafe.com.ar/politica/diego-giuliano-ratifico-la-unidad-del-peronismo-2027-y-lanzo-voy-ser-candidato-gobernador-n679114"
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "massa-armador-candidaturas",
+   "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
+   "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "Sergio Massa y Axel Kicillof aceleran sus movimientos rumbo al 2027 y crece la tensión por el liderazgo del peronismo",
+     "url": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/",
+     "fecha": "2026-12-05T17:40-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Massa sale a escena como armador y estira definiciones",
+     "url": "https://www.perfil.com/politica/massa-sale-a-escena-como-armador-y-estira-definiciones-anfrG7M0mLdS",
+     "fecha": "2026-12-05T02:57-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado",
+     "url": "https://www.infobae.com/politica/2026/12/05/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado/",
+     "fecha": "2026-12-05T01:50-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "Radio Gabal",
+     "url": "https://www.radiogabal.com.ar/index.php/el-pais/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado-los-tres-dieron-senales-de-sus-intenciones-en-una-semana-con-olor-a-campana-electoral-se-negocia-la-fecha-de-la-tercera-cumbre-del-pj-para-res",
+     "dominio": "radiogabal.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/peronismo-massa-y-kicillof-intensifican-recorridas-ante-la-posible-eliminacion-de-las-paso/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "www.puntocapitalnoticias.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObS1zOGRmc0ExLWZGbUhPTkpPYWI4ZDBJWmw1VkpTTVhuckpOUzNiTWZPbmc4UFBLLVVZT3RPMFNBQ1JpV2lOaFotVERBX2lWUTIwQzZHSzJUZ05tZEpEQm1iazB4a1N3MzMyaGhJWVBNTEZSN3BWRXhsQkxoZlc1U2Y1LVZTSzV1cUhuZmN3cXlmTjZEaHl2UVNoVnYwTWZLZWNnSGw3UmhLdGlMRktRMldaY2VsSWZ4dmdNd1JmMDZ4RV9FenEtVGlqbFNMMTg?oc=5",
+     "dominio": "puntocapitalnoticias.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/elecciones-2027-kicillof-massa-y-unac-aceleran-sus-recorridas-mientras-el-pj-debate-como-elegir-a-su-candidato-presidencial/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Mundo Gremial",
+     "url": "https://mundogremial.com/massa-kicillof-zamora-los-nombres-de-una-lista-de-sintesis-del-peronismo/",
+     "dominio": "mundogremial.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/5/apertura-el-armado-anti-milei-bombardeado-por-sus-protagonistas-2000120.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-poder-en-disputa-milei-necesita-aliados-y-el-peronismo-busca-una-conduccion/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0512202603060575/kicillof-massa-y-u-ac-aceleran-sus-movimientos-electorales-en-un-peronismo-dividido",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/peronismo-en-modo-campana-kicillof-massa-y-unac-aceleran-la-definicion-de-candidaturas/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Diario Mendoza",
+     "url": "https://www.diariomendoza.com.ar/politica/peronismo-paso-como-prepara-disputa-2027-n188312",
+     "dominio": "diariomendoza.com.ar"
+    }
+   ],
+   "cantidad_notas": 15,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T06:08-03:00"
+  },
+  {
+   "id": "andreotti-sucesion",
+   "titulo": "Juan Andreotti, señalado como el candidato de Massa para suceder a Kicillof",
+   "resumen": "La Prensa Digital publicó que el intendente de San Fernando, Juan Andreotti, es el elegido de Sergio Massa para suceder al gobernador Axel Kicillof en la provincia de Buenos Aires.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Prensa Digital",
+     "titulo": "Juan Andreotti, el elegido de Massa para suceder a Kicillof",
+     "url": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx",
+     "fecha": "2026-12-05T18:09-03:00",
+     "dominio": "laprensa.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
+  {
+   "id": "massa-frente-sin-kicillof",
+   "titulo": "Según Confirmado, Massa reunió a sectores del peronismo sin invitar a Kicillof",
+   "resumen": "Confirmado publicó que Sergio Massa reunió al peronismo en un frente contra Javier Milei sin invitar al gobernador Axel Kicillof, y que eso reavivó la interna.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Confirmado.com.ar",
+     "titulo": "Massa reunió al peronismo en un frente anti-Milei, pero no invitó a Kicillof y se reaviva la interna",
+     "url": "https://www.confirmado.com.ar/vernota.asp?id_noticia=35528",
+     "fecha": "2026-12-05T13:42-03:00",
+     "dominio": "confirmado.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
+   "resumen": "Según El Ancasti y Diario Neuquino, un simulacro de interna del peronismo ubicó al gobernador Axel Kicillof al frente con el 48,9% de los votos; Clarín informó que participaron 26.010 personas. Perfil señaló que el 50% del electorado opositor ya tiene candidato elegido y que la mitad de ese grupo elige a Kicillof. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El 50% del electorado opositor ya tiene elegido a su candidato y, entre ellos, la mitad elige a Kicillof",
+     "url": "https://www.perfil.com/politica/casi-el-50-del-electorado-opositor-tiene-elegido-a-su-candidato-a4MHT6x4GR7S",
+     "fecha": "2026-12-05T14:37-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
+     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html",
+     "fecha": "2026-12-05T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "titulo": "Interna peronista: un simulacro para 2027 midió a sus principales figuras y dejó un dato inesperado",
+     "url": "https://www.mdzol.com/politica/2026/12/5/interna-peronista-un-simulacro-para-2027-midio-a-sus-principales-figuras-y-dejo-un-dato-inesperado-2000189.html",
+     "fecha": "2026-12-05T13:30-03:00",
+     "dominio": "mdzol.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Ancasti",
+     "url": "https://www.elancasti.com.ar/politica-y-economia/un-simulacro-internas-del-peronismo-ubico-axel-kicillof-al-frente-casi-el-49-los-votos-n627432",
+     "dominio": "elancasti.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/kicillof-lidero-un-simulacro-de-interna-opositora-con-el-489-y-aventajo-por-casi-30-puntos-a-cristina-kirchner/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21133/kicillof-lidero-un-simulacro-de-interna-peronista-con-el-48-9",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo.amp",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/simulacro-de-primarias-kicillof-celag-2027-oposicion-milei/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Diario Nuevo Día",
+     "url": "https://www.eldiarionuevodia.com.ar/nacionales/milei-recupera-apoyo-en-las-encuestas-pero-el-balance-de-la-imagen-negativa-complica-la-pelea-por-2027/",
+     "dominio": "eldiarionuevodia.com.ar"
+    },
+    {
+     "medio": "Semanario de Junín",
+     "url": "https://semanariodejunin.com.ar/nota/77186/encuesta-de-candidatos-en-la-provincia-de-buenos-aires-todos-tienen-mas-rechazo-que-apoyo/",
+     "dominio": "semanariodejunin.com.ar"
+    },
+    {
+     "medio": "El Ágora Digital",
+     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
+     "dominio": "elagora.digital"
+    },
+    {
+     "medio": "Info Blanco Sobre Negro",
+     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
+     "dominio": "infoblancosobrenegro.com"
+    },
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/libertad-avanza-lidera-intencion-voto-en-pba-saca-casi-13-puntos-peronismo",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO en 2027, el peronismo evalúa alternativas para definir su candidato",
+   "resumen": "La Nación informó que en el peronismo ya evalúan alternativas para definir el candidato sin PASO, aunque están lejos de un acuerdo. Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO, e Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos de un acuerdo",
+     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
+     "fecha": "2026-12-05T17:51-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
+     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
+     "fecha": "2026-12-04T02:19-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "Elecciones 2027| Un PERONISMO sin PASO: la hipótesis de MASSA, la estrategia de Kicillof y los nombres en disputa",
+     "url": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+     "fecha": "2026-12-04T13:20-03:00",
+     "dominio": "cronista.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25062/despliegue-federal-y-ventaja-en-los-sondeos-kicillof-y-massa-aceleran-sus-recorridas-rumbo-a-2027/",
+     "dominio": "politicaymedios.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeUJwWDhTMEVUNEdoZThTcUhxTFZoZFNCLVB4a0h2TG5JeWtPVDdPOEVBZmpXdVJLTGZweDhfY0E4UmR2MXhWQjdkRUxqeFhaYklLOFpLRGZSOHd5OXdwT3FPbEpMc2NkR2REU2dBRmlNQ0JsdlQ3NWRsU25ST2tvNUYwM0NFVHAtTV9JZ0tlejAyb2t1bHJxTkEyYmJhWFhhODU5SzhjYzJpdjRHcUpSb1ZYbTJyYWdCQkFyYklISzdtNWpwdlZ5R2ZEeWkyTkFPUDBuUmNZZGVKZmpyQWhZeThkUFZFcmN1bDl3Yw?oc=5",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/opinion/milei-excluye-a-los-reprobos-mientras-el-peronismo-suma-incognitas-nid04122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21023/kicillof-y-massa-aceleran-sus-movimientos-rumbo-a-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/elecciones-2027-kicillof-massa-bullrich-peronismo-paso-candidaturas/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/milei-busca-retener-a-bullrich-para-la-formula-de-2027-mientras-el-peronismo-sigue-dividido-entre-cristina-kicillof-y-massa/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
+     "dominio": "agencianova.com"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Vía País",
+     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
+     "dominio": "viapais.com.ar"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
+     "dominio": "qpaso.ar"
+    }
+   ],
+   "cantidad_notas": 19,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "garate-tasas",
+   "titulo": "Pablo Garate anticipó el presupuesto 2027 y cambios en las tasas municipales",
+   "resumen": "Según Onda Uno, el intendente Pablo Garate anticipó los principales lineamientos del presupuesto 2027 y respondió sobre obras en Claromecó. Diario 3 informó que también anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "Onda Uno",
+     "titulo": "Garate anticipó los principales lineamientos del presupuesto 2027 y respondió sobre obras en Claromecó",
+     "url": "https://ondauno.com.ar/index.php/2026/12/05/garate-anticipo-los-principales-lineamientos-del-presupuesto-2027-y-respondio-sobre-obras-en-claromeco/",
+     "fecha": "2026-12-05T16:13-03:00",
+     "dominio": "ondauno.com.ar"
+    },
+    {
+     "medio": "Diario 3",
+     "titulo": "Garate anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos",
+     "url": "https://www.diario3.com.ar/garate-anticipo-cambios-en-las-tasas-municipales-y-mayores-controles-sobre-los-terrenos-baldios/",
+     "fecha": "2026-12-05T08:54-03:00",
+     "dominio": "diario3.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T13:39-03:00"
+  },
+  {
+   "id": "michel-capellania",
+   "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+   "resumen": "Según El Intransigente, Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal en las fuerzas de seguridad.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+     "url": "https://elintransigente.com/2026/12/05/guillermo-michel-presento-proyecto-crear-capellania-evangelica-federal/",
+     "fecha": "2026-12-05T18:16-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
   {
    "id": "massa-con-o-sin-paso",
    "titulo": "Massa afirmó que el peronismo irá unido \"con PASO o sin PASO\" y propuso un frente más amplio contra Milei",
@@ -197,152 +598,6 @@
    "sumado": "2026-12-04T15:05-03:00"
   },
   {
-   "id": "massa-armador-candidaturas",
-   "titulo": "Kicillof, Massa y Uñac aceleran sus recorridas mientras el peronismo discute candidaturas",
-   "resumen": "Según Perfil, Sergio Massa sale a escena como armador y estira las definiciones sobre su candidatura. Punto Capital y Diario Neuquino informaron que el gobernador Axel Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ debate cómo elegir a su candidato. Mundo Gremial mencionó a Massa, Kicillof y Gerardo Zamora como nombres de una posible lista de síntesis, y MDZ analizó las tensiones del armado opositor.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "Massa sale a escena como armador y estira definiciones",
-     "url": "https://www.perfil.com/politica/massa-sale-a-escena-como-armador-y-estira-definiciones-anfrG7M0mLdS",
-     "fecha": "2026-12-05T02:57-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado",
-     "url": "https://www.infobae.com/politica/2026/12/05/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado/",
-     "fecha": "2026-12-05T01:50-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "www.puntocapitalnoticias.com",
-     "titulo": "Kicillof y Massa intensifican sus recorridas por el país y empiezan a medir fuerzas rumbo a 2027",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObS1zOGRmc0ExLWZGbUhPTkpPYWI4ZDBJWmw1VkpTTVhuckpOUzNiTWZPbmc4UFBLLVVZT3RPMFNBQ1JpV2lOaFotVERBX2lWUTIwQzZHSzJUZ05tZEpEQm1iazB4a1N3MzMyaGhJWVBNTEZSN3BWRXhsQkxoZlc1U2Y1LVZTSzV1cUhuZmN3cXlmTjZEaHl2UVNoVnYwTWZLZWNnSGw3UmhLdGlMRktRMldaY2VsSWZ4dmdNd1JmMDZ4RV9FenEtVGlqbFNMMTg?oc=5",
-     "fecha": "2026-12-05T09:55-03:00",
-     "dominio": "puntocapitalnoticias.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/elecciones-2027-kicillof-massa-y-unac-aceleran-sus-recorridas-mientras-el-pj-debate-como-elegir-a-su-candidato-presidencial/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Mundo Gremial",
-     "url": "https://mundogremial.com/massa-kicillof-zamora-los-nombres-de-una-lista-de-sintesis-del-peronismo/",
-     "dominio": "mundogremial.com"
-    },
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/5/apertura-el-armado-anti-milei-bombardeado-por-sus-protagonistas-2000120.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/el-poder-en-disputa-milei-necesita-aliados-y-el-peronismo-busca-una-conduccion/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/0512202603060575/kicillof-massa-y-u-ac-aceleran-sus-movimientos-electorales-en-un-peronismo-dividido",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/peronismo-en-modo-campana-kicillof-massa-y-unac-aceleran-la-definicion-de-candidaturas/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Diario Mendoza",
-     "url": "https://www.diariomendoza.com.ar/politica/peronismo-paso-como-prepara-disputa-2027-n188312",
-     "dominio": "diariomendoza.com.ar"
-    }
-   ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-05T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-05T06:08-03:00"
-  },
-  {
-   "id": "encuestas-2027-kicillof-massa",
-   "titulo": "Simulacro de interna peronista y nuevas encuestas rumbo a 2027",
-   "resumen": "Clarín informó sobre un simulacro de interna del peronismo con 26.010 votos; según Impacto Castex, el gobernador Axel Kicillof lo encabezó con el 48,9%, e InfoPlatense precisó que se realizó entre quienes no votarían a Javier Milei en 2027. iProfesional informó que una encuesta bonaerense pone en carrera a Diego Santilli y preocupa al peronismo. Semanario de Junín señaló que en la provincia todos los candidatos medidos tienen más rechazo que apoyo.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
-     "url": "https://www.clarin.com/politica/nuevo-estudio-hicieron-simulacro-interna-peronismo-26010-votos-candidato-arraso-489_0_U57EltoC9G.html",
-     "fecha": "2026-12-05T06:00-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Impacto Castex",
-     "titulo": "Kicillof lideró un simulacro de interna peronista con el 48,9%",
-     "url": "https://impactocastex.com.ar/politica/21133/kicillof-lidero-un-simulacro-de-interna-peronista-con-el-48-9",
-     "fecha": "2026-12-05T07:30-03:00",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "iProfesional",
-     "titulo": "Encuesta electoral en Provincia pone a Santilli en carrera y preocupa al peronismo",
-     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo.amp",
-     "fecha": "2026-12-05T08:01-03:00",
-     "dominio": "iprofesional.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/simulacro-de-primarias-kicillof-celag-2027-oposicion-milei/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Diario Nuevo Día",
-     "url": "https://www.eldiarionuevodia.com.ar/nacionales/milei-recupera-apoyo-en-las-encuestas-pero-el-balance-de-la-imagen-negativa-complica-la-pelea-por-2027/",
-     "dominio": "eldiarionuevodia.com.ar"
-    },
-    {
-     "medio": "Semanario de Junín",
-     "url": "https://semanariodejunin.com.ar/nota/77186/encuesta-de-candidatos-en-la-provincia-de-buenos-aires-todos-tienen-mas-rechazo-que-apoyo/",
-     "dominio": "semanariodejunin.com.ar"
-    },
-    {
-     "medio": "El Ágora Digital",
-     "url": "https://elagora.digital/argentina/estudio-celag-elecciones-2027-candidato-oposicion-axel-kicillof/",
-     "dominio": "elagora.digital"
-    },
-    {
-     "medio": "Info Blanco Sobre Negro",
-     "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027/",
-     "dominio": "infoblancosobrenegro.com"
-    },
-    {
-     "medio": "Radio Mitre",
-     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-el-gobierno-de-javier-milei-y-la-oposicion-los-resultados-en-la-provincia-de-buenos-aires/",
-     "dominio": "radiomitre.cienradios.com"
-    },
-    {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/derechadiario/politica/libertad-avanza-lidera-intencion-voto-en-pba-saca-casi-13-puntos-peronismo",
-     "dominio": "qpaso.ar"
-    }
-   ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-05T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
    "id": "massa-chascomus-alfonsin",
    "titulo": "Massa irá al homenaje en la casa de Raúl Alfonsín en Chascomús",
    "resumen": "Sergio Massa encabezará un encuentro en la casa de Raúl Alfonsín, en Chascomús, por el aniversario del retorno a la democracia. Ámbito lo describió como una foto política transversal y Perfil detalló que irá Massa y no el gobernador Axel Kicillof. La Noticia 1 informó que, a 43 años de la recuperación democrática, la casa abrirá sus puertas.",
@@ -474,264 +729,33 @@
    "vigente_desde": "2026-12-05T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-05T13:39-03:00"
-  },
-  {
-   "id": "garate-tasas",
-   "titulo": "Pablo Garate anticipó cambios en las tasas municipales",
-   "resumen": "Según Diario 3, Pablo Garate anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    {
-     "medio": "Diario 3",
-     "titulo": "Garate anticipó cambios en las tasas municipales y mayores controles sobre los terrenos baldíos",
-     "url": "https://www.diario3.com.ar/garate-anticipo-cambios-en-las-tasas-municipales-y-mayores-controles-sobre-los-terrenos-baldios/",
-     "fecha": "2026-12-05T08:54-03:00",
-     "dominio": "diario3.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-05T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-05T13:39-03:00"
-  },
-  {
-   "id": "kikuchi-acuerdo-2023",
-   "titulo": "Kikuchi, exarmador de Milei, afirmó que en 2023 hubo un acuerdo con Massa",
-   "resumen": "Según Primera Página, Santiago Kikuchi, exarmador político de Javier Milei, reveló un acuerdo con Sergio Massa vinculado al triunfo electoral de Milei en 2023. InfoPlatense recogió su frase de que en 2023 \"cerraron la elección con Massa\".",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Kikuchi reveló un acuerdo con Massa para el triunfo electoral de Milei en 2023",
-     "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667",
-     "fecha": "2026-12-04T15:41-03:00",
-     "dominio": "primerapagina.info"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "El exarmador de Milei dijo que en 2023 «cerraron la elección con Massa»",
-     "url": "https://www.infoplatense.com.ar/el-exarmador-de-milei-dijo-que-en-2023-cerraron-la-eleccion-con-massa/",
-     "fecha": "2026-12-04T17:27-03:00",
-     "dominio": "infoplatense.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Sin PASO en 2027, el peronismo analiza alternativas para definir su candidato",
-   "resumen": "Según Diario Río Negro, Diputados votará el 16 de diciembre la suspensión de las PASO. Infobae señaló que el peronismo negocia entre siete opciones para elegir candidato y El Cronista analizó la hipótesis de Sergio Massa y la estrategia del gobernador Axel Kicillof para 2027. Según Política y Medios, ambos aceleran sus recorridas federales.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
-     "url": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
-     "fecha": "2026-12-04T02:19-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "El Cronista",
-     "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia de Kicillof para 2027 y los nombres en disputa",
-     "url": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
-     "fecha": "2026-12-04T13:20-03:00",
-     "dominio": "cronista.com"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "titulo": "Reforma electoral: con dictamen, Diputados votará las PASO el 16 de diciembre",
-     "url": "https://www.rionegro.com.ar/politica/reforma-electoral-con-dictamen-diputados-votara-las-paso-el-16-de-diciembre/",
-     "fecha": "2026-12-02T22:45-03:00",
-     "dominio": "rionegro.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Política y Medios",
-     "url": "http://politicaymedios.com.ar/nota/25062/despliegue-federal-y-ventaja-en-los-sondeos-kicillof-y-massa-aceleran-sus-recorridas-rumbo-a-2027/",
-     "dominio": "politicaymedios.com.ar"
-    },
-    {
-     "medio": "Flipr.news",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeUJwWDhTMEVUNEdoZThTcUhxTFZoZFNCLVB4a0h2TG5JeWtPVDdPOEVBZmpXdVJLTGZweDhfY0E4UmR2MXhWQjdkRUxqeFhaYklLOFpLRGZSOHd5OXdwT3FPbEpMc2NkR2REU2dBRmlNQ0JsdlQ3NWRsU25ST2tvNUYwM0NFVHAtTV9JZ0tlejAyb2t1bHJxTkEyYmJhWFhhODU5SzhjYzJpdjRHcUpSb1ZYbTJyYWdCQkFyYklISzdtNWpwdlZ5R2ZEeWkyTkFPUDBuUmNZZGVKZmpyQWhZeThkUFZFcmN1bDl3Yw?oc=5",
-     "dominio": "flipr.com.ar"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/opinion/milei-excluye-a-los-reprobos-mientras-el-peronismo-suma-incognitas-nid04122026/",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/21023/kicillof-y-massa-aceleran-sus-movimientos-rumbo-a-2027",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/elecciones-2027-kicillof-massa-bullrich-peronismo-paso-candidaturas/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/milei-busca-retener-a-bullrich-para-la-formula-de-2027-mientras-el-peronismo-sigue-dividido-entre-cristina-kicillof-y-massa/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sin-paso-kicillof-quiere-una-interna-abierta-definir-la-candidatura-presidencial-del-peronismo-n5428692/amp",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Agencia NOVA",
-     "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176073&id_tiponota=4",
-     "dominio": "agencianova.com"
-    },
-    {
-     "medio": "La Voz del Interior",
-     "url": "https://www.lavoz.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_WP0jIFVsQU.html",
-     "dominio": "lavoz.com.ar"
-    },
-    {
-     "medio": "Vía País",
-     "url": "https://viapais.com.ar/politica/apoyo-cordoba-oficialismo-dictamino-suspension-paso_0_JHmECGmGmw.html",
-     "dominio": "viapais.com.ar"
-    },
-    {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/eldiarioar/politica/plan-reeleccion-gobierno-allano-camino-suspender-paso_1_13712688.html",
-     "dominio": "qpaso.ar"
-    }
-   ],
-   "cantidad_notas": 18,
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-22T06:10-03:00"
-  },
-  {
-   "id": "galmarini-villa-adelina",
-   "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina",
-   "resumen": "Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina, junto a concejales del Frente Renovador, según Zona Norte Diario y Gazeta Norte.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
-     "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
-     "fecha": "2026-12-04T15:44-03:00",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Gazeta Norte",
-     "titulo": "Sebastián Galmarini visitó Choolf, la pyme familiar de Villa Adelina creadora del pan de pancho doble",
-     "url": "https://www.gazetanorte.com.ar/2026/12/san-isidro-sebastian-galmarini-visito-choolf-emprendimiento-villa-adelina/",
-     "fecha": "2026-12-04T15:59-03:00",
-     "dominio": "gazetanorte.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
-     "dominio": "infoban.com.ar"
-    }
-   ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "id": "bertolotto-china",
-   "titulo": "Luca Bertolotto: \"Con Massa hablamos de una inserción inteligente con China\"",
-   "resumen": "En Urbana BA, Luca Bertolotto contó que conversó con Sergio Massa sobre la necesidad de que la Argentina tenga una inserción inteligente con China, según La Noticia Web y elconurbano.com.ar.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Luca Bertolotto en Urbana BA: \"Con Massa hablamos de que la Argentina tiene que hacer una inserción inteligente con China\"",
-     "url": "https://www.lanoticiaweb.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/",
-     "fecha": "2026-12-04T16:40-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "elconurbano.com.ar",
-     "titulo": "Bertolotto habló con Massa sobre la inserción de Argentina en China",
-     "url": "https://elconurbano.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/87328/",
-     "fecha": "2026-12-04T16:11-03:00",
-     "dominio": "elconurbano.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "id": "moreau-prensa",
-   "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa",
-   "resumen": "Según El Intransigente, Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
-     "url": "https://elintransigente.com/2026/12/04/cecilia-moreau-repudio-condicionamiento-prensa-expreso-solidaridad/",
-     "fecha": "2026-12-04T17:19-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2129362088912957875",
+   "autor": "@DiegoGiuliano",
+   "nota": "Desempleo juvenil en el Gran Rosario durante la visita de Milei.",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2129334280157348170",
+   "autor": "@ceciliamoreauok",
+   "nota": "Despedida a Roberto Salvarezza, exministro de Ciencia.",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2129320823022362766",
+   "autor": "@MichelGuilleOK",
+   "nota": "Proyecto de Capellanía Evangélica en las fuerzas federales.",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
   {
    "url": "https://x.com/DiegoGiuliano/status/2129244413373403600",
    "autor": "@DiegoGiuliano",
@@ -741,12 +765,12 @@
    "sumado": "2026-12-05T13:39-03:00"
   },
   {
-   "url": "https://x.com/RubenEslaiman/status/2128979928439734368",
-   "autor": "@RubenEslaiman",
-   "nota": "",
-   "vigente_desde": "2026-12-04T21:33-03:00",
+   "url": "https://twitter.com/javier_chgaston/status/2129175322641711525",
+   "autor": "@javier_chgaston",
+   "nota": "Javier Gastón anticipa la apertura de la casa de Raúl Alfonsín en Chascomús.",
+   "vigente_desde": "2026-12-05T21:34-03:00",
    "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
+   "sumado": "2026-12-05T21:34-03:00"
   },
   {
    "url": "https://x.com/DiegoGiuliano/status/2128935806803075496",
@@ -755,73 +779,20 @@
    "vigente_desde": "2026-12-05T06:08-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-05T06:08-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2128915917337686422",
-   "autor": "@ceciliamoreauok",
-   "nota": "Sobre el trabajo del Equipo Argentino de Antropología Forense.",
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2128909181105451409",
-   "autor": "@marinadorotea",
-   "nota": "",
-   "vigente_desde": "2026-12-04T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2128853022881038443",
-   "autor": "@DiegoGiuliano",
-   "nota": "Giuliano preguntó dónde está la plata del ajuste.",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "url": "https://x.com/FrenteRenovador/status/2128852255847964756",
-   "autor": "@FrenteRenovador",
-   "nota": "El FR destacó a los pequeños y medianos productores.",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2128845644173304241",
-   "autor": "@ceciliamoreauok",
-   "nota": "",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "url": "https://x.com/FrenteRenovador/status/2128820360779088303",
-   "autor": "@FrenteRenovador",
-   "nota": "Mensaje por el INTA.",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2128813108789661789",
-   "autor": "@marinadorotea",
-   "nota": "Salzmann responsabilizó al Gobierno nacional por el abandono de la autopista.",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2128690044219052270",
-   "autor": "@felipemromeroo",
-   "nota": "Sobre el respaldo de Massa a Passalacqua.",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-04T15:05-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "yS-wfNQYEN0",
+   "titulo": "ENTREVISTA CON DIEGO GIULIANO - PANORAMA CFPJ#29 - 08/12 | NOS STREAMING",
+   "canal": "NOS STREAMING",
+   "fecha_txt": "",
+   "duracion": "35:19",
+   "url": "https://www.youtube.com/watch?v=yS-wfNQYEN0",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-05T21:34-03:00"
+  },
   {
    "youtube": "VjWqGjZAy1Y",
    "titulo": "Héctor \"Cacho\" Bárbaro. Massa se reunió con productores en Misiones",
@@ -829,7 +800,7 @@
    "fecha_txt": "hace 7 min",
    "duracion": "22:27",
    "url": "https://www.youtube.com/watch?v=VjWqGjZAy1Y",
-   "vigente_desde": "2026-12-04T21:33-03:00",
+   "vigente_desde": "2026-12-05T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-04T21:33-03:00"
   },
@@ -840,8 +811,8 @@
    "fecha_txt": "hace 34 min",
    "duracion": "22:27",
    "url": "https://www.youtube.com/watch?v=c_Q73C9Ku2o",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-04T15:05-03:00"
   },
   {
@@ -851,14 +822,14 @@
    "fecha_txt": "hace 1 h",
    "duracion": "22:07",
    "url": "https://www.youtube.com/watch?v=iIIpb5_FKcQ",
-   "vigente_desde": "2026-12-04T15:05-03:00",
-   "desde_hora": "14",
+   "vigente_desde": "2026-12-05T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-04T15:05-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 74,
-  "medios": 58,
-  "temas": 12
+  "notas_analizadas": 64,
+  "medios": 51,
+  "temas": 11
  }
 }
