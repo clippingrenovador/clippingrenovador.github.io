@@ -1,35 +1,38 @@
 {
- "generado": "2026-12-06T15:07-03:00",
- "total": 722,
- "nuevas_ultima_corrida": 0,
- "errores": [
-  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "massismo: HTTP Error 503: Service Unavailable",
-  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
-  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
-  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
-  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
- ],
+ "generado": "2026-12-06T16:21-03:00",
+ "total": 723,
+ "nuevas_ultima_corrida": 20,
+ "errores": [],
  "notas": [
+  {
+   "id": "27f8f0437e19",
+   "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+   "medio": "Elentrerios",
+   "medio_url": "https://www.elentrerios.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWR0bEE3ZFlsRW9DVmgtZVYyMk5Lb01pNVprWWJxNkdISnlScDJVcTZUV2d1aUo2T1ZIZ0hPdS1VSThIbVNrYUQ5OWVxMEZSVTVUY0theWhZcWpncWZOeDV2MElYLXdOX2FSSWRRbFdYeXNnT3VsUThzd3p3V2FjRWZIQlhIdlZnV0RTVFNSLW5xUndrYkY4YXZ2OV9XNEU2YVBMYlJwTkQ4U1A2VEFPT1ZROTVvZw?oc=5",
+   "fecha": "2026-12-06T14:54-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-06T16:20-03:00",
+   "url_original": "https://www.elentrerios.com/actualidad/michel-presento-un-proyecto-para-crear-una-capellania-evangelica-federal.htm",
+   "revisada": true
+  },
+  {
+   "id": "a96ab2534d31",
+   "titulo": "En Misiones, Sergio Massa aseguró que el peronismo llegará unido a las elecciones, con o sin PASO",
+   "medio": "Expreso News",
+   "medio_url": "https://expresonews.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORTUtSDhucEtZNnp3UU9vbGp0RW9CZmhiYVlTa29lV0Fpb3E1dlFac21RSm1FT3I3aG51NlpsSmo3QkdybFpGdVhzek41OUVXVmhmckZrcThwdTVHdGFwY0dFWnBGeGxqWERNanNvb0JOZlJkVGs5Z3llTUpRaWNzMzgyeXE3aGZ5anlpRGU0QmVFTEtkT0lFRDV4Wm01VTFqZnNyQ1FqdUk2WEJqbGxYY2c1dEZUS1RRcTZZa0J5MHdLbTJSbWRZOFR30gHIAUFVX3lxTE5zRjlHc0NGVlZ5b3NZTTdzemFjdWR5Wm45SF9SRUE1dEJhRUItLWR2U09ZaGFZZmFweXJYYzltbDFCbXJqb2tKbDJLejAxU1haOHF3dnJGazVhYUtiZ3oyQ2trcUhscDZqOG96NkZVOU5CUzFycktYUGZHdWQ3RG13TWxneFpUZ3l0NGx3cVJqVENpdU11MEN5RU4zUHkxMGhHMEswZzJTTE1zTDVWWTJQZG5PbDZlU3A2QjB5N3ZIdGQzdDdhRU16?oc=5",
+   "fecha": "2026-12-06T13:07-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-06T16:19-03:00",
+   "url_original": "https://expresonews.com/nota/8521/en-misiones-sergio-massa-aseguro-que-el-peronismo-llegara-unido-a-las-elecciones-con-o-sin-paso/",
+   "revisada": true
+  },
   {
    "id": "577cd324e927",
    "titulo": "La casa de Raúl Alfonsín en Chascomús pasará a manos de la comunidad y será un espacio de memoria democrática",
@@ -144,6 +147,20 @@
    ],
    "visto": "2026-12-06T12:07-03:00",
    "url_original": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
+   "revisada": true
+  },
+  {
+   "id": "a1db044f8812",
+   "titulo": "Marcela Pagano pidió impulsar un juicio político contra Javier Milei y criticó a Luis Caputo",
+   "medio": "MendoVoz",
+   "medio_url": "https://www.mendovoz.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeFZ2cVR5S25OX1gyRW9yU1Y3VGV3ck9FQXRWb25zTWxURUdXVzBlRDIwZkxFZnNnZUFrdkhvNlN6ZmpjZXJvd3JrUG90Zml4NFFKSm8zbHNnWVdia29WdVRCWGs1NTlFWDZDVmRDSTVaX3lseS0wbjM0Tmpxa2pLSnJXZnhIcWFrcEVxZldIVE83bUZpbjBob2ZnNkNSZW9FWV9EZ2JiZnRqcDV6R3N4S3pLUnlsc2FCWGpWNlBWS2FzdmtFbHJRUThLRkZhWnlQOHV5LUpDcl9UT3lxdmplVS1JRmtONXdIazBaOVBVN0hfaTg?oc=5",
+   "fecha": "2026-12-06T10:00-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-06T16:20-03:00",
+   "url_original": "https://www.mendovoz.com/actualidad/nacionales/2026/12/6/marcela-pagano-pidio-impulsar-un-juicio-politico-contra-javier-milei-y-critico-a-luis-caputo-171353.html",
    "revisada": true
   },
   {
@@ -602,6 +619,20 @@
    "revisada": true
   },
   {
+   "id": "7df74fd737da",
+   "titulo": "La disputa por el liderazgo del peronismo se intensifica entre Sergio Massa y Axel Kicillof camino al 2027",
+   "medio": "Contexto Tucumán",
+   "medio_url": "https://www.contextotucuman.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkllS05ZcXdKVEIySG53TGZrWE9TWWE0bG52UkEtTVRLcFEyQUJULW96azF3eFEyVzdQUnNPOG9tUWtFVDFGR1k3WDBtNTFhMVFoZzZrWkZyOWk5S2xYMmVKeW5FOFkzSG9SM3hSLTAzckdlaUVYdm9WMW5Qb2RaZWVRbDNlMUFIei1PRkkwZmpVeGZWelFkY1VXSHdJT0ROdGRGZlh0RkxVbjVOcGlrSF93ZkplRU5yU0k5LWlGR0RJT2RONHRV?oc=5",
+   "fecha": "2026-12-05T22:36-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-06T16:19-03:00",
+   "url_original": "https://www.contextotucuman.com/nota/430408/la-disputa-por-el-liderazgo-del-peronismo-se-intensifica-entre-massa-y-kicillof.html",
+   "revisada": true
+  },
+  {
    "id": "42af88d4640a",
    "titulo": "Kicillof espera la definición de las PASO y Massa arma una nueva foto transversal",
    "medio": "Tiempo Argentino",
@@ -629,7 +660,8 @@
     "\"Sebastián Galmarini\"",
     "\"Cecilia Moreau\"",
     "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "massismo"
    ],
    "visto": "2026-12-06T02:27-03:00",
    "url_original": "https://www.letrap.com.ar/encuentro-chascomus-sergio-massa-y-la-oportunidad-una-foto-opositora-raul-alfonsin-como-puente-n5428785",
@@ -10386,49 +10418,6 @@
    ],
    "visto": "2026-11-30T16:29-03:00",
    "url_original": "https://elsello.info/2026/11/29/quieren-armar-una-cumbre-del-pj-para-definir-como-se-eligen-los-candidatos-sin-paso-si-no-los-elige-cristina-a-dedo/",
-   "revisada": true
-  },
-  {
-   "id": "c87fb05d57e7",
-   "titulo": "Fallo por Malvinas: la oposición pidió la renuncia del canciller Quirno",
-   "medio": "Aries On Line",
-   "medio_url": "https://ariesonline.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVVIYzlBanppWVR3MzZBMTYtbTR3X1NOemhFQVRGVVREcFE2Vlo1WmN0UDIxa0hkaHI4WEc4cFNuQ2hNa3I4ZEtGRXNxZ2RhdU5xU1hybVFyWE9NLWM4RGRGTkRuRmlMSU5jSkFwdHVsYU5WSHVwS2dYTWxaWFFsaFRjekN5cFZmMTNKTXppeHlOWm9YbXJUaVFfbW1fNzE4ZlJhdGR3bFd0SzUxSjI0bzVPb3k?oc=5",
-   "fecha": "2026-11-29T16:15-03:00",
-   "busquedas": [
-    "\"Sebastián Galmarini\""
-   ],
-   "visto": "2026-11-29T22:47-03:00",
-   "url_original": "https://ariesonline.com.ar/contenido/217931/fallo-por-malvinas-la-oposicion-pidio-la-renuncia-del-canciller-quirno",
-   "revisada": true
-  },
-  {
-   "id": "b3d7a08a5056",
-   "titulo": "Quieren armar una cumbre del PJ para definir como se eligen los candidatos sin PASO: \"Si no, los elige Cristin",
-   "medio": "La Política Online",
-   "medio_url": "https://www.lapoliticaonline.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkNlOUNmcm5ONGhzWnpTd2hsTUZWbVlURUl3RjV6ajNPS0szRDZGMXpLYjI0Mmthbkd4RWRVVzJ4Q0NCa1N3c1N3TzFGYXRYeFFqTXhNc2NjcVNnY2E5ZllpR1VyamlTUTNOT0JjTGpuLWNnU19vX3hqclhHLU5KVDVWYkFDTVdYVklqR2tkd01iQ01JXzNSMFM4UGdUVG9mcVd1VDZrVnF5X284dmlzWlU2cWFGQzYxeU0wcnQ0d2EtZDFJSU9GOFpDQ1MxY2IxdnhONVItaVhCQjhNbk1jWlBR0gHyAUFVX3lxTFBJcUYxZk9tLVVBWlUwYmdJaVFRN01lR3BBUmpIRjJxbFBJdG1MU0EyT2o3S2ZBeEwtR2E2Sjh1VWllOXUzU2hobVVCTkgyamxOSDBSTjZwMmZXYXg2cElHTlBGcnFZQkNVWDd5b0hyZllWcGw5RzNzcmVYN2tSem1pbEs1ZThicjdMNFZiV29pajdOcWN6TFVqekNpMGxURkVDR3FDSlRBS3F5MkpuOS1XVFJaS3FQZ2ZlR3ptaVR3SG5Fd2pBM2NlNHBxY09iS0VjZUt0ZjhJODItajNLTDA1aFBDMHpMSmFreEJLZ1RaQkVn?oc=5",
-   "fecha": "2026-11-29T15:45-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-29T16:20-03:00",
-   "url_original": "https://www.lapoliticaonline.com/politica/los-gobernadores-del-pj-reclaman-una-cumbre-de-maximo-massa-y-kicillof-antes-que-diputados-trate-las-paso/",
-   "revisada": true
-  },
-  {
-   "id": "314d78c2a153",
-   "titulo": "Bianco dijo que sin PASO el PJ deberá acordar entre Kicillof y Massa para las elecciones: \"No veo más que dos opciones\"",
-   "medio": "La Noticia 1",
-   "medio_url": "https://www.lanoticia1.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcU9TTWtJRjlPS0ViWUMtY0xUTnhvdFdxSmU5NFBmaU03TkhobXBqTEYyY3BhTUJWMHl6Q0R5YzVLRWlmZUJIMmZCZWR6M1BWQ1JIU1hxWWNZNkgtZi1Hc0NIR2R3dV9nMGNmbXlPZFdvVlUwU2p1aHpqZExSanVnUmJEWEUwY0FVNC1jVGRPckNlZW5HQi1rdVJzYkl5RVUxQktlZE56Z1Q3V2JmSENKdVc1TU0xbzhDSDZsaUdQWkRYdmVWdmRUTy15ZUFWcWNDRXRJMzN2UmppanpjZ29YTUNuSlRoQQ?oc=5",
-   "fecha": "2026-11-29T15:08-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-29T16:20-03:00",
-   "url_original": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
    "revisada": true
   }
  ]
