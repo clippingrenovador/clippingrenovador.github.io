@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-06T04:40-03:00",
- "total": 74,
+ "generado": "2026-12-06T06:14-03:00",
+ "total": 77,
  "tuits": [
+  {
+   "id": "2128784579439833553",
+   "usuario": "todonoticias",
+   "visto": "2026-12-06T06:14-03:00",
+   "url": "https://twitter.com/todonoticias/status/2128784579439833553",
+   "citado_en": [
+    {
+     "medio": "La Capital",
+     "titulo": "El escudo del Capitán Milei, el salto de Kicillof y la lapicera de Pullaro",
+     "nota_id": "afba7864f1e3"
+    }
+   ]
+  },
+  {
+   "id": "2127905227474899025",
+   "usuario": "mauriciomacri",
+   "visto": "2026-12-06T06:14-03:00",
+   "url": "https://twitter.com/mauriciomacri/status/2127905227474899025",
+   "citado_en": [
+    {
+     "medio": "La Capital",
+     "titulo": "El escudo del Capitán Milei, el salto de Kicillof y la lapicera de Pullaro",
+     "nota_id": "afba7864f1e3"
+    }
+   ]
+  },
+  {
+   "id": "2128645908644434119",
+   "usuario": "maxipullaro",
+   "visto": "2026-12-06T06:14-03:00",
+   "url": "https://twitter.com/maxipullaro/status/2128645908644434119",
+   "citado_en": [
+    {
+     "medio": "La Capital",
+     "titulo": "El escudo del Capitán Milei, el salto de Kicillof y la lapicera de Pullaro",
+     "nota_id": "afba7864f1e3"
+    }
+   ]
+  },
   {
    "id": "2125378936192348290",
    "usuario": "Letra_P",
