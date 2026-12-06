@@ -1,9 +1,23 @@
 {
- "generado": "2026-12-06T19:11-03:00",
- "total": 728,
- "nuevas_ultima_corrida": 17,
+ "generado": "2026-12-06T20:08-03:00",
+ "total": 730,
+ "nuevas_ultima_corrida": 14,
  "errores": [],
  "notas": [
+  {
+   "id": "e354d7c9c4d5",
+   "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027",
+   "medio": "Red43",
+   "medio_url": "https://www.red43.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNDF3c0NBOXRYN3ZPa25mOHhBWG9pSVNoZGhXN2FnU2V5STFlVmJGOXQ0MXBTMnhNeGNtT0RCc3pIU3VfblRMZzgzcUpsVUczMnQzVTlOVDRaNjFqdlZCNDdick0zX2lUVGFPbENOYkNySTZUVy1nOEZBQzE3N0N4Xzg4UGczVktXeXR6WFhDMXVWdllwcHVkd0Y5QU5scEYwdTJHdm9Cc2kzRFY0bzVtWFJDa1ZPZ0EzTE9kMmgxNm1vcWhVa3c?oc=5",
+   "fecha": "2026-12-06T19:49-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-06T20:06-03:00",
+   "url_original": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027",
+   "revisada": true
+  },
   {
    "id": "cc77472e43ea",
    "titulo": "Andrés Romero: “Me veo sumando en 2027 en un proyecto de ciudad, provincial y de país”",
@@ -45,6 +59,20 @@
    ],
    "visto": "2026-12-06T18:10-03:00",
    "url_original": "https://www.perfil.com/politica/sin-margen-para-un-paro-contra-milei-la-cgt-se-divide-en-su-apoyo-dentro-de-la-interna-peronista-aiWaE1Q1MSrF",
+   "revisada": true
+  },
+  {
+   "id": "d6c8f6e701b6",
+   "titulo": "Milei volvió a llamar al periodismo “sicario de las noticias”",
+   "medio": "elconurbano.com.ar",
+   "medio_url": "https://elconurbano.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXNRekFncGRsMEdHYkRvRnN3WEo2TXlRSzhLa0VaSUlqZDJuTm9ST1BxSWQySFlxcE8yVVJWd1Q5SnZDWjhoTDZhdEFXajloaHhaaklrSkV4WFFTS3NyQXhaM3dUTnZBaGk1UHlVY3pqVUFGR2NNTEM2UzhpVF9XY1loX2c0OVR2enFNYy1ycV9kaDY0bzB3dU42VWJ6dnM0OFRBZG5GbXRxS1hjX0tUVlo4eW9ER3Q0MVNzVFJNV1lsZw?oc=5",
+   "fecha": "2026-12-06T18:05-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-06T20:06-03:00",
+   "url_original": "https://elconurbano.com.ar/javier-milei-volvio-a-cargar-contra-el-periodismo-y-lo-califico-de-sicario-de-las-noticias/87588/",
    "revisada": true
   },
   {
@@ -187,6 +215,20 @@
    ],
    "visto": "2026-12-06T16:20-03:00",
    "url_original": "https://www.elentrerios.com/actualidad/michel-presento-un-proyecto-para-crear-una-capellania-evangelica-federal.htm",
+   "revisada": true
+  },
+  {
+   "id": "d3a0f13d00b3",
+   "titulo": "Tensión interna y estrategia electoral: el Gobierno bonaerense le bajó el tono al acto peronista en San Fernando y ratificó su rechazo a la suspensión de las PASO",
+   "medio": "HOY ROJAS",
+   "medio_url": "https://hoyrojas.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5heDFibHlFd2tZcHdBU1BjeE9jeDhsU1NOVEFhZml0RUxfU0FLaEM2cGpTZnNrYndBdUlWUXRXZmk4QWV5Sno1OUk5b09sRW10bXd5UUc0SFpUZzBpbDNyaGVkbWNVTVE?oc=5",
+   "fecha": "2026-12-06T13:53-03:00",
+   "busquedas": [
+    "massismo"
+   ],
+   "visto": "2026-12-06T20:06-03:00",
+   "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52279",
    "revisada": true
   },
   {
@@ -560,7 +602,8 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHBYdU5KMWFJMU9YQ1VIeG1ub2ZkSGFFS0FzREpwRmNqYzgxcDNEUkI3dDhqN3ZrbnFzNkctZUF3SWxlVUFKc3hzTVBPQWpzM1lOanNaUVE4MFZLTnN1c3BWSXNfcjNucVVmUEp3U091OE90VVd2NXhqUi1YYjBWVV9HdU4tcklsWXFJTDF1ekFIZ0pnRmRpQ3U3NDE0MUNMQWRneHVkejR2TndxamNNbkNWWXZxanBSLURhaDQxWXJ6bWlz0gG8AUFVX3lxTE9SR3VtdFk1U3RfbXQ1VGs1Y2ZNemRlWFRIOTg2U19vVmtfT0FMYnhjSEptZzNfNnBnMUU2M0UwTmRfWXdRalFuR21yR3FhM2FhLVluZHFhaXl5Qnl2WmlUbl9kM19xZVNPaUx5V2V4bDdEbW93cDlpUjc0eHN2dmRMRTU5dE9XQ1E3WkU0TlhvSFdtdWlnVTl6VzU0N0ZrTWc5bEo1Mm9JY1phMlJRVkdxaDE1dVNHMUZQWDNs?oc=5",
    "fecha": "2026-12-06T07:30-03:00",
    "busquedas": [
-    "\"Frente Renovador\""
+    "\"Frente Renovador\"",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-06T19:09-03:00",
    "url_original": "https://grupolaprovincia.com/contenido/604066/el-peronismo-rumbo-a-2027-liderazgos-armado-federal-y-los-caminos-para-construir",
@@ -10478,20 +10521,6 @@
    ],
    "visto": "2026-11-29T22:47-03:00",
    "url_original": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/?outputType=amp",
-   "revisada": true
-  },
-  {
-   "id": "0e854d082679",
-   "titulo": "Matías Nebot tras el intento de destitución en Saavedra: “Se respetó la democracia”",
-   "medio": "Página|12",
-   "medio_url": "https://www.pagina12.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2tFVlVpRkUzZmJ5UTBldUFPbkR3d3ZuX3dGcENSZWZMT3lUYXdzbHFLY0RBeUVXeExZR29hQmtqTjJaelhNWE8tLXRlSmV3OFBLLVBCYkFndzBuWkxnTVNNRjYtVWFVdkRDMEttcXhxbGlpeUpBV1hWWEJEUmNvSDNxS1N3UHQxOGJ0ZmZVbWgxb3NqNDJscmZaSlhmT3ZGdW9SUVBQQ3BhNlROR2tBLUdWUFo1eXVNQnR1Rg?oc=5",
-   "fecha": "2026-11-29T19:24-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-29T21:05-03:00",
-   "url_original": "https://www.pagina12.com.ar/2026/11/29/matias-nebot-tras-el-intento-de-destitucion-en-saavedra-se-respeto-la-democracia/",
    "revisada": true
   }
  ]
