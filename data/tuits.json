@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-06T00:15-03:00",
- "total": 72,
+ "generado": "2026-12-06T01:24-03:00",
+ "total": 73,
  "tuits": [
+  {
+   "id": "2128603254053335246",
+   "usuario": "X",
+   "visto": "2026-12-06T01:24-03:00",
+   "url": "https://twitter.com/X/status/2128603254053335246",
+   "citado_en": [
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
+     "nota_id": "db4eba4f2947"
+    }
+   ]
+  },
   {
    "id": "2129319703361524074",
    "usuario": "FilmusDaniel",
@@ -164,6 +177,11 @@
    "visto": "2026-12-05T19:08-03:00",
    "url": "https://twitter.com/RPN_Oficial/status/2129029236946002188",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
+     "nota_id": "d193f62dbc6f"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
@@ -501,6 +519,11 @@
      "medio": "El Cronista",
      "titulo": "Elecciones 2027| Un PERONISMO sin PASO: la hipótesis de MASSA, la estrategia de Kicillof y los nombres en disputa",
      "nota_id": "98f20aba1489"
+    },
+    {
+     "medio": "C5N",
+     "titulo": "Elecciones 2027: frente \"anti-Milei\" o \"gran frente amplio\"",
+     "nota_id": "969f1a9a2279"
     }
    ]
   },
