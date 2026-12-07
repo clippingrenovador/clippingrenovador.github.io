@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-06T20:08-03:00",
- "total": 730,
- "nuevas_ultima_corrida": 14,
+ "generado": "2026-12-06T21:05-03:00",
+ "total": 727,
+ "nuevas_ultima_corrida": 9,
  "errores": [],
  "notas": [
   {
@@ -370,7 +370,8 @@
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUlnMkRReVE0U1B3c3hkWWttdDE2SlF2cXlBc0JFZzhXRGRTeDAzT1lyVzNMWkV4dFZGMVFhOFdPMGRMQTNxY3FjN0FWcU9MU3BwblU3YklMa2VsWXh2WE00Zi1vbnl2cThHZVpqbUNjQjlaNm9RY2d2Ti0wMHRlSjltUFR3c3FCS2ZyR0kzUnVCSFkxMlVPeUFNdjgxQ2hQZGdtS2JLWUpIUkcxYTY0SkVUWHQ0Z0NHLVVqc0I3a2JNTnFOMktXeGZDczFUMEtILWl5M2ZGd0hNUFBiam5KdnI0NXYtYlE?oc=5",
    "fecha": "2026-12-06T10:29-03:00",
    "busquedas": [
-    "\"Frente Renovador\""
+    "\"Frente Renovador\"",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-06T18:10-03:00",
    "url_original": "https://www.losprimeros.tv/politica/la-interna-entre-kicillof-y-el-eje-massa-la-campora-sigue-abierta-en-la-carrera-hacia-2027_a6b15626521b373160b708211",
@@ -10476,51 +10477,6 @@
    ],
    "visto": "2026-11-30T00:26-03:00",
    "url_original": "https://www.examedia.com.ar/portada/post/88329347",
-   "revisada": true
-  },
-  {
-   "id": "97d33284b5b0",
-   "titulo": "El peronismo acelera una cumbre para definir candidaturas si caen las PASO",
-   "medio": "Identidad Correntina",
-   "medio_url": "https://www.identidadcorrentina.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYVBleFQtSmFlZmlfRHdkeG5qZG94NTlFa05oY2dibE9DMkFVSEVDQzk4NEgyTi1hekQwYXNhaHFja1ktd1VBQ3NjTjlJeHBkOUgwSVpEWTRRNjMxOUhLY1ppTkdJc2VxbFp4MDVDc0FVWVlFS3ZPZS11d3pkY0dfY1RSNE5HMzY4LVZMVnNtZkQ1UVM0RlJva0o5OHZJN093QnNsUmR3UHc2bmdpUS1ZRUtIcFFfUWNnWFFDbDdNRVNJMXkxWnIyVGNJcw?oc=5",
-   "fecha": "2026-11-29T21:02-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-11-29T21:05-03:00",
-   "url_original": "https://www.identidadcorrentina.com.ar/noticia/47517_el-peronismo-acelera-una-cumbre-para-definir-candidaturas-si-caen-las-paso.htm",
-   "revisada": true
-  },
-  {
-   "id": "cf043a099451",
-   "titulo": "En medio de las internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdTUwalM2Qmd4azVkZXFGTUQ3bnFUVGpCWFhCdUE1VU5OeGI4OUY5bGUyWjB0c1UyaHI4OHVBRkE1RVdtcldqQnpERVl6T0FyOFJtUXBZSWQ0bDc3SnFsQTdhRHJKVm96WGdXNzlZV29jSUl6MXJGX3RpaVlDdHJYa1ZBcWktVzV4SElGenVRMldaZ1J1VktBYUZNSlJ3UllYS0hNVU5ZczI3X2NsTmlwSDI4Njh0SmhDVnBudjBlcFRSTUhudVJGbFdfOXFuc0JnbDVFbXpIMDlyXzRDZjFiemRfUDd6MkFkNnJ3Sy1UNTVNUjJE?oc=5",
-   "fecha": "2026-11-29T20:26-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-11-29T21:05-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
-   "revisada": true
-  },
-  {
-   "id": "a15cbca51aa9",
-   "titulo": "En medio de las diferencias internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOUY1V1RMSFBLNERHRVgzdGVBLTMzY3dIQW8xaV9CWUR2QU5kbElpMXA0VHc2ODBUemQ1RW50QTFNZ21lOUNOaExxRWtmNDlfNHB3Smw3d2M0dmQ5bFNTdkVUMHg4SmV4WjRXVzN4TU5MR1MtMlg4TGZUMFVqVy1kdHRXZFRLRkRfSVlvOVYxUHpzOU15OGNtSlZHd0xocnFMdERiWXpXWWdRNHBFUFluTUVkQmtMTG1uWFQ0dWdoQ0lFME1lRDJWSVI3U01LNDRMOWJvMV9aSkJNUTFkOE5sLVUtT0pPanBDdWxLTVBCWEpjZWVOUnM4cVQ0VF9yNzI1RFRYLTdKMzjSAYgCQVVfeXFMTTlGNVdUTEhQSzRER0VYM3RlQS0zM2N3SEFvMWlfQllEdkFOZGxJaTFwNFR3NjgwVHpkNUVudEExTWdtZTlDTmhMcUVrZjQ5XzRwd0psN3djNHZkOWxTU3ZFVDB4OEpleFo0V1czeE1OTEdTLTJYOExmVDBValctZHR0V2RUS0ZEX0lZbzlWMVB6czlNeThjbUpWR3dMaHJxTHREYll6V1lnUTRwRVBZbk1FZEJrTExtblhUNHVnaENJRTBNZUQyVklSN1NNSzQ0TDlibzFfWkpCTVExZDhObC1VLU9KT2pwQ3VsS01QQlhKY2VlTlJzOHFUNFRfcjcyNURUWC03SjM4?oc=5",
-   "fecha": "2026-11-29T20:26-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-11-29T22:47-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/?outputType=amp",
    "revisada": true
   }
  ]
