@@ -1,26 +1,114 @@
 {
-  "hora": "22",
-  "claves": [
-    {"texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y anunciaron que convocarán a otros sectores de la oposición, según Canal 12 Web.", "fuentes": ["6a3dd6894d2e", "e354d7c9c4d5"]},
-    {"texto": "Según EQSnotas, ambos espacios proponen definir las candidaturas en internas si no hay acuerdo.", "fuentes": ["cb0a4b01e654"]},
-    {"texto": "Guillermo Michel volvió a reclamar una interna abierta para elegir al candidato del peronismo y destacó que Sergio Massa \"está muy preparado\", según Infobae.", "fuentes": ["24921afa8def", "9839d46fb8e3"]},
-    {"texto": "El intendente de Chascomús, Javier Gastón, confirmó la presencia de Sergio Massa en el acto en la casa de Raúl Alfonsín, según La Noticia 1.", "fuentes": ["e119b04b86e3"]}
-  ],
-  "retirar": [],
-  "temas": [
-    {"id": "fr-chubut-alianza", "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
-     "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas, y Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo.",
-     "tono": "positivo", "dirigentes": [],
-     "principales": ["6a3dd6894d2e", "cb0a4b01e654", "526655e2b77f"], "otras": ["e354d7c9c4d5", "1a2265ba1b50"]},
-    {"id": "michel-capellania", "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
-     "resumen": "Guillermo Michel presentó un proyecto para crear una Capellanía General Evangélica en las fuerzas de seguridad federales, informaron Elonce y Elentrerios.",
-     "tono": "neutro", "dirigentes": ["Guillermo Michel"],
-     "principales": ["8170513c4e6b", "27f8f0437e19"], "otras": []},
-    {"id": "peronismo-sin-paso", "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
-     "resumen": "Hoy Día Córdoba y La Voz del Interior informaron que el peronismo evalúa alternativas para definir a sus candidatos sin las PASO. Perfil señaló que la CGT se divide en su apoyo dentro de la interna peronista. Letra P analizó las formas de una interna que describió como imposible, Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las primarias e INFO135 informó que el peronismo bonaerense definirá candidatos en una PASO provincial.",
-     "tono": "neutro", "dirigentes": [],
-     "principales": ["6c4f64e8b18a", "9b773203830c", "4fc5dcbe2f8d"], "otras": ["9f78b1aeada6", "7670442e20f7", "1d486f465d26", "67e0d7897ee8", "00c1bfdaf382", "e09decda2362", "969f1a9a2279"]}
-  ],
-  "redes": [],
-  "entrevistas": []
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición. Según El Patagónico, Sergio Massa tendrá un candidato propio en las elecciones de Chubut del 21 de marzo.",
+   "fuentes": [
+    "6a3dd6894d2e",
+    "64900886a2fc"
+   ]
+  },
+  {
+   "texto": "Según La Política Online, en el peronismo se evalúa utilizar las PASO bonaerenses para definir la candidatura presidencial, ante la suspensión de las primarias nacionales.",
+   "fuentes": [
+    "00f1529c3a89",
+    "9f78b1aeada6"
+   ]
+  },
+  {
+   "texto": "Guillermo Michel volvió a reclamar una interna abierta para elegir al candidato del peronismo y destacó que Sergio Massa \"está muy preparado\", según Infobae.",
+   "fuentes": [
+    "24921afa8def",
+    "9839d46fb8e3"
+   ]
+  },
+  {
+   "texto": "El intendente de Chascomús, Javier Gastón, confirmó la presencia de Sergio Massa en el acto en la casa de Raúl Alfonsín, según La Noticia 1.",
+   "fuentes": [
+    "e119b04b86e3"
+   ]
+  }
+ ],
+ "retirar": [],
+ "temas": [
+  {
+   "id": "fr-chubut-alianza",
+   "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
+   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas. Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo, y El Patagónico señaló que Sergio Massa tendrá su candidato en Chubut el 21 de marzo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "6a3dd6894d2e",
+    "64900886a2fc",
+    "526655e2b77f"
+   ],
+   "otras": [
+    "cb0a4b01e654",
+    "e354d7c9c4d5",
+    "1a2265ba1b50"
+   ]
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
+   "resumen": "La Política Online informó que en el peronismo se habla de usar las PASO bonaerenses para definir al candidato a presidente. Hoy Día Córdoba y La Voz del Interior señalaron que el peronismo evalúa alternativas para definir candidaturas sin las primarias nacionales, y Perfil indicó que la CGT se divide en su apoyo dentro de la interna. Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las PASO.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "00f1529c3a89",
+    "6c4f64e8b18a",
+    "9b773203830c"
+   ],
+   "otras": [
+    "9f78b1aeada6",
+    "4fc5dcbe2f8d",
+    "7670442e20f7",
+    "1d486f465d26",
+    "67e0d7897ee8",
+    "00c1bfdaf382",
+    "e09decda2362",
+    "969f1a9a2279",
+    "d4f15ab692d7"
+   ]
+  },
+  {
+   "id": "encuesta-presidente-ideal",
+   "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
+   "resumen": "Perfil publicó una encuesta que midió cuánto se parecen Javier Milei, Sergio Massa, Patricia Bullrich y Axel Kicillof al presidente ideal.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "26b5eab3246e"
+   ],
+   "otras": []
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2128594580211986494",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano, sobre salarios docentes y de las fuerzas de seguridad."
+  },
+  {
+   "tuit_id": "2128434008992206925",
+   "nota": "El gobernador de Misiones, Hugo Passalacqua, sobre la reunión con Sergio Massa."
+  },
+  {
+   "tuit_id": "2128843381514076344",
+   "nota": "Noticias Argentinas, sobre la visita de Sergio Massa a Misiones."
+  },
+  {
+   "tuit_id": "2128861884409405552",
+   "nota": "El Canciller, sobre el llamado de Sergio Massa a la unidad del peronismo."
+  },
+  {
+   "tuit_id": "2128573837293867098",
+   "nota": "Radio La Plata, sobre la visita de Sergio Massa a Misiones."
+  }
+ ],
+ "entrevistas": []
 }

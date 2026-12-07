@@ -1,27 +1,31 @@
 {
- "id": "2026-12-06-22",
- "generado": "2026-12-06T21:33-03:00",
- "hora": "22",
+ "id": "2026-12-07-06",
+ "generado": "2026-12-07T06:08-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y anunciaron que convocarán a otros sectores de la oposición, según Canal 12 Web.",
+   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición. Según El Patagónico, Sergio Massa tendrá un candidato propio en las elecciones de Chubut del 21 de marzo.",
    "fuentes": [
     {
      "medio": "Canal 12 Web",
      "url": "https://canal12web.com/el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-y-convocaran-a-la-oposicion-para-2027/"
     },
     {
-     "medio": "Red43",
-     "url": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027"
+     "medio": "El Patagónico",
+     "url": "https://www.elpatagonico.com/sergio-massa-tendra-su-candidato-chubut-el-21-marzo-n6353172"
     }
    ]
   },
   {
-   "texto": "Según EQSnotas, ambos espacios proponen definir las candidaturas en internas si no hay acuerdo.",
+   "texto": "Según La Política Online, en el peronismo se evalúa utilizar las PASO bonaerenses para definir la candidatura presidencial, ante la suspensión de las primarias nacionales.",
    "fuentes": [
     {
-     "medio": "EQSnotas",
-     "url": "https://www.eqsnotas.com/politica/el-frente-renovador-y-chubut-somos-todos-quieren-ampliar-su-alianza-de-cara-a-las-elecciones-de-2027_a6b15c0dd32df816806daed98"
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/amp/363821-el-peronismo-ahora-habla-de-usar-las-paso-bonaerenses-para-definir-el-candidato-a-presidente/"
+    },
+    {
+     "medio": "Hoy Día Córdoba",
+     "url": "https://hoydia.com.ar/politica/nacional/el-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-paso/"
     }
    ]
   },
@@ -52,9 +56,11 @@
   {
    "id": "fr-chubut-alianza",
    "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
-   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas, y Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo.",
+   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas. Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo, y El Patagónico señaló que Sergio Massa tendrá su candidato en Chubut el 21 de marzo.",
    "tono": "positivo",
-   "dirigentes": [],
+   "dirigentes": [
+    "Sergio Massa"
+   ],
    "principales": [
     {
      "medio": "Canal 12 Web",
@@ -64,11 +70,11 @@
      "dominio": "canal12web.com"
     },
     {
-     "medio": "EQSnotas",
-     "titulo": "Elecciones 2027: El Frente Renovador y Chubut Somos Todos proponen internas si no hay acuerdo para definir candidaturas",
-     "url": "https://www.eqsnotas.com/politica/el-frente-renovador-y-chubut-somos-todos-quieren-ampliar-su-alianza-de-cara-a-las-elecciones-de-2027_a6b15c0dd32df816806daed98",
-     "fecha": "2026-12-06T18:10-03:00",
-     "dominio": "eqsnotas.com"
+     "medio": "El Patagónico",
+     "titulo": "Sergio Massa tendrá su candidato en Chubut el 21 de marzo",
+     "url": "https://www.elpatagonico.com/sergio-massa-tendra-su-candidato-chubut-el-21-marzo-n6353172",
+     "fecha": "2026-12-06T21:25-03:00",
+     "dominio": "elpatagonico.com"
     },
     {
      "medio": "Diario Jornada",
@@ -80,6 +86,11 @@
    ],
    "otras": [
     {
+     "medio": "EQSnotas",
+     "url": "https://www.eqsnotas.com/politica/el-frente-renovador-y-chubut-somos-todos-quieren-ampliar-su-alianza-de-cara-a-las-elecciones-de-2027_a6b15c0dd32df816806daed98",
+     "dominio": "eqsnotas.com"
+    },
+    {
      "medio": "Red43",
      "url": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027",
      "dominio": "red43.com.ar"
@@ -90,48 +101,25 @@
      "dominio": "adnsur.com.ar"
     }
    ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-06T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-06T21:33-03:00"
-  },
-  {
-   "id": "michel-capellania",
-   "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
-   "resumen": "Guillermo Michel presentó un proyecto para crear una Capellanía General Evangélica en las fuerzas de seguridad federales, informaron Elonce y Elentrerios.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "Elonce.com",
-     "titulo": "Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
-     "url": "https://www.elonce.com/politica/michel-propuso-crear-una-capellania-evangelica-en-las-fuerzas-federales.htm",
-     "fecha": "2026-12-06T16:42-03:00",
-     "dominio": "elonce.com"
-    },
-    {
-     "medio": "Elentrerios",
-     "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
-     "url": "https://www.elentrerios.com/actualidad/michel-presento-un-proyecto-para-crear-una-capellania-evangelica-federal.htm",
-     "fecha": "2026-12-06T14:54-03:00",
-     "dominio": "elentrerios.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-06T21:33-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-06T21:33-03:00"
   },
   {
    "id": "peronismo-sin-paso",
    "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
-   "resumen": "Hoy Día Córdoba y La Voz del Interior informaron que el peronismo evalúa alternativas para definir a sus candidatos sin las PASO. Perfil señaló que la CGT se divide en su apoyo dentro de la interna peronista. Letra P analizó las formas de una interna que describió como imposible, Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las primarias e INFO135 informó que el peronismo bonaerense definirá candidatos en una PASO provincial.",
+   "resumen": "La Política Online informó que en el peronismo se habla de usar las PASO bonaerenses para definir al candidato a presidente. Hoy Día Córdoba y La Voz del Interior señalaron que el peronismo evalúa alternativas para definir candidaturas sin las primarias nacionales, y Perfil indicó que la CGT se divide en su apoyo dentro de la interna. Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las PASO.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "El peronismo ahora habla de usar las PASO bonaerenses para definir el candidato a presidente",
+     "url": "https://www.lapoliticaonline.com/amp/363821-el-peronismo-ahora-habla-de-usar-las-paso-bonaerenses-para-definir-el-candidato-a-presidente/",
+     "fecha": "2026-12-06T22:02-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
     {
      "medio": "La Voz del Interior",
      "titulo": "Peronismo. La inédita tarea de definir a un candidato presidencial",
@@ -145,13 +133,6 @@
      "url": "https://www.perfil.com/politica/sin-margen-para-un-paro-contra-milei-la-cgt-se-divide-en-su-apoyo-dentro-de-la-interna-peronista-aiWaE1Q1MSrF",
      "fecha": "2026-12-06T18:06-03:00",
      "dominio": "perfil.com"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "El peronismo y todas las formas de una interna imposible",
-     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
-     "fecha": "2026-12-06T10:03-03:00",
-     "dominio": "letrap.com.ar"
     }
    ],
    "otras": [
@@ -159,6 +140,11 @@
      "medio": "Hoy Día Córdoba",
      "url": "https://hoydia.com.ar/politica/nacional/el-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-paso/",
      "dominio": "hoydia.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
+     "dominio": "letrap.com.ar"
     },
     {
      "medio": "Revista Noticias",
@@ -189,12 +175,70 @@
      "medio": "C5N",
      "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
      "dominio": "c5n.com"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/suspension-de-las-paso-como-se-preparan-los-partidos-ante-el-nuevo-escenario-electoral/",
+     "dominio": "holasalta.com"
     }
    ],
-   "cantidad_notas": 10,
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "encuesta-presidente-ideal",
+   "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
+   "resumen": "Perfil publicó una encuesta que midió cuánto se parecen Javier Milei, Sergio Massa, Patricia Bullrich y Axel Kicillof al presidente ideal.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
+     "url": "https://www.perfil.com/politica/una-encuesta-midio-cuanto-se-parecen-milei-massa-bullrich-y-kicillof-al-presidente-ideal-ay4gX5x6RXTc",
+     "fecha": "2026-12-07T05:26-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-07T06:08-03:00"
+  },
+  {
+   "id": "michel-capellania",
+   "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+   "resumen": "Guillermo Michel presentó un proyecto para crear una Capellanía General Evangélica en las fuerzas de seguridad federales, informaron Elonce y Elentrerios.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Elonce.com",
+     "titulo": "Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+     "url": "https://www.elonce.com/politica/michel-propuso-crear-una-capellania-evangelica-en-las-fuerzas-federales.htm",
+     "fecha": "2026-12-06T16:42-03:00",
+     "dominio": "elonce.com"
+    },
+    {
+     "medio": "Elentrerios",
+     "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+     "url": "https://www.elentrerios.com/actualidad/michel-presento-un-proyecto-para-crear-una-capellania-evangelica-federal.htm",
+     "fecha": "2026-12-06T14:54-03:00",
+     "dominio": "elentrerios.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
    "vigente_desde": "2026-12-06T21:33-03:00",
    "desde_hora": "22",
-   "sumado": "2026-11-22T06:10-03:00"
+   "sumado": "2026-12-06T21:33-03:00"
   },
   {
    "id": "michel-interna-massa",
@@ -485,187 +529,6 @@
    "vigente_desde": "2026-12-06T13:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-06T13:33-03:00"
-  },
-  {
-   "id": "massa-misiones",
-   "titulo": "Tras la visita de Massa a Misiones, se abre la discusión sobre la sucesión de Rovira",
-   "resumen": "Sergio Massa visitó Misiones, se reunió con el gobernador Hugo Passalacqua y respaldó su proyecto de reelección y su quiebre con Carlos Rovira, según Infobae; El Destape recogió su frase de que \"dejó de haber un fantasma que manejaba a todos como títeres\". elDiarioAR publicó que Massa le soltó la mano al \"fantasma\" de Rovira y que Misiones empieza a discutir su sucesión. Según La Nación, ante productores yerbateros dijo que la desregulación impulsada por Javier Milei impacta en los sectores productivos; Bichos de Campo y La Tecla publicaron miradas críticas sobre ese encuentro.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "elDiarioAR.com",
-     "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
-     "url": "https://www.eldiarioar.com/politica/massa-le-suelta-mano-fantasma-rovira-misiones-empieza-discutir-sucesion_1_13717857.html",
-     "fecha": "2026-12-06T00:02-03:00",
-     "dominio": "eldiarioar.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Sergio Massa respaldó en Misiones el proyecto de reelección de Hugo Passalacqua y el quiebre con Carlos Rovira",
-     "url": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/",
-     "fecha": "2026-12-03T19:02-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "La Nación",
-     "titulo": "Massa viajó a Misiones, respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
-     "url": "https://www.lanacion.com.ar/politica/massa-viajo-a-misiones-respaldo-a-passalacqua-y-dijo-que-la-desregulacion-de-milei-impacta-en-nid03122026/",
-     "fecha": "2026-12-03T18:06-03:00",
-     "dominio": "lanacion.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Flipr.news",
-     "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/massa-visito-misiones-se-reunio-con-yerbateros-y-cuestiono-la-desregulacion-del-sector/",
-     "dominio": "flipr.com.ar"
-    },
-    {
-     "medio": "El Destape",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMyd9IB8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMydw?oc=5",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Voz de Misiones",
-     "url": "https://lavozdemisiones.com/politica/massa-en-misiones-con-o-sin-paso-va-a-haber-unidad-en-el-peronismo",
-     "dominio": "lavozdemisiones.com"
-    },
-    {
-     "medio": "El Territorio",
-     "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/931055-massa-se-reunio-con-productores-en-guarani-y-escucho-reclamos-por-la-desregulacion-yerbatera",
-     "dominio": "elterritorio.com.ar"
-    },
-    {
-     "medio": "Bichos de Campo",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSGZjNnphbThwUW1ncTVZdWJ1RUZGR25zQjZJTnRGaDMtWWV5OGIweURtVllzUzhJSS1henBXR2R3WGd6YzZJWHllX05ZTDhpam9NYjF5akh2QTV3WC1NcHRSVFdIMmVjZWwtWmpwdHptWmNoMDlXUGxpS0U5S2dJQ3ZwQ3l4UTVIUkZaOHlzSzhYS3o4R0N4b3ZpME5waXd6LWx0THRaTmYtQnJleDlPY0NsSm80Rkc4SlRSSUtlY2dxcVhlRlhlTFZIQXR3a0ZxV280YWpJUXkzb24zdFJVREV6cS1SM2thOVgzdUYxUVVKVXl3NDBXbVA5MWd0TE04dTItQzUzNTd2eU1kMDlNbWRJVDBUc25vN2s3ZF9zTGxUZw?oc=5",
-     "dominio": "bichosdecampo.com"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVdaUnFfWVR4U2psdVh1VTF6ZV9hZ0pHVTVicjBPZkxJQkM2QnVEb1YwWkl6dlA5d2lVeFBGS1pVUXhubURhUUFQY1c4NkdwdXphLXBGdkZfdzZ2elhTTHNMRWJOMmtIZG9GTUFtU3RINUF6NUZLNWs2VXJ2cWlaS2FEdWVyOHJGNlNZU2VvSjRNQ1ZGZEFwNUlzZGJ5cVk0N3U4MFdUTi1CcjZJYVZRNkstRVE?oc=5",
-     "dominio": "latecla.info"
-    }
-   ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-06T05:34-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-06T05:34-03:00"
-  },
-  {
-   "id": "massa-armador-candidaturas",
-   "titulo": "Massa y Kicillof aceleran sus movimientos rumbo a 2027 y crece la tensión en el peronismo",
-   "resumen": "TN informó que Sergio Massa y el gobernador Axel Kicillof aceleran sus movimientos rumbo a 2027 y que crece la tensión por el liderazgo del peronismo. Según Perfil, Massa sale a escena como armador y estira las definiciones sobre su candidatura. Radio Gabal y Punto Capital señalaron que Kicillof, Massa y Sergio Uñac intensifican sus recorridas mientras el PJ discute candidaturas; C5N planteó el debate entre un frente \"anti-Milei\" o un \"gran frente amplio\".",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "TN",
-     "titulo": "Sergio Massa y Axel Kicillof aceleran sus movimientos rumbo al 2027 y crece la tensión por el liderazgo del peronismo",
-     "url": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/",
-     "fecha": "2026-12-05T17:40-03:00",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "titulo": "Massa sale a escena como armador y estira definiciones",
-     "url": "https://www.perfil.com/politica/massa-sale-a-escena-como-armador-y-estira-definiciones-anfrG7M0mLdS",
-     "fecha": "2026-12-05T02:57-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado",
-     "url": "https://www.infobae.com/politica/2026/12/05/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado/",
-     "fecha": "2026-12-05T01:50-03:00",
-     "dominio": "infobae.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "C5N",
-     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
-     "dominio": "c5n.com"
-    },
-    {
-     "medio": "Ambito",
-     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
-     "dominio": "ambito.com"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
-     "dominio": "cholilaonline.ar"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
-     "dominio": "cholilaonline.ar"
-    },
-    {
-     "medio": "Radio Gabal",
-     "url": "https://www.radiogabal.com.ar/index.php/el-pais/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado-los-tres-dieron-senales-de-sus-intenciones-en-una-semana-con-olor-a-campana-electoral-se-negocia-la-fecha-de-la-tercera-cumbre-del-pj-para-res",
-     "dominio": "radiogabal.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/peronismo-massa-y-kicillof-intensifican-recorridas-ante-la-posible-eliminacion-de-las-paso/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "www.puntocapitalnoticias.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObS1zOGRmc0ExLWZGbUhPTkpPYWI4ZDBJWmw1VkpTTVhuckpOUzNiTWZPbmc4UFBLLVVZT3RPMFNBQ1JpV2lOaFotVERBX2lWUTIwQzZHSzJUZ05tZEpEQm1iazB4a1N3MzMyaGhJWVBNTEZSN3BWRXhsQkxoZlc1U2Y1LVZTSzV1cUhuZmN3cXlmTjZEaHl2UVNoVnYwTWZLZWNnSGw3UmhLdGlMRktRMldaY2VsSWZ4dmdNd1JmMDZ4RV9FenEtVGlqbFNMMTg?oc=5",
-     "dominio": "puntocapitalnoticias.com"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/elecciones-2027-kicillof-massa-y-unac-aceleran-sus-recorridas-mientras-el-pj-debate-como-elegir-a-su-candidato-presidencial/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Mundo Gremial",
-     "url": "https://mundogremial.com/massa-kicillof-zamora-los-nombres-de-una-lista-de-sintesis-del-peronismo/",
-     "dominio": "mundogremial.com"
-    },
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/5/apertura-el-armado-anti-milei-bombardeado-por-sus-protagonistas-2000120.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/el-poder-en-disputa-milei-necesita-aliados-y-el-peronismo-busca-una-conduccion/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/0512202603060575/kicillof-massa-y-u-ac-aceleran-sus-movimientos-electorales-en-un-peronismo-dividido",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/peronismo-en-modo-campana-kicillof-massa-y-unac-aceleran-la-definicion-de-candidaturas/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Diario Mendoza",
-     "url": "https://www.diariomendoza.com.ar/politica/peronismo-paso-como-prepara-disputa-2027-n188312",
-     "dominio": "diariomendoza.com.ar"
-    }
-   ],
-   "cantidad_notas": 17,
-   "vigente_desde": "2026-12-06T05:34-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-05T06:08-03:00"
   }
  ],
  "redes": [
@@ -678,73 +541,50 @@
    "sumado": "2026-12-06T13:33-03:00"
   },
   {
-   "url": "https://x.com/MichelGuilleOK/status/2129377371543445875",
-   "autor": "@MichelGuilleOK",
-   "nota": "Crítica a la agenda de inauguraciones del gobierno provincial actual.",
-   "vigente_desde": "2026-12-06T05:34-03:00",
+   "url": "https://twitter.com/elcancillercom/status/2128861884409405552",
+   "autor": "@elcancillercom",
+   "nota": "El Canciller, sobre el llamado de Sergio Massa a la unidad del peronismo.",
+   "vigente_desde": "2026-12-07T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-06T05:34-03:00"
+   "sumado": "2026-12-07T06:08-03:00"
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2129362088912957875",
+   "url": "https://twitter.com/NAagencia/status/2128843381514076344",
+   "autor": "@NAagencia",
+   "nota": "Noticias Argentinas, sobre la visita de Sergio Massa a Misiones.",
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-07T06:08-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2128594580211986494",
    "autor": "@DiegoGiuliano",
-   "nota": "Desempleo juvenil en el Gran Rosario durante la visita de Milei.",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2129334280157348170",
-   "autor": "@ceciliamoreauok",
-   "nota": "Despedida a Roberto Salvarezza, exministro de Ciencia.",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2129320823022362766",
-   "autor": "@MichelGuilleOK",
-   "nota": "Proyecto de Capellanía Evangélica en las fuerzas federales.",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "url": "https://twitter.com/javier_chgaston/status/2129175322641711525",
-   "autor": "@javier_chgaston",
-   "nota": "Javier Gastón anticipa la apertura de la casa de Raúl Alfonsín en Chascomús.",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
-  }
- ],
- "entrevistas": [
-  {
-   "youtube": "yerbI6laMYQ",
-   "titulo": "\"Deben dar tan mal los números que el tema es terminar con las PASO\" Diego Giuliano a Lucas Mella",
-   "canal": "Radio10",
-   "fecha_txt": "hace 2 h",
-   "duracion": "16:52",
-   "url": "https://www.youtube.com/watch?v=yerbI6laMYQ",
-   "vigente_desde": "2026-12-06T05:34-03:00",
+   "nota": "Diego Giuliano, sobre salarios docentes y de las fuerzas de seguridad.",
+   "vigente_desde": "2026-12-07T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-06T05:34-03:00"
+   "sumado": "2026-12-07T06:08-03:00"
   },
   {
-   "youtube": "yS-wfNQYEN0",
-   "titulo": "ENTREVISTA CON DIEGO GIULIANO - PANORAMA CFPJ#29 - 08/12 | NOS STREAMING",
-   "canal": "NOS STREAMING",
-   "fecha_txt": "",
-   "duracion": "35:19",
-   "url": "https://www.youtube.com/watch?v=yS-wfNQYEN0",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
+   "url": "https://twitter.com/radiolaplata909/status/2128573837293867098",
+   "autor": "@radiolaplata909",
+   "nota": "Radio La Plata, sobre la visita de Sergio Massa a Misiones.",
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-07T06:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/passalacquaok/status/2128434008992206925",
+   "autor": "@passalacquaok",
+   "nota": "El gobernador de Misiones, Hugo Passalacqua, sobre la reunión con Sergio Massa.",
+   "vigente_desde": "2026-12-07T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-07T06:08-03:00"
   }
  ],
+ "entrevistas": [],
  "metricas": {
-  "notas_analizadas": 63,
-  "medios": 54,
-  "temas": 12
+  "notas_analizadas": 57,
+  "medios": 49,
+  "temas": 11
  }
 }
