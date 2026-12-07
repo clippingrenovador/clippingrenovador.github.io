@@ -1,67 +1,108 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
   {
-   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición. Según El Patagónico, Sergio Massa tendrá un candidato propio en las elecciones de Chubut del 21 de marzo.",
+   "texto": "En Misiones, Sergio Massa respaldó al gobernador Hugo Passalacqua y criticó las políticas del presidente Javier Milei. Según Expreso News, aseguró que el peronismo llegará unido a las elecciones, con o sin PASO.",
    "fuentes": [
-    "6a3dd6894d2e",
+    "a4b90df37455",
+    "a96ab2534d31"
+   ]
+  },
+  {
+   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para las elecciones de 2027. Según El Patagónico, Sergio Massa tendrá candidato propio en los comicios de Chubut del 21 de marzo.",
+   "fuentes": [
+    "02d1d2e5818f",
     "64900886a2fc"
    ]
   },
   {
-   "texto": "Según La Política Online, en el peronismo se evalúa utilizar las PASO bonaerenses para definir la candidatura presidencial, ante la suspensión de las primarias nacionales.",
+   "texto": "La diputada nacional Cecilia Moreau afirmó que el peronismo irá unido, con PASO o sin PASO, según Página|12.",
    "fuentes": [
-    "00f1529c3a89",
-    "9f78b1aeada6"
+    "4b122299f2ff"
    ]
   },
   {
-   "texto": "Guillermo Michel volvió a reclamar una interna abierta para elegir al candidato del peronismo y destacó que Sergio Massa \"está muy preparado\", según Infobae.",
+   "texto": "Según El Litoral, el oficialismo confía en reunir los votos para suspender las PASO en Diputados. En el peronismo se evalúa utilizar las PASO bonaerenses para definir la candidatura presidencial, según Identidad Correntina.",
    "fuentes": [
-    "24921afa8def",
-    "9839d46fb8e3"
-   ]
-  },
-  {
-   "texto": "El intendente de Chascomús, Javier Gastón, confirmó la presencia de Sergio Massa en el acto en la casa de Raúl Alfonsín, según La Noticia 1.",
-   "fuentes": [
-    "e119b04b86e3"
+    "727f5995bc15",
+    "1294f8e5b9bd"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
-   "id": "fr-chubut-alianza",
-   "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
-   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas. Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo, y El Patagónico señaló que Sergio Massa tendrá su candidato en Chubut el 21 de marzo.",
+   "id": "massa-con-o-sin-paso",
+   "titulo": "En Misiones, Massa respaldó a Passalacqua y afirmó que el peronismo irá unido \"con PASO o sin PASO\"",
+   "resumen": "Sergio Massa respaldó al gobernador de Misiones, Hugo Passalacqua, y criticó las políticas del presidente Javier Milei, según INFOBER. Expreso News informó que, en Misiones, Massa aseguró que el peronismo llegará unido a las elecciones \"con o sin PASO\", y Flipr.news señaló que se reunió con productores yerbateros y cuestionó la desregulación del sector. Revista Noticias recogió que el peronismo \"va a ir unido\" y \"en un frente más grande\".",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "6a3dd6894d2e",
-    "64900886a2fc",
-    "526655e2b77f"
+    "a4b90df37455",
+    "a96ab2534d31",
+    "880014561937"
    ],
    "otras": [
+    "c6f92caa7ec1",
+    "84ffefa002d2",
+    "3c3b801f5092"
+   ]
+  },
+  {
+   "id": "fr-chubut-alianza",
+   "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
+   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a las elecciones de 2027, informaron La Tecla Patagonia y LA17, y convocarán a otros sectores de la oposición, según Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas. Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo, y El Patagónico señaló que Sergio Massa tendrá su candidato en Chubut el 21 de marzo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "02d1d2e5818f",
+    "6a3dd6894d2e",
+    "64900886a2fc"
+   ],
+   "otras": [
+    "f8e8985314ce",
+    "9e8fed2c7bb4",
     "cb0a4b01e654",
     "e354d7c9c4d5",
     "1a2265ba1b50"
    ]
   },
   {
+   "id": "moreau-unidad",
+   "titulo": "Cecilia Moreau: \"El peronismo irá unido, con PASO o sin PASO\"",
+   "resumen": "La diputada nacional Cecilia Moreau afirmó que el peronismo irá unido a las elecciones \"con PASO o sin PASO\", según Página|12.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    "4b122299f2ff"
+   ],
+   "otras": []
+  },
+  {
    "id": "peronismo-sin-paso",
-   "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
-   "resumen": "La Política Online informó que en el peronismo se habla de usar las PASO bonaerenses para definir al candidato a presidente. Hoy Día Córdoba y La Voz del Interior señalaron que el peronismo evalúa alternativas para definir candidaturas sin las primarias nacionales, y Perfil indicó que la CGT se divide en su apoyo dentro de la interna. Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las PASO.",
+   "titulo": "Suspensión de las PASO: el oficialismo cuenta votos y el peronismo discute cómo definir su candidato",
+   "resumen": "El Litoral y La Voz del Pueblo informaron que el oficialismo confía en reunir los votos para suspender las PASO en Diputados, apoyado en acuerdos con los gobernadores. Identidad Correntina y La Política Online señalaron que el peronismo evalúa usar las PASO bonaerenses para definir su candidato presidencial, y MDZ abordó el desafío que enfrenta el peronismo en la escala bonaerense. Perfil indicó que la CGT se divide en su apoyo dentro de la interna.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
-    "00f1529c3a89",
-    "6c4f64e8b18a",
-    "9b773203830c"
+    "727f5995bc15",
+    "1294f8e5b9bd",
+    "00f1529c3a89"
    ],
    "otras": [
+    "431a6d175de6",
+    "46e605f5f60f",
+    "368d94eb0d1b",
+    "e3220a4071ca",
+    "e923c0fc0db0",
+    "9b773203830c",
+    "6c4f64e8b18a",
     "9f78b1aeada6",
     "4fc5dcbe2f8d",
     "7670442e20f7",
@@ -69,46 +110,105 @@
     "67e0d7897ee8",
     "00c1bfdaf382",
     "e09decda2362",
-    "969f1a9a2279",
-    "d4f15ab692d7"
+    "969f1a9a2279"
    ]
   },
   {
-   "id": "encuesta-presidente-ideal",
-   "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
-   "resumen": "Perfil publicó una encuesta que midió cuánto se parecen Javier Milei, Sergio Massa, Patricia Bullrich y Axel Kicillof al presidente ideal.",
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Massa encabezará el acto en la casa de Raúl Alfonsín en Chascomús",
+   "resumen": "El intendente de Chascomús, Javier Gastón, explicó por qué el gobernador Axel Kicillof no estará en el acto en la casa de Raúl Alfonsín y confirmó la presencia de Sergio Massa, según La Noticia 1. Diario El Norte informó que la casa pasará a manos de la comunidad como espacio de memoria democrática. Tiempo Argentino señaló que Massa arma una nueva foto transversal y Letra P la describió como una oportunidad para una foto opositora con Alfonsín como puente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Javier Gastón"
+   ],
+   "principales": [
+    "e119b04b86e3",
+    "7aea381d9012",
+    "42af88d4640a"
+   ],
+   "otras": [
+    "577cd324e927",
+    "8f8ea883d2e1",
+    "1a4d14d31037"
+   ]
+  },
+  {
+   "id": "michel-interna-massa",
+   "titulo": "Guillermo Michel pidió una interna abierta en el peronismo y elogió a Massa",
+   "resumen": "Guillermo Michel volvió a pedir una interna abierta para elegir al candidato del peronismo y resaltó la figura de Sergio Massa, según Infobae. Enterate Noticias recogió su frase sobre Massa: \"Está muy preparado\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "24921afa8def",
+    "9839d46fb8e3"
+   ],
+   "otras": [
+    "cd11f570def4",
+    "d7eebc7f7a48"
+   ]
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Nuevas encuestas y simulacro de interna peronista rumbo a 2027",
+   "resumen": "Perfil publicó una encuesta según la cual Javier Milei y Axel Kicillof pelean cabeza a cabeza un eventual balotaje en 2027. Clarín publicó una nueva encuesta en la provincia de Buenos Aires sobre Milei, Kicillof y la pelea por la gobernación, y El Cronista analizó qué fuerza creen los bonaerenses que ganará. Según 617 News, un simulacro de interna del peronismo ubicó a Kicillof al frente con casi el 49% de las adhesiones.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "26b5eab3246e"
+    "12568c6b0657",
+    "d0e58847dce3",
+    "ca9f32e3ea9c"
+   ],
+   "otras": [
+    "e4c5892af9d7",
+    "94a899e1fd88",
+    "c741f6f6e500",
+    "cc3160911ebe",
+    "32cf8577732d",
+    "0991696ce250",
+    "55f2d9fcb0c0"
+   ]
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Darío Golía en la peregrinación a Cucha Cucha y debate por las tasas",
+   "resumen": "Cuarto Político informó que el intendente de Chacabuco, Darío Golía, participó de la peregrinación a Cucha Cucha. Diario Democracia publicó que Herrera cuestionó el aumento de tasas en el distrito e informó sobre el avance de la remodelación del frente del Palacio Municipal. La Verdad Junín dio cuenta de sorteos y órdenes de compra para incentivar las ventas en Chacabuco.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    "e4f0c27d2a1d",
+    "0c992a904eb3"
+   ],
+   "otras": [
+    "bc27a356acd2",
+    "2546852fb773"
+   ]
+  },
+  {
+   "id": "san-fernando-veredas",
+   "titulo": "San Fernando avanza con un plan de renovación de veredas",
+   "resumen": "Diario Lo Nuestro informó sobre un plan de renovación integral de veredas en San Fernando, distrito que conduce el intendente Juan Andreotti.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    "b555b962e25c"
    ],
    "otras": []
   }
  ],
- "redes": [
+ "redes": [],
+ "entrevistas": [
   {
-   "url": "https://x.com/DiegoGiuliano/status/2128594580211986494",
-   "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano, sobre salarios docentes y de las fuerzas de seguridad."
-  },
-  {
-   "tuit_id": "2128434008992206925",
-   "nota": "El gobernador de Misiones, Hugo Passalacqua, sobre la reunión con Sergio Massa."
-  },
-  {
-   "tuit_id": "2128843381514076344",
-   "nota": "Noticias Argentinas, sobre la visita de Sergio Massa a Misiones."
-  },
-  {
-   "tuit_id": "2128861884409405552",
-   "nota": "El Canciller, sobre el llamado de Sergio Massa a la unidad del peronismo."
-  },
-  {
-   "tuit_id": "2128573837293867098",
-   "nota": "Radio La Plata, sobre la visita de Sergio Massa a Misiones."
+   "video_id": "Bc8ntw2SPVQ"
   }
- ],
- "entrevistas": []
+ ]
 }
