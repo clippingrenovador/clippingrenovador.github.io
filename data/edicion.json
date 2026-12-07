@@ -1,8 +1,30 @@
 {
- "id": "2026-12-06-14",
- "generado": "2026-12-06T13:33-03:00",
- "hora": "14",
+ "id": "2026-12-06-22",
+ "generado": "2026-12-06T21:33-03:00",
+ "hora": "22",
  "claves": [
+  {
+   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y anunciaron que convocarán a otros sectores de la oposición, según Canal 12 Web.",
+   "fuentes": [
+    {
+     "medio": "Canal 12 Web",
+     "url": "https://canal12web.com/el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-y-convocaran-a-la-oposicion-para-2027/"
+    },
+    {
+     "medio": "Red43",
+     "url": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027"
+    }
+   ]
+  },
+  {
+   "texto": "Según EQSnotas, ambos espacios proponen definir las candidaturas en internas si no hay acuerdo.",
+   "fuentes": [
+    {
+     "medio": "EQSnotas",
+     "url": "https://www.eqsnotas.com/politica/el-frente-renovador-y-chubut-somos-todos-quieren-ampliar-su-alianza-de-cara-a-las-elecciones-de-2027_a6b15c0dd32df816806daed98"
+    }
+   ]
+  },
   {
    "texto": "Guillermo Michel volvió a reclamar una interna abierta para elegir al candidato del peronismo y destacó que Sergio Massa \"está muy preparado\", según Infobae.",
    "fuentes": [
@@ -17,42 +39,163 @@
    ]
   },
   {
-   "texto": "El intendente de Chascomús, Javier Gastón, confirmó la presencia de Sergio Massa en el acto en la casa de Raúl Alfonsín y explicó por qué no asistirá el gobernador Axel Kicillof, según La Noticia 1.",
+   "texto": "El intendente de Chascomús, Javier Gastón, confirmó la presencia de Sergio Massa en el acto en la casa de Raúl Alfonsín, según La Noticia 1.",
    "fuentes": [
     {
      "medio": "La Noticia 1",
      "url": "https://www.lanoticia1.com/noticia/javier-gaston-explico-por-que-kicillof-no-estara-en-el-acto-de-alfonsin-en-chascomus-y-confirmo-la-presencia-de-massa"
-    },
-    {
-     "medio": "Diario El Norte - San Nicolás",
-     "url": "https://diarioelnorte.com.ar/la-casa-de-raul-alfonsin-en-chascomus-pasara-a-manos-de-la-comunidad-y-sera-un-espacio-de-memoria-democratica/"
-    }
-   ]
-  },
-  {
-   "texto": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que compara a Javier Milei con el gobernador Axel Kicillof y mide la competencia por la gobernación en 2027.",
-   "fuentes": [
-    {
-     "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-milei-vs-kicillof-pelea-gobernador-2027_0_9440JlPPzu.html"
-    },
-    {
-     "medio": "El Cronista",
-     "url": "https://www.cronista.com/economia-politica/lla-o-peronismo-que-fuerza-creen-los-bonaerenses-que-ganara-en-2027-y-la-paradoja-que-divide-al-tablero-electoral/"
-    }
-   ]
-  },
-  {
-   "texto": "Nuevos Papeles publicó declaraciones de Carlos Kikuchi sobre un apoyo de Sergio Massa a Javier Milei.",
-   "fuentes": [
-    {
-     "medio": "Nuevos Papeles",
-     "url": "https://nuevospapeles.com/nota/carlos-kikuchi-confiesa-el-apoyo-de-massa-a-milei-si-no-cerrabamos-con-el-peronismo-no-ganabamos/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "fr-chubut-alianza",
+   "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para 2027",
+   "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027 y convocarán a otros sectores de la oposición, informó Canal 12 Web. Según EQSnotas, proponen internas si no hay acuerdo para definir candidaturas, y Diario Jornada informó que ambos espacios irán con candidatos propios a las elecciones de marzo.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Canal 12 Web",
+     "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza y convocarán a la oposición para 2027",
+     "url": "https://canal12web.com/el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-y-convocaran-a-la-oposicion-para-2027/",
+     "fecha": "2026-12-06T17:23-03:00",
+     "dominio": "canal12web.com"
+    },
+    {
+     "medio": "EQSnotas",
+     "titulo": "Elecciones 2027: El Frente Renovador y Chubut Somos Todos proponen internas si no hay acuerdo para definir candidaturas",
+     "url": "https://www.eqsnotas.com/politica/el-frente-renovador-y-chubut-somos-todos-quieren-ampliar-su-alianza-de-cara-a-las-elecciones-de-2027_a6b15c0dd32df816806daed98",
+     "fecha": "2026-12-06T18:10-03:00",
+     "dominio": "eqsnotas.com"
+    },
+    {
+     "medio": "Diario Jornada",
+     "titulo": "El Frente Renovador y ChuSoTo irán con candidatos propios a las elecciones de marzo",
+     "url": "https://www.diariojornada.com.ar/428326/politica/el_frente_renovador_y_chusoto_iran_con_candidatos_propios_a_las_elecciones_de_marzo",
+     "fecha": "2026-12-06T17:43-03:00",
+     "dominio": "diariojornada.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Red43",
+     "url": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027",
+     "dominio": "red43.com.ar"
+    },
+    {
+     "medio": "ADNSUR",
+     "url": "https://www.adnsur.com.ar/politica/se-mueve-el-tablero-politico-en-chubut--dos-partidos-ratificaron-su-alianza-y-buscan-sumar-fuerzas-para-2027_a6b15c332fb2f2a8ccaa112e0",
+     "dominio": "adnsur.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-06T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-06T21:33-03:00"
+  },
+  {
+   "id": "michel-capellania",
+   "titulo": "Guillermo Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+   "resumen": "Guillermo Michel presentó un proyecto para crear una Capellanía General Evangélica en las fuerzas de seguridad federales, informaron Elonce y Elentrerios.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Elonce.com",
+     "titulo": "Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
+     "url": "https://www.elonce.com/politica/michel-propuso-crear-una-capellania-evangelica-en-las-fuerzas-federales.htm",
+     "fecha": "2026-12-06T16:42-03:00",
+     "dominio": "elonce.com"
+    },
+    {
+     "medio": "Elentrerios",
+     "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+     "url": "https://www.elentrerios.com/actualidad/michel-presento-un-proyecto-para-crear-una-capellania-evangelica-federal.htm",
+     "fecha": "2026-12-06T14:54-03:00",
+     "dominio": "elentrerios.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-06T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-06T21:33-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
+   "resumen": "Hoy Día Córdoba y La Voz del Interior informaron que el peronismo evalúa alternativas para definir a sus candidatos sin las PASO. Perfil señaló que la CGT se divide en su apoyo dentro de la interna peronista. Letra P analizó las formas de una interna que describió como imposible, Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las primarias e INFO135 informó que el peronismo bonaerense definirá candidatos en una PASO provincial.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Voz del Interior",
+     "titulo": "Peronismo. La inédita tarea de definir a un candidato presidencial",
+     "url": "https://www.lavoz.com.ar/politica/inedita-tarea-definir-candidato-presidencial_0_TekNGlR5KR.html",
+     "fecha": "2026-12-06T17:15-03:00",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Sin margen para un paro contra Milei, la CGT se divide en su apoyo dentro de la interna peronista",
+     "url": "https://www.perfil.com/politica/sin-margen-para-un-paro-contra-milei-la-cgt-se-divide-en-su-apoyo-dentro-de-la-interna-peronista-aiWaE1Q1MSrF",
+     "fecha": "2026-12-06T18:06-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo y todas las formas de una interna imposible",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
+     "fecha": "2026-12-06T10:03-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Hoy Día Córdoba",
+     "url": "https://hoydia.com.ar/politica/nacional/el-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-paso/",
+     "dominio": "hoydia.com.ar"
+    },
+    {
+     "medio": "Revista Noticias",
+     "url": "https://noticias.perfil.com/noticias/politica/el-dilema-de-kicillof-sin-paso-no-hay-paraiso.phtml",
+     "dominio": "noticias.perfil.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/las-paso-salvadoras-del-peronismo-n5428791",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "INFO135",
+     "url": "https://info135.com.ar/2026/12/06/el-peronismo-bonaerense-tiene-candidatos-y-definira-en-una-paso-provincial/",
+     "dominio": "info135.com.ar"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "C5N",
+     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
+     "dominio": "c5n.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-06T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
   {
    "id": "michel-interna-massa",
    "titulo": "Guillermo Michel pidió una interna abierta en el peronismo y elogió a Massa",
@@ -210,64 +353,6 @@
    "vigente_desde": "2026-12-06T13:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Sin PASO en 2027, el peronismo discute cómo definir su candidato",
-   "resumen": "Letra P analizó las formas de una interna peronista que describió como imposible y, en otra nota, planteó a las PASO como salvadoras del peronismo. Revista Noticias abordó el dilema del gobernador Axel Kicillof ante la eliminación de las primarias, e INFO135 informó que el peronismo bonaerense definirá sus candidatos en una PASO provincial. La Nación había informado que el peronismo evalúa alternativas, aunque está lejos de un acuerdo.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "El peronismo y todas las formas de una interna imposible",
-     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
-     "fecha": "2026-12-06T10:03-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Revista Noticias",
-     "titulo": "El dilema de Kicillof: sin PASO no hay paraíso",
-     "url": "https://noticias.perfil.com/noticias/politica/el-dilema-de-kicillof-sin-paso-no-hay-paraiso.phtml",
-     "fecha": "2026-12-06T08:59-03:00",
-     "dominio": "noticias.perfil.com"
-    },
-    {
-     "medio": "La Nación",
-     "titulo": "En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos de un acuerdo",
-     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
-     "fecha": "2026-12-05T17:51-03:00",
-     "dominio": "lanacion.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/las-paso-salvadoras-del-peronismo-n5428791",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "INFO135",
-     "url": "https://info135.com.ar/2026/12/06/el-peronismo-bonaerense-tiene-candidatos-y-definira-en-una-paso-provincial/",
-     "dominio": "info135.com.ar"
-    },
-    {
-     "medio": "Ambito",
-     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
-     "dominio": "ambito.com"
-    },
-    {
-     "medio": "C5N",
-     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
-     "dominio": "c5n.com"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-06T13:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-22T06:10-03:00"
   },
   {
    "id": "kikuchi-massa-milei",
@@ -581,53 +666,6 @@
    "vigente_desde": "2026-12-06T05:34-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-05T06:08-03:00"
-  },
-  {
-   "id": "andreotti-sucesion",
-   "titulo": "Juan Andreotti, señalado como el candidato de Massa para suceder a Kicillof",
-   "resumen": "La Prensa Digital publicó que el intendente de San Fernando, Juan Andreotti, es el elegido de Sergio Massa para suceder al gobernador Axel Kicillof en la provincia de Buenos Aires.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti",
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Prensa Digital",
-     "titulo": "Juan Andreotti, el elegido de Massa para suceder a Kicillof",
-     "url": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx",
-     "fecha": "2026-12-05T18:09-03:00",
-     "dominio": "laprensa.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "id": "massa-frente-sin-kicillof",
-   "titulo": "Según Confirmado, Massa reunió a sectores del peronismo sin invitar a Kicillof",
-   "resumen": "Confirmado publicó que Sergio Massa reunió al peronismo en un frente contra Javier Milei sin invitar al gobernador Axel Kicillof, y que eso reavivó la interna.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Confirmado.com.ar",
-     "titulo": "Massa reunió al peronismo en un frente anti-Milei, pero no invitó a Kicillof y se reaviva la interna",
-     "url": "https://www.confirmado.com.ar/vernota.asp?id_noticia=35528",
-     "fecha": "2026-12-05T13:42-03:00",
-     "dominio": "confirmado.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-05T21:34-03:00"
   }
  ],
  "redes": [
@@ -672,14 +710,6 @@
    "sumado": "2026-12-05T21:34-03:00"
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2129244413373403600",
-   "autor": "@DiegoGiuliano",
-   "nota": "",
-   "vigente_desde": "2026-12-05T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-05T13:39-03:00"
-  },
-  {
    "url": "https://twitter.com/javier_chgaston/status/2129175322641711525",
    "autor": "@javier_chgaston",
    "nota": "Javier Gastón anticipa la apertura de la casa de Raúl Alfonsín en Chascomús.",
@@ -710,44 +740,11 @@
    "vigente_desde": "2026-12-05T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-05T21:34-03:00"
-  },
-  {
-   "youtube": "VjWqGjZAy1Y",
-   "titulo": "Héctor \"Cacho\" Bárbaro. Massa se reunió con productores en Misiones",
-   "canal": "Otro Aire FM Universidad",
-   "fecha_txt": "hace 7 min",
-   "duracion": "22:27",
-   "url": "https://www.youtube.com/watch?v=VjWqGjZAy1Y",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T21:33-03:00"
-  },
-  {
-   "youtube": "c_Q73C9Ku2o",
-   "titulo": "EDUARDO RODRIGUEZ, REF. FRENTE RENOVADOR, GER. DE RELACIONES INST. Y COMUNICACION ABUSA | LEVANTATE",
-   "canal": "Radio Sapiens Fm",
-   "fecha_txt": "hace 34 min",
-   "duracion": "22:27",
-   "url": "https://www.youtube.com/watch?v=c_Q73C9Ku2o",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T15:05-03:00"
-  },
-  {
-   "youtube": "iIIpb5_FKcQ",
-   "titulo": "El Foro Olavarría - Frente Renovador realizó su plenario de cierre de año con proyecciones 2027",
-   "canal": "Radio Universidad UNICEN",
-   "fecha_txt": "hace 1 h",
-   "duracion": "22:07",
-   "url": "https://www.youtube.com/watch?v=iIIpb5_FKcQ",
-   "vigente_desde": "2026-12-05T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-04T15:05-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 69,
-  "medios": 57,
+  "notas_analizadas": 63,
+  "medios": 54,
   "temas": 12
  }
 }
