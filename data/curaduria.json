@@ -1,53 +1,121 @@
 {
- "hora": "14",
+ "hora": "22",
  "claves": [
   {
-   "texto": "En Misiones, Sergio Massa respaldó al gobernador Hugo Passalacqua y criticó las políticas del presidente Javier Milei. Según Expreso News, aseguró que el peronismo llegará unido a las elecciones, con o sin PASO.",
+   "texto": "Una multipartidaria se reunirá en Chascomús para homenajear a Raúl Alfonsín en el acto de entrega de su casa a la comunidad. Según Perfil, Sergio Massa encabeza el acto.",
+   "fuentes": [
+    "8b5a9306ff6f",
+    "7cf6c17a0bc4",
+    "9500ccb4f24b"
+   ]
+  },
+  {
+   "texto": "Más de 50 dirigentes políticos, sindicales y judiciales, entre ellos Malena Galmarini y el diputado nacional Diego Giuliano, firmaron una carta por la unidad a un mes de la visita del papa León XIV.",
+   "fuentes": [
+    "9c7509ae791c",
+    "942b795362da",
+    "9675745aec15"
+   ]
+  },
+  {
+   "texto": "En Misiones, Sergio Massa respaldó al gobernador Hugo Passalacqua y, según Expreso News, aseguró que el peronismo llegará unido a las elecciones, con o sin PASO.",
    "fuentes": [
     "a4b90df37455",
     "a96ab2534d31"
    ]
   },
   {
-   "texto": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza para las elecciones de 2027. Según El Patagónico, Sergio Massa tendrá candidato propio en los comicios de Chubut del 21 de marzo.",
+   "texto": "La Nación publicó un artículo crítico sobre AySA en el que afirma que la empresa perdió millones de la mano de los Massa y se equilibró durante el gobierno de Javier Milei.",
    "fuentes": [
-    "02d1d2e5818f",
-    "64900886a2fc"
-   ]
-  },
-  {
-   "texto": "La diputada nacional Cecilia Moreau afirmó que el peronismo irá unido, con PASO o sin PASO, según Página|12.",
-   "fuentes": [
-    "4b122299f2ff"
-   ]
-  },
-  {
-   "texto": "Según El Litoral, el oficialismo confía en reunir los votos para suspender las PASO en Diputados. En el peronismo se evalúa utilizar las PASO bonaerenses para definir la candidatura presidencial, según Identidad Correntina.",
-   "fuentes": [
-    "727f5995bc15",
-    "1294f8e5b9bd"
+    "7ab80384d31c"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
-   "id": "massa-con-o-sin-paso",
-   "titulo": "En Misiones, Massa respaldó a Passalacqua y afirmó que el peronismo irá unido \"con PASO o sin PASO\"",
-   "resumen": "Sergio Massa respaldó al gobernador de Misiones, Hugo Passalacqua, y criticó las políticas del presidente Javier Milei, según INFOBER. Expreso News informó que, en Misiones, Massa aseguró que el peronismo llegará unido a las elecciones \"con o sin PASO\", y Flipr.news señaló que se reunió con productores yerbateros y cuestionó la desregulación del sector. Revista Noticias recogió que el peronismo \"va a ir unido\" y \"en un frente más grande\".",
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Chascomús: Massa encabeza el acto multipartidario en la casa de Raúl Alfonsín",
+   "resumen": "Una multipartidaria se reunirá en Chascomús, en el kilómetro cero de la democracia, para homenajear a Raúl Alfonsín, informó La Tecla; según dataene, la ciudad recibe la casa del expresidente en un acto multipartidario. Perfil señaló que Sergio Massa encabeza el acto con lo que describió como un guiño radical. El intendente Javier Gastón había confirmado la presencia de Massa y explicado la ausencia del gobernador Axel Kicillof, según La Noticia 1.",
    "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Javier Gastón"
+   ],
+   "principales": [
+    "8b5a9306ff6f",
+    "7cf6c17a0bc4",
+    "e119b04b86e3"
+   ],
+   "otras": [
+    "9500ccb4f24b",
+    "7aea381d9012",
+    "42af88d4640a",
+    "577cd324e927",
+    "8f8ea883d2e1",
+    "1a4d14d31037"
+   ]
+  },
+  {
+   "id": "carta-unidad-leon-xiv",
+   "titulo": "Dirigentes de distintos sectores firmaron una carta por la unidad a un mes de la visita de León XIV",
+   "resumen": "Más de 50 dirigentes políticos, sindicales y judiciales firmaron una solicitada para agradecer la visita del papa León XIV y convocar a un acuerdo nacional, informaron Perfil e InfoPlatense. Entre los firmantes figuran Malena Galmarini y el diputado nacional Diego Giuliano.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini",
+    "Diego Giuliano"
+   ],
+   "principales": [
+    "9c7509ae791c",
+    "9675745aec15",
+    "942b795362da"
+   ],
+   "otras": [
+    "1fdc1f56eb41",
+    "493570a4e923",
+    "fa92979e62c8",
+    "dca2e0b845a1",
+    "4bcf78505998",
+    "20d41c021ef2"
+   ]
+  },
+  {
+   "id": "aysa-la-nacion",
+   "titulo": "La Nación publicó una nota crítica sobre AySA que apunta a los Massa",
+   "resumen": "La Nación publicó un repaso de los últimos diez días de AySA, en el que sostiene que la empresa perdió millones de la mano de los Massa y que se equilibró con el gobierno de Javier Milei.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Malena Galmarini",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "7ab80384d31c"
+   ],
+   "otras": []
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Nuevas encuestas y simulacro de interna peronista rumbo a 2027",
+   "resumen": "El Cronista publicó una encuesta que midió a Javier Milei, Patricia Bullrich, Axel Kicillof y Sergio Massa de cara a 2027, y NewsDigitales relevó quién encabeza las preferencias entre los votantes opositores a Milei. Perfil publicó una encuesta según la cual Milei y Kicillof pelean cabeza a cabeza un eventual balotaje. Según 617 News, un simulacro de interna del peronismo ubicó a Kicillof al frente con casi el 49% de las adhesiones.",
+   "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "a4b90df37455",
-    "a96ab2534d31",
-    "880014561937"
+    "ef82f673ebad",
+    "12568c6b0657",
+    "d0e58847dce3"
    ],
    "otras": [
-    "c6f92caa7ec1",
-    "84ffefa002d2",
-    "3c3b801f5092"
+    "8551df49ece9",
+    "ca9f32e3ea9c",
+    "e4c5892af9d7",
+    "94a899e1fd88",
+    "c741f6f6e500",
+    "cc3160911ebe",
+    "32cf8577732d",
+    "0991696ce250",
+    "55f2d9fcb0c0"
    ]
   },
   {
@@ -64,151 +132,30 @@
     "64900886a2fc"
    ],
    "otras": [
+    "b6b22dde76dd",
     "f8e8985314ce",
     "9e8fed2c7bb4",
     "cb0a4b01e654",
     "e354d7c9c4d5",
     "1a2265ba1b50"
    ]
-  },
-  {
-   "id": "moreau-unidad",
-   "titulo": "Cecilia Moreau: \"El peronismo irá unido, con PASO o sin PASO\"",
-   "resumen": "La diputada nacional Cecilia Moreau afirmó que el peronismo irá unido a las elecciones \"con PASO o sin PASO\", según Página|12.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    "4b122299f2ff"
-   ],
-   "otras": []
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el oficialismo cuenta votos y el peronismo discute cómo definir su candidato",
-   "resumen": "El Litoral y La Voz del Pueblo informaron que el oficialismo confía en reunir los votos para suspender las PASO en Diputados, apoyado en acuerdos con los gobernadores. Identidad Correntina y La Política Online señalaron que el peronismo evalúa usar las PASO bonaerenses para definir su candidato presidencial, y MDZ abordó el desafío que enfrenta el peronismo en la escala bonaerense. Perfil indicó que la CGT se divide en su apoyo dentro de la interna.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "727f5995bc15",
-    "1294f8e5b9bd",
-    "00f1529c3a89"
-   ],
-   "otras": [
-    "431a6d175de6",
-    "46e605f5f60f",
-    "368d94eb0d1b",
-    "e3220a4071ca",
-    "e923c0fc0db0",
-    "9b773203830c",
-    "6c4f64e8b18a",
-    "9f78b1aeada6",
-    "4fc5dcbe2f8d",
-    "7670442e20f7",
-    "1d486f465d26",
-    "67e0d7897ee8",
-    "00c1bfdaf382",
-    "e09decda2362",
-    "969f1a9a2279"
-   ]
-  },
-  {
-   "id": "massa-chascomus-alfonsin",
-   "titulo": "Massa encabezará el acto en la casa de Raúl Alfonsín en Chascomús",
-   "resumen": "El intendente de Chascomús, Javier Gastón, explicó por qué el gobernador Axel Kicillof no estará en el acto en la casa de Raúl Alfonsín y confirmó la presencia de Sergio Massa, según La Noticia 1. Diario El Norte informó que la casa pasará a manos de la comunidad como espacio de memoria democrática. Tiempo Argentino señaló que Massa arma una nueva foto transversal y Letra P la describió como una oportunidad para una foto opositora con Alfonsín como puente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Javier Gastón"
-   ],
-   "principales": [
-    "e119b04b86e3",
-    "7aea381d9012",
-    "42af88d4640a"
-   ],
-   "otras": [
-    "577cd324e927",
-    "8f8ea883d2e1",
-    "1a4d14d31037"
-   ]
-  },
-  {
-   "id": "michel-interna-massa",
-   "titulo": "Guillermo Michel pidió una interna abierta en el peronismo y elogió a Massa",
-   "resumen": "Guillermo Michel volvió a pedir una interna abierta para elegir al candidato del peronismo y resaltó la figura de Sergio Massa, según Infobae. Enterate Noticias recogió su frase sobre Massa: \"Está muy preparado\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel",
-    "Sergio Massa"
-   ],
-   "principales": [
-    "24921afa8def",
-    "9839d46fb8e3"
-   ],
-   "otras": [
-    "cd11f570def4",
-    "d7eebc7f7a48"
-   ]
-  },
-  {
-   "id": "encuestas-2027-kicillof-massa",
-   "titulo": "Nuevas encuestas y simulacro de interna peronista rumbo a 2027",
-   "resumen": "Perfil publicó una encuesta según la cual Javier Milei y Axel Kicillof pelean cabeza a cabeza un eventual balotaje en 2027. Clarín publicó una nueva encuesta en la provincia de Buenos Aires sobre Milei, Kicillof y la pelea por la gobernación, y El Cronista analizó qué fuerza creen los bonaerenses que ganará. Según 617 News, un simulacro de interna del peronismo ubicó a Kicillof al frente con casi el 49% de las adhesiones.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "12568c6b0657",
-    "d0e58847dce3",
-    "ca9f32e3ea9c"
-   ],
-   "otras": [
-    "e4c5892af9d7",
-    "94a899e1fd88",
-    "c741f6f6e500",
-    "cc3160911ebe",
-    "32cf8577732d",
-    "0991696ce250",
-    "55f2d9fcb0c0"
-   ]
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Chacabuco: Darío Golía en la peregrinación a Cucha Cucha y debate por las tasas",
-   "resumen": "Cuarto Político informó que el intendente de Chacabuco, Darío Golía, participó de la peregrinación a Cucha Cucha. Diario Democracia publicó que Herrera cuestionó el aumento de tasas en el distrito e informó sobre el avance de la remodelación del frente del Palacio Municipal. La Verdad Junín dio cuenta de sorteos y órdenes de compra para incentivar las ventas en Chacabuco.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    "e4f0c27d2a1d",
-    "0c992a904eb3"
-   ],
-   "otras": [
-    "bc27a356acd2",
-    "2546852fb773"
-   ]
-  },
-  {
-   "id": "san-fernando-veredas",
-   "titulo": "San Fernando avanza con un plan de renovación de veredas",
-   "resumen": "Diario Lo Nuestro informó sobre un plan de renovación integral de veredas en San Fernando, distrito que conduce el intendente Juan Andreotti.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    "b555b962e25c"
-   ],
-   "otras": []
   }
  ],
- "redes": [],
+ "redes": [
+  {
+   "url": "https://x.com/marinadorotea/status/2130019385658241137",
+   "autor": "@marinadorotea",
+   "nota": "Críticas a los viajes del presidente Milei."
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2130012709504589980",
+   "autor": "@RubenEslaiman",
+   "nota": "Sobre la agenda de viajes del Presidente."
+  }
+ ],
  "entrevistas": [
   {
-   "video_id": "Bc8ntw2SPVQ"
+   "video_id": "VjWqGjZAy1Y"
   }
  ]
 }
