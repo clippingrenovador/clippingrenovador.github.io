@@ -1,35 +1,69 @@
 {
- "generado": "2026-12-08T06:40-03:00",
- "total": 697,
- "nuevas_ultima_corrida": 0,
- "errores": [
-  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "massismo: HTTP Error 503: Service Unavailable",
-  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
-  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
-  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
-  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
- ],
+ "generado": "2026-12-08T08:23-03:00",
+ "total": 688,
+ "nuevas_ultima_corrida": 33,
+ "errores": [],
  "notas": [
+  {
+   "id": "7f3f77c37c3f",
+   "titulo": "Cuatro encuestas, un mismo dato: más de la mitad del país desaprueba a Milei y la economía familiar está en rojo",
+   "medio": "PalpaláInforma",
+   "medio_url": "https://palpalainforma.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjNZX1FPZDVnLUhkMnRHSDBiVjhjTzF2Z010NGtrbTBuLWZwTmNiNlJ1azg0RUp1cTVaWWh1R1M1bVk3a05TM3FMYXhwamVIYWk4OVo3VjZhdVQyNXVZdERSTUNVNjQ5V2dUWE5Vb3QyRm51TjNFRUlvVDkyWDN0VDdKSVVsTEtFWjcxLVI1ZUU0T1lORTBPRTVXNjlhVUhWamdrMFNLNW01eG5ENGc?oc=5",
+   "fecha": "2026-12-08T08:01-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-08T08:21-03:00",
+   "url_original": "https://palpalainforma.com/encuestas-diciembre-desaprobacion-milei-economia-familiar-balotaje-massa-bullrich/",
+   "revisada": true
+  },
+  {
+   "id": "9a0402fd2bed",
+   "titulo": "El frente anti Milei y el frente anti K se presentan el 10 de Diciembre",
+   "medio": "MDZ Online",
+   "medio_url": "https://www.mdzol.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMk80Y3RNMGNZWmNhZWxRVndzRU1rOGJONnNkRktmYmhUZ3A4QjZUZjYyOHBSSVhjaER4WXlxTFBqdW9FcGRzS1RIeWpiVVhsZmViWnl4YVd5dWVvLWNNYUJSbm54dFZjdFAzMVBWR0tRYzhKTUxWVXBjb2ZaYVAtT05pbVRiWExMV1RqdUdkUXk1OGdrUUE5MlVRQWpyNEJuUm9xMkFkX2p3Zmp3N1JEam5iamFEV2dTTHctSGs3VDFQbVE?oc=5",
+   "fecha": "2026-12-08T07:03-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-08T08:21-03:00",
+   "url_original": "https://www.mdzol.com/politica/2026/12/8/el-frente-anti-milei-y-el-frente-anti-k-se-presentan-el-10-de-diciembre-2000596.html",
+   "revisada": true
+  },
+  {
+   "id": "d60779f7624c",
+   "titulo": "La Legislatura bonaerense acelera con dos leyes clave antes del cierre del año",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnBFRE9pRTVfQ3RaWDZSTHZEZXlwaUM2QUZjeDNmXzZkbUF4Q25LeHR6bWhvbXJxbG1PQy14dWRpcm5oWl9PV3d0VDR1TXNCUFF3dEdlb1BHWTZ6TjlGVXBUdDVibHhsNm1fN3F4LW5ZMWdpYWRzUmYyTmVLR1lBRFZma1o0d1NKSTZUR0daZ2w0cVlLMzJXMkhVM1BPNm9oRGxmY2s4SWRIQ2w5VF9jMjRnLXhPUW44aTdPbzJhSUTSAcABQVVfeXFMTjJwRURPaUU1X0N0Wlg2Ukx2RGV5cGlDNkFGY3gzZl82ZG1BeENuS3h0em1ob21ycWxtT0MteHVkaXJuaFpfT1d3dFQ0dU1zQlBRd3RHZW9QR1k2ek45RlVwVHQ1Ymx4bDZtXzdxeC1uWTFnaWFkc1JmMk5lS0dZQURWZmtaNHdTSkk2VEdHWmdsNHFZSzMyVzJIVTNQTzZvaERsZmNrOElkSENsOVRfYzI0Zy14T1FuOGk3T28yYUlE?oc=5",
+   "fecha": "2026-12-08T07:00-03:00",
+   "busquedas": [
+    "massismo",
+    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-08T08:21-03:00",
+   "url_original": "https://www.letrap.com.ar/conurbano/la-legislatura-bonaerense-acelera-dos-leyes-clave-antes-del-cierre-del-ano-n5428810/amp",
+   "revisada": true
+  },
+  {
+   "id": "340e7e332da9",
+   "titulo": "“Chascomús, Km 0 de la Democracia”. Casa Alfonsín",
+   "medio": "Ahoralm",
+   "medio_url": "https://ahoralm.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlR6clVzV2hBZmZReUYzb1lidmd0NUd4NXlvc0l5WWcta2JBWmkxOTRxR0daOFV1Z1pUeXBwWWNDU2F4U0hDTkswdDRfTHdGem45c3cybDhJdDlwOEJLaVFXX2pjanZRNEpBRFNQaXNpOU1OdkI0WU1iQ3lTVFFQOFJ3cEJQREJPYW9QVw?oc=5",
+   "fecha": "2026-12-08T05:59-03:00",
+   "busquedas": [
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-08T08:22-03:00",
+   "url_original": "https://ahoralm.com.ar/contenido/15420/chascomus-km-0-de-la-democracia-casa-alfonsin",
+   "revisada": true
+  },
   {
    "id": "603d4cc52c3d",
    "titulo": "Sergio Massa: las razones por las que no sería un buen presidente de Argentina",
@@ -123,10 +157,25 @@
    "fecha": "2026-12-07T21:59-03:00",
    "busquedas": [
     "\"Frente Renovador\"",
-    "\"Cecilia Moreau\""
+    "\"Cecilia Moreau\"",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-07T22:44-03:00",
    "url_original": "https://tn.com.ar/politica/2026/12/07/el-peronismo-prepara-una-nueva-cumbre-antes-de-que-diputados-vote-la-suspension-de-las-paso/",
+   "revisada": true
+  },
+  {
+   "id": "47cdb5fd7249",
+   "titulo": "El decano que le dijo basta a Milei ya reparte la cancha en Córdoba",
+   "medio": "Visión Política",
+   "medio_url": "https://visionpolitica.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUHNpS2sxUmdQVTBQb3A5NFR4a0JUYndtOVVSekJmWU9rQ3VQMUo1V25vTXpqd1RNNFBVT1E5YmNaaFdpVFFlS0FwOVdlM1A3eUdPWDNTcXlvWXdPQm5vMm11bktHQXp0Q1ozLUZZTXdkSzdlVk0tNk44eUJYYXJwWFl2bWhaempITXhjcFU0eU42VEdYUWJzRExCWndqUmhvaXN4aHdvZmpCSGdvWDFjM3h6MWhGOWloQUk3UlA0TFZEOGw2S1d1bnBZcjEwRnfSAd4BQVVfeXFMTkRrZkN0Skd5UDZrSC1XcExLTlIyUU00Rm85NFF1QXlKYzF0bkhfVlViMFU0YUlZLVpuZmg5d1lzZ1Y1RlRtS0dINjl5MXpSeFNlYzhsNVhwT0k1OEVwa09kc0sycFdlN2hKSWx5ZFAzU1hOREZxOWYxU01kYTBBZnZRX2pWZXdGa2FIclJndERRWFQ1Vkh1emZsY2czSFFBaDEyd0d3UGNXYTA2VkVKSDBVaG5hUGRHM2phdlctMEtpZENoMUt5VThKcHhZVTh6QXhiNWhxT1gyV1Jmb1BR?oc=5",
+   "fecha": "2026-12-07T21:30-03:00",
+   "busquedas": [
+    "massismo"
+   ],
+   "visto": "2026-12-08T08:21-03:00",
+   "url_original": "https://visionpolitica.com.ar/nacionales/el-decano-que-le-dijo-basta-a-milei-ya-reparte-la-cancha-en-cordoba_a6b12d9fd21b373160b4eb6f7",
    "revisada": true
   },
   {
@@ -9888,206 +9937,6 @@
    ],
    "visto": "2026-12-01T17:30-03:00",
    "url_original": "https://laletrachica.com.ar/nota/27041/el-massismo-logro-avanzar-con-el-uso-de-pistolas-de-baja-letalidad/",
-   "revisada": true
-  },
-  {
-   "id": "15ea58aa0c97",
-   "titulo": "Giuliano: \"Enfermarse nunca debió ser una falta, el dolor nunca debió castigarse\"",
-   "medio": "Sin Mordaza",
-   "medio_url": "https://sinmordaza.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd0JRUVliNmRiRzdsVmlCWkdrd0ZxalVpVjhSNkt6WnpwR2Y2M1JOZnItTEZ0MkZzM011YnhxT1gtVGczdVJGSkt1Y0Uzc3JJQjFOQXliaUwzNXZOQms3VkxTQlN5bEtzcjRvaWh4Qm1XaDBmTHZyZDhxVU9UWDhyejloZ0p0WUZjdnNZV0tkek5LcFpXSm9sTkcwWks5bm9TRUZONDdYSjBPcGVtV1hoOElJY21CeDZ0akw0LQ?oc=5",
-   "fecha": "2026-12-01T08:14-03:00",
-   "busquedas": [
-    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T10:27-03:00",
-   "url_original": "https://sinmordaza.com/noticia/527248-giuliano-enfermarse-nunca-debio-ser-una-falta-el-dolor-nunca-debio-castigarse.html",
-   "revisada": true
-  },
-  {
-   "id": "bf2916264572",
-   "titulo": "Más de 800 informáticos debatieron sobre soberanía tecnológica y desarrollo nacional en la UBA",
-   "medio": "Mundo Gremial",
-   "medio_url": "https://mundogremial.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEtJMEt0b3ZWc0NmM3V3eVB0TVdqNms4WWxreThZdWl2d0ZTdzhiM0hXc3gzblN6SDZVaXhKUy1WZXlWeGltdjZRemE3Rm5FZGx5emgtTWNZOEdEalhLdWo1bUtNenpfc3MwcHZxc1NySVBzV3NqSnViY0EtU3VGRTU3b1ozZHdNeHR3N1FRU1NmT3ByZ3NBdnBqenRfMUJaS3BTZDZsUUcyaUFjMEZMYUxSM2dhQTJYWVFtRw?oc=5",
-   "fecha": "2026-12-01T08:13-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-01T10:27-03:00",
-   "url_original": "https://mundogremial.com/mas-de-800-informaticos-debatieron-sobre-soberania-tecnologica-y-desarrollo-nacional-en-la-uba/",
-   "revisada": true
-  },
-  {
-   "id": "e1c9134cc882",
-   "titulo": "El Foro de la Comunidad Informática impulsado por la AGC convocó a más de 800 personas en la UBA",
-   "medio": "Mundo Gremial",
-   "medio_url": "https://mundogremial.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYS1BRTZzNTlENjBrcDJLSTVjdktoMHhScVIzTDRJb3Jid0lSV3BIR0ZzVkd4TlBOMFlwcFF3OTFXUFl3RkZ1ODJBWnNaMlJQTjNqUm85eUJERk5tdGkwM3lUMUI1QTQ0YXl3V3JhVlF5N3JzcmRXSl8zUTZuSlZINU1Lb2kyN2Z3a3VxN0lFZVhSbHlKUWl6WDBCNFNsS2djUHh0TFlfUkE2aWtyZkZ1MEJFZ2hJbng5eW0xWU9RQQ?oc=5",
-   "fecha": "2026-12-01T08:03-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-01T15:21-03:00",
-   "url_original": "https://mundogremial.com/el-foro-de-la-comunidad-informatica-impulsado-por-la-agc-convoco-a-mas-de-800-personas-en-la-uba/",
-   "revisada": true
-  },
-  {
-   "id": "47679d11e665",
-   "titulo": "Pergamino: el Concejo aprobó por unanimidad un proyecto para mejorar la seguridad de las veredas",
-   "medio": "Diario Núcleo",
-   "medio_url": "https://diarionucleo.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1JMV3A5d0Zsc0JyQzJCVUhZTUEtUWNKY2h0cThhaElXVG4xTkxnRzloQTFOemlNZ2JHVy1Rbk1GMmxoQk5vR092dFNRbEZNd1pOLTJSdWFQNnhjOTRnTFFHTThzdXVubU4tMk9talRnMy1RRC1rcGFQOGNibGN2ckN6bUFNbkI0Y0RjSnV2cGdITWhoT1hZb3d4ZUFmYTl2emc?oc=5",
-   "fecha": "2026-12-01T08:00-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-01T21:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "47aa9687299c",
-   "titulo": "Federico Otermín advirtió que una fragmentación del peronismo es “imperdonable”",
-   "medio": "ANDigital",
-   "medio_url": "https://andigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFk4YTVramowVTVYckhhbkVzLVZBYmVwdTA4d2wtV3h3SDFXZV9PSnlEVjdwVHBsMDNHNm9vV1FIbzl1V2lFWEs5NU5NYlY1V2RsOFdHTXlyYjlDR29vTk9KMHRreFMtQTBvazZDRDlLVDl2WEVGczg1QkQ2LW54R0ZSWGpuWFVjMkkzYkdKVVczbkJRUHZ2NkpWczJNTURyclVqOWozOWJma2lVZlpoQkpvUUF6UQ?oc=5",
-   "fecha": "2026-12-01T07:59-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T10:26-03:00",
-   "url_original": "https://andigital.com.ar/nota/145301/federico-otermin-advirtio-que-una-fragmentacion-del-peronismo-es-imperdonable/",
-   "revisada": true
-  },
-  {
-   "id": "5342ca2a7a1f",
-   "titulo": "El cordobesismo y el PJ nacional: entre pedidos y desconfianza | 1 de diciembre de 2026",
-   "medio": "Hoy Día Córdoba",
-   "medio_url": "https://hoydia.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY25iRWVKWkVOR014aGJ1ZHJDcGJnb2RmdkNsaTdMeFB5OWdqbjRqQnN5NWNTeTk1Q2JvamE5VXhNZElxMGdwbVJHQnhmaGoyaUlZQzdCbnVrVXZ0cGdVSzZpZXc1cjUxUEpSenV2Wnl0bnZ0ZmlEVnJzSl9sSnNhRmdXQ0NnWWUzNUxudVVHTjFGUmpvd0tv0gGcAUFVX3lxTFBRQjVFYVZ3YVNlN3N5dEo5NG9jT05kUmlmbVpQMWxfYXZTRF92dG5uNTVGN3M3WEYyN1M4Z2xRYnVScnlSVDd4akRUSzFDSlhuMDJ0TXBkS1RvZFNLRGNSS2VmUHV5WDBrMUFNVjM3dWF1eTRsYWg1MWM1Y0lidHFtZm5INGJPWFY2bExiN2E2OUhUNFpLLWUzNGdWcg?oc=5",
-   "fecha": "2026-12-01T07:57-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T10:26-03:00",
-   "url_original": "https://hoydia.com.ar/opinion/el-cordobesismo-y-el-pj-nacional-entre-pedidos-y-desconfianza/",
-   "revisada": true
-  },
-  {
-   "id": "cb94d224b305",
-   "titulo": "Apuestas online: tensiones políticas, disputa por los fondos y una sesión decisiva en el Senado bonaerense",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3VRazdFNGRPOVdLcV8xRVpoYUF2Mzk4VmUxdE1KRVBYMzRHOWhuX3N3SGVWMDhEakotZ2h1N3RWVVJqeEVabEU4VTRMamVEd0l3dFJTVHpycmZQQmd1TFlwXzViS2h5MzJFanN0T1pxY0ktaGRxYng5SS1Yc054b1hPSkJFTERkMGFydWxPWkFSWUhRbTEzcnZISUw2YWhFdXl5S2h4aWdsSW1OMEV2SlZpRG04VmVoNzdCSmdrVVRzY3k00gG8AUFVX3lxTE03bzdxTnBHaGJieGVQcDJ6Si12X1Itb3Vwb2haa1FVYnpaR0F0VW9VTUoxdmgxYWRfd3hKUlZ2Q0dhV3VTczlHQVVMd1VhWmpKV05SMHB1dzVTRHVHVEo5TVNhQVJNTVA3SzRkZzMxOXA4RVZqWEd5a3BnbkNWQ2hCUTM3SFZfRnFwRlZwSmNOU0RXTTZwR2V4X3dlZGNaMUtPRDVxWkxvYlluR25YTWIydGxyZGJpRkRGVVNI?oc=5",
-   "fecha": "2026-12-01T07:39-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-01T15:21-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/603882/apuestas-online-tensiones-politicas-disputa-por-los-fondos-y-una-sesion-decisiva",
-   "revisada": true
-  },
-  {
-   "id": "09e0bf92aa89",
-   "titulo": "Malvinas, Presupuesto y reforma electoral: los principales temas del período extraordinario de sesiones",
-   "medio": "Diario Digital Conclusión",
-   "medio_url": "https://www.conclusion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzE0dTRmajhiVEpIUXJJMm1YdTlNYXd4czg0anE2VzQyb1Rvbjk4TEVrWmkwZHVjaENrUGV4NjZyRVdRSGpTNmNTNHFBUmtzUGhsWEtqQkhkQ3p5eDVwdi13YTZBX1N1aXpKTXdlb3R5b1l4MFgxbGNseVpZTlpHZUtfMnh1OXI1TS0zLWlMNjJaTDZsV0ZGWldDZGt4RzR2WXBrRC1WMElQMjNzRlhCRnBfU1RiTU5CQUhRTmIxS3hFSG5zR1B0RWNkUkh5dkplUTFlZk10LUN1a1JuWGhnamdKOA?oc=5",
-   "fecha": "2026-12-01T07:38-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-01T10:27-03:00",
-   "url_original": "https://www.conclusion.com.ar/politica/malvinas-presupuesto-y-reforma-electoral-los-principales-temas-del-periodo-extraordinario-de-sesiones/11/2026/",
-   "revisada": true
-  },
-  {
-   "id": "7e71af3e7af9",
-   "titulo": "Ante la presión de La Cámpora y el massismo, Magario convocó al Senado para tratar la ley de ludopatía",
-   "medio": "Semanario de Junín",
-   "medio_url": "https://semanariodejunin.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTGR0ZFV4bnRFdVM1RUlneldTdTNIOGlNVTRUQ0hsRXlMWHdtMURFXy1mU2JYYkhIS2VqWi1Oa0RTMGpoYzhGMmY3VHBUQXJNR1JvdlJ1WElKLWRfYzRYOWRNNUZjZGpSaG9xQ01VaGplT2ctUEp1TUEySVVERFE4RmFCU0gxcFFjV3lCcHZZQm5rUHYwS01NWW80RUQxbnlvbnhGbzlXMlIyRnVPVWdMWUZyTTA5aGZ3ODQyWGw3aEdoNmp6NVRLS1lkWHNqcVRJOUowdDBvZGdfVzND?oc=5",
-   "fecha": "2026-12-01T07:34-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "massismo"
-   ],
-   "visto": "2026-12-01T13:23-03:00",
-   "url_original": "https://semanariodejunin.com.ar/amp/77126/ante-la-presion-de-la-campora-y-el-massismo-magario-convoco-al-senado-para-tratar-la-ley-de-ludopatia/",
-   "revisada": true
-  },
-  {
-   "id": "98d63339f0f7",
-   "titulo": "Avanza proyecto que habilita uso de armas no letales",
-   "medio": "Primer Plano Online",
-   "medio_url": "https://primerplanoonline.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWW9VdHdyY2N4WjJURlE5UlNsdmtPYXh6N0gxc2g3Q0N4bUhuVzNuZnI2Qmh6eF82d3hNempGeUJ4Q01YdktybTl0cWtZVGI5Q09UZUlJc2IxanFqTVFqRlhMT2ZwVlJGZXg0aVFrNTl6ejNEN2VBZXlVQWhQbUlsVm9paG9aaXYtenBwUzI4TWdBOTQ2U2pwM25kQnhfbnU1S0Q0Y0ZsY3V3WnhIU1F3MXdCWVBsS2ZBc1NqNFVuTHJMQXhuaEJZUUxFaUN2U3l3RS1WRDFqbw?oc=5",
-   "fecha": "2026-12-01T07:33-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T07:55-03:00",
-   "url_original": "https://primerplanoonline.com.ar/el-proyecto-que-habilita-uso-de-armas-no-letales-a-la-policia-bonaerense-quedo-a-un-paso-de-su-tratamiento/",
-   "revisada": true
-  },
-  {
-   "id": "94cbc55cc0cb",
-   "titulo": "El proyecto que habilita uso de armas no letales a la Policía bonaerense quedó a un paso de su tratamiento",
-   "medio": "Primer Plano Online",
-   "medio_url": "https://primerplanoonline.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWW9VdHdyY2N4WjJURlE5UlNsdmtPYXh6N0gxc2g3Q0N4bUhuVzNuZnI2Qmh6eF82d3hNempGeUJ4Q01YdktybTl0cWtZVGI5Q09UZUlJc2IxanFqTVFqRlhMT2ZwVlJGZXg0aVFrNTl6ejNEN2VBZXlVQWhQbUlsVm9paG9aaXYtenBwUzI4TWdBOTQ2U2pwM25kQnhfbnU1S0Q0Y0ZsY3V3WnhIU1F3MXdCWVBsS2ZBc1NqNFVuTHJMQXhuaEJZUUxFaUN2U3l3RS1WRDFqbw?oc=5",
-   "fecha": "2026-12-01T07:33-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T15:21-03:00",
-   "url_original": "https://primerplanoonline.com.ar/el-proyecto-que-habilita-uso-de-armas-no-letales-a-la-policia-bonaerense-quedo-a-un-paso-de-su-tratamiento/",
-   "revisada": true
-  },
-  {
-   "id": "a88574edad4f",
-   "titulo": "Las bancas que se vencen en 2027",
-   "medio": "La Tecla Mar del Plata",
-   "medio_url": "https://www.lateclamardelplata.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWdiMjZYX2dTLVJ1eXNEZlVjN0N0R0FHMWlFR3RHcjA3aUJ3aHJka2ZuMngyaDB4SjZmRkJwRDJ1bGtVZjdoYjhGRUFydkowTl81dUxzOVQxbk13T1phSldLZWgtT0htaGVFRmMtblg1Y2xFX25scExyTzdGYUp1emZn?oc=5",
-   "fecha": "2026-12-01T07:30-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-01T07:55-03:00",
-   "url_original": "https://www.lateclamardelplata.com.ar/67774-las-bancas-que-se-vencen-en-2027",
-   "revisada": true
-  },
-  {
-   "id": "ce15366172d9",
-   "titulo": "Axel Kicillof, Sergio Massa y Máximo Kirchner, en un rompecabezas con piezas redondas y cuadradas",
-   "medio": "MDZ Online",
-   "medio_url": "https://www.mdzol.com",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXRYWjE1RlJ1eVhBdXhjNk43aWtzbEZmNEVtOURVZmdsTmlJQ29VRjV3THptNGk4X3Z2NklOLWRTVjZfV29FbHEtX2gtNmE2TEpYTkx4WmVROFhRR2c2c2lNY2pOODdOQXdCTTVrZDhuNlh5TXVtMjlySXhnMmZnMWJ1NlJoU0xRa2YwS3ZfakxCeU54TEp5WGJYUkxIeERYTnJleVlMdlFicWNvQzE3d2k2NXFwbFlfTWUtUUNqbThKS1RZcW1ETmc2OVZvVTFsUWFKRVVXS3VnMk5OcHpEYXJnOA?oc=5",
-   "fecha": "2026-12-01T06:49-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T07:55-03:00",
-   "url_original": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
-   "revisada": true
-  },
-  {
-   "id": "834b990e1834",
-   "titulo": "Kicillof, Massa y Kirchner, en un rompecabezas con piezas redondas y cuadradas",
-   "medio": "MDZ Online",
-   "medio_url": "https://www.mdzol.com",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXRYWjE1RlJ1eVhBdXhjNk43aWtzbEZmNEVtOURVZmdsTmlJQ29VRjV3THptNGk4X3Z2NklOLWRTVjZfV29FbHEtX2gtNmE2TEpYTkx4WmVROFhRR2c2c2lNY2pOODdOQXdCTTVrZDhuNlh5TXVtMjlySXhnMmZnMWJ1NlJoU0xRa2YwS3ZfakxCeU54TEp5WGJYUkxIeERYTnJleVlMdlFicWNvQzE3d2k2NXFwbFlfTWUtUUNqbThKS1RZcW1ETmc2OVZvVTFsUWFKRVVXS3VnMk5OcHpEYXJnOA?oc=5",
-   "fecha": "2026-12-01T06:49-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T10:26-03:00",
-   "url_original": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
    "revisada": true
   }
  ]
