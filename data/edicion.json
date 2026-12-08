@@ -1,8 +1,30 @@
 {
- "id": "2026-12-07-22",
- "generado": "2026-12-07T21:33-03:00",
- "hora": "22",
+ "id": "2026-12-08-06",
+ "generado": "2026-12-08T06:08-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "Según MDZ, Sebastián \"Pato\" Galmarini afirmó que Sergio Massa será candidato y formuló una definición crítica sobre el presidente Javier Milei.",
+   "fuentes": [
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/mdz-show/2026/12/7/pato-galmarini-dijo-que-sergio-massa-sera-candidato-y-lanzo-una-dura-definicion-sobre-javier-milei-2000632.html"
+    }
+   ]
+  },
+  {
+   "texto": "El peronismo prepara una nueva cumbre antes de que la Cámara de Diputados vote la suspensión de las PASO, informó TN. Según Infobae, el espacio estudia cuatro opciones para organizar una interna.",
+   "fuentes": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/07/el-peronismo-prepara-una-nueva-cumbre-antes-de-que-diputados-vote-la-suspension-de-las-paso/"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/08/el-peronismo-estudia-cuatro-opciones-para-armar-una-interna-los-detalles-y-el-fantasma-de-la-ruptura/"
+    }
+   ]
+  },
   {
    "texto": "Una multipartidaria se reunirá en Chascomús para homenajear a Raúl Alfonsín en el acto de entrega de su casa a la comunidad. Según Perfil, Sergio Massa encabeza el acto.",
    "fuentes": [
@@ -30,37 +52,141 @@
     {
      "medio": "La Plata 1",
      "url": "https://www.laplata1.com/2026-12-07/mas-de-50-dirigentes-politicos-sindicales-y-judiciales-de-argentina-se-unen-detras-de-un-mensaje-de-leon-xiv-127486/"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/dirigentes-de-distintos-sectores-le-agradecieron-a-leon-xiv-su-visita-y-convocaron-a-un-acuerdo-nacional/"
-    }
-   ]
-  },
-  {
-   "texto": "En Misiones, Sergio Massa respaldó al gobernador Hugo Passalacqua y, según Expreso News, aseguró que el peronismo llegará unido a las elecciones, con o sin PASO.",
-   "fuentes": [
-    {
-     "medio": "INFOBER",
-     "url": "https://infoberdigital.com/2026/12/07/massa-respaldo-a-passalacqua-y-critico-las-politicas-de-milei/"
-    },
-    {
-     "medio": "Expreso News",
-     "url": "https://expresonews.com/nota/8521/en-misiones-sergio-massa-aseguro-que-el-peronismo-llegara-unido-a-las-elecciones-con-o-sin-paso/"
-    }
-   ]
-  },
-  {
-   "texto": "La Nación publicó un artículo crítico sobre AySA en el que afirma que la empresa perdió millones de la mano de los Massa y se equilibró durante el gobierno de Javier Milei.",
-   "fuentes": [
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/economia/aysa-ultimos-10-dias-de-una-creacion-de-kirchner-que-perdio-millones-de-la-mano-de-los-massa-y-se-nid07122026/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "galmarini-massa-candidato",
+   "titulo": "Pato Galmarini afirmó que Sergio Massa será candidato",
+   "resumen": "MDZ informó que Sebastián \"Pato\" Galmarini dijo que Sergio Massa será candidato. En la misma intervención formuló una definición crítica sobre el presidente Javier Milei, según el medio.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "MDZ Online",
+     "titulo": "Pato Galmarini dijo que Sergio Massa será candidato y lanzó una dura definición sobre Javier Milei",
+     "url": "https://www.mdzol.com/mdz-show/2026/12/7/pato-galmarini-dijo-que-sergio-massa-sera-candidato-y-lanzo-una-dura-definicion-sobre-javier-milei-2000632.html",
+     "fecha": "2026-12-07T23:15-03:00",
+     "dominio": "mdzol.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-08T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-08T06:08-03:00"
+  },
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Suspensión de las PASO: el peronismo prepara una nueva cumbre y estudia opciones de interna",
+   "resumen": "TN informó que el peronismo prepara una nueva cumbre antes de que Diputados vote la suspensión de las PASO, y Radio del Plata señaló que el PJ acelera el armado de un frente opositor a Milei. Según Infobae, el peronismo estudia cuatro opciones para armar una interna, con el riesgo de una ruptura. El Litoral informó que el oficialismo confía en reunir los votos para suspender las PASO.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "El peronismo prepara una nueva cumbre antes de que Diputados vote la suspensión de las PASO",
+     "url": "https://tn.com.ar/politica/2026/12/07/el-peronismo-prepara-una-nueva-cumbre-antes-de-que-diputados-vote-la-suspension-de-las-paso/",
+     "fecha": "2026-12-07T21:59-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El peronismo estudia cuatro opciones para armar una interna: los detalles y el fantasma de la ruptura",
+     "url": "https://www.infobae.com/politica/2026/12/08/el-peronismo-estudia-cuatro-opciones-para-armar-una-interna-los-detalles-y-el-fantasma-de-la-ruptura/",
+     "fecha": "2026-12-08T02:32-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Litoral | Novedades de Corrientes",
+     "titulo": "Reforma electoral: el oficialismo confía en tener los votos para suspender las Paso",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-7-8-36-0-reforma-electoral-el-oficialismo-confia-en-tener-los-votos-para-suspender-las-paso",
+     "fecha": "2026-12-07T08:36-03:00",
+     "dominio": "ellitoral.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Radio del Plata",
+     "url": "https://amdelplata.com/el-pj-mueve-sus-fichas-antes-del-debate-por-las-paso-y-acelera-el-armado-de-un-frente-anti-milei/",
+     "dominio": "amdelplata.com"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/peronismo-cumbre-votar-paso-diputados.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/peronismo-cumbre-votar-paso-diputados.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/48241_el-peronismo-evala-usar-las-paso-bonaerenses-para-definir-su-candidato-presidencial.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/amp/363821-el-peronismo-ahora-habla-de-usar-las-paso-bonaerenses-para-definir-el-candidato-a-presidente/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/7/sin-paso-en-2027-el-desafio-que-enfrenta-el-peronismo-en-la-escala-bonaerense-2000485.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "La Voz del Pueblo",
+     "url": "https://www.lavozdelpueblo.com.ar/el-gobierno-se-apoya-en-acuerdos-con-los-gobernadores-para-suspender-las-paso-en-diputados",
+     "dominio": "lavozdelpueblo.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUtLcWNjenN1QkJzV2RCdFdZak9rSmNlVmxBMUZOUG5tSjdBRVVaYk95Nm1PbzE4Uy1nZE1lVmVGNUFqZXBDc0VvcENlaWlYRE9iTU5teU5YSUxUZjhveGVFTVZENWNla0ZQZlllVS1LanZrX1l4UU8zYV9DRVpqSElKd3phWFR4c1NtVlZYU0pXOGdCWUtvYV82Q2pteERKcWhzVmRIN3lhT0I4TGtEd9IBywFBVV95cUxQbkh3OVdPQkRoemdmR2ZrX09kWWk5XzBoaG5vY3YyU3dtaTJKLURLWTZ4WDNlUDJKMUZBUmlBelZOa0Zra0NOU3hWSDNqek04SkJ3SHdGMXcwMFN0aDJvRDNmVmNVVmN0Rjdacm9PNU56a2JTQWw1a1VBOWJUMW1HY0hVdjd4WTc0VUJEaXJYb1dOMnk4aWZqWFo0ZzhLVGhmUkthUG9uN1B0TnBfdEFnQzV4TGk0M3UxNjIzbWVuU29uaHFJdlFvQnN6UQ?oc=5",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/sin-margen-para-un-paro-contra-milei-la-cgt-se-divide-en-su-apoyo-dentro-de-la-interna-peronista-aiWaE1Q1MSrF",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Revista Noticias",
+     "url": "https://noticias.perfil.com/noticias/politica/el-dilema-de-kicillof-sin-paso-no-hay-paraiso.phtml",
+     "dominio": "noticias.perfil.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "C5N",
+     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
+     "dominio": "c5n.com"
+    }
+   ],
+   "cantidad_notas": 17,
+   "vigente_desde": "2026-12-08T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
   {
    "id": "massa-chascomus-alfonsin",
    "titulo": "Chascomús: Massa encabeza el acto multipartidario en la casa de Raúl Alfonsín",
@@ -451,117 +577,6 @@
    "sumado": "2026-12-07T13:34-03:00"
   },
   {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el oficialismo cuenta votos y el peronismo discute cómo definir su candidato",
-   "resumen": "El Litoral y La Voz del Pueblo informaron que el oficialismo confía en reunir los votos para suspender las PASO en Diputados, apoyado en acuerdos con los gobernadores. Identidad Correntina y La Política Online señalaron que el peronismo evalúa usar las PASO bonaerenses para definir su candidato presidencial, y MDZ abordó el desafío que enfrenta el peronismo en la escala bonaerense. Perfil indicó que la CGT se divide en su apoyo dentro de la interna.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "El Litoral | Novedades de Corrientes",
-     "titulo": "Reforma electoral: el oficialismo confía en tener los votos para suspender las Paso",
-     "url": "https://www.ellitoral.com.ar/nacional/2026-12-7-8-36-0-reforma-electoral-el-oficialismo-confia-en-tener-los-votos-para-suspender-las-paso",
-     "fecha": "2026-12-07T08:36-03:00",
-     "dominio": "ellitoral.com.ar"
-    },
-    {
-     "medio": "Identidad Correntina",
-     "titulo": "El peronismo evalúa usar las PASO bonaerenses para definir su candidato presidencial",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/48241_el-peronismo-evala-usar-las-paso-bonaerenses-para-definir-su-candidato-presidencial.htm",
-     "fecha": "2026-12-07T12:05-03:00",
-     "dominio": "identidadcorrentina.com.ar"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "El peronismo ahora habla de usar las PASO bonaerenses para definir el candidato a presidente",
-     "url": "https://www.lapoliticaonline.com/amp/363821-el-peronismo-ahora-habla-de-usar-las-paso-bonaerenses-para-definir-el-candidato-a-presidente/",
-     "fecha": "2026-12-06T22:02-03:00",
-     "dominio": "lapoliticaonline.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/7/sin-paso-en-2027-el-desafio-que-enfrenta-el-peronismo-en-la-escala-bonaerense-2000485.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/el-gobierno-se-apoya-en-acuerdos-con-los-gobernadores-para-suspender-las-paso-en-diputados",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "noticiero9.com.ar",
-     "url": "https://www.noticiero9.com.ar/36887-los-votos-van-a-estar-el-gobierno-negocia-con-gobernadores-la-suspension-de-las-paso",
-     "dominio": "noticiero9.com.ar"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUtLcWNjenN1QkJzV2RCdFdZak9rSmNlVmxBMUZOUG5tSjdBRVVaYk95Nm1PbzE4Uy1nZE1lVmVGNUFqZXBDc0VvcENlaWlYRE9iTU5teU5YSUxUZjhveGVFTVZENWNla0ZQZlllVS1LanZrX1l4UU8zYV9DRVpqSElKd3phWFR4c1NtVlZYU0pXOGdCWUtvYV82Q2pteERKcWhzVmRIN3lhT0I4TGtEd9IBywFBVV95cUxQbkh3OVdPQkRoemdmR2ZrX09kWWk5XzBoaG5vY3YyU3dtaTJKLURLWTZ4WDNlUDJKMUZBUmlBelZOa0Zra0NOU3hWSDNqek04SkJ3SHdGMXcwMFN0aDJvRDNmVmNVVmN0Rjdacm9PNU56a2JTQWw1a1VBOWJUMW1HY0hVdjd4WTc0VUJEaXJYb1dOMnk4aWZqWFo0ZzhLVGhmUkthUG9uN1B0TnBfdEFnQzV4TGk0M3UxNjIzbWVuU29uaHFJdlFvQnN6UQ?oc=5",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/suspension-de-las-paso-como-se-preparan-los-partidos-ante-el-nuevo-escenario-electoral/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/sin-margen-para-un-paro-contra-milei-la-cgt-se-divide-en-su-apoyo-dentro-de-la-interna-peronista-aiWaE1Q1MSrF",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "La Voz del Interior",
-     "url": "https://www.lavoz.com.ar/politica/inedita-tarea-definir-candidato-presidencial_0_TekNGlR5KR.html",
-     "dominio": "lavoz.com.ar"
-    },
-    {
-     "medio": "Hoy Día Córdoba",
-     "url": "https://hoydia.com.ar/politica/nacional/el-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-paso/",
-     "dominio": "hoydia.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/el-peronismo-y-todas-las-formas-una-interna-imposible-n5428784/amp",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Revista Noticias",
-     "url": "https://noticias.perfil.com/noticias/politica/el-dilema-de-kicillof-sin-paso-no-hay-paraiso.phtml",
-     "dominio": "noticias.perfil.com"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/las-paso-salvadoras-del-peronismo-n5428791",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "INFO135",
-     "url": "https://info135.com.ar/2026/12/06/el-peronismo-bonaerense-tiene-candidatos-y-definira-en-una-paso-provincial/",
-     "dominio": "info135.com.ar"
-    },
-    {
-     "medio": "Ambito",
-     "url": "https://www.ambito.com/politica/la-campana-anticipada-milei-corre-contra-la-economia-y-el-peronismo-contra-sus-propios-tiempos-n6352998",
-     "dominio": "ambito.com"
-    },
-    {
-     "medio": "C5N",
-     "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
-     "dominio": "c5n.com"
-    }
-   ],
-   "cantidad_notas": 18,
-   "vigente_desde": "2026-12-07T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-11-22T06:10-03:00"
-  },
-  {
    "id": "michel-interna-massa",
    "titulo": "Guillermo Michel pidió una interna abierta en el peronismo y elogió a Massa",
    "resumen": "Guillermo Michel volvió a pedir una interna abierta para elegir al candidato del peronismo y resaltó la figura de Sergio Massa, según Infobae. Enterate Noticias recogió su frase sobre Massa: \"Está muy preparado\".",
@@ -666,29 +681,6 @@
    "vigente_desde": "2026-12-07T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-07T13:34-03:00"
-  },
-  {
-   "id": "encuesta-presidente-ideal",
-   "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
-   "resumen": "Perfil publicó una encuesta que midió cuánto se parecen Javier Milei, Sergio Massa, Patricia Bullrich y Axel Kicillof al presidente ideal.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
-     "url": "https://www.perfil.com/politica/una-encuesta-midio-cuanto-se-parecen-milei-massa-bullrich-y-kicillof-al-presidente-ideal-ay4gX5x6RXTc",
-     "fecha": "2026-12-07T05:26-03:00",
-     "dominio": "perfil.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-07T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
   }
  ],
  "redes": [
@@ -709,47 +701,50 @@
    "sumado": "2026-12-07T21:33-03:00"
   },
   {
-   "url": "https://twitter.com/elcancillercom/status/2128861884409405552",
-   "autor": "@elcancillercom",
-   "nota": "El Canciller, sobre el llamado de Sergio Massa a la unidad del peronismo.",
-   "vigente_desde": "2026-12-07T06:08-03:00",
+   "url": "https://x.com/marinadorotea/status/2128609692309934368",
+   "autor": "@marinadorotea",
+   "nota": "",
+   "vigente_desde": "2026-12-08T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
+   "sumado": "2026-12-08T06:08-03:00"
   },
   {
-   "url": "https://twitter.com/NAagencia/status/2128843381514076344",
-   "autor": "@NAagencia",
-   "nota": "Noticias Argentinas, sobre la visita de Sergio Massa a Misiones.",
-   "vigente_desde": "2026-12-07T06:08-03:00",
+   "url": "https://twitter.com/mdzol/status/2128606945326338244",
+   "autor": "@mdzol",
+   "nota": "MDZ, sobre el almuerzo de Sergio Massa con Hugo Passalacqua en Misiones.",
+   "vigente_desde": "2026-12-08T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
+   "sumado": "2026-12-08T06:08-03:00"
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2128594580211986494",
-   "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano, sobre salarios docentes y de las fuerzas de seguridad.",
-   "vigente_desde": "2026-12-07T06:08-03:00",
+   "url": "https://x.com/felipemromeroo/status/2128597990331822426",
+   "autor": "@felipemromeroo",
+   "nota": "",
+   "vigente_desde": "2026-12-08T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
+   "sumado": "2026-12-08T06:08-03:00"
   },
   {
-   "url": "https://twitter.com/radiolaplata909/status/2128573837293867098",
-   "autor": "@radiolaplata909",
-   "nota": "Radio La Plata, sobre la visita de Sergio Massa a Misiones.",
-   "vigente_desde": "2026-12-07T06:08-03:00",
+   "url": "https://twitter.com/clarincom/status/2128194991855935663",
+   "autor": "@clarincom",
+   "nota": "Clarín, sobre las alternativas del peronismo para elegir candidato sin PASO.",
+   "vigente_desde": "2026-12-08T06:08-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/passalacquaok/status/2128434008992206925",
-   "autor": "@passalacquaok",
-   "nota": "El gobernador de Misiones, Hugo Passalacqua, sobre la reunión con Sergio Massa.",
-   "vigente_desde": "2026-12-07T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-07T06:08-03:00"
+   "sumado": "2026-12-08T06:08-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "AcYKOZP4oz4",
+   "titulo": "#HoraPolitica - Lunes 7 de Diciembre - Bloque 3 / Diego Giuliano",
+   "canal": "#HoraPolitica",
+   "fecha_txt": "hace 20 min",
+   "duracion": "11:55",
+   "url": "https://www.youtube.com/watch?v=AcYKOZP4oz4",
+   "vigente_desde": "2026-12-08T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-08T06:08-03:00"
+  },
   {
    "youtube": "VjWqGjZAy1Y",
    "titulo": "Héctor \"Cacho\" Bárbaro. Massa se reunió con productores en Misiones",
@@ -774,8 +769,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 58,
-  "medios": 43,
+  "notas_analizadas": 62,
+  "medios": 42,
   "temas": 12
  }
 }
