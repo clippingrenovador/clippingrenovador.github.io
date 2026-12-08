@@ -1,8 +1,34 @@
 {
- "generado": "2026-12-08T04:52-03:00",
- "total": 699,
- "nuevas_ultima_corrida": 28,
- "errores": [],
+ "generado": "2026-12-08T06:40-03:00",
+ "total": 697,
+ "nuevas_ultima_corrida": 0,
+ "errores": [
+  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "massismo: HTTP Error 503: Service Unavailable",
+  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
+  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
+  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
+  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
+ ],
  "notas": [
   {
    "id": "603d4cc52c3d",
@@ -10062,34 +10088,6 @@
    ],
    "visto": "2026-12-01T10:26-03:00",
    "url_original": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
-   "revisada": true
-  },
-  {
-   "id": "11f4b91eaa8c",
-   "titulo": "Seis superdomingos peronistas para construir la Argentina que viene",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0pGQk1rODFrWlpOaWNfWVJRVE5JUzdjMV8wS0JZOS1FVGVDc045NmFURG5ReUF4d3BfdWNvWHVDQ2d6RnZYMDBDaUhkdk9HbVBPYlFqVFN3U1l1YUZmbUJQbUJacjBFcEk5Ql9CcFptczBTcFNTZFhBZ21BUm1hZ1BXUWpZVWR1RE1objlUdGRQdGlhb1ZmUlhrUlVtdm1oMW5mOHN6eEh1R0ZobzJNaw?oc=5",
-   "fecha": "2026-12-01T05:42-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T07:55-03:00",
-   "url_original": "https://www.perfil.com/opinion/seis-superdomingos-peronistas-para-construir-la-argentina-que-viene-aLnqj0q4CWw2",
-   "revisada": true
-  },
-  {
-   "id": "c021cada8dfb",
-   "titulo": "Encuesta: cómo quedaron Cristina Kirchner y Victoria Villarruel en el ranking de imagen de 12 dirigentes políticos",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdmxmMjVVUktrY2JPcFRjYjhDZUN5bUUzTGZtMmJjNDBVTGNkT01zNng2SHlKWkxjX0J1MzlybFFRMVVaVVhqQnBWdklIZWxkOVd6eFJzR2E4TTlrajJFOFgzZi1IUERWSGl1cUNDWGtnamtTSlRHaWRxOWJpUzNLb2JJcGVwMmo3SWh2U2F6MUtIVEJoVm5Yd1ZzZWFfZExvVFFBWEhwbXFhM211VU85ZjB5RWlEbUExckNqOHpYWEJtdEZSMVNOelRYWEFEbHptMjUtTndaTHFFb2Q1OHhvaVlfa1hENTBZcVEwLWFMSQ?oc=5",
-   "fecha": "2026-12-01T05:34-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T07:57-03:00",
-   "url_original": "https://www.perfil.com/politica/encuesta-como-quedaron-cristina-kirchner-y-victoria-villarruel-en-el-ranking-de-imagen-de-12-dirigentes-politicos-aqJBR1c4ddcI",
    "revisada": true
   }
  ]
