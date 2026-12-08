@@ -1,101 +1,41 @@
 {
- "hora": "06",
- "claves": [
-  {
-   "texto": "Según MDZ, Sebastián \"Pato\" Galmarini afirmó que Sergio Massa será candidato y formuló una definición crítica sobre el presidente Javier Milei.",
-   "fuentes": [
-    "02ff66619194"
-   ]
-  },
-  {
-   "texto": "El peronismo prepara una nueva cumbre antes de que la Cámara de Diputados vote la suspensión de las PASO, informó TN. Según Infobae, el espacio estudia cuatro opciones para organizar una interna.",
-   "fuentes": [
-    "f4cdc81282dd",
-    "1a5cf8417f6c"
-   ]
-  },
-  {
-   "texto": "Una multipartidaria se reunirá en Chascomús para homenajear a Raúl Alfonsín en el acto de entrega de su casa a la comunidad. Según Perfil, Sergio Massa encabeza el acto.",
-   "fuentes": [
-    "8b5a9306ff6f",
-    "7cf6c17a0bc4",
-    "9500ccb4f24b"
-   ]
-  },
-  {
-   "texto": "Más de 50 dirigentes políticos, sindicales y judiciales, entre ellos Malena Galmarini y el diputado nacional Diego Giuliano, firmaron una carta por la unidad a un mes de la visita del papa León XIV.",
-   "fuentes": [
-    "9c7509ae791c",
-    "942b795362da"
-   ]
-  }
- ],
- "retirar": [],
- "temas": [
-  {
-   "id": "galmarini-massa-candidato",
-   "titulo": "Pato Galmarini afirmó que Sergio Massa será candidato",
-   "resumen": "MDZ informó que Sebastián \"Pato\" Galmarini dijo que Sergio Massa será candidato. En la misma intervención formuló una definición crítica sobre el presidente Javier Milei, según el medio.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    "02ff66619194"
-   ],
-   "otras": []
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el peronismo prepara una nueva cumbre y estudia opciones de interna",
-   "resumen": "TN informó que el peronismo prepara una nueva cumbre antes de que Diputados vote la suspensión de las PASO, y Radio del Plata señaló que el PJ acelera el armado de un frente opositor a Milei. Según Infobae, el peronismo estudia cuatro opciones para armar una interna, con el riesgo de una ruptura. El Litoral informó que el oficialismo confía en reunir los votos para suspender las PASO.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "f4cdc81282dd",
-    "1a5cf8417f6c",
-    "727f5995bc15"
-   ],
-   "otras": [
-    "9621e225281f",
-    "96d3b20f71a5",
-    "d263a4a6d517",
-    "1294f8e5b9bd",
-    "00f1529c3a89",
-    "431a6d175de6",
-    "46e605f5f60f",
-    "e3220a4071ca",
-    "9b773203830c",
-    "4fc5dcbe2f8d",
-    "7670442e20f7",
-    "1d486f465d26",
-    "e09decda2362",
-    "969f1a9a2279"
-   ]
-  }
- ],
- "redes": [
-  {
-   "tuit_id": "2128606945326338244",
-   "nota": "MDZ, sobre el almuerzo de Sergio Massa con Hugo Passalacqua en Misiones."
-  },
-  {
-   "tuit_id": "2128194991855935663",
-   "nota": "Clarín, sobre las alternativas del peronismo para elegir candidato sin PASO."
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2128609692309934368",
-   "autor": "@marinadorotea"
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2128597990331822426",
-   "autor": "@felipemromeroo"
-  }
- ],
- "entrevistas": [
-  {
-   "video_id": "AcYKOZP4oz4"
-  }
- ]
+  "hora": "14",
+  "claves": [
+    {"texto": "Sergio Massa participará el jueves en Chascomús del homenaje a Raúl Alfonsín, informó Infozona. Según Cuestión Entrerriana, la casa del expresidente será convertida en museo.", "fuentes": ["c9972ce8a690", "4c17f6f57fa3"]},
+    {"texto": "La Nación difundió una encuesta seguida por el peronismo que plantea un escenario de empate técnico y segunda vuelta. Según Punto Capital, otro relevamiento ubica a Axel Kicillof por delante de Sergio Massa dentro del peronismo.", "fuentes": ["2bb147440332", "8259977b275c"]},
+    {"texto": "Según Urgente24, el peronismo prepara una cumbre de gobernadores y un acercamiento al radicalismo. Infobae informó que el espacio estudia cuatro opciones para organizar una interna.", "fuentes": ["7d04fffeeb53", "1a5cf8417f6c"]},
+    {"texto": "Noticias Urbanas analizó la competencia entre Diego Santilli y Sergio Massa, que describió como un duelo de \"profesionales\", en el marco del debate por las PASO.", "fuentes": ["1dd5c177f63f"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín",
+     "resumen": "Infozona informó que Sergio Massa estará el jueves en Chascomús para participar del homenaje a Raúl Alfonsín. Según Cuestión Entrerriana, la casa del expresidente será museo; Perfil había señalado que Massa encabeza el acto multipartidario.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"],
+     "principales": ["c9972ce8a690", "7cf6c17a0bc4", "4c17f6f57fa3"], "otras": ["340e7e332da9", "9a0402fd2bed", "8b5a9306ff6f", "9500ccb4f24b"]},
+    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el peronismo prepara una cumbre de gobernadores y estudia opciones de interna",
+     "resumen": "Según Urgente24, el peronismo prepara una cumbre de gobernadores y un acercamiento al radicalismo frente al Gobierno. Infobae informó que el espacio estudia cuatro opciones para armar una interna, y TN, que la cumbre se haría antes de que Diputados vote la suspensión de las PASO.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["7d04fffeeb53", "1a5cf8417f6c", "f4cdc81282dd"], "otras": ["9621e225281f", "f96f2330dd56", "23e5e16e2155", "96d3b20f71a5"]},
+    {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y Kicillof por delante de Massa en el peronismo",
+     "resumen": "La Nación publicó una encuesta que, según el medio, sigue de cerca el peronismo, con un escenario de empate técnico y segunda vuelta. Punto Capital informó otro relevamiento en el que Axel Kicillof aventaja a Sergio Massa dentro del peronismo y Patricia Bullrich supera a Javier Milei en imagen.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["2bb147440332", "8259977b275c", "ef82f673ebad"], "otras": ["dfa58a1ac401", "bbb5758f2eab", "555824827eae", "8551df49ece9"]},
+    {"id": "santilli-massa-duelo", "titulo": "Noticias Urbanas analizó el \"duelo de profesionales\" entre Santilli y Massa",
+     "resumen": "Noticias Urbanas publicó un análisis sobre la competencia entre Diego Santilli y Sergio Massa, a la que llamó un duelo de \"profesionales\". La nota repasa además el tablero de las PASO y los nuevos liderazgos.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["1dd5c177f63f"], "otras": ["5b8c4d6fb043"]},
+    {"id": "fr-chubut-alianza", "titulo": "El Frente Renovador suma aliados en Chubut para 2027",
+     "resumen": "El Diario de Madryn informó que el Frente Renovador suma aliados para 2027. Diario Crónica había publicado que el FR y Chubut Somos Todos ratificaron su alianza.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["3a5d0a4cb541", "b6b22dde76dd"], "otras": []},
+    {"id": "massa-nota-critica-presidente", "titulo": "Un sitio publicó una nota crítica sobre Sergio Massa",
+     "resumen": "El sitio Prisionero en Argentina publicó una nota en la que expone razones por las que, según su autor, Sergio Massa no sería un buen presidente.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"],
+     "principales": ["603d4cc52c3d"], "otras": []}
+  ],
+  "redes": [
+    {"url": "https://x.com/DiegoGiuliano/status/2130313946129178631", "autor": "@DiegoGiuliano", "nota": "Llamado a recuperar el diálogo político."},
+    {"url": "https://x.com/DiegoGiuliano/status/2130302448497500464", "autor": "@DiegoGiuliano", "nota": "Sobre la carta por la unidad a un mes de la visita de León XIV."}
+  ],
+  "entrevistas": []
 }
