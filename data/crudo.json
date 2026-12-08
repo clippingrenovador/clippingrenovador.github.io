@@ -1,9 +1,53 @@
 {
- "generado": "2026-12-08T15:12-03:00",
- "total": 678,
- "nuevas_ultima_corrida": 35,
+ "generado": "2026-12-08T16:29-03:00",
+ "total": 677,
+ "nuevas_ultima_corrida": 33,
  "errores": [],
  "notas": [
+  {
+   "id": "ede9d953193a",
+   "titulo": "El mercado cree que Kicillof no llega a las elecciones de 2027 y Massa ganaría la interna peronista",
+   "medio": "qpasó",
+   "medio_url": "https://qpaso.ar",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlJEUVBIXzl1V3FrOFJEZUE4WmEzZ28xTzR2NHF4YTRvZXNEdzF5VUNrSHZSNW9XcFhKNlRWZDZDSFBuWEJaVUREbUdjZ1FGOE5rbmV0R2VaWWhjTHJoVW5jYWVNOUlBRnVoQ0M1WkZmbUpoVVd6S2VScTVwYkttSG5TaENFMTRQMmpoaDhqU3N1TE1KdU5mWjJBcDNfUXlrbnlwaHEwRXVRRWpFS2xUcGhqb1IxZ0hOVW9pWDhMNnlWQ0VtRllvaTZMUQ?oc=5",
+   "fecha": "2026-12-08T15:40-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-08T16:27-03:00",
+   "url_original": "https://qpaso.ar/noticias/derechadiario/politica/mercado-cree-que-kicillof-no-llega-elecciones-2027-massa-ganaria-interna-peronista",
+   "revisada": true
+  },
+  {
+   "id": "029abd8fda7c",
+   "titulo": "Giuliano reclamó respuestas por el incendio en la sede del PJ de Rosario",
+   "medio": "Sin Mordaza",
+   "medio_url": "https://sinmordaza.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNWdPaHRMYW14Q21oVzlrVHQ1OWtodnA3MUZTbzdxWERzNEI4TjhUWXNKY2hxRU1YZXowTVdLRG5qQjBLd2ZQVTVHN3JkWFh3bkkzdTM2RmgzbFJqS0tPS0NUZHpqTGZDUTg0ZWpuMFpqTkJzcFdlTzNIMDl2LVFaZHJpaGlrUGRrQy0zR3R4SmJ0eUM5ZnNzcF8xQmVKSFBRS19TZGJtOElRYVhpQUJ1ZHp1aDBydw?oc=5",
+   "fecha": "2026-12-08T15:39-03:00",
+   "busquedas": [
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-08T16:28-03:00",
+   "url_original": "https://sinmordaza.com/noticia/528106-giuliano-reclamo-respuestas-por-el-incendio-en-la-sede-del-pj-de-rosario.html",
+   "revisada": true
+  },
+  {
+   "id": "8d83d3f0e49a",
+   "titulo": "La Libertad Avanza de Milei lidera la intención de voto y supera por más de 20 puntos al peronismo",
+   "medio": "Corrientes Hoy",
+   "medio_url": "https://www.corrienteshoy.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZm5CdmFtS0prUHdJQVZBTk9CTDNhUW41c21Ga0JVOFU2cktGOWpmb2dpaWpVRWp3OVduWktUY0Z5bmI1SWx1aGo1Nm5kenljUzdXMXpyam1QVmlRN3BEQUY3NWxQX1o4UjlIMGFaS0g4dVlJMF9BZFJGVEJRR2ZNQkJ6bmtDaGZWUnBVZmRublZGQk5CcmNhbGxwSkhfQzB2R1RsMlFkOF9GXzhyR3czUE1sUkZ6TkJ4MDZxcEtIaDV1c3ZLTHFJSV9PS2RzMmZ0cUo4YXkyMTJvVm8?oc=5",
+   "fecha": "2026-12-08T15:18-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-08T16:27-03:00",
+   "url_original": "https://www.corrienteshoy.com/nacionales/la-libertad-avanza-de-milei-lidera-la-intencion-de-voto-y-supera-por-mas-de-20-puntos-al-peronismo.htm",
+   "revisada": true
+  },
   {
    "id": "f836e2ce12c3",
    "titulo": "Elecciones 2027: Milei prefiere a Massa antes que Kicillof y busca a Bullrich",
@@ -78,6 +122,20 @@
    "revisada": true
   },
   {
+   "id": "142751ffd79e",
+   "titulo": "Presidentes siameses, hermanos reelección: los Milei ante el desafío de sus vidas",
+   "medio": "Cadena 3 Argentina",
+   "medio_url": "https://www.cadena3.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUQ4RTRUVklzNzExQjJpS0FVcmZ3VnRaVGtoYXdCdWF3X1JoVDdyR1NLNkVhMFNMcXN4MlpqdG1Nbm01eUV4ZGZld3UzOFd4RzRaOE1Kb3ZaWjUwVTZ5aUs5MUhENjAyVWNCbjNzS0R5REFPQTdpUFpiUHN6cTNtOVpHVDFlNll5TExOdGhFdmhYcFpCaDRPRTRid2FzaS0xamhEM09xUzB4SXo3anEtZmx1VDZsZ1RsZzM5QXdycElGVVp3dXNrR0xlaXFvR3NDQzRwUVNRRDBqaVVqQ3lQMmFPTdIB4wFBVV95cUxNdUQ4RTRUVklzNzExQjJpS0FVcmZ3VnRaVGtoYXdCdWF3X1JoVDdyR1NLNkVhMFNMcXN4MlpqdG1Nbm01eUV4ZGZld3UzOFd4RzRaOE1Kb3ZaWjUwVTZ5aUs5MUhENjAyVWNCbjNzS0R5REFPQTdpUFpiUHN6cTNtOVpHVDFlNll5TExOdGhFdmhYcFpCaDRPRTRid2FzaS0xamhEM09xUzB4SXo3anEtZmx1VDZsZ1RsZzM5QXdycElGVVp3dXNrR0xlaXFvR3NDQzRwUVNRRDBqaVVqQ3lQMmFPTQ?oc=5",
+   "fecha": "2026-12-08T14:13-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-08T16:27-03:00",
+   "url_original": "https://www.cadena3.com/amp/noticia/la-opinion-de-pablo-sirven/presidentes-siameses-hermanos-reeleccion-los-milei-ante-el-desafio-de-sus-vidas_620359",
+   "revisada": true
+  },
+  {
    "id": "e198756a53c6",
    "titulo": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
    "medio": "Infobae",
@@ -136,6 +194,20 @@
    "revisada": true
   },
   {
+   "id": "458653603666",
+   "titulo": "Empate técnico rumbo a 2027: la encuesta que lee el peronismo y la condición para ganar",
+   "medio": "Los Primeros TV",
+   "medio_url": "https://www.losprimeros.tv",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdTljZXVmSFdQeG0weHp2Q1QtYmxRM0d6S0hlT21yUTdBLWVsT0kyM1ZfOElqNjdJQTZVLVFoSUZUd0VMQ0ZuaXM2RHF0dzQxSy1zQ2J0RXE2UjhobHRzTGZoWkVhZjNSeElkX2YyaVoyLUxyVlVxQXR0TkViUnROcHdRT2dGZG5ja2V6ZTU0VlpQVmI5VzJZb082M1NTX2VVVndBdU1Va09TUnBtOTQtZzZLNnJ3UnpSQ241S2JILTA1b2VvU1NOd2dPcmQ4UlJiRWUxNEtHUlZNSTZDTjg1TXBJQ2w?oc=5",
+   "fecha": "2026-12-08T12:55-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-08T16:28-03:00",
+   "url_original": "https://www.losprimeros.tv/politica/empate-tecnico-rumbo-a-2027--la-encuesta-que-lee-el-peronismo-y-la-condicion-para-ganar-_a6b18287c21b373160b953ce0",
+   "revisada": true
+  },
+  {
    "id": "dfa58a1ac401",
    "titulo": "Bullrich supera a Milei: qué dicen los números sobre la carrera hacia 2027",
    "medio": "NewsDigitales",
@@ -172,7 +244,9 @@
    "fecha": "2026-12-08T11:47-03:00",
    "busquedas": [
     "\"Sergio Massa\"",
-    "encuesta \"Frente Renovador\""
+    "encuesta \"Frente Renovador\"",
+    "\"Frente Renovador\"",
+    "encuesta \"Sergio Massa\""
    ],
    "visto": "2026-12-08T15:10-03:00",
    "url_original": "https://grupolaprovincia.com/contenido/604120/massa-frente-a-milei-una-encuesta-revela-como-cambio-el-escenario-electoral-rumb",
@@ -9714,94 +9788,6 @@
    ],
    "visto": "2026-12-01T20:00-03:00",
    "url_original": "https://flipr.com.ar/buenos-aires/bsasnoticia/pistolas-taser-para-la-policia-bonaerense-el-massismo-avanza-con-un-proyecto-para-habilitar-su-uso/",
-   "revisada": true
-  },
-  {
-   "id": "dc29d501505d",
-   "titulo": "El plan B de Axel Kicillof: El sello que tiene bajo la manga para ir por afuera si el peronismo le vacía la candidatura",
-   "medio": "Agencia NOVA",
-   "medio_url": "https://www.agencianova.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2c0hTTUk2b1RsVnVjSFJheWZYQWlQOU10Z0VEMTRweTdQcG1YeVdtQUdROWVaWXBUN0Y0OGNwTXpkeERYbHNuZVlVS05zenJXWmg4TmI1MUwyX1poZXE5ZjNORWt1NzNGbFhtUlVvMnpRTzBJeGZRMUs2UG4?oc=5",
-   "fecha": "2026-12-01T16:08-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-02T15:14-03:00",
-   "url_original": "https://www.agencianova.com/nota.asp?n=2026_12_1&id=176017&id_tiponota=4",
-   "revisada": true
-  },
-  {
-   "id": "1b2de33e60e8",
-   "titulo": "Golía presentó una nueva flota para operativos, prevención y control en Chacabuco",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbVMtVHVjR1RueEg5RlpPRFRHQ0dlMHlTS0xTcnV6RURKRGZpYVJCZGFqOF9kVnlIVi13QldrMEhrWGhaSU9nQTJZRjFSNWY4X0JFaUF0dDN3VE5GWXJyZG9TQ0M2b1JTNkdfTzBLdDF2a3RJbmdjeFNrUW9RdGdWcElYZTNzMlhoOGEyNUprY2tXTWRyeTBsMHEyQWxscnJBbmg2SHpZbEF1N2ozd1FzZmNXQ2V4RlJ4VmJGaNIBvAFBVV95cUxNbVMtVHVjR1RueEg5RlpPRFRHQ0dlMHlTS0xTcnV6RURKRGZpYVJCZGFqOF9kVnlIVi13QldrMEhrWGhaSU9nQTJZRjFSNWY4X0JFaUF0dDN3VE5GWXJyZG9TQ0M2b1JTNkdfTzBLdDF2a3RJbmdjeFNrUW9RdGdWcElYZTNzMlhoOGEyNUprY2tXTWRyeTBsMHEyQWxscnJBbmg2SHpZbEF1N2ozd1FzZmNXQ2V4RlJ4VmJGaA?oc=5",
-   "fecha": "2026-12-01T15:56-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T22:00-03:00",
-   "revisada": true
-  },
-  {
-   "id": "8d5d7e73cc9e",
-   "titulo": "Galmarini deslizó una posible candidatura en Tigre",
-   "medio": "Diputados Bonaerenses",
-   "medio_url": "https://diputadosbsas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lcXJRRG51UDNWTjVjenlKX24yV1BQVDh6RTFBTk5oYnhNNFZoUlo1SGVadHd1THYtUHVIU0RLdlJrNkxtOFU0aldIZXQ1aFp6ellSUklndzNobC0ybUJPamRZVWw3NTk3NXJ2OGlyXy1NOTVnRjlLRndR?oc=5",
-   "fecha": "2026-12-01T15:40-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "massismo",
-    "\"Malena Galmarini\"",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T17:30-03:00",
-   "url_original": "https://diputadosbsas.com.ar/galmarini-posible-candidatura-tigre-2027/",
-   "revisada": true
-  },
-  {
-   "id": "a81a551c97f3",
-   "titulo": "CARLOS ALBERTO LABAT (Q.E.P.D)",
-   "medio": "Infoeme",
-   "medio_url": "https://www.infoeme.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRS1WWUU1eUNBWUxwMkJlVkFqM0FzdGY0M3AtcThmbXE0VElqNDk3ZXdGYTFZSVVDMWtBcEVkWl94TEFtQmVfUl9vaWdFempTWEwyWVMtenFockk3ckgtZmtuYVVvWlo3NnRnbEh1TzhnU1R5QXgxbGFPSUdORE1MRmk1eVpDS3hicnlFU1RZQQ?oc=5",
-   "fecha": "2026-12-01T15:37-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-02T12:35-03:00",
-   "url_original": "https://www.infoeme.com/fallecimientos/2026-12-1-19-37-23-carlos-alberto-labat-q-e-p-d",
-   "revisada": true
-  },
-  {
-   "id": "e9bd7a7eb1db",
-   "titulo": "Borgini: “Tendrán que enfrentar a Kicillof en una interna”",
-   "medio": "Diputados Bonaerenses",
-   "medio_url": "https://diputadosbsas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SVHFMNmJwNjhvelFXNFVIbDY1UGktcWhMRjRKNnVfNHVPdEhpSTN3LW5PRENXU3lfTmV6eFo1TWxEcmtOYUlmZDFaZl80OV9xMUtvREJod2o0Z016V21kUlRKVUNWc0JFTUxEV0JqNzNlaWltVHgwWFZjSnMwZFU?oc=5",
-   "fecha": "2026-12-01T15:35-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T17:30-03:00",
-   "url_original": "https://diputadosbsas.com.ar/borgini-interna-peronista-kicillof-candidato/",
-   "revisada": true
-  },
-  {
-   "id": "9b6b98031e99",
-   "titulo": "Intendentes del peronismo exigen habilitar la reelección antes del cierre",
-   "medio": "Visión Política",
-   "medio_url": "https://visionpolitica.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEM4NDhNdUNIQ0tsSlRhZFFxOG9MZWJidlNIRzhCaU5obUxieEtQd3lVdlFQSnNKTnIxdklUV1VpdW1ZRUdCLUdJaTBqWTdRSHdJSm9oMndkWW9JWHZ4cm1sWTE4YTRCWW1kcXN5MWZPMXJ0VTlNYlg3VkE1Q3Rad3BiZl9UbzVFOUdERTRXMjFNZ3hZZWNNcnA2b0NOdEptOE0zc3hZaVZYVnR1RW01bkFDVkxhdUlmaGdqaGUySHdyWEhJYUxHa0pLelZsRFluTmJCQlNhTdIB5gFBVV95cUxPMTlnamFCQndvOThrelQwZi1wLWYxTUNJMEEyeGJBaWsxNjBKNFVhYlNhUWdadGJGeFRWUzVBaElQaE5EUlR5MDR5WHVzc2tBQUQwdE1jakxPSUV3UUFVRUVuajd4d09mT1J2anNNSWZtYWZOUU9kSkNraTRIX3VkYlhvZ2pxR0h1X2NERXlYMEV2TE5wT2JWUHVNNThwNjdDVlNIRWNUaWpsNEJFZ3FrU3E4SWx5SExyX21DU1c3S3dJMTBQZnhwRzFEQnd3NHVjMnU3RVN2QmVwNTJBZk1JXzR1bGpZZw?oc=5",
-   "fecha": "2026-12-01T15:30-03:00",
-   "busquedas": [
-    "massismo"
-   ],
-   "visto": "2026-12-02T09:33-03:00",
-   "url_original": "https://visionpolitica.com.ar/nacionales/intendentes-del-peronismo-exigen-habilitar-la-reeleccion-antes-del-cierre_a6b0b7454c34cf90c9c011628",
    "revisada": true
   }
  ]

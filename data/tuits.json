@@ -1,13 +1,31 @@
 {
- "generado": "2026-12-08T15:11-03:00",
- "total": 63,
+ "generado": "2026-12-08T16:28-03:00",
+ "total": 64,
  "tuits": [
+  {
+   "id": "2130351040050405779",
+   "usuario": "DiegoGiuliano",
+   "visto": "2026-12-08T16:28-03:00",
+   "url": "https://twitter.com/DiegoGiuliano/status/2130351040050405779",
+   "citado_en": [
+    {
+     "medio": "Sin Mordaza",
+     "titulo": "Giuliano reclamó respuestas por el incendio en la sede del PJ de Rosario",
+     "nota_id": "029abd8fda7c"
+    }
+   ]
+  },
   {
    "id": "2130318614951514522",
    "usuario": "PJRosarioOk",
    "visto": "2026-12-08T15:11-03:00",
    "url": "https://twitter.com/PJRosarioOk/status/2130318614951514522",
    "citado_en": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
+     "nota_id": "60f52ccf38b3"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
@@ -372,6 +390,11 @@
      "medio": "Cuestión Entrerriana",
      "titulo": "Casa de Raúl Alfonsín será museo en Chascomús",
      "nota_id": "4c17f6f57fa3"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Este jueves inauguran un museo en la casa de Alfonsín: sus seis hijos donaron la vivienda y se podrán hacer visitas",
+     "nota_id": "95b90e883b08"
     },
     {
      "medio": "Clarin.com",
