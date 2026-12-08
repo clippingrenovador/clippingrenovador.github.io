@@ -1,9 +1,37 @@
 {
- "generado": "2026-12-07T22:46-03:00",
- "total": 695,
- "nuevas_ultima_corrida": 31,
+ "generado": "2026-12-08T00:25-03:00",
+ "total": 697,
+ "nuevas_ultima_corrida": 33,
  "errores": [],
  "notas": [
+  {
+   "id": "02ff66619194",
+   "titulo": "Pato Galmarini dijo que Sergio Massa será candidato y lanzó una dura definición sobre Javier Milei",
+   "medio": "MDZ Online",
+   "medio_url": "https://www.mdzol.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaUNWOU9WdGgtTS1ZRFdjYURsSllyQjIwZ09IMERQTkxRMXhZQjY3bkpWU1NnLTJScW9Fc1JsQmVHUFFBRzZkUmtQZERxTVdrSmpORVQ3TTdjeVJTVVljY3ZHZi1jaHdaTW5QdUd2cFYwY05WUVVuWFVIa1hhLUQ0TV9QTDlHemdhYU1ib1U5U21IUGRqemFZY3R2cXJwU2ZxY3ladU5kbHhpUlFsY2JpM1JlcEhpeUdvSUR3Y2U5M3lQOUhjaFN5SmNKbl9nbUhpVGFqbzdpaGtrRjNNbkViQ2JhMkpjcUk?oc=5",
+   "fecha": "2026-12-07T23:15-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-08T00:23-03:00",
+   "url_original": "https://www.mdzol.com/mdz-show/2026/12/7/pato-galmarini-dijo-que-sergio-massa-sera-candidato-y-lanzo-una-dura-definicion-sobre-javier-milei-2000632.html",
+   "revisada": true
+  },
+  {
+   "id": "9621e225281f",
+   "titulo": "El PJ mueve sus fichas antes del debate por las PASO y acelera el armado de un frente anti-Milei",
+   "medio": "Radio del Plata",
+   "medio_url": "https://amdelplata.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3FfcTNlYjQtWlBIQzRjQWNlVXd1QU5qaE1vSnFlbWFjRENaRkJNNmQzTkdUOXczWlpGV0pVVEVERUZOWlVtN1RVOWpZSHZhLUxidDFLcFVLbFBUbkVNUG5lbVU5Wnc3NHF2YzRlTVZRd0VTVzlrLUJhalI1eWZXT0x0VFlTb2c2ZmpWZktXQ0ZqeHNhaWF0Wmx1bEhvaUR0V19GZDVCVkNWRWpabXRDRFdBZF9iekhVdlJKSg?oc=5",
+   "fecha": "2026-12-07T22:57-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-08T00:23-03:00",
+   "url_original": "https://amdelplata.com/el-pj-mueve-sus-fichas-antes-del-debate-por-las-paso-y-acelera-el-armado-de-un-frente-anti-milei/",
+   "revisada": true
+  },
   {
    "id": "96d3b20f71a5",
    "titulo": "Peronismo prepara cumbre antes de votar la suspensión de las PASO",
@@ -15,6 +43,20 @@
     "\"Cecilia Moreau\""
    ],
    "visto": "2026-12-07T22:45-03:00",
+   "url_original": "https://cholilaonline.ar/2026/12/peronismo-cumbre-votar-paso-diputados.html",
+   "revisada": true
+  },
+  {
+   "id": "d263a4a6d517",
+   "titulo": "Peronismo: nueva cumbre en marcha antes de votar las PASO en Diputados",
+   "medio": "» Cholila Online",
+   "medio_url": "https://cholilaonline.ar",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTd3Z0hNdUJ4a0xNTkl0bklubHNPLWgzWGRVZ3lLemFOdFdiRS1kZVZPODBNbmwwVHc4dDE0Zm9zY3hoQTE2UmdNVkVWN0FhQ2tITDUwdjlpLXh5TElFUnQ1X2NfcmJKcjJpbC1ZNTMtRnlGMGhpc2ktZmd4aEpOTQ?oc=5",
+   "fecha": "2026-12-07T22:21-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-08T00:23-03:00",
    "url_original": "https://cholilaonline.ar/2026/12/peronismo-cumbre-votar-paso-diputados.html",
    "revisada": true
   },
@@ -73,6 +115,20 @@
    ],
    "visto": "2026-12-07T21:13-03:00",
    "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52466",
+   "revisada": true
+  },
+  {
+   "id": "ce5c619a3d93",
+   "titulo": "Más de 50 dirigentes reivindican el mensaje de León XIV",
+   "medio": "Codigo Baires",
+   "medio_url": "https://www.codigobaires.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNThKa01qeUFMM3ZnaGlabk95bkl0RDd2R2ZDbC04TXhUZlE3WnZwejAwWGlLQ3RJaXp6SlNxNjRPVXluUXJGRFBwMWhDc0JzSnVSbnZ3WHBRb0JzZlBMajZzUExhZy1LMUFRelRnU0prdXRFb0xReEthT2VCYWs1QUNnYkl5V3dPcUZMQ1cwaGZENDJ4aE00LTdXcnRQc2F1a3p6NWxKQlZ4WkV2TVHSAa4BQVVfeXFMUDU4SmtNanlBTDN2Z2hpWm5PeW5JdEQ3dkdmQ2wtOE14VGZRN1p2cHowMFhpS0N0SWl6ekpTcTY0T1V5blFyRkRQcDFoQ3NCc0p1Um52d1hwUW9Cc2ZQTGo2c1BMYWctSzFBUXpUZ1NKa3V0RW9MUXhLYU9lQmFrNUFDZ2JJeVd3T3FGTENXMGhmRDQyeGhNNC03V3J0UHNhdWt6ejVsSkJWeFpFdk1R?oc=5",
+   "fecha": "2026-12-07T19:54-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-08T00:23-03:00",
+   "url_original": "https://www.codigobaires.com.ar/2026-12-07/mas-de-50-dirigentes-reivindican-el-mensaje-de-leon-xiv-252278/amp",
    "revisada": true
   },
   {
@@ -415,6 +471,20 @@
    ],
    "visto": "2026-12-07T22:44-03:00",
    "url_original": "https://baribache3000.com.ar/nota/7243/libro-o-plataforma-politica-pesatti-presenta-apuntes-para-reconstruir-el-camino/",
+   "revisada": true
+  },
+  {
+   "id": "9987f5b8ffa7",
+   "titulo": "Juan Pablo Lohle: “Javier Milei siempre estuvo en contra del Mercosur”",
+   "medio": "Página|12",
+   "medio_url": "https://www.pagina12.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnlad01iTmxEaTNyOUNtT24zQkZLLTUzUkhxbTRKdzJabF9PZ0V0bDJRYjRUV2ZJazBxM3RZQnR5bFk1MmxtaFp6NklxaGJnUVhmc3ZZZVNfaWNBajVZc3FaVWY5Q2ZCekp4R1RNZHYxeHM1ei04d1NEdjMtOW50dmM5WDF4bmVYdjBKd0ZhZWZMZ2wwV2prdVZYU01sRHlNekFUa0Z3UkhaMlE?oc=5",
+   "fecha": "2026-12-07T12:11-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-08T00:23-03:00",
+   "url_original": "https://www.pagina12.com.ar/2026/12/07/juan-pablo-lohle-javier-milei-siempre-estuvo-en-contra-del-mercosur/",
    "revisada": true
   },
   {
@@ -9992,49 +10062,6 @@
    ],
    "visto": "2026-12-01T10:27-03:00",
    "url_original": "https://www.pinamar24.com.ar/nota/0112202600072929/mart-n-menem-busca-un-nuevo-mandato-al-frente-de-diputados-y-se-reaviva-la-disputa-por-los-cargos-clave",
-   "revisada": true
-  },
-  {
-   "id": "62f5d090f0d3",
-   "titulo": "Crece la expectativa por una cumbre peronista para definir cómo elegir candidatos",
-   "medio": "El Destape",
-   "medio_url": "https://www.eldestapeweb.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUI5LWtHWHA4QllDTjllUFEzbjNSV2Y2U3BSVnpEX2xlM3QtNk9Zc0lrMGRyMGFIczktTFJxdENiSUw1ZVB2YjRTRG00Yzg4dVRNbzFmRkp3R2lYNHJOd0IyWnREUzJ5ejdZbld4MFQ2SVBnOFZEQU5PZjlqMEpOVmJWQ25FbV9INy1uWE92SU9VaXpncGpKa1hqb2JXX293VTdKUmxseHVZM1k3cldhc0Q5SUVsNkc0WEZvalVYR0E0dDDSAcMBQVVfeXFMTmVCOS1rR1hwOEJZQ045ZVBRM24zUldmNlNwUlZ6RF9sZTN0LTZPWXNJazBkcjBhSHM5LUxScXRDYklMNWVQdmI0U0RtNGM4OHVUTW8xZkZKd0dpWDRyTndCMlp0RFMyeXo3WW5XeDBUNklQZzhWREFOT2Y5ajBKTlZiVkNuRW1fSDctblhPdklPVWl6Z3BqSmtYam9iV19vd1U3SlJsbHh1WTNZN3JXYXNEOUlFbDZHNFhGb2pVWEdBNHQw?oc=5",
-   "fecha": "2026-12-01T00:06-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-01T01:28-03:00",
-   "url_original": "https://www.eldestapeweb.com/politica/crece-expectativa-cumbre-peronista-definir-elegir-candidatos-20261210532?outputType=amp",
-   "revisada": true
-  },
-  {
-   "id": "d04a6601e9a8",
-   "titulo": "Taser en la Policía bonaerense: avanza el proyecto en Diputados",
-   "medio": "www.elbonaerense.news",
-   "medio_url": "https://www.elbonaerense.news",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmU5TUpnTlhEYnIwTzExWkVPVk5XNDVGOURINWRXa2ZXeEZyRVVtNFUxam1MckdZLUVsVE1HelJDU016TkhGQ1FTRDBoeFgzSFJyNHRBdW0wSF9nLWFhQ0RmcWptT3p4dnQteVNZVjloYnJSTXJYcWVOblp5Sm5GbXFvNTVvU3hNY3lWV1hiRWlVS2IxNUJsZGlocjdiZlppbWlJenhR?oc=5",
-   "fecha": "2026-12-01T00:00-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-01T13:23-03:00",
-   "url_original": "https://www.elbonaerense.news/2026/12/01/taser-en-la-policia-bonaerense-avanza-el-proyecto-en-diputados",
-   "revisada": true
-  },
-  {
-   "id": "1cc39f40902b",
-   "titulo": "Javier Milei: “Estoy escribiendo la mejor página de la historia argentina”",
-   "medio": "El Corredor Noticias",
-   "medio_url": "https://www.elcorredornoticias.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEQzaXIyV0IzWUpvTklaX05iTXY4WXhYQzZScEkxS2s0THF0aTBucE4zSjU5OGNYS0RYVDRpdVMyemtxdllNUWlQRlJFRE1pZGhKS056eHRxRU9pdThCOXZHQ1ZtU1NEQjVVZmlsQ3B6ZG5xZzhaNG16cE9wbHUtTk5LOGlDZGZYeWJHcDVTczNVM3oxZjFUWThmWWlmdjk3ZGFsSkduLTQxREhQNEVCb2xRZ1BFZW90dW1MMkVEc21hTURMRENVMWh0c27SAdIBQVVfeXFMTUNQRDFCclc0aXA0cmZQWEhNV3BNemdpaGthb3NjWnhoTzRtZFZGMDh0amc3WEp2VzNoa0F3WDhGNXNHVlE3c1BJYTdLdlRtZjZxclI4WDh0Y21uU3BoZEZHOVFoWU5uUXZHOXFIcVNvVDFBWWgwY2psZGk4eEphakZ0UkZoV3RCRkRDNkRFM21kTjNFMm9WSVdObUdvV2lkSFFTV0ljVXU5djlNWmp3WFNRS3h0a3V5cGxxUWZueFJ3NHg3SkNKZU43TEpISUZTeEFB?oc=5",
-   "fecha": "2026-11-30T22:51-03:00",
-   "busquedas": [
-    "encuesta \"Frente Renovador\""
-   ],
-   "visto": "2026-12-01T01:29-03:00",
-   "url_original": "https://www.elcorredornoticias.com/noticias/2026/11/30/31842-javier-milei-estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina",
    "revisada": true
   }
  ]
