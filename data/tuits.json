@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T16:28-03:00",
- "total": 64,
+ "generado": "2026-12-08T18:14-03:00",
+ "total": 61,
  "tuits": [
   {
    "id": "2130351040050405779",
@@ -21,6 +21,11 @@
    "visto": "2026-12-08T15:11-03:00",
    "url": "https://twitter.com/PJRosarioOk/status/2130318614951514522",
    "citado_en": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
+     "nota_id": "60f52ccf38b3"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
@@ -390,6 +395,11 @@
      "medio": "Cuestión Entrerriana",
      "titulo": "Casa de Raúl Alfonsín será museo en Chascomús",
      "nota_id": "4c17f6f57fa3"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Este jueves inauguran un museo en la casa de Alfonsín: sus seis hijos donaron la vivienda y se podrán hacer visitas",
+     "nota_id": "95b90e883b08"
     },
     {
      "medio": "Clarin.com",
@@ -1152,85 +1162,6 @@
      "medio": "El Intransigente",
      "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
      "nota_id": "55fe8aaa99d6"
-    }
-   ]
-  },
-  {
-   "id": "2115869624613163445",
-   "usuario": "Letra_P",
-   "visto": "2026-12-01T17:32-03:00",
-   "url": "https://twitter.com/Letra_P/status/2115869624613163445",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    }
-   ]
-  },
-  {
-   "id": "2123212158825631924",
-   "usuario": "Letra_P",
-   "visto": "2026-12-01T17:32-03:00",
-   "url": "https://twitter.com/Letra_P/status/2123212158825631924",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Quién es el intendente del PJ que fue socio de Pullaro y será anfitrión de Kicillof en Santa Fe",
-     "nota_id": "97057ef4eebf"
-    }
-   ]
-  },
-  {
-   "id": "2127130479585579465",
-   "usuario": "Letra_P",
-   "visto": "2026-12-01T17:32-03:00",
-   "url": "https://twitter.com/Letra_P/status/2127130479585579465",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Si hay interna, que no se note: Mauricio Macri junta a Patricia Bullrich y Karina Milei y ganan los tres",
-     "nota_id": "6306dd927dde"
     }
    ]
   }
