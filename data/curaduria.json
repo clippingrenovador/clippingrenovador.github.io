@@ -1,41 +1,25 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Sergio Massa participará el jueves en Chascomús del homenaje a Raúl Alfonsín, informó Infozona. Según Cuestión Entrerriana, la casa del expresidente será convertida en museo.", "fuentes": ["c9972ce8a690", "4c17f6f57fa3"]},
-    {"texto": "La Nación difundió una encuesta seguida por el peronismo que plantea un escenario de empate técnico y segunda vuelta. Según Punto Capital, otro relevamiento ubica a Axel Kicillof por delante de Sergio Massa dentro del peronismo.", "fuentes": ["2bb147440332", "8259977b275c"]},
-    {"texto": "Según Urgente24, el peronismo prepara una cumbre de gobernadores y un acercamiento al radicalismo. Infobae informó que el espacio estudia cuatro opciones para organizar una interna.", "fuentes": ["7d04fffeeb53", "1a5cf8417f6c"]},
-    {"texto": "Noticias Urbanas analizó la competencia entre Diego Santilli y Sergio Massa, que describió como un duelo de \"profesionales\", en el marco del debate por las PASO.", "fuentes": ["1dd5c177f63f"]}
+    {"texto": "Según Radio del Plata, el diputado nacional Diego Giuliano anticipó que será candidato a gobernador de Santa Fe. Además, reclamó al gobierno provincial el esclarecimiento del ataque contra la sede del PJ de Rosario, informó Sin Mordaza.", "fuentes": ["277e206aeb18", "029abd8fda7c"]},
+    {"texto": "Mnews y qpasó informaron que Sergio Massa sube en los mercados de predicción y recorta distancia con Axel Kicillof en la competencia interna del peronismo.", "fuentes": ["2af8ad4e50c2", "ede9d953193a"]},
+    {"texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Cholila Online, el Gobierno nacional prefiere competir con Massa antes que con Kicillof.", "fuentes": ["d0bff8492da3", "f836e2ce12c3"]},
+    {"texto": "Sergio Massa participará el jueves en Chascomús del homenaje a Raúl Alfonsín. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.", "fuentes": ["4d502c60dc9d", "c9972ce8a690"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín",
-     "resumen": "Infozona informó que Sergio Massa estará el jueves en Chascomús para participar del homenaje a Raúl Alfonsín. Según Cuestión Entrerriana, la casa del expresidente será museo; Perfil había señalado que Massa encabeza el acto multipartidario.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"],
-     "principales": ["c9972ce8a690", "7cf6c17a0bc4", "4c17f6f57fa3"], "otras": ["340e7e332da9", "9a0402fd2bed", "8b5a9306ff6f", "9500ccb4f24b"]},
-    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el peronismo prepara una cumbre de gobernadores y estudia opciones de interna",
-     "resumen": "Según Urgente24, el peronismo prepara una cumbre de gobernadores y un acercamiento al radicalismo frente al Gobierno. Infobae informó que el espacio estudia cuatro opciones para armar una interna, y TN, que la cumbre se haría antes de que Diputados vote la suspensión de las PASO.",
-     "tono": "neutro", "dirigentes": [],
-     "principales": ["7d04fffeeb53", "1a5cf8417f6c", "f4cdc81282dd"], "otras": ["9621e225281f", "f96f2330dd56", "23e5e16e2155", "96d3b20f71a5"]},
-    {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y Kicillof por delante de Massa en el peronismo",
-     "resumen": "La Nación publicó una encuesta que, según el medio, sigue de cerca el peronismo, con un escenario de empate técnico y segunda vuelta. Punto Capital informó otro relevamiento en el que Axel Kicillof aventaja a Sergio Massa dentro del peronismo y Patricia Bullrich supera a Javier Milei en imagen.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["2bb147440332", "8259977b275c", "ef82f673ebad"], "otras": ["dfa58a1ac401", "bbb5758f2eab", "555824827eae", "8551df49ece9"]},
-    {"id": "santilli-massa-duelo", "titulo": "Noticias Urbanas analizó el \"duelo de profesionales\" entre Santilli y Massa",
-     "resumen": "Noticias Urbanas publicó un análisis sobre la competencia entre Diego Santilli y Sergio Massa, a la que llamó un duelo de \"profesionales\". La nota repasa además el tablero de las PASO y los nuevos liderazgos.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["1dd5c177f63f"], "otras": ["5b8c4d6fb043"]},
-    {"id": "fr-chubut-alianza", "titulo": "El Frente Renovador suma aliados en Chubut para 2027",
-     "resumen": "El Diario de Madryn informó que el Frente Renovador suma aliados para 2027. Diario Crónica había publicado que el FR y Chubut Somos Todos ratificaron su alianza.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["3a5d0a4cb541", "b6b22dde76dd"], "otras": []},
-    {"id": "massa-nota-critica-presidente", "titulo": "Un sitio publicó una nota crítica sobre Sergio Massa",
-     "resumen": "El sitio Prisionero en Argentina publicó una nota en la que expone razones por las que, según su autor, Sergio Massa no sería un buen presidente.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["603d4cc52c3d"], "otras": []}
+    {"id": "giuliano-gobernador-santa-fe", "titulo": "Giuliano anticipó que será candidato a gobernador de Santa Fe", "resumen": "Según Radio del Plata, Diego Giuliano cuestionó al presidente Javier Milei y anticipó: \"Voy a ser candidato a gobernador\". El diputado nacional también lo planteó en una entrevista en Radiofónica 100.7.", "tono": "positivo", "dirigentes": ["Diego Giuliano"], "principales": ["277e206aeb18"], "otras": []},
+    {"id": "ataque-pj-rosario", "titulo": "Ataque con molotov a la sede del PJ de Rosario: Giuliano y Moreau reclamaron investigación", "resumen": "Infobae informó que atacaron con una bomba molotov la sede del Partido Justicialista en Rosario. Diego Giuliano reclamó respuestas al gobierno santafesino, según Sin Mordaza, y Cecilia Moreau repudió el hecho en redes.", "tono": "neutro", "dirigentes": ["Diego Giuliano", "Cecilia Moreau"], "principales": ["e198756a53c6", "029abd8fda7c"], "otras": ["e7cf9b2dc1df"]},
+    {"id": "massa-mercados-prediccion", "titulo": "Massa sube en los mercados de predicción frente a Kicillof", "resumen": "Mnews informó que Sergio Massa sube en los mercados de predicción y recorta distancia con Axel Kicillof. Según qpasó, el mercado estima que Kicillof no llega a las elecciones de 2027 y que Massa ganaría la interna peronista.", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["2af8ad4e50c2", "ede9d953193a"], "otras": []},
+    {"id": "milei-estrategia-2027-massa", "titulo": "La estrategia de Milei para 2027 y la mirada sobre Massa y Kicillof", "resumen": "Según Cholila Online, Javier Milei prefiere enfrentar a Sergio Massa antes que a Axel Kicillof. TN informó que la Casa Rosada mira con preocupación una eventual unidad del peronismo detrás de Kicillof; Canal26 y Mnews describieron la estrategia oficialista con foco en la interna peronista.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["f836e2ce12c3", "174494a5f70f"], "otras": ["dd79db7fc404", "871913fc9400", "cdf000ae3685"]},
+    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027", "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Sitio Andino, el peronismo acelera su armado electoral; Infobae había informado que el espacio estudia cuatro opciones de interna.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["d0bff8492da3", "12c01082c620", "7d04fffeeb53"], "otras": ["1a884dc22943", "c9f9e6d8c515", "1a5cf8417f6c", "f4cdc81282dd"]},
+    {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y ventaja de LLA en otras mediciones", "resumen": "Enterate Noticias difundió una encuesta reservada que ubica al peronismo por encima de Milei, aunque advierte que pierde si compite dividido. Otras mediciones citadas por Mnews y Corrientes Hoy muestran a La Libertad Avanza al frente de la intención de voto.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["170ec651882b", "2bb147440332", "8a8ed52d894b"], "otras": ["8d83d3f0e49a", "84d92b8ac89d", "32e798792826", "db971d1502d2", "8259977b275c"]},
+    {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín", "resumen": "Sergio Massa estará el jueves en Chascomús para el homenaje a Raúl Alfonsín, según Infozona. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.", "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"], "principales": ["c9972ce8a690", "4d502c60dc9d", "7cf6c17a0bc4"], "otras": ["fea0d4bb282f", "4c17f6f57fa3", "340e7e332da9", "9a0402fd2bed"]}
   ],
   "redes": [
-    {"url": "https://x.com/DiegoGiuliano/status/2130313946129178631", "autor": "@DiegoGiuliano", "nota": "Llamado a recuperar el diálogo político."},
-    {"url": "https://x.com/DiegoGiuliano/status/2130302448497500464", "autor": "@DiegoGiuliano", "nota": "Sobre la carta por la unidad a un mes de la visita de León XIV."}
+    {"url": "https://x.com/SebasGalmarini/status/2130424154927038591", "autor": "@SebasGalmarini", "nota": "Defendió a una universidad y a un docente cuestionados por una publicación."},
+    {"url": "https://x.com/DiegoGiuliano/status/2130351040050405779", "autor": "@DiegoGiuliano", "nota": "Pidió al gobierno de Santa Fe esclarecer el atentado contra la sede del PJ."},
+    {"url": "https://x.com/ceciliamoreauok/status/2130338225965191514", "autor": "@ceciliamoreauok", "nota": "Repudio al ataque contra la sede del PJ de Rosario."}
   ],
-  "entrevistas": []
+  "entrevistas": [{"video_id": "Bc8ntw2SPVQ"}]
 }
