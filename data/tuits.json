@@ -1,7 +1,59 @@
 {
- "generado": "2026-12-09T16:31-03:00",
- "total": 60,
+ "generado": "2026-12-09T18:30-03:00",
+ "total": 63,
  "tuits": [
+  {
+   "id": "2130460901815783826",
+   "usuario": "cgtoficialra",
+   "visto": "2026-12-09T18:30-03:00",
+   "url": "https://twitter.com/cgtoficialra/status/2130460901815783826",
+   "citado_en": [
+    {
+     "medio": "Bichos de Campo",
+     "titulo": "La CGT y el peronismo salieron a respaldar a Voytenco frente a la intervención de la UATRE: “Un juez penal no puede gobernar un sindicato”",
+     "nota_id": "9c5a0d027d6c"
+    }
+   ]
+  },
+  {
+   "id": "2130694266020061256",
+   "usuario": "maxiferraro",
+   "visto": "2026-12-09T18:30-03:00",
+   "url": "https://twitter.com/maxiferraro/status/2130694266020061256",
+   "citado_en": [
+    {
+     "medio": "DataClave",
+     "titulo": "Confirman a Brügge en el Consejo de la Magistratura y anticipan que judicializarán la designación",
+     "nota_id": "b772b62a32ab"
+    }
+   ]
+  },
+  {
+   "id": "2128485655730586045",
+   "usuario": "Letra_P",
+   "visto": "2026-12-09T18:30-03:00",
+   "url": "https://twitter.com/Letra_P/status/2128485655730586045",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Consejo de la Magistratura: Martín Menem nombró a Juan Brügge y le dio a Mauricio Macri la suplencia",
+     "nota_id": "0a1d1a2c7595"
+    }
+   ]
+  },
+  {
+   "id": "2130696492524412956",
+   "usuario": "Letra_P",
+   "visto": "2026-12-09T18:30-03:00",
+   "url": "https://twitter.com/Letra_P/status/2130696492524412956",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Consejo de la Magistratura: Martín Menem nombró a Juan Brügge y le dio a Mauricio Macri la suplencia",
+     "nota_id": "0a1d1a2c7595"
+    }
+   ]
+  },
   {
    "id": "2130685267816173762",
    "usuario": "lucabassua",
@@ -1141,19 +1193,6 @@
      "medio": "Codigo Baires",
      "titulo": "El Frente Renovador desempolvó un video de Massa con el empresario que repartió $350 millones",
      "nota_id": "04500556a115"
-    }
-   ]
-  },
-  {
-   "id": "2128194991855935663",
-   "usuario": "clarincom",
-   "visto": "2026-12-02T17:26-03:00",
-   "url": "https://twitter.com/clarincom/status/2128194991855935663",
-   "citado_en": [
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "Sin PASO y sin \"dedo\": La feroz danza de alternativas del peronismo para elegir candidato en 2027",
-     "nota_id": "950750f12dd1"
     }
    ]
   }
