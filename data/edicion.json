@@ -1,7 +1,7 @@
 {
- "id": "2026-12-08-22",
- "generado": "2026-12-08T21:38-03:00",
- "hora": "22",
+ "id": "2026-12-09-06",
+ "generado": "2026-12-09T05:33-03:00",
+ "hora": "06",
  "claves": [
   {
    "texto": "Según Radio del Plata, el diputado nacional Diego Giuliano anticipó que será candidato a gobernador de Santa Fe. Además, reclamó al gobierno provincial el esclarecimiento del ataque contra la sede del PJ de Rosario, informó Sin Mordaza.",
@@ -13,6 +13,23 @@
     {
      "medio": "Sin Mordaza",
      "url": "https://sinmordaza.com/noticia/528106-giuliano-reclamo-respuestas-por-el-incendio-en-la-sede-del-pj-de-rosario.html"
+    }
+   ]
+  },
+  {
+   "texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron cuatro modelos de interna en estudio para definir la candidatura presidencial.",
+   "fuentes": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/08/el-pj-busca-una-formula-para-llegar-unido-a-2027-y-debate-como-definir-las-candidaturas-si-se-suspenden-las-paso/"
+    },
+    {
+     "medio": "Enterate Noticias",
+     "url": "https://www.enteratenoticias.com.ar/politica/sin-paso-y-con-el-fantasma-de-la-ruptura-las-cuatro-opciones-que-analiza-el-peronismo-para-definir-su-candidato-presidencial/"
+    },
+    {
+     "medio": "El Expreso de Jujuy",
+     "url": "https://elexpresodejujuy.com.ar/contenido/22480/el-peronismo-activa-su-interna-nacional-cuatro-modelos-para-definir-candidato-pr"
     }
    ]
   },
@@ -30,33 +47,135 @@
    ]
   },
   {
-   "texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Cholila Online, el Gobierno nacional prefiere competir con Massa antes que con Kicillof.",
+   "texto": "Según InfoBAN, Juan Andreotti registra un 92% de aprobación de gestión y es el intendente más valorado.",
    "fuentes": [
     {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/08/el-pj-busca-una-formula-para-llegar-unido-a-2027-y-debate-como-definir-las-candidaturas-si-se-suspenden-las-paso/"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2026/12/estrategia-2027-milei-bullrich-formula-pj-kicillof.html"
-    }
-   ]
-  },
-  {
-   "texto": "Sergio Massa participará el jueves en Chascomús del homenaje a Raúl Alfonsín. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.",
-   "fuentes": [
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/sociedad/2026/12/08/el-municipio-de-chascomus-realizara-una-visita-guiada-en-la-casa-donde-vivio-alfonsin-y-la-proyecta-como-museo/"
-    },
-    {
-     "medio": "Infozona",
-     "url": "https://www.infozona.com.ar/sergio-massa-estara-este-jueves-en-chascomus-para-participar-del-homenaje-a-raul-alfonsin/"
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/09/12/2026/juan-andreotti-tiene-92-de-aprobacion-de-gestion-y-es-el-intendente-mas-valorado/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "peronismo-sin-paso",
+   "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027",
+   "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron las cuatro opciones de interna que estudia el peronismo para elegir candidato presidencial. Diario Neuquino informó que la oposición acelera la construcción de un frente electoral que trascienda al peronismo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "El PJ busca una fórmula para llegar unido a 2027 y debate cómo definir las candidaturas si se suspenden las PASO",
+     "url": "https://tn.com.ar/politica/2026/12/08/el-pj-busca-una-formula-para-llegar-unido-a-2027-y-debate-como-definir-las-candidaturas-si-se-suspenden-las-paso/",
+     "fecha": "2026-12-08T18:50-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Enterate Noticias",
+     "titulo": "Sin PASO y ante el riesgo de ruptura: las cuatro opciones de interna que estudia el peronismo",
+     "url": "https://www.enteratenoticias.com.ar/politica/sin-paso-y-con-el-fantasma-de-la-ruptura-las-cuatro-opciones-que-analiza-el-peronismo-para-definir-su-candidato-presidencial/",
+     "fecha": "2026-12-08T18:51-03:00",
+     "dominio": "enteratenoticias.com.ar"
+    },
+    {
+     "medio": "El Expreso de Jujuy",
+     "titulo": "EL PERONISMO ACTIVA SU INTERNA NACIONAL, CUATRO MODELOS PARA DEFINIR CANDIDATO PRESIDENCIAL",
+     "url": "https://elexpresodejujuy.com.ar/contenido/22480/el-peronismo-activa-su-interna-nacional-cuatro-modelos-para-definir-candidato-pr",
+     "fecha": "2026-12-08T21:19-03:00",
+     "dominio": "elexpresodejujuy.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Sitio Andino",
+     "url": "https://www.sitioandino.com.ar/politica/ante-la-posible-suspension-las-paso-el-peronismo-nacional-acelera-su-armado-electoral-2027-n5735179/amp",
+     "dominio": "sitioandino.com.ar"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/politica/el-peronismo-mueve-el-tablero-cumbre-gobernadores-y-un-acercamiento-al-radicalismo-enfrentar-milei-n638211/amp",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/la-oposicion-acelera-la-construccion-de-un-frente-electoral-que-trascienda-al-peronismo-para-enfrentar-a-milei-en-2027/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Página Central Jujuy",
+     "url": "https://www.paginacentral.com.ar/politica/el-peronismo-busca-una-formula-para-definir-su-candidato-presidencial-y-evitar-una-ruptura-interna/",
+     "dominio": "paginacentral.com.ar"
+    },
+    {
+     "medio": "DameNoticias",
+     "url": "https://www.damenoticias.com/nota/661945-el-pj-avanza-en-su-reorganizacion-y-el-gobierno-sigue-atento-al-rol-de-kicillof",
+     "dominio": "damenoticias.com"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/08/el-peronismo-estudia-cuatro-opciones-para-armar-una-interna-los-detalles-y-el-fantasma-de-la-ruptura/",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/07/el-peronismo-prepara-una-nueva-cumbre-antes-de-que-diputados-vote-la-suspension-de-las-paso/",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-09T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-11-22T06:10-03:00"
+  },
+  {
+   "id": "andreotti-aprobacion",
+   "titulo": "Andreotti, el intendente con mejor aprobación de gestión según InfoBAN",
+   "resumen": "InfoBAN informó que Juan Andreotti tiene un 92% de aprobación de gestión y que es el intendente más valorado.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Juan Andreotti tiene 92% de aprobación de gestión y es el intendente más valorado",
+     "url": "https://www.infoban.com.ar/09/12/2026/juan-andreotti-tiene-92-de-aprobacion-de-gestion-y-es-el-intendente-mas-valorado/",
+     "fecha": "2026-12-09T00:42-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-09T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T05:33-03:00"
+  },
+  {
+   "id": "galmarini-choolf",
+   "titulo": "Sebastián Galmarini visitó un emprendimiento familiar en Villa Adelina",
+   "resumen": "Nuevo Norte Digital informó que Sebastián Galmarini visitó Choolf, un emprendimiento familiar de Villa Adelina.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "nuevonortedigital.com.ar",
+     "titulo": "Sebastián Galmarini visitó Choolf, un emprendimiento familiar de Villa Adelina",
+     "url": "https://nuevonortedigital.com.ar/municipios/san-isidro/sebastian-galmarini-visito-choolf-un-emprendimiento-familiar-de-villa-adelina/",
+     "fecha": "2026-12-09T05:00-03:00",
+     "dominio": "nuevonortedigital.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-09T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T05:33-03:00"
+  },
   {
    "id": "giuliano-gobernador-santa-fe",
    "titulo": "Giuliano anticipó que será candidato a gobernador de Santa Fe",
@@ -192,64 +311,6 @@
    "vigente_desde": "2026-12-08T21:38-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-08T21:38-03:00"
-  },
-  {
-   "id": "peronismo-sin-paso",
-   "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027",
-   "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Sitio Andino, el peronismo acelera su armado electoral; Infobae había informado que el espacio estudia cuatro opciones de interna.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "TN",
-     "titulo": "El PJ busca una fórmula para llegar unido a 2027 y debate cómo definir las candidaturas si se suspenden las PASO",
-     "url": "https://tn.com.ar/politica/2026/12/08/el-pj-busca-una-formula-para-llegar-unido-a-2027-y-debate-como-definir-las-candidaturas-si-se-suspenden-las-paso/",
-     "fecha": "2026-12-08T18:50-03:00",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "Sitio Andino",
-     "titulo": "Ante la posible suspensión de las PASO, el peronismo nacional acelera su armado electoral para 2027",
-     "url": "https://www.sitioandino.com.ar/politica/ante-la-posible-suspension-las-paso-el-peronismo-nacional-acelera-su-armado-electoral-2027-n5735179/amp",
-     "fecha": "2026-12-08T12:28-03:00",
-     "dominio": "sitioandino.com.ar"
-    },
-    {
-     "medio": "Urgente24",
-     "titulo": "El peronismo mueve el tablero: Cumbre de gobernadores y un acercamiento al radicalismo para enfrentar a Milei",
-     "url": "https://urgente24.com/actualidad/politica/el-peronismo-mueve-el-tablero-cumbre-gobernadores-y-un-acercamiento-al-radicalismo-enfrentar-milei-n638211/amp",
-     "fecha": "2026-12-08T10:02-03:00",
-     "dominio": "urgente24.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Página Central Jujuy",
-     "url": "https://www.paginacentral.com.ar/politica/el-peronismo-busca-una-formula-para-definir-su-candidato-presidencial-y-evitar-una-ruptura-interna/",
-     "dominio": "paginacentral.com.ar"
-    },
-    {
-     "medio": "DameNoticias",
-     "url": "https://www.damenoticias.com/nota/661945-el-pj-avanza-en-su-reorganizacion-y-el-gobierno-sigue-atento-al-rol-de-kicillof",
-     "dominio": "damenoticias.com"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/08/el-peronismo-estudia-cuatro-opciones-para-armar-una-interna-los-detalles-y-el-fantasma-de-la-ruptura/",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/07/el-peronismo-prepara-una-nueva-cumbre-antes-de-que-diputados-vote-la-suspension-de-las-paso/",
-     "dominio": "tn.com.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-08T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-11-22T06:10-03:00"
   },
   {
    "id": "encuestas-2027-kicillof-massa",
@@ -454,33 +515,17 @@
    "vigente_desde": "2026-12-08T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-08T13:34-03:00"
-  },
-  {
-   "id": "galmarini-massa-candidato",
-   "titulo": "Pato Galmarini afirmó que Sergio Massa será candidato",
-   "resumen": "MDZ informó que Sebastián \"Pato\" Galmarini dijo que Sergio Massa será candidato. En la misma intervención formuló una definición crítica sobre el presidente Javier Milei, según el medio.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "MDZ Online",
-     "titulo": "Pato Galmarini dijo que Sergio Massa será candidato y lanzó una dura definición sobre Javier Milei",
-     "url": "https://www.mdzol.com/mdz-show/2026/12/7/pato-galmarini-dijo-que-sergio-massa-sera-candidato-y-lanzo-una-dura-definicion-sobre-javier-milei-2000632.html",
-     "fecha": "2026-12-07T23:15-03:00",
-     "dominio": "mdzol.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-08T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-08T06:08-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/felipemromeroo/status/2130529271516946620",
+   "autor": "@felipemromeroo",
+   "nota": "Propone una interna abierta y por regiones en lugar de una acotada al PJ.",
+   "vigente_desde": "2026-12-09T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T05:33-03:00"
+  },
   {
    "url": "https://x.com/SebasGalmarini/status/2130424154927038591",
    "autor": "@SebasGalmarini",
@@ -579,8 +624,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 61,
-  "medios": 46,
-  "temas": 11
+  "notas_analizadas": 65,
+  "medios": 51,
+  "temas": 12
  }
 }

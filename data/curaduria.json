@@ -1,25 +1,29 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
     {"texto": "Según Radio del Plata, el diputado nacional Diego Giuliano anticipó que será candidato a gobernador de Santa Fe. Además, reclamó al gobierno provincial el esclarecimiento del ataque contra la sede del PJ de Rosario, informó Sin Mordaza.", "fuentes": ["277e206aeb18", "029abd8fda7c"]},
+    {"texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron cuatro modelos de interna en estudio para definir la candidatura presidencial.", "fuentes": ["d0bff8492da3", "b29aede4dd13", "1d812fa60019"]},
     {"texto": "Mnews y qpasó informaron que Sergio Massa sube en los mercados de predicción y recorta distancia con Axel Kicillof en la competencia interna del peronismo.", "fuentes": ["2af8ad4e50c2", "ede9d953193a"]},
-    {"texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Cholila Online, el Gobierno nacional prefiere competir con Massa antes que con Kicillof.", "fuentes": ["d0bff8492da3", "f836e2ce12c3"]},
-    {"texto": "Sergio Massa participará el jueves en Chascomús del homenaje a Raúl Alfonsín. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.", "fuentes": ["4d502c60dc9d", "c9972ce8a690"]}
+    {"texto": "Según InfoBAN, Juan Andreotti registra un 92% de aprobación de gestión y es el intendente más valorado.", "fuentes": ["b7bd402f7e52"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "giuliano-gobernador-santa-fe", "titulo": "Giuliano anticipó que será candidato a gobernador de Santa Fe", "resumen": "Según Radio del Plata, Diego Giuliano cuestionó al presidente Javier Milei y anticipó: \"Voy a ser candidato a gobernador\". El diputado nacional también lo planteó en una entrevista en Radiofónica 100.7.", "tono": "positivo", "dirigentes": ["Diego Giuliano"], "principales": ["277e206aeb18"], "otras": []},
-    {"id": "ataque-pj-rosario", "titulo": "Ataque con molotov a la sede del PJ de Rosario: Giuliano y Moreau reclamaron investigación", "resumen": "Infobae informó que atacaron con una bomba molotov la sede del Partido Justicialista en Rosario. Diego Giuliano reclamó respuestas al gobierno santafesino, según Sin Mordaza, y Cecilia Moreau repudió el hecho en redes.", "tono": "neutro", "dirigentes": ["Diego Giuliano", "Cecilia Moreau"], "principales": ["e198756a53c6", "029abd8fda7c"], "otras": ["e7cf9b2dc1df"]},
-    {"id": "massa-mercados-prediccion", "titulo": "Massa sube en los mercados de predicción frente a Kicillof", "resumen": "Mnews informó que Sergio Massa sube en los mercados de predicción y recorta distancia con Axel Kicillof. Según qpasó, el mercado estima que Kicillof no llega a las elecciones de 2027 y que Massa ganaría la interna peronista.", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["2af8ad4e50c2", "ede9d953193a"], "otras": []},
-    {"id": "milei-estrategia-2027-massa", "titulo": "La estrategia de Milei para 2027 y la mirada sobre Massa y Kicillof", "resumen": "Según Cholila Online, Javier Milei prefiere enfrentar a Sergio Massa antes que a Axel Kicillof. TN informó que la Casa Rosada mira con preocupación una eventual unidad del peronismo detrás de Kicillof; Canal26 y Mnews describieron la estrategia oficialista con foco en la interna peronista.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["f836e2ce12c3", "174494a5f70f"], "otras": ["dd79db7fc404", "871913fc9400", "cdf000ae3685"]},
-    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027", "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Según Sitio Andino, el peronismo acelera su armado electoral; Infobae había informado que el espacio estudia cuatro opciones de interna.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["d0bff8492da3", "12c01082c620", "7d04fffeeb53"], "otras": ["1a884dc22943", "c9f9e6d8c515", "1a5cf8417f6c", "f4cdc81282dd"]},
-    {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y ventaja de LLA en otras mediciones", "resumen": "Enterate Noticias difundió una encuesta reservada que ubica al peronismo por encima de Milei, aunque advierte que pierde si compite dividido. Otras mediciones citadas por Mnews y Corrientes Hoy muestran a La Libertad Avanza al frente de la intención de voto.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["170ec651882b", "2bb147440332", "8a8ed52d894b"], "otras": ["8d83d3f0e49a", "84d92b8ac89d", "32e798792826", "db971d1502d2", "8259977b275c"]},
-    {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín", "resumen": "Sergio Massa estará el jueves en Chascomús para el homenaje a Raúl Alfonsín, según Infozona. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.", "tono": "positivo", "dirigentes": ["Sergio Massa", "Javier Gastón"], "principales": ["c9972ce8a690", "4d502c60dc9d", "7cf6c17a0bc4"], "otras": ["fea0d4bb282f", "4c17f6f57fa3", "340e7e332da9", "9a0402fd2bed"]}
+    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027",
+     "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron las cuatro opciones de interna que estudia el peronismo para elegir candidato presidencial. Diario Neuquino informó que la oposición acelera la construcción de un frente electoral que trascienda al peronismo.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["d0bff8492da3", "b29aede4dd13", "1d812fa60019"],
+     "otras": ["12c01082c620", "7d04fffeeb53", "5bee5e6715bc", "1a884dc22943", "c9f9e6d8c515", "1a5cf8417f6c", "f4cdc81282dd"]},
+    {"id": "andreotti-aprobacion", "titulo": "Andreotti, el intendente con mejor aprobación de gestión según InfoBAN",
+     "resumen": "InfoBAN informó que Juan Andreotti tiene un 92% de aprobación de gestión y que es el intendente más valorado.",
+     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
+     "principales": ["b7bd402f7e52"], "otras": []},
+    {"id": "galmarini-choolf", "titulo": "Sebastián Galmarini visitó un emprendimiento familiar en Villa Adelina",
+     "resumen": "Nuevo Norte Digital informó que Sebastián Galmarini visitó Choolf, un emprendimiento familiar de Villa Adelina.",
+     "tono": "positivo", "dirigentes": ["Sebastián Galmarini"],
+     "principales": ["2a8da7bcce1f"], "otras": []}
   ],
   "redes": [
-    {"url": "https://x.com/SebasGalmarini/status/2130424154927038591", "autor": "@SebasGalmarini", "nota": "Defendió a una universidad y a un docente cuestionados por una publicación."},
-    {"url": "https://x.com/DiegoGiuliano/status/2130351040050405779", "autor": "@DiegoGiuliano", "nota": "Pidió al gobierno de Santa Fe esclarecer el atentado contra la sede del PJ."},
-    {"url": "https://x.com/ceciliamoreauok/status/2130338225965191514", "autor": "@ceciliamoreauok", "nota": "Repudio al ataque contra la sede del PJ de Rosario."}
+    {"url": "https://x.com/felipemromeroo/status/2130529271516946620", "autor": "@felipemromeroo", "nota": "Propone una interna abierta y por regiones en lugar de una acotada al PJ."}
   ],
-  "entrevistas": [{"video_id": "Bc8ntw2SPVQ"}]
+  "entrevistas": []
 }
