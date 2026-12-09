@@ -1,29 +1,211 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {"texto": "Según Radio del Plata, el diputado nacional Diego Giuliano anticipó que será candidato a gobernador de Santa Fe. Además, reclamó al gobierno provincial el esclarecimiento del ataque contra la sede del PJ de Rosario, informó Sin Mordaza.", "fuentes": ["277e206aeb18", "029abd8fda7c"]},
-    {"texto": "TN informó que el PJ busca una fórmula para llegar unido a 2027 si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron cuatro modelos de interna en estudio para definir la candidatura presidencial.", "fuentes": ["d0bff8492da3", "b29aede4dd13", "1d812fa60019"]},
-    {"texto": "Mnews y qpasó informaron que Sergio Massa sube en los mercados de predicción y recorta distancia con Axel Kicillof en la competencia interna del peronismo.", "fuentes": ["2af8ad4e50c2", "ede9d953193a"]},
-    {"texto": "Según InfoBAN, Juan Andreotti registra un 92% de aprobación de gestión y es el intendente más valorado.", "fuentes": ["b7bd402f7e52"]}
+    {
+      "texto": "Según La Política Online, el FMI advirtió al presidente Javier Milei que no repita la recompra de bonos que realizó Sergio Massa.",
+      "fuentes": [
+        "2ab40a473165"
+      ]
+    },
+    {
+      "texto": "Infozona informó que el homenaje a Raúl Alfonsín en Chascomús, del que participará Sergio Massa, tendrá repercusión nacional y pondrá el foco en la interna del PJ.",
+      "fuentes": [
+        "03466bd9c731",
+        "c9972ce8a690"
+      ]
+    },
+    {
+      "texto": "Según Cityenlinea, el peronismo bonaerense comenzó a ordenar la sucesión del gobernador Axel Kicillof de cara a las elecciones de 2027.",
+      "fuentes": [
+        "b2f59b15da1a"
+      ]
+    },
+    {
+      "texto": "InfoBAN y Redacción Norte informaron que una encuesta ubica en el 92% la aprobación de la gestión del intendente de San Fernando, Juan Andreotti.",
+      "fuentes": [
+        "b7bd402f7e52",
+        "8ebc35a3ea1b"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "peronismo-sin-paso", "titulo": "Suspensión de las PASO: el PJ busca una fórmula para llegar unido a 2027",
-     "resumen": "TN informó que el PJ busca una fórmula para llegar unido a 2027 y debate cómo definir candidaturas si se suspenden las PASO. Enterate Noticias y El Expreso de Jujuy detallaron las cuatro opciones de interna que estudia el peronismo para elegir candidato presidencial. Diario Neuquino informó que la oposición acelera la construcción de un frente electoral que trascienda al peronismo.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["d0bff8492da3", "b29aede4dd13", "1d812fa60019"],
-     "otras": ["12c01082c620", "7d04fffeeb53", "5bee5e6715bc", "1a884dc22943", "c9f9e6d8c515", "1a5cf8417f6c", "f4cdc81282dd"]},
-    {"id": "andreotti-aprobacion", "titulo": "Andreotti, el intendente con mejor aprobación de gestión según InfoBAN",
-     "resumen": "InfoBAN informó que Juan Andreotti tiene un 92% de aprobación de gestión y que es el intendente más valorado.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["b7bd402f7e52"], "otras": []},
-    {"id": "galmarini-choolf", "titulo": "Sebastián Galmarini visitó un emprendimiento familiar en Villa Adelina",
-     "resumen": "Nuevo Norte Digital informó que Sebastián Galmarini visitó Choolf, un emprendimiento familiar de Villa Adelina.",
-     "tono": "positivo", "dirigentes": ["Sebastián Galmarini"],
-     "principales": ["2a8da7bcce1f"], "otras": []}
+    {
+      "id": "fmi-recompra-bonos-massa",
+      "titulo": "El FMI le advirtió a Milei que no repita la recompra de bonos de Massa",
+      "resumen": "La Política Online informó que el FMI le advirtió al presidente Javier Milei que no haga la recompra de bonos que realizó Sergio Massa como ministro de Economía.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "2ab40a473165"
+      ],
+      "otras": []
+    },
+    {
+      "id": "massa-chascomus-alfonsin",
+      "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín",
+      "resumen": "Sergio Massa estará el jueves en Chascomús para el homenaje a Raúl Alfonsín, según Infozona, que señaló que el acto tendrá repercusión nacional y pondrá el foco en la interna del PJ. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa",
+        "Javier Gastón"
+      ],
+      "principales": [
+        "03466bd9c731",
+        "c9972ce8a690",
+        "4d502c60dc9d"
+      ],
+      "otras": [
+        "7cf6c17a0bc4",
+        "3f69d50da247",
+        "4c17f6f57fa3",
+        "340e7e332da9",
+        "9a0402fd2bed"
+      ]
+    },
+    {
+      "id": "sucesion-kicillof-2027",
+      "titulo": "El peronismo bonaerense empieza a ordenar la sucesión de Kicillof",
+      "resumen": "Cityenlinea informó que el peronismo bonaerense comenzó a ordenar la sucesión del gobernador Axel Kicillof hacia las elecciones de 2027. La nota menciona a dirigentes del Frente Renovador.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sebastián Galmarini",
+        "Cecilia Moreau",
+        "Javier Gastón"
+      ],
+      "principales": [
+        "b2f59b15da1a"
+      ],
+      "otras": []
+    },
+    {
+      "id": "andreotti-aprobacion",
+      "titulo": "Andreotti, el intendente con mejor aprobación de gestión según InfoBAN",
+      "resumen": "InfoBAN informó que Juan Andreotti tiene un 92% de aprobación de gestión y que es el intendente más valorado. Redacción Norte difundió la misma encuesta sobre la gestión en San Fernando.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "b7bd402f7e52",
+        "8ebc35a3ea1b"
+      ],
+      "otras": []
+    },
+    {
+      "id": "milei-estrategia-2027-massa",
+      "titulo": "La estrategia de Milei para 2027 y la mirada sobre Massa y Kicillof",
+      "resumen": "Según Cholila Online, Javier Milei prefiere enfrentar a Sergio Massa antes que a Axel Kicillof. TN informó que la Casa Rosada mira con preocupación una eventual unidad del peronismo detrás de Kicillof. El Intransigente publicó un análisis de Cristián Buttié sobre Milei frente a Massa y Kicillof.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "f836e2ce12c3",
+        "174494a5f70f",
+        "f58f0d0f2580"
+      ],
+      "otras": [
+        "dd79db7fc404",
+        "871913fc9400",
+        "cdf000ae3685"
+      ]
+    },
+    {
+      "id": "encuestas-2027-kicillof-massa",
+      "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y ventaja de LLA en otras mediciones",
+      "resumen": "Enterate Noticias difundió una encuesta reservada que ubica al peronismo por encima de Milei, aunque advierte que pierde si compite dividido; Minutouno también describió un escenario de empate técnico. Otras mediciones citadas por Mnews y Corrientes Hoy muestran a La Libertad Avanza al frente. Urgente24 informó que Goldman Sachs advierte sobre la disputa entre el peronismo y Milei.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "170ec651882b",
+        "2bb147440332",
+        "8a8ed52d894b"
+      ],
+      "otras": [
+        "c6baac445b35",
+        "6fe2da28411f",
+        "8d83d3f0e49a",
+        "84d92b8ac89d",
+        "32e798792826",
+        "db971d1502d2",
+        "8259977b275c"
+      ]
+    },
+    {
+      "id": "galmarini-choolf",
+      "titulo": "Sebastián Galmarini visitó un emprendimiento familiar en Villa Adelina",
+      "resumen": "Nuevo Norte Digital y Diario Lo Nuestro informaron que Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sebastián Galmarini"
+      ],
+      "principales": [
+        "2a8da7bcce1f",
+        "5250fe9ede83"
+      ],
+      "otras": []
+    },
+    {
+      "id": "garate-presupuesto-2027",
+      "titulo": "Pablo Garate convocó al diálogo por el Presupuesto 2027",
+      "resumen": "LU24 informó que Pablo Garate convocó al diálogo por el Presupuesto 2027, pero la mayoría de la oposición no asistió. Según el mismo medio, la oposición cuestionó la convocatoria y pidió reprogramar la reunión.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Pablo Garate"
+      ],
+      "principales": [
+        "03fe61233ba8",
+        "c0d6c230ccd4"
+      ],
+      "otras": []
+    },
+    {
+      "id": "fr-chubut-alianza",
+      "titulo": "El Frente Renovador suma aliados en Chubut para 2027",
+      "resumen": "El Diario de Madryn informó que el Frente Renovador suma aliados para 2027, y Diario Crónica, que el FR y Chubut Somos Todos ratificaron su alianza. LA17 informó que el PJ del Chubut avanza en el armado de un frente electoral y pide unidad para las elecciones del 21 de marzo.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "3a5d0a4cb541",
+        "b6b22dde76dd",
+        "9d36776e736d"
+      ],
+      "otras": []
+    }
   ],
   "redes": [
-    {"url": "https://x.com/felipemromeroo/status/2130529271516946620", "autor": "@felipemromeroo", "nota": "Propone una interna abierta y por regiones en lugar de una acotada al PJ."}
+    {
+      "url": "https://x.com/SebasGalmarini/status/2130668821501669587",
+      "autor": "@SebasGalmarini",
+      "nota": "Sobre la situación de la industria audiovisual."
+    },
+    {
+      "url": "https://x.com/DiegoGiuliano/status/2130394482835157176",
+      "autor": "@DiegoGiuliano",
+      "nota": "Reclamo por el incendio en la sede del PJ de Rosario."
+    },
+    {
+      "url": "https://x.com/DiegoGiuliano/status/2130390579607675050",
+      "autor": "@DiegoGiuliano",
+      "nota": "Anticipó su candidatura a gobernador de Santa Fe."
+    }
   ],
-  "entrevistas": []
+  "entrevistas": [
+    {
+      "video_id": "VjWqGjZAy1Y"
+    },
+    {
+      "video_id": "c_Q73C9Ku2o"
+    },
+    {
+      "video_id": "iIIpb5_FKcQ"
+    }
+  ]
 }
