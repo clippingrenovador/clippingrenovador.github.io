@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-09T13:02-03:00",
- "total": 59,
+ "generado": "2026-12-09T14:53-03:00",
+ "total": 61,
  "tuits": [
+  {
+   "id": "2130685267816173762",
+   "usuario": "lucabassua",
+   "visto": "2026-12-09T14:53-03:00",
+   "url": "https://twitter.com/lucabassua/status/2130685267816173762",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Consejo de la Magistratura: Brugge y De Sensi ocuparán la banca de la segunda minoría",
+     "nota_id": "05ef2799a06e"
+    }
+   ]
+  },
+  {
+   "id": "2130638816947978404",
+   "usuario": "JMilei",
+   "visto": "2026-12-09T14:53-03:00",
+   "url": "https://twitter.com/JMilei/status/2130638816947978404",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Polémica por el informe de pobreza: Javier Milei fustigó a la “cúpula de la UCA/UKA”",
+     "nota_id": "2b54b4e77a56"
+    }
+   ]
+  },
   {
    "id": "2130643683871461587",
    "usuario": "taniakysha",
