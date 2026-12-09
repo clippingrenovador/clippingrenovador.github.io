@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-08T21:23-03:00",
- "total": 61,
+ "generado": "2026-12-08T22:48-03:00",
+ "total": 60,
  "tuits": [
+  {
+   "id": "2130292692944855042",
+   "usuario": "ANDigitalOK",
+   "visto": "2026-12-08T22:48-03:00",
+   "url": "https://twitter.com/ANDigitalOK/status/2130292692944855042",
+   "citado_en": [
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "Berni disparó contra Kicillof por el desdoblamiento electoral: \"El peronismo no es una confederación vecinal\"",
+     "nota_id": "a3b7491f0916"
+    }
+   ]
+  },
   {
    "id": "2130351040050405779",
    "usuario": "DiegoGiuliano",
@@ -21,6 +34,11 @@
    "visto": "2026-12-08T15:11-03:00",
    "url": "https://twitter.com/PJRosarioOk/status/2130318614951514522",
    "citado_en": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
+     "nota_id": "60f52ccf38b3"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
@@ -1126,62 +1144,6 @@
      "medio": "Agencia NOVA",
      "titulo": "VIDEO | Alejandro Sarubbi: un polémico liberbobo y enemigo de una importante legisladora del Gobierno",
      "nota_id": "c330f5854637"
-    }
-   ]
-  },
-  {
-   "id": "2127383392425570754",
-   "usuario": "BornoroniG",
-   "visto": "2026-12-01T22:01-03:00",
-   "url": "https://twitter.com/BornoroniG/status/2127383392425570754",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Martín Llaryora propuso llamar a su espacio Córdoba Avanza\" y los libertarios respondieron: \"Una copia barata\"",
-     "nota_id": "0678353a341d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Martín Llaryora propuso llamar a su espacio Córdoba Avanza\" y los libertarios respondieron: \"Una copia barata\"",
-     "nota_id": "0678353a341d"
-    }
-   ]
-  },
-  {
-   "id": "2127740246762672522",
-   "usuario": "EstebanPaulon",
-   "visto": "2026-12-01T22:01-03:00",
-   "url": "https://twitter.com/EstebanPaulon/status/2127740246762672522",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Caso $LIBRA: Esteban Paulón apuntó contra Mahiques y cuestionó el cierre de la causa",
-     "nota_id": "55fe8aaa99d6"
     }
    ]
   }
