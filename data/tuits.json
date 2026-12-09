@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-09T11:11-03:00",
- "total": 58,
+ "generado": "2026-12-09T13:02-03:00",
+ "total": 59,
  "tuits": [
+  {
+   "id": "2130643683871461587",
+   "usuario": "taniakysha",
+   "visto": "2026-12-09T13:02-03:00",
+   "url": "https://twitter.com/taniakysha/status/2130643683871461587",
+   "citado_en": [
+    {
+     "medio": "Perfil",
+     "titulo": "¿Reforma del Código Electoral en Córdoba?: las sospechas y los reclamos de la oposición",
+     "nota_id": "b94ef3929d01"
+    }
+   ]
+  },
+  {
+   "id": "2128195139046658421",
+   "usuario": "LSigautGravina",
+   "visto": "2026-12-09T13:02-03:00",
+   "url": "https://twitter.com/LSigautGravina/status/2128195139046658421",
+   "citado_en": [
+    {
+     "medio": "La Política Online",
+     "titulo": "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
+     "nota_id": "2ab40a473165"
+    }
+   ]
+  },
   {
    "id": "2130292692944855042",
    "usuario": "ANDigitalOK",
@@ -1115,19 +1141,6 @@
      "medio": "Agencia NOVA",
      "titulo": "El plan B de Axel Kicillof: El sello que tiene bajo la manga para ir por afuera si el peronismo le vacía la candidatura",
      "nota_id": "dc29d501505d"
-    }
-   ]
-  },
-  {
-   "id": "2127794854964888031",
-   "usuario": "ImpuestosyE",
-   "visto": "2026-12-02T12:36-03:00",
-   "url": "https://twitter.com/ImpuestosyE/status/2127794854964888031",
-   "citado_en": [
-    {
-     "medio": "123news",
-     "titulo": "Diputados arranca diciembre con Menem en la mira: la sesión preparatoria, la cuenta para suspender las PASO y",
-     "nota_id": "1159152192a1"
     }
    ]
   }
