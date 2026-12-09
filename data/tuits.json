@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T22:48-03:00",
- "total": 60,
+ "generado": "2026-12-09T00:45-03:00",
+ "total": 58,
  "tuits": [
   {
    "id": "2130292692944855042",
@@ -34,6 +34,11 @@
    "visto": "2026-12-08T15:11-03:00",
    "url": "https://twitter.com/PJRosarioOk/status/2130318614951514522",
    "citado_en": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
+     "nota_id": "60f52ccf38b3"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
@@ -1118,32 +1123,6 @@
      "medio": "123news",
      "titulo": "Diputados arranca diciembre con Menem en la mira: la sesión preparatoria, la cuenta para suspender las PASO y",
      "nota_id": "1159152192a1"
-    }
-   ]
-  },
-  {
-   "id": "1978059508573225226",
-   "usuario": "liliangreyy",
-   "visto": "2026-12-02T00:40-03:00",
-   "url": "https://twitter.com/liliangreyy/status/1978059508573225226",
-   "citado_en": [
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "VIDEO | Alejandro Sarubbi: un polémico liberbobo y enemigo de una importante legisladora del Gobierno",
-     "nota_id": "c330f5854637"
-    }
-   ]
-  },
-  {
-   "id": "2085462844246515798",
-   "usuario": "HernanSeivane",
-   "visto": "2026-12-02T00:40-03:00",
-   "url": "https://twitter.com/HernanSeivane/status/2085462844246515798",
-   "citado_en": [
-    {
-     "medio": "Agencia NOVA",
-     "titulo": "VIDEO | Alejandro Sarubbi: un polémico liberbobo y enemigo de una importante legisladora del Gobierno",
-     "nota_id": "c330f5854637"
     }
    ]
   }
