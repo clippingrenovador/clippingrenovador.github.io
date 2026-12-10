@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T12:13-03:00",
- "total": 58,
+ "generado": "2026-12-10T13:59-03:00",
+ "total": 55,
  "tuits": [
   {
    "id": "2130771970606411819",
@@ -1004,65 +1004,6 @@
      "medio": "Noticias Urbanas",
      "titulo": "La letra chica de biocombustibles: el Pro cedió y la Magistratura entró en juego",
      "nota_id": "37cd744a29c3"
-    }
-   ]
-  },
-  {
-   "id": "2128186976868184361",
-   "usuario": "LLA_juventudarg",
-   "visto": "2026-12-03T12:52-03:00",
-   "url": "https://twitter.com/LLA_juventudarg/status/2128186976868184361",
-   "citado_en": [
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "El polémico video de Javier Milei golpeando periodistas",
-     "nota_id": "e04712dc4db3"
-    },
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "¿Una provocación? El polémico video que muestra a Javier Milei golpeando a periodistas",
-     "nota_id": "a5f0e4ae592c"
-    },
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "Crecen las críticas a Milei por difundir un video con ataques a periodistas",
-     "nota_id": "52816654896d"
-    }
-   ]
-  },
-  {
-   "id": "2128278696641376385",
-   "usuario": "SPettovelloOK",
-   "visto": "2026-12-03T12:52-03:00",
-   "url": "https://twitter.com/SPettovelloOK/status/2128278696641376385",
-   "citado_en": [
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "El polémico video de Javier Milei golpeando periodistas",
-     "nota_id": "e04712dc4db3"
-    },
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "¿Una provocación? El polémico video que muestra a Javier Milei golpeando a periodistas",
-     "nota_id": "a5f0e4ae592c"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "La pobreza que llegó para quedarse",
-     "nota_id": "b618597f09fa"
-    }
-   ]
-  },
-  {
-   "id": "2118348283240177747",
-   "usuario": "ANDigitalOK",
-   "visto": "2026-12-03T12:52-03:00",
-   "url": "https://twitter.com/ANDigitalOK/status/2118348283240177747",
-   "citado_en": [
-    {
-     "medio": "ANDigital",
-     "titulo": "El ranking de imagen de los políticos en Provincia: Karina Milei, al fondo de la tabla",
-     "nota_id": "372f31000aa8"
     }
    ]
   }
