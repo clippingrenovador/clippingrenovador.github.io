@@ -1,0 +1,639 @@
+{
+ "id": "2026-12-10-14",
+ "generado": "2026-12-10T13:39-03:00",
+ "hora": "14",
+ "claves": [
+  {
+   "texto": "Sergio Massa participa hoy en Chascomús del acto por los 43 años de la recuperación democrática, en el que los hijos de Raúl Alfonsín entregan al Municipio la casa del expresidente. Según El Cronista, el gobernador Axel Kicillof no asistirá por cuestiones de agenda; Infobae señaló que en el acto confluirán sectores del PJ y la UCR.",
+   "fuentes": [
+    {
+     "medio": "El Cronista | Chascomús",
+     "url": "https://www.elcronista.ar/massa-participara-del-acto-por-la-casa-de-alfonsin-en-chascomus-kicillof-no-asistira-por-cuestiones-de-agenda"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/10/sergio-massa-volvera-a-mostrarse-en-un-acto-en-donde-confluiran-sectores-del-pj-y-la-ucr/"
+    },
+    {
+     "medio": "Infozona",
+     "url": "https://www.infozona.com.ar/historica-jornada-en-chascomus-los-hijos-de-raul-alfonsin-entregan-al-municipio-la-casa-del-expresidente/"
+    }
+   ]
+  },
+  {
+   "texto": "El Senado bonaerense comenzó a tratar en comisiones el proyecto de reelecciones indefinidas de intendentes. Según LoQuePasa.net y Provincia Noticias, el Frente Renovador ratificó su rechazo a la iniciativa.",
+   "fuentes": [
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503"
+    },
+    {
+     "medio": "LoQuePasa.net",
+     "url": "https://loquepasa.net/el-massismo-volvio-a-diferenciarse-de-kicillof-y-rechazo-las-reelecciones-indefinidas/"
+    },
+    {
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/amp/23119/se-recalienta-la-pelea-por-las-reelecciones-el-massismo-sostiene-su-rechazo-y-crecen-las-dudas/"
+    }
+   ]
+  },
+  {
+   "texto": "Una encuesta difundida por Radio Mitre y Diario de Cuyo ubica a Sergio Massa cuatro puntos por encima de Javier Milei en un eventual balotaje de 2027.",
+   "fuentes": [
+    {
+     "medio": "Diario de Cuyo",
+     "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815"
+    },
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/elecciones-2027-una-nueva-encuesta-midio-un-posible-balotaje-entre-javier-milei-y-sergio-massa/"
+    }
+   ]
+  },
+  {
+   "texto": "El intendente de Almirante Brown, Jorge Ferraresi, visitó a Malena Galmarini en Tigre. InfoBAN enmarcó el encuentro en las tensiones entre el MDF y el Frente Renovador.",
+   "fuentes": [
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/10/12/2026/jorge-ferraresi-visito-a-malena-galmarini-en-tigre-en-medio-de-las-tensiones-entre-el-mdf-y-el-frente-renovador/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Chascomús: Massa participa hoy del homenaje a Raúl Alfonsín",
+   "resumen": "Sergio Massa asiste hoy al acto en Chascomús por los 43 años de la recuperación democrática, en el que los hijos de Raúl Alfonsín entregan la casa del expresidente al Municipio, que proyecta convertirla en museo. Según Infobae, en el acto confluirán sectores del PJ y la UCR; El Cronista informó que Axel Kicillof no asistirá por cuestiones de agenda. MDZ y elDiarioAR leyeron la aparición como parte de la búsqueda de aliados de Massa rumbo a 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Sergio Massa volverá a mostrarse en un acto en donde confluirán sectores del PJ y la UCR",
+     "url": "https://www.infobae.com/politica/2026/12/10/sergio-massa-volvera-a-mostrarse-en-un-acto-en-donde-confluiran-sectores-del-pj-y-la-ucr/",
+     "fecha": "2026-12-10T09:49-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Cronista | Chascomús",
+     "titulo": "Massa participará del acto por la casa de Alfonsín en Chascomús; Kicillof no asistirá por cuestiones de agenda",
+     "url": "https://www.elcronista.ar/massa-participara-del-acto-por-la-casa-de-alfonsin-en-chascomus-kicillof-no-asistira-por-cuestiones-de-agenda",
+     "fecha": "2026-12-10T11:02-03:00",
+     "dominio": "elcronista.ar"
+    },
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Milei lanza la campaña bonaerense desde Pilar y Massa vuelve al ruedo en Chascomús",
+     "url": "https://www.eldiarioar.com/politica/milei-lanza-campana-bonaerense-pilar-massa-vuelve-ruedo-chascomus_1_13725772.html",
+     "fecha": "2026-12-10T05:59-03:00",
+     "dominio": "eldiarioar.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Infozona",
+     "url": "https://www.infozona.com.ar/historica-jornada-en-chascomus-los-hijos-de-raul-alfonsin-entregan-al-municipio-la-casa-del-expresidente/",
+     "dominio": "infozona.com.ar"
+    },
+    {
+     "medio": "Radio Nacional Rock",
+     "url": "https://www.radionacional.com.ar/chascomus-conmemora-los-43-anos-de-la-recuperacion-democratica-con-la-recepcion-de-la-vivienda-de-alfonsin/",
+     "dominio": "radionacional.com.ar"
+    },
+    {
+     "medio": "Diario Compromiso",
+     "url": "https://www.compromisodiario.com.ar/noticia/6b1a87a019e586d5b4bcf248",
+     "dominio": "compromisodiario.com.ar"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/10/javier-milei-exhibe-su-plan-mauricio-macri-cuida-el-pro-y-sergio-massa-busca-aliados-la-disputa-por-el-poder-en-2027-2001250.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/sergio-massa-asistira-a-la-entrega-de-las-llaves-de-la-casa-de-raul-alfonsin/",
+     "dominio": "elfuertediario.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: el Senado bonaerense empezó el debate y el FR sostiene su rechazo",
+   "resumen": "El Senado bonaerense comenzó a tratar en comisiones el proyecto de reelecciones indefinidas de intendentes y El Destape informó sobre un nuevo proyecto que reflota el debate. Según NOVA, el gobernador Axel Kicillof acelera la iniciativa y el kirchnerismo le pone frenos. LoQuePasa.net y Provincia Noticias destacaron que el Frente Renovador volvió a rechazarla.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "LoQuePasa.net",
+     "titulo": "El massismo volvió a diferenciarse de Kicillof y rechazó las reelecciones indefinidas",
+     "url": "https://loquepasa.net/el-massismo-volvio-a-diferenciarse-de-kicillof-y-rechazo-las-reelecciones-indefinidas/",
+     "fecha": "2026-12-10T11:53-03:00",
+     "dominio": "loquepasa.net"
+    },
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "Se re picó: Kicillof acelera por la reelección de los intendentes y el kirchnerismo le pone frenos",
+     "url": "https://www.novabonaerense.com/nota.asp?n=2026_12_10&id=92917&id_tiponota=4",
+     "fecha": "2026-12-10T10:42-03:00",
+     "dominio": "novabonaerense.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Nuevo proyecto por las reelecciones de intendentes reflota el debate en el Senado bonaerense",
+     "url": "https://www.eldestapeweb.com/politica/nuevo-proyecto-reelecciones-intendentes-reflota-debate-senado-bonaerense-20261210110437",
+     "fecha": "2026-12-10T11:08-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/amp/23119/se-recalienta-la-pelea-por-las-reelecciones-el-massismo-sostiene-su-rechazo-y-crecen-las-dudas/",
+     "dominio": "provincianoticias.com.ar"
+    },
+    {
+     "medio": "Infobonaerenses",
+     "url": "https://infobonaerenses.com.ar/nota/45148/el-senado-bonaerense-reabre-el-debate-por-la-reeleccion-indefinida-de-los-intendentes/",
+     "dominio": "infobonaerenses.com.ar"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "url": "https://www.lanueva.com/puntaalta/nota/2026-12-10-8-43-0-el-kicillofismo-busca-habilitar-las-reelecciones-indefinidas-de-los-intendentes",
+     "dominio": "lanueva.com"
+    },
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
+     "dominio": "hoyrojas.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Encuestas rumbo a 2027: Massa por encima de Milei en un balotaje",
+   "resumen": "Una nueva encuesta difundida por Radio Mitre y Diario de Cuyo ubica a Sergio Massa cuatro puntos por encima de Javier Milei en un eventual balotaje. El Destape reunió mediciones que muestran una derrota de Milei frente al peronismo, y Perfil publicó cómo se reparte la intención de voto entre hombres y mujeres.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Radio Mitre",
+     "titulo": "Elecciones 2027: una nueva encuesta midió un posible balotaje entre Javier Milei y Sergio Massa",
+     "url": "https://radiomitre.cienradios.com/politica/elecciones-2027-una-nueva-encuesta-midio-un-posible-balotaje-entre-javier-milei-y-sergio-massa/",
+     "fecha": "2026-12-10T07:30-03:00",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "Diario de Cuyo",
+     "titulo": "Giro electoral rumbo a 2027: una encuesta ubica a Massa cuatro puntos por encima de Milei en un balotaje",
+     "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815",
+     "fecha": "2026-12-10T10:34-03:00",
+     "dominio": "diariodecuyo.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Derrota con el peronismo y la interna con Bullrich: las encuestas que preocupan a Milei de cara al 2027",
+     "url": "https://www.eldestapeweb.com/politica/derrota-peronismo-interna-bullrich-encuestas-preocupan-milei-cara-2027-20261210000546",
+     "fecha": "2026-12-10T00:08-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Medios Rioja",
+     "url": "https://mediosrioja.com.ar/massa-frente-a-milei-una-encuesta-revela-como-cambio-el-escenario-electoral-de-cara-al-2027/",
+     "dominio": "mediosrioja.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/una-encuesta-midio-como-se-reparte-entre-hombres-y-mujeres-la-intencion-de-voto-para-2027-aAwsQ6b1kaET",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/clarin/politica/nueva-encuesta-midio-12-politicos-top-reprobaron-podio-quedo-mujeres_0_3ENFMEgZYD.html",
+     "dominio": "qpaso.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21693/encuesta-nacional-tres-mujeres-lideran-un-ranking-con-todos-reprobados",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21684/milei-rumbo-a-2027-encuestas-adversas-y-tension-con-bullrich",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "ferraresi-malena-galmarini",
+   "titulo": "Ferraresi visitó a Malena Galmarini en Tigre",
+   "resumen": "El intendente de Almirante Brown, Jorge Ferraresi, visitó a Malena Galmarini en Tigre. Según InfoBAN, el encuentro se dio en medio de las tensiones entre el MDF y el Frente Renovador.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Jorge Ferraresi visitó a Malena Galmarini en Tigre en medio de las tensiones entre el MDF y el Frente Renovador",
+     "url": "https://www.infoban.com.ar/10/12/2026/jorge-ferraresi-visito-a-malena-galmarini-en-tigre-en-medio-de-las-tensiones-entre-el-mdf-y-el-frente-renovador/",
+     "fecha": "2026-12-10T11:36-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "galmarini-reglas-electorales",
+   "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales",
+   "resumen": "En Radio del Plata, Sebastián Galmarini criticó al Gobierno nacional por modificar las reglas electorales y afirmó que \"están tratando de hacer trampa\".",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Radio del Plata",
+     "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales: “Están tratando de hacer trampa”",
+     "url": "https://amdelplata.com/sebastian-galmarini-cuestiono-al-gobierno-por-cambiar-las-reglas-electorales-estan-tratando-de-hacer-trampa/",
+     "fecha": "2026-12-10T09:44-03:00",
+     "dominio": "amdelplata.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "barbaro-massa-presidente",
+   "titulo": "Misiones: Cacho Bárbaro trabajará para que Massa sea presidente",
+   "resumen": "Tras la visita de Sergio Massa a Misiones, Héctor \"Cacho\" Bárbaro aseguró a El Territorio que trabajará para que Massa sea presidente en 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Héctor Bárbaro"
+   ],
+   "principales": [
+    {
+     "medio": "El Territorio",
+     "titulo": "Cacho Bárbaro aseguró que trabajará para que Sergio Massa sea presidente en 2027",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/12/10/932313-cacho-barbaro-aseguro-que-trabajara-para-que-sergio-massa-sea-presidente-en-2027",
+     "fecha": "2026-12-10T12:04-03:00",
+     "dominio": "elterritorio.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "garate-presupuesto-2027",
+   "titulo": "Garate, a tres años de gestión: balance, Presupuesto 2027 y cruce con la oposición",
+   "resumen": "El intendente de Tres Arroyos, Pablo Garate, hizo en LU24 un balance de sus tres años de gestión, reclamó diálogo a la oposición y dijo que hoy no sabe si irá por la reelección. La Voz del Pueblo informó sobre un cruce con la oposición por la reunión sobre el Presupuesto 2027.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "titulo": "Garate a tres años de asumir: “Hoy no sé si voy por la reelección”",
+     "url": "https://www.lu24.com.ar/locales/garate-a-tres-anos-de-asumir-hoy-no-se-si-voy-por-la-reeleccion",
+     "fecha": "2026-12-10T09:51-03:00",
+     "dominio": "lu24.com.ar"
+    },
+    {
+     "medio": "La Voz del Pueblo",
+     "titulo": "Cruce entre Garate y la oposición por la reunión del Presupuesto 2027",
+     "url": "https://www.lavozdelpueblo.com.ar/cruce-entre-garate-y-la-oposicion-por-la-reunion-del-presupuesto-2027",
+     "fecha": "2026-12-10T08:50-03:00",
+     "dominio": "lavozdelpueblo.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "url": "https://www.lu24.com.ar/locales/audio-pablo-garate-hizo-un-balance-de-sus-tres-anos-de-gestion-obras-proyectos-y",
+     "dominio": "lu24.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T13:34-03:00"
+  },
+  {
+   "id": "michel-paises-bajos",
+   "titulo": "Guillermo Michel se reunió con el embajador de Países Bajos",
+   "resumen": "El diputado Guillermo Michel se reunió con el embajador de los Países Bajos para avanzar en un programa de cooperación hídrica y prevención de inundaciones.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Máxima Online",
+     "titulo": "Michel se reunió con el embajador de Países Bajos por cooperación hídrica y prevención de inundaciones",
+     "url": "https://www.maximaonline.com.ar/politica/michel-se-reunio-con-el-embajador-de-paises-bajos-por-cooperacion-hidrica-y-prevencion-de-inundaciones.htm",
+     "fecha": "2026-12-10T08:56-03:00",
+     "dominio": "maximaonline.com.ar"
+    },
+    {
+     "medio": "La Pirámide",
+     "titulo": "Michel se reunió con el embajador de Países Bajos para avanzar en un programa de cooperación hídrica y prevención de inundaciones",
+     "url": "https://www.lapiramide.net/noticias/2026/12/10/368493-michel-se-reunio-con-el-embajador-de-paises-bajos-para-avanzar-en-un-programa-de-cooperacion-hidrica-y-prevencion-de-inundaciones",
+     "fecha": "2026-12-10T07:58-03:00",
+     "dominio": "lapiramide.net"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "eslaiman-premio-parlamentario",
+   "titulo": "Rubén Eslaiman ganó el Premio Parlamentario 2026",
+   "resumen": "El diputado bonaerense Rubén Eslaiman fue distinguido con el Premio Parlamentario 2026, según InfoBAN.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Rubén Eslaiman fue distinguido con el premio Parlamentario 2026",
+     "url": "https://www.infoban.com.ar/10/12/2026/ruben-eslaiman-fue-distinguido-con-el-premio-parlamentario-2026/",
+     "fecha": "2026-12-10T11:47-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "andreotti-aprobacion",
+   "titulo": "Andreotti, el intendente con mejor aprobación de gestión",
+   "resumen": "Diario Lo Nuestro informó que el intendente de San Fernando, Juan Andreotti, registra un 92% de aceptación popular.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Lo Nuestro",
+     "titulo": "El intendente Juan Andreotti con 92% de aceptación popular",
+     "url": "https://www.diariolonuestro.com.ar/single-post/el-intendente-juan-andreotti-con-92-de-aceptaci%C3%B3n-popular",
+     "fecha": "2026-12-10T11:31-03:00",
+     "dominio": "diariolonuestro.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T05:33-03:00"
+  },
+  {
+   "id": "avellaneda-china",
+   "titulo": "Un concejal de Avellaneda pidió una \"inserción inteligente\" de la Argentina en China",
+   "resumen": "Un concejal de Avellaneda planteó una \"inserción inteligente\" de la Argentina en China tras reunirse con Sergio Massa, según DangDai y Newsargenchina.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "DangDai",
+     "titulo": "Un concejal de Avellaneda pidió una \"inserción inteligente\" de Argentina en China tras reunirse con Massa",
+     "url": "https://dangdai.com.ar/2026/12/10/un-concejal-de-avellaneda-pidio-una-insercion-inteligente-de-argentina-en-china-tras-reunirse-con-massa/",
+     "fecha": "2026-12-10T07:28-03:00",
+     "dominio": "dangdai.com.ar"
+    },
+    {
+     "medio": "Newsargenchina",
+     "titulo": "Un concejal de Avellaneda pidió una \"inserción inteligente\" de Argentina en China",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVY0a2p0Uk9zUVh0dEZxOVF6RzZaWDhwMUpGRDJRSmpfcFFleFVlbEN2a1ZNUEJEY043NmRiVm05aWFndGJCOVF2UjBtZmRaQ3VlX0xfWnJQSklnYVJsVXRpWUlDX21idmJQaUdiaE1ITGs0SUFpYVJ2eER1d0NwZmg4ZkZmZUlSZ1JUcGM0a0xvZVNCM3NMdmJGSDlZaGtvajNvSkdLNUkwTktwOHg3cUJDY1rSAbQBQVVfeXFMT3FWNGtqdFJPc1FYdHRGcTlRekc2Wlg4cDFKRkQyUUpqX3BRZXhVZWxDdmtWTVBCRGNONzZkYlZtOWlhZ3RiQjlRdlIwbWZkWkN1ZV9MX1pyUEpJZ2FSbFV0aVlJQ19tYnZiUGlHYmhNSExrNElBaWFSdnhEdXdDcGZoOGZGZmVJUmdSVHBjNGtMb2VTQjNzTHZiRkg5WWhrb2ozb0pHSzVJME5LcDh4N3FCQ2Na?oc=5",
+     "fecha": "2026-12-10T08:36-03:00",
+     "dominio": "newsargenchina.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "avellaneda-massa-unidad",
+   "titulo": "Avellaneda: el FR define a Massa como garante de la unidad",
+   "resumen": "Desde el Frente Renovador de Avellaneda aseguraron que Sergio Massa es el garante de la unidad, según Diario Conurbano.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Conurbano",
+     "titulo": "Avellaneda: desde el Frente Renovador aseguran que Massa «es el garante de la unidad»",
+     "url": "https://diarioconurbano.com.ar/principal/avellaneda-desde-el-frente-renovador-aseguran-que-massa-es-el-garante-de-la-unidad/",
+     "fecha": "2026-12-09T20:56-03:00",
+     "dominio": "diarioconurbano.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/felipemromeroo/status/2131041203110211607",
+   "autor": "@felipemromeroo",
+   "nota": "Sobre seguridad: prevención y represión del delito.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2131012998873412028",
+   "autor": "@marinadorotea",
+   "nota": "Balance de los tres años del gobierno de Milei.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2130832715259994170",
+   "autor": "@SebasGalmarini",
+   "nota": "Crítica a los economistas dolarizadores.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2130826686241366321",
+   "autor": "@marinadorotea",
+   "nota": "Explica por qué el Frente Renovador defiende el límite de dos mandatos para los intendentes bonaerenses.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2130813363265454127",
+   "autor": "@marinadorotea",
+   "nota": "",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2130798133089112358",
+   "autor": "@RubenEslaiman",
+   "nota": "Ratifica la posición del FR sobre los límites a las reelecciones indefinidas.",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2130779489516875871",
+   "autor": "@felipemromeroo",
+   "nota": "Cuestiona la prioridad de las reelecciones.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2130764436033958053",
+   "autor": "@MichelGuilleOK",
+   "nota": "Reunión con el embajador de los Países Bajos.",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2130705268359024994",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cuestiona haber tenido que pedir permiso a un gendarme para entrar al Congreso.",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2130699227592364209",
+   "autor": "@DiegoGiuliano",
+   "nota": "Críticas al extractivismo.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "Bc8ntw2SPVQ",
+   "titulo": "Diego Giuliano, Dip. Nac.: trenes, escuela de oficios, gobernación, y más. Todo en Radiofonica 100.7",
+   "canal": "Radiofonica100.7",
+   "fecha_txt": "hace 57 min",
+   "duracion": "35:14",
+   "url": "https://www.youtube.com/watch?v=Bc8ntw2SPVQ",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "3afbW4mXjXY",
+   "titulo": "\"Al peronismo lo conduce el que gana las elecciones\" | Sebastián Galmarini en A las 7 AM",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 2 h",
+   "duracion": "22:13",
+   "url": "https://www.youtube.com/watch?v=3afbW4mXjXY",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "ri_qen2VwrM",
+   "titulo": "JULIO SCIASCIO   CONCEJAL F  RENOVADOR - EL DEBATE POR LAS TASAS Y EL PRESUPUESTO",
+   "canal": "Bragado TV",
+   "fecha_txt": "hace 10 h",
+   "duracion": "8:59",
+   "url": "https://www.youtube.com/watch?v=ri_qen2VwrM",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "yerbI6laMYQ",
+   "titulo": "\"Deben dar tan mal los números que el tema es terminar con las PASO\" Diego Giuliano a Lucas Mella",
+   "canal": "Radio10",
+   "fecha_txt": "hace 2 h",
+   "duracion": "16:52",
+   "url": "https://www.youtube.com/watch?v=yerbI6laMYQ",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "youtube": "RmNjkIvXB84",
+   "titulo": "Sergio Uñac rompe el silencio: Su relación con Cristina Kirchner, Kicillof y Massa",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 53 min",
+   "duracion": "16:36",
+   "url": "https://www.youtube.com/watch?v=RmNjkIvXB84",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "youtube": "8rCibYBWBFM",
+   "titulo": "\"Es Kicillof o Massa\": Grabois DETALLA la diferencias del PERONISMO | Reynaldo Sietecase",
+   "canal": "AHORA PLAY y Reynaldo Sietecase - Rey7KC",
+   "fecha_txt": "hace 5 h",
+   "duracion": "1:23:45",
+   "url": "https://www.youtube.com/watch?v=8rCibYBWBFM",
+   "vigente_desde": "2026-12-09T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 116,
+  "medios": 90,
+  "temas": 12
+ }
+}
