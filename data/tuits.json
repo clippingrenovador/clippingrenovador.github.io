@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T15:47-03:00",
- "total": 55,
+ "generado": "2026-12-10T17:47-03:00",
+ "total": 50,
  "tuits": [
   {
    "id": "2130771970606411819",
@@ -25,6 +25,11 @@
      "medio": "Ambito",
      "titulo": "Reelecciones indefinidas: el Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como \"prioridad\"",
      "nota_id": "58c41c082b47"
+    },
+    {
+     "medio": "La Nota San Juan",
+     "titulo": "El Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como prioridad",
+     "nota_id": "03914beea096"
     },
     {
      "medio": "La Nota San Juan",
@@ -934,76 +939,6 @@
      "medio": "Letra P",
      "titulo": "Sergio Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
      "nota_id": "b0429399e191"
-    }
-   ]
-  },
-  {
-   "id": "2128434008992206925",
-   "usuario": "passalacquaok",
-   "visto": "2026-12-03T17:25-03:00",
-   "url": "https://twitter.com/passalacquaok/status/2128434008992206925",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Sergio Massa desembarcó en Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
-     "nota_id": "7879ff78a9ee"
-    },
-    {
-     "medio": "DataClave",
-     "titulo": "Massa viajó a Misiones, se reunió con Passalacqua y mantuvo un encuentro con yerbateros",
-     "nota_id": "51d6854eeafe"
-    }
-   ]
-  },
-  {
-   "id": "2128475308999201000",
-   "usuario": "manujove",
-   "visto": "2026-12-03T17:25-03:00",
-   "url": "https://twitter.com/manujove/status/2128475308999201000",
-   "citado_en": [
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "Crecen las críticas a Milei por difundir un video con ataques a periodistas",
-     "nota_id": "52816654896d"
-    }
-   ]
-  },
-  {
-   "id": "2128412635788173694",
-   "usuario": "martin_caparros",
-   "visto": "2026-12-03T17:25-03:00",
-   "url": "https://twitter.com/martin_caparros/status/2128412635788173694",
-   "citado_en": [
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "Crecen las críticas a Milei por difundir un video con ataques a periodistas",
-     "nota_id": "52816654896d"
-    }
-   ]
-  },
-  {
-   "id": "881503147168071680",
-   "usuario": "realDonaldTrump",
-   "visto": "2026-12-03T17:25-03:00",
-   "url": "https://twitter.com/realDonaldTrump/status/881503147168071680",
-   "citado_en": [
-    {
-     "medio": "EL PAÍS Uruguay",
-     "titulo": "Vestido como el Capitán América y dentro de un ascensor: Milei difunde video con IA donde agrede a periodistas",
-     "nota_id": "e075f3744366"
-    }
-   ]
-  },
-  {
-   "id": "2128209994373804232",
-   "usuario": "maxiferraro",
-   "visto": "2026-12-03T17:25-03:00",
-   "url": "https://twitter.com/maxiferraro/status/2128209994373804232",
-   "citado_en": [
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "La letra chica de biocombustibles: el Pro cedió y la Magistratura entró en juego",
-     "nota_id": "37cd744a29c3"
     }
    ]
   }
