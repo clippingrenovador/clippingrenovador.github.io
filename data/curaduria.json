@@ -1,211 +1,67 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {
-      "texto": "Según La Política Online, el FMI advirtió al presidente Javier Milei que no repita la recompra de bonos que realizó Sergio Massa.",
-      "fuentes": [
-        "2ab40a473165"
-      ]
-    },
-    {
-      "texto": "Infozona informó que el homenaje a Raúl Alfonsín en Chascomús, del que participará Sergio Massa, tendrá repercusión nacional y pondrá el foco en la interna del PJ.",
-      "fuentes": [
-        "03466bd9c731",
-        "c9972ce8a690"
-      ]
-    },
-    {
-      "texto": "Según Cityenlinea, el peronismo bonaerense comenzó a ordenar la sucesión del gobernador Axel Kicillof de cara a las elecciones de 2027.",
-      "fuentes": [
-        "b2f59b15da1a"
-      ]
-    },
-    {
-      "texto": "InfoBAN y Redacción Norte informaron que una encuesta ubica en el 92% la aprobación de la gestión del intendente de San Fernando, Juan Andreotti.",
-      "fuentes": [
-        "b7bd402f7e52",
-        "8ebc35a3ea1b"
-      ]
-    }
+    {"texto": "Según Perfil, el intendente de Chascomús descartó que el homenaje a Raúl Alfonsín con Sergio Massa sea una continuación del encuentro de San Fernando y confirmó que el gobernador Axel Kicillof enviará un saludo virtual.", "fuentes": ["2632d5b07b92", "c192d6d3bbdf"]},
+    {"texto": "Distintos medios replicaron la advertencia del FMI al Gobierno sobre la recompra de bonos que realizó Sergio Massa como ministro de Economía.", "fuentes": ["2ab40a473165", "1754163619b5", "8a042fc916e1"]},
+    {"texto": "El senador bonaerense Mario Ishii presentó un proyecto para eliminar el límite a los mandatos de los intendentes, y el Senado provincial comenzó a analizar la iniciativa.", "fuentes": ["6c83c2360948", "3972bd448c84", "dd608d31d191"]},
+    {"texto": "El diputado bonaerense Rubén Eslaiman obtuvo el Premio Parlamentario 2026 por su labor legislativa.", "fuentes": ["b8394962380a", "c1aaa5dc6f36"]}
   ],
   "retirar": [],
   "temas": [
-    {
-      "id": "fmi-recompra-bonos-massa",
-      "titulo": "El FMI le advirtió a Milei que no repita la recompra de bonos de Massa",
-      "resumen": "La Política Online informó que el FMI le advirtió al presidente Javier Milei que no haga la recompra de bonos que realizó Sergio Massa como ministro de Economía.",
-      "tono": "negativo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "2ab40a473165"
-      ],
-      "otras": []
-    },
-    {
-      "id": "massa-chascomus-alfonsin",
-      "titulo": "Chascomús: Massa participará el jueves del homenaje a Raúl Alfonsín",
-      "resumen": "Sergio Massa estará el jueves en Chascomús para el homenaje a Raúl Alfonsín, según Infozona, que señaló que el acto tendrá repercusión nacional y pondrá el foco en la interna del PJ. Infobae informó que el municipio realizará una visita guiada en la casa del expresidente y la proyecta como museo.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa",
-        "Javier Gastón"
-      ],
-      "principales": [
-        "03466bd9c731",
-        "c9972ce8a690",
-        "4d502c60dc9d"
-      ],
-      "otras": [
-        "7cf6c17a0bc4",
-        "3f69d50da247",
-        "4c17f6f57fa3",
-        "340e7e332da9",
-        "9a0402fd2bed"
-      ]
-    },
-    {
-      "id": "sucesion-kicillof-2027",
-      "titulo": "El peronismo bonaerense empieza a ordenar la sucesión de Kicillof",
-      "resumen": "Cityenlinea informó que el peronismo bonaerense comenzó a ordenar la sucesión del gobernador Axel Kicillof hacia las elecciones de 2027. La nota menciona a dirigentes del Frente Renovador.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sebastián Galmarini",
-        "Cecilia Moreau",
-        "Javier Gastón"
-      ],
-      "principales": [
-        "b2f59b15da1a"
-      ],
-      "otras": []
-    },
-    {
-      "id": "andreotti-aprobacion",
-      "titulo": "Andreotti, el intendente con mejor aprobación de gestión según InfoBAN",
-      "resumen": "InfoBAN informó que Juan Andreotti tiene un 92% de aprobación de gestión y que es el intendente más valorado. Redacción Norte difundió la misma encuesta sobre la gestión en San Fernando.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "b7bd402f7e52",
-        "8ebc35a3ea1b"
-      ],
-      "otras": []
-    },
-    {
-      "id": "milei-estrategia-2027-massa",
-      "titulo": "La estrategia de Milei para 2027 y la mirada sobre Massa y Kicillof",
-      "resumen": "Según Cholila Online, Javier Milei prefiere enfrentar a Sergio Massa antes que a Axel Kicillof. TN informó que la Casa Rosada mira con preocupación una eventual unidad del peronismo detrás de Kicillof. El Intransigente publicó un análisis de Cristián Buttié sobre Milei frente a Massa y Kicillof.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "f836e2ce12c3",
-        "174494a5f70f",
-        "f58f0d0f2580"
-      ],
-      "otras": [
-        "dd79db7fc404",
-        "871913fc9400",
-        "cdf000ae3685"
-      ]
-    },
-    {
-      "id": "encuestas-2027-kicillof-massa",
-      "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y ventaja de LLA en otras mediciones",
-      "resumen": "Enterate Noticias difundió una encuesta reservada que ubica al peronismo por encima de Milei, aunque advierte que pierde si compite dividido; Minutouno también describió un escenario de empate técnico. Otras mediciones citadas por Mnews y Corrientes Hoy muestran a La Libertad Avanza al frente. Urgente24 informó que Goldman Sachs advierte sobre la disputa entre el peronismo y Milei.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "170ec651882b",
-        "2bb147440332",
-        "8a8ed52d894b"
-      ],
-      "otras": [
-        "c6baac445b35",
-        "6fe2da28411f",
-        "8d83d3f0e49a",
-        "84d92b8ac89d",
-        "32e798792826",
-        "db971d1502d2",
-        "8259977b275c"
-      ]
-    },
-    {
-      "id": "galmarini-choolf",
-      "titulo": "Sebastián Galmarini visitó un emprendimiento familiar en Villa Adelina",
-      "resumen": "Nuevo Norte Digital y Diario Lo Nuestro informaron que Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sebastián Galmarini"
-      ],
-      "principales": [
-        "2a8da7bcce1f",
-        "5250fe9ede83"
-      ],
-      "otras": []
-    },
-    {
-      "id": "garate-presupuesto-2027",
-      "titulo": "Pablo Garate convocó al diálogo por el Presupuesto 2027",
-      "resumen": "LU24 informó que Pablo Garate convocó al diálogo por el Presupuesto 2027, pero la mayoría de la oposición no asistió. Según el mismo medio, la oposición cuestionó la convocatoria y pidió reprogramar la reunión.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Pablo Garate"
-      ],
-      "principales": [
-        "03fe61233ba8",
-        "c0d6c230ccd4"
-      ],
-      "otras": []
-    },
-    {
-      "id": "fr-chubut-alianza",
-      "titulo": "El Frente Renovador suma aliados en Chubut para 2027",
-      "resumen": "El Diario de Madryn informó que el Frente Renovador suma aliados para 2027, y Diario Crónica, que el FR y Chubut Somos Todos ratificaron su alianza. LA17 informó que el PJ del Chubut avanza en el armado de un frente electoral y pide unidad para las elecciones del 21 de marzo.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "3a5d0a4cb541",
-        "b6b22dde76dd",
-        "9d36776e736d"
-      ],
-      "otras": []
-    }
+    {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa participa el jueves del homenaje a Raúl Alfonsín",
+     "resumen": "Sergio Massa estará el jueves en Chascomús para el homenaje a Raúl Alfonsín. Según Perfil, el intendente local descartó que el acto sea una continuación del encuentro de San Fernando y confirmó que el gobernador Axel Kicillof enviará un saludo virtual. NorteOnline señaló que Massa busca sumar a dirigentes radicales, mientras El Cronista informó que la familia Alfonsín entregó al municipio las llaves de la casa del expresidente.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["c192d6d3bbdf", "0b166c90f91a", "03466bd9c731"],
+     "otras": ["2632d5b07b92", "06ce7f449069", "bcaadbf3372b", "c9972ce8a690", "4d502c60dc9d", "7cf6c17a0bc4", "3f69d50da247", "4c17f6f57fa3", "340e7e332da9", "9a0402fd2bed"]},
+    {"id": "fmi-recompra-bonos-massa", "titulo": "El FMI le advirtió a Milei que no repita la recompra de bonos de Massa",
+     "resumen": "La Política Online informó que el FMI le advirtió al presidente Javier Milei que no haga la recompra de bonos que realizó Sergio Massa como ministro de Economía. Agencia NOVA, Del Sur Diario y TeleSol replicaron el cuestionamiento del organismo; Del Sur Diario señaló que la advertencia generó ruido en el mercado.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["2ab40a473165", "1754163619b5"],
+     "otras": ["8a042fc916e1", "3ddad219ac63"]},
+    {"id": "reeleccion-indefinida-intendentes", "titulo": "El Senado bonaerense analiza la reelección indefinida de intendentes",
+     "resumen": "Mario Ishii presentó en el Senado bonaerense un proyecto para eliminar el límite a los mandatos de los intendentes, según El Bonaerense y Clarín. InfoPlatense informó que la Cámara comenzó a analizar la iniciativa y la atribuyó al impulso de Axel Kicillof y Verónica Magario.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["dd608d31d191", "6c83c2360948", "3972bd448c84"],
+     "otras": []},
+    {"id": "eslaiman-premio-parlamentario", "titulo": "Rubén Eslaiman ganó el Premio Parlamentario 2026",
+     "resumen": "El diputado bonaerense Rubén Eslaiman recibió el Premio Parlamentario 2026 por su labor legislativa, según elconurbano.com.ar y La Noticia Web.",
+     "tono": "positivo", "dirigentes": ["Rubén Eslaiman"],
+     "principales": ["b8394962380a", "c1aaa5dc6f36"],
+     "otras": ["884fc64e9d6c"]},
+    {"id": "sucesion-kicillof-2027", "titulo": "El peronismo bonaerense empieza a ordenar la sucesión de Kicillof",
+     "resumen": "Cityenlinea y Política y Medios informaron que el peronismo bonaerense comenzó a ordenar la sucesión del gobernador Axel Kicillof hacia 2027. Según Política y Medios, todavía no hay candidaturas formales ni reglas acordadas.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["b2f59b15da1a", "4cfdf97cd85d"],
+     "otras": ["0b6f3988d677"]},
+    {"id": "encuestas-2027-kicillof-massa", "titulo": "Nuevas encuestas rumbo a 2027: empate técnico y ventaja de LLA en otras mediciones",
+     "resumen": "Enterate Noticias y La Nación difundieron una encuesta que ubica al peronismo en empate técnico con Milei, con la condición de competir unido. Infocielo publicó una medición nacional según la cual el peronismo crece si se aleja del kirchnerismo, mientras Mnews y Corrientes Hoy citaron encuestas con La Libertad Avanza al frente.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["170ec651882b", "2bb147440332", "f64433a240d5"],
+     "otras": ["8a8ed52d894b", "33327cfce653", "8f01ee16f278", "c6baac445b35", "6fe2da28411f", "8d83d3f0e49a", "84d92b8ac89d", "32e798792826", "db971d1502d2", "8259977b275c"]},
+    {"id": "garate-presupuesto-2027", "titulo": "Pablo Garate convocó al diálogo por el Presupuesto 2027",
+     "resumen": "El intendente de Tres Arroyos, Pablo Garate, convocó al diálogo por el Presupuesto 2027, pero la mayoría de la oposición no asistió, según LU24 y Provincia Noticias. Vía País informó que la oposición respondió a la convocatoria y LU24 indicó que pidió reprogramar la reunión.",
+     "tono": "mixto", "dirigentes": ["Pablo Garate"],
+     "principales": ["03fe61233ba8", "0588a6b4a052"],
+     "otras": ["c0d6c230ccd4", "8234f480e6c9", "e5ec2ed8fb28"]},
+    {"id": "galmarini-choolf", "titulo": "Sebastián Galmarini recorre pymes de San Isidro",
+     "resumen": "Sebastián Galmarini visitó Choolf, una pyme familiar de Villa Adelina, según Nuevo Norte Digital y Diario Lo Nuestro. La Noticia Web informó que recorre el entramado productivo de San Isidro con foco en las pymes.",
+     "tono": "positivo", "dirigentes": ["Sebastián Galmarini"],
+     "principales": ["d6d15ff4740e", "2a8da7bcce1f"],
+     "otras": ["5250fe9ede83"]},
+    {"id": "uatre-voytenco", "titulo": "Diputados nacionales respaldaron a Voytenco ante la intervención de la UATRE",
+     "resumen": "Diputados nacionales expresaron su respaldo a José Voytenco tras el fallo judicial contra la UATRE y frente al intento de intervención del gremio, según NewsDigitales y Mundo Gremial. Bichos de Campo informó que la CGT y el peronismo también se pronunciaron. Las notas mencionan a Cecilia Moreau.",
+     "tono": "neutro", "dirigentes": ["Cecilia Moreau"],
+     "principales": ["d8861837719d", "9c5a0d027d6c"],
+     "otras": ["ee90c7c5832c"]}
   ],
   "redes": [
-    {
-      "url": "https://x.com/SebasGalmarini/status/2130668821501669587",
-      "autor": "@SebasGalmarini",
-      "nota": "Sobre la situación de la industria audiovisual."
-    },
-    {
-      "url": "https://x.com/DiegoGiuliano/status/2130394482835157176",
-      "autor": "@DiegoGiuliano",
-      "nota": "Reclamo por el incendio en la sede del PJ de Rosario."
-    },
-    {
-      "url": "https://x.com/DiegoGiuliano/status/2130390579607675050",
-      "autor": "@DiegoGiuliano",
-      "nota": "Anticipó su candidatura a gobernador de Santa Fe."
-    }
+    {"url": "https://x.com/RubenEslaiman/status/2130798133089112358", "autor": "@RubenEslaiman", "nota": "Ratifica la posición del FR sobre los límites a las reelecciones indefinidas."},
+    {"url": "https://x.com/MichelGuilleOK/status/2130764436033958053", "autor": "@MichelGuilleOK", "nota": "Reunión con el embajador de los Países Bajos."},
+    {"url": "https://x.com/ceciliamoreauok/status/2130705268359024994", "autor": "@ceciliamoreauok", "nota": "Cuestiona haber tenido que pedir permiso a un gendarme para entrar al Congreso."},
+    {"url": "https://x.com/marinadorotea/status/2130813363265454127", "autor": "@marinadorotea"}
   ],
   "entrevistas": [
-    {
-      "video_id": "VjWqGjZAy1Y"
-    },
-    {
-      "video_id": "c_Q73C9Ku2o"
-    },
-    {
-      "video_id": "iIIpb5_FKcQ"
-    }
+    {"video_id": "RmNjkIvXB84"},
+    {"video_id": "8rCibYBWBFM"}
   ]
 }
