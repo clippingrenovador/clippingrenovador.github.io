@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-10T17:47-03:00",
- "total": 50,
+ "generado": "2026-12-10T19:40-03:00",
+ "total": 51,
  "tuits": [
+  {
+   "id": "2130733499069931888",
+   "usuario": "facundocottet",
+   "visto": "2026-12-10T19:40-03:00",
+   "url": "https://twitter.com/facundocottet/status/2130733499069931888",
+   "citado_en": [
+    {
+     "medio": "Noticias Urbanas",
+     "titulo": "Kicillof presiona para discutir las reelecciones indefinidas",
+     "nota_id": "0a490b8c8ed3"
+    }
+   ]
+  },
   {
    "id": "2130771970606411819",
    "usuario": "clarincom",

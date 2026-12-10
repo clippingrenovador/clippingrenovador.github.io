@@ -1,9 +1,164 @@
 {
- "generado": "2026-12-10T17:48-03:00",
- "total": 664,
- "nuevas_ultima_corrida": 36,
+ "generado": "2026-12-10T19:41-03:00",
+ "total": 647,
+ "nuevas_ultima_corrida": 41,
  "errores": [],
  "notas": [
+  {
+   "id": "2ca67774ab64",
+   "titulo": "Por su labor legislativa durante este año, Rubén Eslaiman fue distinguido con el Premio Parlamentario",
+   "medio": "SM Noticias",
+   "medio_url": "https://www.smnoticias.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa1BUanFkU2hrWlIzQzVGaVZpUlNGRmVnUXNTTUJGRTl5Y3RLZkZxU1lERzNJWDJ3cnNMTFpCTHp0V1huclF2eFp4T2RvcUJqb1EyMQ?oc=5",
+   "fecha": "2026-12-10T19:29-03:00",
+   "busquedas": [
+    "encuesta \"Frente Renovador\"",
+    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.smnoticias.com/noticias/292726",
+   "revisada": true
+  },
+  {
+   "id": "fe107d739b6c",
+   "titulo": "Massa se sumó al homenaje a Alfonsín en Chascomús junto a dirigentes del peronismo y el radicalismo",
+   "medio": "Infocielo",
+   "medio_url": "https://www.infocielo.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnM1amI0ZkpDYWI2QnNENDVjbjY3M2h2UUh5akJiNmxKZmNaMGFqWmd3dXIwTF9hMWpoYS15NWs2amtoWm9Jb2hPZ1JMUE5scG9CQzl6OE52bXZkWHQ5aHlQc2xRQWROUDY1Y1g1c2d3N09GZHpvYkVkQWc2TmFxN1hwU2FhNzg5bWlLNDRjY2x5aUl2a3FSTFF2T25fUVk4ZVUwcWlheVFsMHUzX1YwdEE3QldKVlpUWmZuM0hyYkhmQXRVdkJyT3NvV3o4Q3gweTFkSUd1Rm1IMV9yY2c?oc=5",
+   "fecha": "2026-12-10T19:27-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Cecilia Moreau\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:38-03:00",
+   "url_original": "https://www.infocielo.com/politica-y-economia/massa-se-sumo-al-homenaje-a-alfonsin-en-chascomus-junto-a-dirigentes-del-peronismo-y-el-radicalismo",
+   "revisada": true
+  },
+  {
+   "id": "bfe152e63ace",
+   "titulo": "Massa y dirigentes de distintos espacios confluyeron en Chascomús para homenajear a Alfonsín",
+   "medio": "ANDigital",
+   "medio_url": "https://andigital.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnlucGVMQzkzZ1hiR1FXdEU2cmYwQ2dIM242NkFZN1FQMWx1SlZWbUJRUGExV3Y0dUxiWDhJWS11NUJjdGdUMTZSN3RIN0lMRjRNaG44NFJoSTExd3Q3T2Vxd1pXZU5tTlNJeDFTalZ0WnRSdEgxeHpOMmV1SGM2RTRIUFVKUFlBcjRBeWxPcU5rVGZTaGp6cVBvZzh5c251cVVnaGJtQUlYWHpKLVFYU0JER3RMdmJ4dktXa1VPZ3QxY1c2SDJHV253?oc=5",
+   "fecha": "2026-12-10T19:14-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:38-03:00",
+   "url_original": "https://andigital.com.ar/nota/145512/massa-y-dirigentes-de-distintos-espacios-confluyeron-en-chascomus-para-homenajear-a-alfonsin/",
+   "revisada": true
+  },
+  {
+   "id": "04b76fff40b0",
+   "titulo": "Massa compartió una foto de unidad con dirigentes del peronismo y el radicalismo en el homenaje a Alfonsín",
+   "medio": "Zona Norte Diario Online",
+   "medio_url": "https://www.zonanortediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd3VyR2dFdURZNndxbVQwQWlDcnYySmxNOWtSZ3V3NGNJTEhUdGlST01fVmphQXhSdF85RmFkVlg3T0MwNU1ZZnpfcUpnLWhLOUdGVU5UbGszVkgzVlFlYk02NVF0TjJWdFUzNWR6dEtxakZVczdlYXVPYkhvQ1FhNEtEaTFCaHhFbGowUlV3UGhQWGZ0YUxJQWV0VTVkcmlsdVM1OTgxMm1TZTNXRE81THFENW5IOWJXTEl2S0x1RUYzT1AtN0YxSmVhS0VFVmhrMVVsbXA1TnhSalBud1drUWVSOGg5eHIz?oc=5",
+   "fecha": "2026-12-10T19:11-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Cecilia Moreau\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:38-03:00",
+   "url_original": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
+   "revisada": true
+  },
+  {
+   "id": "0c4e7af3dbd3",
+   "titulo": "Reelecciones indefinidas: Unos 80 intendentes bonaerenses podrían volver a competir si prospera el proyecto de Kicillof",
+   "medio": "LA17",
+   "medio_url": "https://lu17.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWUNsaUNIWkZFWFNLRDR6RFBUcVZVUi1WTU16UjdjM1BPb3U5SUs5NEg3ZWdQM3FtOFU1OHYydHI3NjB1RVRycUp0MWh0SHQ5Yk1kbEdOb1YtWjl6VHVxcDI4dDMwSmdYZUN0bUR2VEg5NlZlRXZvM3JYRUt4SzctZFV6RFNSRklETVA5MVVDX2ZiT25PRUJYR1gwVlI1R05qbWpUcU5obndFRDZYVGpWUTdCa3hYV2poc1BnQzB3YmRTSUhvbG5XTFFwbWpGYzQ?oc=5",
+   "fecha": "2026-12-10T18:52-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "massismo"
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://lu17.com/contenido/161268/reelecciones-indefinidas-unos-80-intendentes-bonaerenses-podrian-volver-a-competir-si-prospera-el-pr",
+   "revisada": true
+  },
+  {
+   "id": "fd83b060fdc3",
+   "titulo": "El kicillofismo busca habilitar la reelección indefinida de unos 80 intendentes bonaerenses",
+   "medio": "elcomercioonline.com.ar",
+   "medio_url": "https://www.elcomercioonline.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQalRnTVhvaHpyUmg2RUlLbm5URXhXNGxYS1NmOHY5RnI2WnlzV3RwaTc3T29vU2txY1ZMaE1PY0poUUhoQ2JoQVIzcHRialpKZmVsQVdmaDloM09nOEdJRUpROTk5bDhnZWFGM1VwN3BKY3lSYjVaa1BKSHBaOV9DdG9rbWE1aXJibWk2RHJfT3VjbWFCSkNqejZ5ZF9wTlY4RWJYMEdORDQ4UV9sWkVvYmM1VE5RdGZqQlczOWhza3NWbjVXWHJzWEVYMG9vR00ycmJfaGN4VXdlMWc1RlVEYlV4YVhMZw?oc=5",
+   "fecha": "2026-12-10T18:13-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.elcomercioonline.com.ar/articulos/60109354-El-kicillofismo-busca-habilitar-la-reeleccion-indefinida-de-unos-80-intendentes-bonaerenses.html",
+   "revisada": true
+  },
+  {
+   "id": "f7e73cc9b891",
+   "titulo": "Kicillof espera que La Cámpora vote las reelecciones indefinidas para abrir un diálogo con Cristina",
+   "medio": "La Política Online",
+   "medio_url": "https://www.lapoliticaonline.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRm10OVlYSnQ0ejZxZzFlcGprMWtpQVpQZGdxbFFTcUt1TEJZTGRYRXlJaUN2M042VGxHYWlORENobGxwX2VkUHZhNG4yRlM5SklINDlrQ0RhSzdMdHh2NXZTTklsdkdNNmxRaW51Qk9sMWlNYjBJU1RxU3VycDJvclJZTzlTYkxhNHR3QlQzREF4dXV2SW54SzJGeF84bW9RN2tVVmpick54VVc4RVU1ZmY4WG1aN2plRUFxaVNEUXp2bWlxeEtuNGo2WXRoNFZfTVc1OU9nX1FHdW_SAdwBQVVfeXFMTk9BY0JhMVlhNlBvUDhzUjJmOWxPUUZULUlaaVM3RERXNmRVMjVNRG5vQ3pZTFdJeHpZdkY3RGlwdV85dTZfSHlMWlFZMnpJbTdIOUItQjV2TDNOa3g1QXh6RmxMZC0tTnFUdHoydkVTNXNZQkRIOHFGUTg0bHpsakNPZlRMMTZQcXREdk1yenFnZi03V2Y3Y2lrOGFGZ3gwNW1MS2ZyY3daZXlDSzJjdnRmSkNFbVc3cnMwb2EzVzhNTDVJYS1WbWk5V2NPbTNJQXdKVnJBc2J0TzdBVQ?oc=5",
+   "fecha": "2026-12-10T18:11-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-10T19:38-03:00",
+   "url_original": "https://www.lapoliticaonline.com/provincia/kicillof-espera-que-la-campora-vote-las-reelecciones-indefinidas-para-abrir-un-dialogo-con-cristina/",
+   "revisada": true
+  },
+  {
+   "id": "fb69749eabd1",
+   "titulo": "Kicillof impulsa volver a las reelecciones indefinidas",
+   "medio": "Diario El Norte - San Nicolás",
+   "medio_url": "https://diarioelnorte.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2szb3pwcFo5cWVqZ3BCckdSQVJXMHdycDBkWWlxYU10S0JTamc4dlVPN2U5VTRLUVpFTjlELWVlTkdOVUE4Q25NMU51MC16VDB2eDFNLXhOaUpjUnRENzdnSVdPUnlwbk9BWFp3ZDZZd3pDU1VjcVYtRFR3elhhZGdQcGFqODdNRUVWWg?oc=5",
+   "fecha": "2026-12-10T18:03-03:00",
+   "busquedas": [
+    "massismo"
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://diarioelnorte.com.ar/kicillof-impulsa-volver-a-las-reelecciones-indefinidas/",
+   "revisada": true
+  },
+  {
+   "id": "381c8c6c5f34",
+   "titulo": "Con un homenaje a Raúl Alfonsín, el peronismo busca mostrar una foto de apertura al radicalismo",
+   "medio": "TN",
+   "medio_url": "https://tn.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR3BhYWZwV0F1elZwdFM1LUlLbzNiYXV6ZnJ2Ujlreks3OHlFOHhtMUw3OU83TnVyRWxWcnJyakdYT1B2NklIa2M0dTZTQnhERmo4d2M0Sk9WTW1UQWp5c3pNeVoyTmtKZGYyWnFlVnJwN19CWEZnWnB6a1RCdW5PS3FEazVFWjRVYlBHX1dCcVlOME5aLWhzVEJJWXk3dmRLQWFMMGNzRkN3Nnh4bzM3Um5TYUlzTkVLb0FDMW9LZFNZWXVGdTBXa3VLNEZCUdIB4gFBVV95cUxOVjhMdzVUYUFKeUl4VlJ2OXdsWHFMRzRkZXJTYk52ZWk0elZNVkI3YV9XMmxZRGd1THBnSkh4anpHb2J6Q0VncDdrTDEybUV1X3dURTRsVkF6cnp6cndKaGk5ZnhGRDNYalVxZm9pSGxlbk5rN2J3ZXJrUWdEOWdYMUcyYWRJTXZZaW9Sb3lLWUNyV3ZLdVJjSVlRLWdEZ2hDdjcyZUQ4czlmd3RrTm9OdDNFXy1wOExGNjhmaGFZOFMwU0s0dXdzM25VZ2hvUWIzU2VhUGVlVGJtcklxLWF3N0xR?oc=5",
+   "fecha": "2026-12-10T17:56-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://tn.com.ar/politica/2026/12/10/con-un-homenaje-a-raul-alfonsin-el-peronismo-busca-mostrar-una-foto-de-apertura-al-radicalismo/",
+   "revisada": true
+  },
+  {
+   "id": "0a490b8c8ed3",
+   "titulo": "Kicillof presiona para discutir las reelecciones indefinidas",
+   "medio": "Noticias Urbanas",
+   "medio_url": "https://www.noticiasurbanas.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmdLdnN6NGdGZGpqVURaRm0yWThiRHZxT0g1ZXVxekk4YV9EbXlXN0tHNzh6cVZPWjl2MHZBWFp4eDhiUHJzck56cWpuSFdEVTJUeDlZNDhHQTMtSW1VZXhUVTlVblBScjlwM3cybkRLSFZrM3pQREdSZi1uZXRndm53ZEdtb1NuSWkzTnlReTctWGlibE43bm52SQ?oc=5",
+   "fecha": "2026-12-10T17:45-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.noticiasurbanas.com.ar/kicillof-presiona-para-discutir-las-reelecciones-indefinidas",
+   "revisada": true
+  },
   {
    "id": "407de62bc01a",
    "titulo": "El kicillofismo presentó un proyecto para habilitar las reelecciones indefinidas de intendentes",
@@ -113,7 +268,8 @@
    "busquedas": [
     "\"Frente Renovador\"",
     "massismo",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Sebastián Galmarini\""
    ],
    "visto": "2026-12-10T17:45-03:00",
    "url_original": "https://www.dataclave.com.ar/poder/massismo-busca-una-postal-de-un-frente-anti-milei-desde--km-0-de-la-democracia--y-otro-sector-saca-la-carta-de-la-doctrina_a6b1983c555fdf4255b9afc1d",
@@ -145,6 +301,20 @@
    ],
    "visto": "2026-12-10T17:45-03:00",
    "url_original": "https://lavozdemisiones.com/prensa-institucional/nunez-denuncio-que-la-legislatura-funciona-como-una-escribania-del-ejecutivo",
+   "revisada": true
+  },
+  {
+   "id": "284796556313",
+   "titulo": "Guillermo Michel asumió en el Consejo de la Magistratura de la Nación",
+   "medio": "Uno Entre Rios",
+   "medio_url": "https://www.unoentrerios.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObkpzbURpZ2paaUxKaUZyNHR3RG00ekJMb3NaZHk0MFFjdndUWEdoOUtYWmhhbzdYY3ZWRHBxOW8teWxyZk1xVEFrWGtURnRRV3F6bl9tTVpxMjdvQVJsQWtHN2hkdWxzNjFqaEkwUngydUxaVXZmZkkwVGNYY0owQ0l6Vm1mNWVHTC1lRTJpQnJfZUg3M2dxZ2RfcTZoeVhVR0xVcXFsUzR5UXotX2RoQkVWM0dxZ9IBuwFBVV95cUxOY0k1a1lfOVlZTi1QY0Z5ZEhCZTNKOVhqNUlNemxRZE5zM1k2WGx1VUx6bUs1dkdVUXktNkF2d0FtdHRwdXFyU01YeHR6OG9zZVZMUGVWOG9wcHh5V0hVUUU3VjQ5Ymdja2ZuTXQ3c1pSWFpGSVlfRm1UczRoTVNLX3U5b1kzajNoU0ZLaVF3c2JUWHpyRHNHbndDVkROM3A3ZmxpZDhQQ2dEUkRVQi1wU1ptdFduTElabndZ?oc=5",
+   "fecha": "2026-12-10T15:32-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.unoentrerios.com.ar/el-pais/guillermo-michel-asumio-el-consejo-la-magistratura-la-nacion-n10296862.html",
    "revisada": true
   },
   {
@@ -257,6 +427,34 @@
    ],
    "visto": "2026-12-10T15:46-03:00",
    "url_original": "https://periodicotribuna.com.ar/dos-posibles-escenarios-electorales-con-la-unidad-como-capital-politico/",
+   "revisada": true
+  },
+  {
+   "id": "b840b5cc83ec",
+   "titulo": "Moreno celebrará el 86° aniversario de La Reja",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczU2cFlnTDFDVHF1SmY0ZGtBUl8yWkloYUl4NV9aQzNKUXFCQURYQjUzU1lQZ3R4MXFnN0lJQUVFWWJWcGk5bG05bXl1VWFMZlNFNW1wYjBKbW9KMUxHVU1aTEx1dzZZdXdPeHpHbTRfX3ItTmJZN2JkbTVlOVpLbERjVU9WVGVSelF1Ng?oc=5",
+   "fecha": "2026-12-10T14:13-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.infoban.com.ar/10/12/2026/moreno-celebrara-el-86-aniversario-de-la-reja/",
+   "revisada": true
+  },
+  {
+   "id": "921c373f93ad",
+   "titulo": "Reelecciones indefinidas: Ishii presentó un proyecto por el \"derecho humano\" al voto",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW00aE1kT1RuT3hpeVNUNmZlSktZV0gwYjh0UW9IRmJYd2tDWWFkRTFWYWRzQTdSV1h2Wndra2lpQ1owaWtqSEdOZmFhYW0xMTJqUzBnREFRelQxa2VIb2ZNNWVid2FiTWp6NU9wNFJpb1VIakJ2bWluZzdwN25LYS1vTWMtTm93VjVYS2Q3WGs1VTVGS1JGem82NWxTcnBxMTRWYjR5UFdrcWkyc1ZaSkpZRHJNd1hxemJfYw?oc=5",
+   "fecha": "2026-12-10T14:07-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://www.infoban.com.ar/10/12/2026/reelecciones-indefinidas-ishii-presento-un-proyecto-por-el-derecho-humano-al-voto/",
    "revisada": true
   },
   {
@@ -545,7 +743,8 @@
    "fecha": "2026-12-10T11:20-03:00",
    "busquedas": [
     "\"Sergio Massa\"",
-    "\"Sebastián Galmarini\""
+    "\"Sebastián Galmarini\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-10T17:45-03:00",
    "url_original": "https://laletrachica.com.ar/nota/27107/el-sillon-de-dardo-rocha-entra-en-disputa-el-peronismo-empieza-a-mostrar-sus-cartas/",
@@ -703,6 +902,20 @@
    "revisada": true
   },
   {
+   "id": "363ffb69303e",
+   "titulo": "Trabajadores del Garrahan protestan contra Lugones y marchan al Ministerio de Salud",
+   "medio": "Radio del Plata",
+   "medio_url": "https://amdelplata.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUERTc1pmSW1VbS13WkdGR0JNZjFwdzJFUXNnRVVMd19wUHVOSHdpZnhFQk91azhCazYtZHA4VlRYVjFiaXZUR0Q5UzBoOXZBc0NIcUl1YjVrYXFuLWdKZmZhUkZtOXJnNjRBMFpmdVB4OXVjSWV6eXpPTUhlci10ODVkTXpLOTdRelh6dkhZdkx1RnI0WWgtQW54SzNFRVZzb0hCUi0xVW5teDA?oc=5",
+   "fecha": "2026-12-10T10:15-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://amdelplata.com/trabajadores-del-garrahan-protestan-contra-lugones-y-marchan-al-ministerio-de-salud/",
+   "revisada": true
+  },
+  {
    "id": "22ad45d8de6c",
    "titulo": "Massa frente a Milei: una encuesta revela cómo cambió el escenario electoral de cara al 2027",
    "medio": "Medios Rioja",
@@ -820,6 +1033,20 @@
    ],
    "visto": "2026-12-10T09:55-03:00",
    "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
+   "revisada": true
+  },
+  {
+   "id": "6330a7a3a770",
+   "titulo": "Faustino Oro está a un paso de convertirse en el campeón argentino de ajedrez más joven de la historia",
+   "medio": "Radio del Plata",
+   "medio_url": "https://amdelplata.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeC1ibl9sZ2Q4TXpJSEQwbUhvZUJHb1NyNThhcDhEZ0t4MEwzQUtlMVpudExGOGlxSHQ4eGNfSHVDNFB6TV8zWFVLdDhaOEVwNzJkZjRMSXlTWHBLZ01JLTA4Q1BOalZYbXNDMmhlTEhlWlJ5OVFaYUlYOVBvMzhEc0FMWjkteEMzU2dyLTkweElQck85eHg2Y1U2SzBTdnZCdXJCN1BRTVMweER6eWE4WHM1Qm0yRFp0b0RUTUR1WUZmdndl?oc=5",
+   "fecha": "2026-12-10T09:27-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-10T19:39-03:00",
+   "url_original": "https://amdelplata.com/faustino-oro-esta-a-un-paso-de-convertirse-en-el-campeon-argentino-de-ajedrez-mas-joven-de-la-historia/",
    "revisada": true
   },
   {
@@ -1255,6 +1482,20 @@
    ],
    "visto": "2026-12-10T01:01-03:00",
    "url_original": "https://radiocataratas.com/2026/12/09/exgobernadores-invitados-a-la-sesion-que-elige-las-autoridades-de-la-legislatura/",
+   "revisada": true
+  },
+  {
+   "id": "958e08dca34f",
+   "titulo": "Homenaje a Alfonsín en Chascomús: dirigentes de distintos espacios celebraron los 43 años de democracia",
+   "medio": "Info del Estero",
+   "medio_url": "https://infodelestero.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTWwtXzZacXZ1SFgxWTR0RWp1MUhUY0pDSDAyVXdOM0lOc3g2RWhoZ3hiY2d3eVBVNUdSNWRodkFfRm5oWWlYZXBNSm05aUp0SFpkVlV5NFA3UFluVm03MWJoMEZuQ0FnbVI0YlM4a1c4RnBheGlFdTkxX056eWdVVHJiWFpIV1ZFeHB6a2d6eVhWUVZUUTljWjZ2UENkQUlKbEpXVW05MWRjbm5kYy03ekFleVdoZUp3dm0zVDBkblpQZkplVVBn?oc=5",
+   "fecha": "2026-12-09T21:34-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-10T19:38-03:00",
+   "url_original": "https://infodelestero.com/2026/12/10/homenaje-a-alfonsin-en-chascomus-dirigentes-de-distintos-espacios-celebraron-los-43-anos-de",
    "revisada": true
   },
   {
@@ -9183,485 +9424,6 @@
     "\"Cecilia Moreau\""
    ],
    "visto": "2026-12-03T19:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "1ef73e4b983b",
-   "titulo": "Ludopatía: el Senado bonaerense postergó el tratamiento del proyecto que regula las apuestas online",
-   "medio": "Redacción Norte",
-   "medio_url": "https://www.redaccionnorte.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXzUyWGFWNURXcnFDVFFWaUlxcFJ2Nm5WYmgzNEhLN1d6aHFPbWUxeDYtYV9aSlFUSkVEX05YUWJtV0dIS1YzM3QzR2c4VTJLOFo0WHB3cngwaHI1WkpGWl9IZWEyWlVuRWdrX2ZmTThfUGhGUktEQS00QmRmUExaUDRrYzdOX2c1QUpmSVo2V1BsanhFeVgyXy1KOG5wejhOWnQ3bjBfSjZHc3MxWFJRcUdibHhkdllweDM0QnpmT1V0Mzd6UzJtNTRQaHVOZw?oc=5",
-   "fecha": "2026-12-03T19:41-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-04T00:50-03:00",
-   "url_original": "https://www.redaccionnorte.com.ar/ludopatia-el-senado-bonaerense-postergo-el-tratamiento-del-proyecto-que-regula-las-apuestas-online/",
-   "revisada": true
-  },
-  {
-   "id": "5d770943155c",
-   "titulo": "Passalacqua recibió a Sergio Massa con una agenda de diálogo federal",
-   "medio": "Revista Códigos",
-   "medio_url": "https://revistacodigos.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlN6WllXeEZQaldFQWlXN2huNGduZHptSXp1cmsyd2V0VVFicVN5dFQ5WFhJYWVLRE9zcVhqOHRkU2lrSkxISXQ2aWEyWjY5OE9VZGxSOG5lOUx0YURsdUpXdEkwc1BBMzNnVm5mRms2bXNDdHdPNnRPX1dGOXZkTUdvSm53b1dhaDhOUG9uSERXUnNjS1pHN053MVo?oc=5",
-   "fecha": "2026-12-03T19:39-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://revistacodigos.com/passalacqua-recibio-a-sergio-massa-con-una-agenda-de-dialogo-federal/",
-   "revisada": true
-  },
-  {
-   "id": "609004fcafe0",
-   "titulo": "La Cámpora no consiguió aprobar el proyecto contra las apuestas online y ahora depende de Magario",
-   "medio": "La Política Online",
-   "medio_url": "https://www.lapoliticaonline.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjVDbXN2QkpEN0lMQXY4azZ6b2IxS1BlSmhoQXpLQVJYNHI5dlVQSnBrd1diTjVPaTktYzQ5M1ByWkJ6TnE5WGlhTjhFSGhub1poRVVqWWtrUFRHMjVoZVZaM1lodlpnUHBlX2VmWVZZeTYweUVkVENUeDJQTHBGQkxWYkIxTGFrTHhuMjZYbTR1Z2VkOHZhTjF1dU1tbVhQWTYyREMyemlLWllWSlAyT204RWhVQlB1SlZoM1gwbDQ1bU1YSFdDQnVZSWgwVG1fVUNIMC1Pd01Pd9IB2gFBVV95cUxNZjVDbXN2QkpEN0lMQXY4azZ6b2IxS1BlSmhoQXpLQVJYNHI5dlVQSnBrd1diTjVPaTktYzQ5M1ByWkJ6TnE5WGlhTjhFSGhub1poRVVqWWtrUFRHMjVoZVZaM1lodlpnUHBlX2VmWVZZeTYweUVkVENUeDJQTHBGQkxWYkIxTGFrTHhuMjZYbTR1Z2VkOHZhTjF1dU1tbVhQWTYyREMyemlLWllWSlAyT204RWhVQlB1SlZoM1gwbDQ1bU1YSFdDQnVZSWgwVG1fVUNIMC1Pd01Pdw?oc=5",
-   "fecha": "2026-12-03T19:39-03:00",
-   "busquedas": [
-    "massismo",
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-03T22:29-03:00",
-   "url_original": "https://www.lapoliticaonline.com/amp/363643-la-campora-no-consiguio-aprobar-el-proyecto-contra-las-apuestas-online-y-ahora-depende-de-magario/",
-   "revisada": true
-  },
-  {
-   "id": "79526bd1e7e3",
-   "titulo": "Massa respaldó a Passalacqua tras su ruptura con Rovira: “Sin ataduras ni fantasmas”",
-   "medio": "Primera Edición",
-   "medio_url": "https://www.primeraedicion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2F3SmFDUDBCZmstZ2tiLTFORkRZSldERVFwSlpEMjUyM2MyZ3lRbkhHQjlNTDJGcUo4S0Z2eTlES2VSWFZpSGZ3anFIQmg5VXBLMENUYTJ4cTg0QTk1aFJZT09EdVNuZFVHNjVKOTkzMl8tX00yQ29UVUwxUnhWWWhGVGtqSmJxNUxhZ0NMQmhFLWVmRlJLNzJ5MEdtaWRIajlaT0xsY291T1lTbTMxV1huR3VQdWdLdERWOVJnQkVpdFkzcHk0V182UQ?oc=5",
-   "fecha": "2026-12-03T19:37-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.primeraedicion.com.ar/nota/101166238/massa-respaldo-a-passalacqua-tras-su-ruptura-con-rovira-sin-ataduras-ni-fantasmas/",
-   "revisada": true
-  },
-  {
-   "id": "6f4ceeea99cb",
-   "titulo": "Fue designada secretaria de Coordinación Operativa de Diputados de la Nación",
-   "medio": "Informe Digital",
-   "medio_url": "https://informedigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGNyYVlWZXVldDFoM0g0dVM4VXNHS1pYMWdqNjZ3cjdFQmVnTlpDaTFxNTNrcF9RWlUzRlFLNVBSYWVfOVoxcnR0MGstS1BoLWd3blB2X25fTU50azdsaXhDUEEtM2lYSlRuMDJQMDZxWHRScHhhdkhrTWZwMGlCT2d6UThPUzhuODUyOVZJNldtR3RKbWY2aUVCclV4bzVMdmNRNmRnQS1yYzQ?oc=5",
-   "fecha": "2026-12-03T19:31-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-04T18:12-03:00",
-   "url_original": "https://informedigital.com.ar/fue-designada-secretaria-de-coordinacion-operativa-de-diputados-de-la-nacion/",
-   "revisada": true
-  },
-  {
-   "id": "b3d82f28a725",
-   "titulo": "Massa demolió a Rovira: “Un fantasma en las sombras que manejaba a todos como títeres”",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLUZ5M1ZNalc2UmFYVTJwSVlseHBiOF9Vby1pNWRxcklHN2dIUHVHbGtSaG0xWDVLT3VPeFBpTzZBcktScWplR1FGTEtMRzVIcV9CMXNOWk81TlNoMU5JYWVpWGpmYjFRcTZVQ0lBVHhDcWFGblc2U2FvVmRVZ2wwdEpYR29QN3BYc3Vza21uanRmSVVkbjd0Mk5ocjFHMHhpbzB1QXRGTFhRRnJrV21FcU9jRWt2S0xTQTF4M0xkeFU?oc=5",
-   "fecha": "2026-12-03T19:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.perfil.com/nea/massa-demolio-a-rovira-un-fantasma-en-las-sombras-que-manejaba-a-todos-como-titeres-aP4rQ2o8ooSz",
-   "revisada": true
-  },
-  {
-   "id": "d2c1bfcb560c",
-   "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
-   "medio": "NewsDigitales",
-   "medio_url": "https://www.newsdigitales.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3d3UXAtcDZGdzV2QmF3SU9oZFBEYXVtM3pFZUdsVnk3czNyX1VzOFVKZTJYT3ZnN09UcEZiWk42aEpxeThmMTBxX29ibW1RSE51dVhfY0tPU0hfUjBTUTlZUm5XMko0d0xBZUJzTjJhZzltSkVaSXNOWnM5eEZGM25FQjVyRWRzTFFpb2NSTnNQcFFxWWZxY1BoYmJ3SFZlWTZ3NDM1X29VWWxjV1N0VTZIMEs3WHBicXZxUXo4ZmlrRDJ1TUE?oc=5",
-   "fecha": "2026-12-03T19:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.newsdigitales.com/politica/351661-massa-almorzo-con-passalacqua-en-misiones-y-hablo-de-fantasmas-a-quien-le-apunto/",
-   "revisada": true
-  },
-  {
-   "id": "2bc77675f34d",
-   "titulo": "La Cámpora le volvió a exigir a Magario una sesión especial para sancionar la ley de casinos online",
-   "medio": "Diputados Bonaerenses",
-   "medio_url": "https://diputadosbsas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hS1E4TmhSVEhfUWd4YnRDN01xSzJfdE10SHM1Z0dmZnd1dlpVN2FhdXR6ZmlTVDhDMjhCZnV6SXp2dmZ6d3YxR2ZabEgzUzFzS1lpMThvZzVzOEtaakMyRGJCOUtIMV9rS1NOblFyWjFMS1pKSXJxTTA2eUxESXM?oc=5",
-   "fecha": "2026-12-03T19:25-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://diputadosbsas.com.ar/berni-magario-sesion-especial-casinos-online/",
-   "revisada": true
-  },
-  {
-   "id": "1ea4c23b8185",
-   "titulo": "Massa cuestionó la desregulación del sector yerbatero",
-   "medio": "La Banda Diario",
-   "medio_url": "https://labandadiario.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnctTnFqMmgzMFlhTzUxZm42NW9ua3k0YmZrRl9kMDBzeHBjdkptQ3VKeU9Ra0Y1REx5QjNzci1SY2hrN2JKV055bFhqZ1FneW56WHlqdXdXMm5jaEE4aE1xX3c2enloRzNWdTJtektSUXZ6a1pVem5qYm9QWTQxUXZpTkRUMlE?oc=5",
-   "fecha": "2026-12-03T19:25-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-04T16:33-03:00",
-   "url_original": "https://labandadiario.com/massa-cuestiono-la-desregulacion-del-sector-yerbatero/",
-   "revisada": true
-  },
-  {
-   "id": "808720fa9857",
-   "titulo": "Massa respaldó a Passalacqua y apuntó contra Rovira: “Esto de querer manejar de atrás no va más”",
-   "medio": "Economis",
-   "medio_url": "https://economis.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOakxVcU1FZFYzbE1zTFJ2Mk1KMFpjeVE1UEE5RFk0bko1Y3JaY0h4LXZMc2xtUVlHeG9Gc25fVG5nMW9wN3ZFSnlJUXFFQUVfVFJna1hkQi1YWTJzTUQzVnRMZTFoM2wtX1ZkQzYxclJhbHo0cmFTZnR3ZjRFTjZvUnZDV2ZCalpoa25icjM2TFZlU1lobjlmckg5dklITnk3eWVNUTJRUmk1N0hfc05BSVc0WEJKbGo4LWc?oc=5",
-   "fecha": "2026-12-03T19:18-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://economis.com.ar/massa-respaldo-a-passalacqua-y-apunto-contra-rovira-esto-de-querer-manejar-de-atras-no-va-mas/",
-   "revisada": true
-  },
-  {
-   "id": "530c4012355f",
-   "titulo": "Massa se reunió con productores yerbateros en Misiones para escuchar los reclamos del sector",
-   "medio": "Diario Digital Conclusión",
-   "medio_url": "https://www.conclusion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTA5cy1raUw5SGNPNVpRdFZvdlBVLUNrU1o4cm5NMHRoMWhEQ0dyR0JSUV9wblRnbnp2VjlPQjVUa2NfcERJRV9sbV9KWkhvcUNLb2FrMzJta3FoWUp5UTZHaUk5VkRwZmNZbW16QjY3Y1dlWk5sbkxwSkNEN25wdXFiRFJTamtDcUN0d21ubGZkcFFvUzl6ZlFfa0JOYnljTkdCdS1xOW52Z1BsNjV1ZTlLd1BRbHJ2azlEWk1aVXQ2VUxoOThOcDd5b3lpQTMzWVdxOC1uUQ?oc=5",
-   "fecha": "2026-12-03T19:15-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.conclusion.com.ar/politica/massa-se-reunio-con-productores-yerbateros-en-misiones-para-escuchar-los-reclamos-del-sector/12/2026/",
-   "revisada": true
-  },
-  {
-   "id": "d5087f5392f6",
-   "titulo": "Atención de la fibromialgia: el Senado sancionó la ley",
-   "medio": "Diputados Bonaerenses",
-   "medio_url": "https://diputadosbsas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEY2RCNHc5eDNNUXVHXzVTMDJfdllEM2dkRlg0V2FfUkdPNjEyMlRaSjE4RVlPa0RULUxCNE9fa2JVdXdETEhuRXduU04wYUptNkRHc3oyV25tdlZhZUxibWhhLTBGSTdMamRoN1A3UGRheUg3cGlfN3hxMEhjeDg?oc=5",
-   "fecha": "2026-12-03T19:14-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "631a111532c7",
-   "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
-   "medio": "Letra P",
-   "medio_url": "https://www.letrap.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU1LVXFtQTRZLWJtNEFfcVhSdzJXUUZOTzZNNUlKb1lwS3pCaHRWRDVjcVI0V3EyN2RHZEpwY2ZTOFBhRmp6Y0M5ZVJKOHk5VDZEMmVEX29EWmZhVWxESDczbjZTdnVKQXBTRlJQRjBBeXg0eVJPRk5zS25LY2g0ME4yUEs2bFphVXlaVlFnSm9NVDRxM1NER0lTWVdkQmkyRlp0ei1wZTJLWVROUi0zNmNESGxveFFT0gG-AUFVX3lxTE5UZmtfME1lSFl0RlBzWFd1dzROZ0c3Y2puZXhISFN0MHlPcHZFM3liblRYcW9YUEdUQnNURkVmdUJQeWcxY0FZVjJXMUQ2QlhWR0ZHdVp2YkhoNkRuUUpJa0p2d09sdDltM2FQVEo1ZURzWlhEREpFUVJaT2RBN0ZzYWxDSncxeldobkI3VlhiTlVaZUFhckJ2eFlxUGlEUjQwZS1YdkgyMnVham5xYmM1Y0tOMG5XRkJBVjZmQ2c?oc=5",
-   "fecha": "2026-12-03T19:13-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "massismo"
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
-   "revisada": true
-  },
-  {
-   "id": "b0429399e191",
-   "titulo": "Sergio Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
-   "medio": "Letra P",
-   "medio_url": "https://www.letrap.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU1LVXFtQTRZLWJtNEFfcVhSdzJXUUZOTzZNNUlKb1lwS3pCaHRWRDVjcVI0V3EyN2RHZEpwY2ZTOFBhRmp6Y0M5ZVJKOHk5VDZEMmVEX29EWmZhVWxESDczbjZTdnVKQXBTRlJQRjBBeXg0eVJPRk5zS25LY2g0ME4yUEs2bFphVXlaVlFnSm9NVDRxM1NER0lTWVdkQmkyRlp0ei1wZTJLWVROUi0zNmNESGxveFFT0gG-AUFVX3lxTE5UZmtfME1lSFl0RlBzWFd1dzROZ0c3Y2puZXhISFN0MHlPcHZFM3liblRYcW9YUEdUQnNURkVmdUJQeWcxY0FZVjJXMUQ2QlhWR0ZHdVp2YkhoNkRuUUpJa0p2d09sdDltM2FQVEo1ZURzWlhEREpFUVJaT2RBN0ZzYWxDSncxeldobkI3VlhiTlVaZUFhckJ2eFlxUGlEUjQwZS1YdkgyMnVham5xYmM1Y0tOMG5XRkJBVjZmQ2c?oc=5",
-   "fecha": "2026-12-03T19:13-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-04T11:38-03:00",
-   "url_original": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
-   "revisada": true
-  },
-  {
-   "id": "992364372655",
-   "titulo": "Massa se reunió con productores yerbateros y cuestionó la desregulación",
-   "medio": "Noticias Tornquist",
-   "medio_url": "https://www.noticiastornquist.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEpsYmxBQmtGN3oxajZoNUpTVGROc3hEMWI1UnVnUU1ETWR3bVNnWllObG82VE82U0lPOGlGZ3pxeHVWNVRub1RmNmZMZEc1cDI0ekRfSDJhYTA2T0xKVFoxb1VwU3J2TUNqWWdLUjhFdEtHdjlrYmZYSmp2WXF1ZTktNERRR2k1dWtoQlo0Sy1Nb0Y3dFktTFJiS2tqU2NPR3NNMjhWckI5cUl5UzgwcHlEa2wyQnMxcmxXUnhBVQ?oc=5",
-   "fecha": "2026-12-03T19:09-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-04T16:33-03:00",
-   "url_original": "https://www.noticiastornquist.com.ar/2026/12/03/massa-se-reunio-con-productores-yerbateros-y-cuestiono-la-desregulacion-1/",
-   "revisada": true
-  },
-  {
-   "id": "1f6edebdabdf",
-   "titulo": "Aprueba un proyecto de ley para prevenir y sancionar “el negacionismo” del Terrorismo de Estado",
-   "medio": "Parlamentario",
-   "medio_url": "https://www.parlamentario.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORjUxWW9RLTF6TEZwRGNNZFJMTllPM3Rmd3pDQ3NkZmhKbHVsSWNxTlNIRXY4OUg2RVpac3lsRVlta3VOV3QwaXFXWmVKNW1hSEVQVU5XaXZNU2ZZNmxkQ1hTZWdoUFhUVEUxRUJ4a3o3MFQ3b3pkVkl3QXozb09aWHp1amNidHhiWFgxbXFvVEhUeFJPQzZpOVlKVERhbzFiN0lpRldNanBzLUVVRjFqSXk3ejFGWkFlUXBSbHZiM0dYY3NrYXJ0aEJTU1VQN25K?oc=5",
-   "fecha": "2026-12-03T19:07-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "a988210d1bd5",
-   "titulo": "Sergio Massa respaldó en Misiones el proyecto de reelección de Hugo Passalacqua y el quiebre con Carlos Rovira",
-   "medio": "Infobae",
-   "medio_url": "https://www.infobae.com",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQnE4OXJiazlza054eFM0VWo1RnZBdTc5UGh4RXdRSGNHUC1pUHVfNUtHMjE3aXdjSVRXM0RSaEtzaDlwYTRQNGlxVmFKVm40dGxBMTlJamNlOXdaYmR3Ykd0NlN4V0REWG9MT3VuM1lwVkZibVJ0R1hSZ3JtaUNENUR5YWJyVEo1NTFpblp0dXRwM01lOEZKRzRlWG1JXzh1QUhlZDlNak53S1RBSkZrdHIyS3lfbWxNRVIxT3JEMmxKU2JDQ2FMUXlPSmxEMERmZWtFdDM4RVItZVNydDZZRVN3TTdFRndNdXNj0gGGAkFVX3lxTE50c2c1cmNldy12Q19nLTc3S1RkTHBFMDhlM0JINnEzZURGTm5WRjF6a3UyaVVtTDZlZGZ6ZVlCcHJTZFJZUkZYOGNZSGQxUFI1aFV3TUpxa3l3QWQ1RjZacG81VEc0NF9naXEza29ZeVRhQlRpNm5IM05YUXF0NWExa1pfWDRoTkROVng5dWI3QVppNDZlM2NjZjJhM2xScUVxX3Fpc2VIOXJXZldPU2YtLTA2WE5XX0t2a25KVWNvTmg3X0UtUF81OXJYRVBxaHY5ODZCbnlaRGNDYmw5WnMwNVV5YTBsWUlmS2U4V05iaHRVNVJtTVJOWkNMR1VqbW52R0N4bVE?oc=5",
-   "fecha": "2026-12-03T19:02-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/",
-   "revisada": true
-  },
-  {
-   "id": "51d6854eeafe",
-   "titulo": "Massa viajó a Misiones, se reunió con Passalacqua y mantuvo un encuentro con yerbateros",
-   "medio": "DataClave",
-   "medio_url": "https://www.dataclave.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2hUZWRyb2pXeG1TS2ZaQ1pwZnJKRzVfT3JsQjAtQ2NhZnFQT1ZpYndjdlo2ZW9GZ0NXYnB6UDV2LXM5NDhxQ2JMQXUxZ2Q3ZHFJdEZBNHpjS0prTUFyME5MWUtZZ2kxT2JnS2tfMndWbl9uQ0VaZWs2ejN3ZU1DR294YnVUVE1CYTVPM2RkODdkbnFqQ3N6NU1YUzdYLWlPZXJOR3NWZVY0NS1kUFlCMGVSWDlzbGtaa3VMejVBY0kwd0FLSGlVVHBBYVJaYmREMmk3ZUcwNG1wVnlOQkJFUXJn?oc=5",
-   "fecha": "2026-12-03T18:59-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.dataclave.com.ar/poder/massa-viajo-a-misiones--se-reunio-con-passalacqua-y-mantuvo-un-encuentro-con-yerbateros_a6b11d4a83766273f27a77f09",
-   "revisada": true
-  },
-  {
-   "id": "7fdd29c6e0de",
-   "titulo": "Ludopatía: Berni apuntó a la \"terquedad\" de Magario y La Cámpora pidió otra sesión especial",
-   "medio": "Infocielo",
-   "medio_url": "https://www.infocielo.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb1dUMjdhNVdtNDZfNVY4eVdNWmRXZXFaX0pzQTl4WW1ITlVlSGkwZW1zbk1Wei1QTl9pQ01IeHFLSWpIUzFVUFBFMTlqYTVrU3VSNEx6aHpsVElGdFEyUkRZWEVtcFpEVzZEc2dBVXM4UUFzV2R0Rnhla1d5RldCNDllemhOWjEyUy1KRWhzTDdLekh2SFJKUThFM1lPZmVQaGsxdFV0RXJLckdEQTFmdVMtZXpLMnYyT3hWXzlTRUhja3RVVGdjN1lzak1QdXM?oc=5",
-   "fecha": "2026-12-03T18:59-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.infocielo.com/politica-y-economia/ludopatia-berni-apunto-a-la-terquedad-de-magario-y-la-campora-pidio-otra-sesion-especial",
-   "revisada": true
-  },
-  {
-   "id": "13c6f2a1380d",
-   "titulo": "Declaraciones de Sergio Massa durante su visita a Misiones",
-   "medio": "Infobae",
-   "medio_url": "https://www.infobae.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkl2eHhhMFlSUnhvNUU4a0k5Qk5CWS1sdEN6b0ZXUFh1dVNpek80X0sxaDNMQVhQeDloVEoyOTJjc1dJR0JQUGtNWGh4U3F0eXpHZm1GbXphSUVLYlRBYjEtYWcyZEZQdGFaN3VYcDJhSFFSLXEtLV9JQWYwZXU1TGJTeHQzeW5hYTY0QUJkSHVyRnZOSExZOGdjOXVEUWVvcjF0bGtxSmhMZlU?oc=5",
-   "fecha": "2026-12-03T18:58-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-04T00:50-03:00",
-   "url_original": "https://www.infobae.com/video/politica/declaraciones-de-sergio-massa-durante-su-visita-a-misiones/BAuCgSUa/",
-   "revisada": true
-  },
-  {
-   "id": "d25ee47216c3",
-   "titulo": "En medio de la interna peronista, Massa se reunió con Passalacqua",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVhNdF9OeEZxS1hSaWhvSEY3TW9OaW9Oc0w5bTFIekxqbmFVZ0QzRjV5aTV1X1Z3WEszbUdCZERjTjdkRG14MmloUVpMMTh5MmpsVjg5VUotTnRWeHJDX1YwV2dpVkk0R1Z1dWdVeTBMV3R1MXlGUVlUWVFFcXBjak5XQ3lEZi1YYXg2QjdXSjFLNTdDdkZQSzVCOEJNell3NGpScG1uN3BFeFV3R1E?oc=5",
-   "fecha": "2026-12-03T18:55-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.perfil.com/politica/en-medio-de-la-interna-peronista-massa-se-reunio-con-passalacqua-aUrs83q1Ix84",
-   "revisada": true
-  },
-  {
-   "id": "f671b9d4a680",
-   "titulo": "Día de la Militancia: actos disímiles de La Cámpora, el massismo en alianza federal y la estrategia de gestión de Kicillof",
-   "medio": "HOY ROJAS",
-   "medio_url": "https://hoyrojas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GS3VZbjlQUkdHWGZsZjFybFhLaUhHQWkzODFVWTdhc1REcEFqcWpSOGprQURmeWR1b3BQdlk4bVFCbkR6T0F0bnl4YjFfRGFVS0UtZFNQQVhDMzRGVzhWVWZHVUZZWGc?oc=5",
-   "fecha": "2026-12-03T18:48-03:00",
-   "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Frente Renovador\"",
-    "massismo",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-04T04:51-03:00",
-   "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52268",
-   "revisada": true
-  },
-  {
-   "id": "045a129d78d8",
-   "titulo": "La UCA advierte que el gobierno oculta indicadores que darían aún más alta la pobreza",
-   "medio": "La Política Online",
-   "medio_url": "https://www.lapoliticaonline.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXh3Y0NfTnVrblFxY0xfRF9lUEVtWU1wRGtxblZVZmcyY2tvOVQ4LU0xVnFqd0lITzBPd2JPcGpLWFNPcXVrbFFxWVFGTHhtN0dyX1ByMEpaZ3E5RmtXRVVXQWZWSktCMS1IbWE2Q2VKQzR2VWw0c1ViaEtUVVBwS0RqT2ZzWlhjb0k0X1gzNmxGcE01bmJ5bXByVElZenNEX3BYWXFvbzFxa09LOU1yT0ZyLXp6V2JIVnfSAcoBQVVfeXFMTkwtVnJIZEVFOGtfWnllekhmVTRudWw1aTBHNWJENTdDOXZJT3pHalEza0R0UE5lYkJmWGlrQk9KQzkwOTEzSE5NaXJDd1pHdWRCOHpSWURydFhaMkE3alplTU9UZ2RjX29FZFRtWXZJU2liajU2LTBudjF1QUs5VVptTHRQWkF6YkQwbHp0YzAxX0ZyZV93eXpXMzRSQUNIM1Q1X0U1bF9DRVZIM2wtcEI3cW5wTE0xcXllODdnaHJnR3VxWnBmbVJ6dw?oc=5",
-   "fecha": "2026-12-03T18:38-03:00",
-   "busquedas": [
-    "encuesta \"Frente Renovador\""
-   ],
-   "visto": "2026-12-04T02:32-03:00",
-   "url_original": "https://www.lapoliticaonline.com/politica/en-la-uca-advierten-que-el-gobierno-tiene-indicadores-de-pobreza-que-oculta/",
-   "revisada": true
-  },
-  {
-   "id": "2b7e8c6f63ce",
-   "titulo": "Sergio Massa salió a respaldar a Hugo Passalacqua en su pelea política con Rovira",
-   "medio": "MDZ Online",
-   "medio_url": "https://www.mdzol.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDlUNXpab0VMOFlISm9jVFJpSk5URklaYnBJN0t6bVBBUTVuTVk5LV9HTnlpdEs2dXpOeU14YzFSOGRORWdxQmIwT0tvY1pPaTl0WjlHekkxTG8wM0VBOVdNNWdYUXNaRU9RVk9UMy1xZzBaaVM3bDEtTVZ3QWJ2eVBIZzFidzZJRkFxQmE5Zm5LQm9hYkVTekZhWVMzMGVPaXRRd3BHaFRTWlB6MWgzekp5dWVfLWNkTjYzQ3F1YW1Yd09yY3FDVW0za0lnQmNk?oc=5",
-   "fecha": "2026-12-03T18:35-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.mdzol.com/politica/2026/12/3/sergio-massa-salio-a-respaldar-a-hugo-passalacqua-en-su-pelea-politica-con-rovira-1999844.html",
-   "revisada": true
-  },
-  {
-   "id": "76881f96f8b8",
-   "titulo": "Massa respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
-   "medio": "Info del Estero",
-   "medio_url": "https://infodelestero.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2FNN0I1eHFwSkFGdnlwdUNjeHNvaFctRUlKejh5NnVpS2pwREp6X3JURXFDdU8yaEVFUWxJQ1U5a1NyQWVrUkY0ajM2Q3U3ZDc5SUVRTU5wM2FYSHBFZ3JFbGwyQXgwdXd1QVhScklaeDJoMUlaV2d2RWxOSUIzdExkeDFNLW9kdmtRakNobXQ1MjI5bElTRU1xRmc0NVJFUi16emtueU1hZllpdG05akFvU1BIbGJES3R2WGhYTQ?oc=5",
-   "fecha": "2026-12-03T18:25-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "6ad70a8963d1",
-   "titulo": "Sergio Massa en Misiones: “Dejó de haber un fantasma y hay un gobernador”",
-   "medio": "La Voz de Misiones",
-   "medio_url": "https://lavozdemisiones.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUZpMFAya0psQTJyQjg1TnZpZ0lwcWZPQmNXNkhQdWw0a0hQMnltaklOVGtFVUV4VFE3a3dlejNraFY0aURjd3JMS2w0OVEtMU1OTkc2M21BMGZZNm9yaV84TlNPTzd6OVRYd0Z4MmdZN05ZS2NCMzhSYnhrZTNlRUxlaU9hcGEzdzZkdlpINUMxb1ZsSGRjTkIyOWl1blVhNThHTTRTTTIyY0U?oc=5",
-   "fecha": "2026-12-03T18:22-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://lavozdemisiones.com/politica/sergio-massa-en-misiones-dejo-de-haber-un-fantasma-y-hay-un-gobernador",
-   "revisada": true
-  },
-  {
-   "id": "58e60dac8a4f",
-   "titulo": "Massa respaldó la reelección de Passalacqua y apuntó contra Rovira: “Dejó de haber un fantasma que manejaba a todos como títeres”",
-   "medio": "El Destape",
-   "medio_url": "https://www.eldestapeweb.com",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMyd9IB8gFBVV95cUxNZm1jcmRmeFlJY2pYMUt6dHNCaF9YdHlZNUQyZlROR3BnRERoUmJfaFY3RXo0d1JnMmtSblMwblRXTzlmdFJaLTFnc25xalZnQV9kOUNQTnRYOTJ1NF82TDE4OXpNWVNTSWNlNC1MUHBZTkt6eDNRanZSU2RybTlNeEd2dFFPSUY0dHZoTlVVcmdUTU9uUW0wdFdfdkJnLWlDajVRck5CZ1FZT1NybWhvclFkeERCeTNsMXRlVHVPTk12amRoQTdpSlZna0dQTHZWWHRDS2pyMkp1TWdFek1KeVU1NzhEaV94UFNURGlOckMydw?oc=5",
-   "fecha": "2026-12-03T18:19-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "revisada": true
-  },
-  {
-   "id": "a40430f7b65a",
-   "titulo": "La provincia de Buenos Aires tiene Ley de Fibromialgia",
-   "medio": "La Noticia Web",
-   "medio_url": "https://www.lanoticiaweb.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZmNSTzdfYnRqdzl0NUNjU1owbWhFUlhLRkoteVZYTXdoeHJmN3Fod012QnZtYjNJTVR6eEMtaWx1OWVNT1o1Nk1MMWdRTnl6YV9LWU4yYUd6Z3dLeV9Kcm5wTDJDcFZiZVQ2ZlVQVW1vNDdRVTlDSEpFUmJlcVJpbmt3bjF6LUdXQm4wRGlxUTg?oc=5",
-   "fecha": "2026-12-03T18:16-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-04T00:50-03:00",
-   "url_original": "https://www.lanoticiaweb.com.ar/la-provincia-de-buenos-aires-tiene-ley-de-fibromialgia/",
-   "revisada": true
-  },
-  {
-   "id": "a8be03ffb8b9",
-   "titulo": "PBA: Milei va a Pilar con Santilli y Pareja en carpeta y Massa busca ampliar la convocatoria en Chascomús",
-   "medio": "NorteOnline",
-   "medio_url": "https://norteonline.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Rlh4RzYzU1VDRkZyd3lsSE9VWjV0Nkozb3ZGVDBkM3ppclhUS2F0bnFneDhBWXFnTEtTcmlreTdSQUp5UWVWNmwwLWNXOWh5QXdwdEMxa0ZMSGFSWTFORHB2SmdOLUo2ZU1sa19iWFJNczVzWm930gF_QVVfeXFMT3B5NXM0MjBxVXlaUDNxbERpRDdaQnVWaXRZdF9jZ3A2Vlo1TFJMMkRxS3lwTzd6WXNyaVdURGQyMU03b1BGX3pKbWJ0TzdJWlhnSUxadUpZYmx3V1M4WWtxQmFmSkM2cFNOcDB4RHZ0MnJURG5nN0VlcUdGdUV2OA?oc=5",
-   "fecha": "2026-12-03T18:15-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-03T22:29-03:00",
-   "url_original": "https://norteonline.com.ar/milei-pilar-massa-chascomus-10-diciembre/",
-   "revisada": true
-  },
-  {
-   "id": "834f453ba50e",
-   "titulo": "Massa fue recibido por Passalacqua y también se reunió con jóvenes de la provincia",
-   "medio": "El Territorio",
-   "medio_url": "https://www.elterritorio.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVml0NlZqc3R3MW5jb3J3cGF1UDhPRmlqUlJCU2VmVVRwVEdqSkRIUmdlTUlfSDZhQVNFSTYyUTNPd2ROeGVHdWZBbEE3MDVfMzhFVWNWSGxPZXVubXJRWVdDajFWY3RpZEt6R2d6cjRNZFdYNlk4RGwxZG5qLUhfcnZBU1QyVlNEWm1CalJycXR6YUVZM3pYVm5lVVhpV1ZQNmFwQnhMRHhlNzBRdnFPUEJNRVJzY0lNbkxGN2d3cHJTUERNVENoSUowWmVuSEhXN0tIaElkeFfSAd4BQVVfeXFMT2drLTJtQUZheFVuaVZxTWpoY090WEo0M3c0OUpoNjVKOU1hNlVtOXREWTVYWGN2dkhjSFM5ZHJYWk9KRHhDT1ltZUN0bDRJRnlucDlMRXMyaFkyM1lSeWh3V1cwQmRfZXNjTHFzSFdlUWRPRUdBazJyOC0wbnEwTjEtTVFJNFZSRHYzXzVUQ1RUWDBzWVJYMjdtZ3BreF95YXJ3ZnFLQzRxNGhYNzZXZFh3aUFmaExqc1ZDTnUtbUl5Y0dOSHQ0UUcwamVWNXN1TEM3QjhIdjQ4WVhoSjNR?oc=5",
-   "fecha": "2026-12-03T18:11-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.elterritorio.com.ar/noticias/2026/12/03/931103-massa-fue-recibido-por-passalacqua-y-tambien-se-reunio-con-jovenes-de-la-provincia",
-   "revisada": true
-  },
-  {
-   "id": "d3c698b7394e",
-   "titulo": "Encuesta PBA 2027: LLA + PRO lidera y Santilli tiene la mejor imagen",
-   "medio": "Enterate Noticias",
-   "medio_url": "https://www.enteratenoticias.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPME5RQkVWNEVkekhkOFBESnBXS3ZPY3lNYUFmcjU2LU1rMDlMSkV3LXRGdmtKeFpXZlJ5Z25qcHdBX2NuMjdTd3h0bDNiMG9sUXdaQThWb0dEbmlGalo1eDRNcXdkWDdTWkdXVUpHYVdBQmVSNG5fYWFPTXNLaGhsTzQ2Z1FIM2ZVa0hpdE1VdGZUODRpUFhSTFlmY0JGSTFTOURwZ0IwczZ5anF0U2Zmd1gyN2s5RklYazFCRQ?oc=5",
-   "fecha": "2026-12-03T18:10-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-03T20:00-03:00",
-   "url_original": "https://www.enteratenoticias.com.ar/actualidad/encuesta-pba-2027-dc-consultores-lla-pro-lidera-imagen-kicillof-santilli/",
-   "revisada": true
-  },
-  {
-   "id": "44b4ffeb1eab",
-   "titulo": "Buscaban un caballo perdido en barrio Jerusalén y descubrieron que había sido faenado",
-   "medio": "Medios Provincia",
-   "medio_url": "https://www.tiempopopular.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYW5QU3lFZXJFSFpReTVfRVRlLWJtNDBWTzU5SWtWek1XdHVGY0Nfdkc1UXlRZ0JLVE05Vk52NTVia0U0VE1ISTQ2REZ2NVFGRWtCYmZrLWtIUVo3Um9jM3RiS1dCcW5DYVJNdE10M1RSRTFGWW5hZ1ZlSl85V1FyaHp5TWFkZDdxWWNYZ1NELTJtTGlhUG1oeWtUbEsyaG1aUS1aRmR2ZmVPeU9KYjJoYTVMUXpqNllEQWNTWDFnVVBZUnJFQ1puVDRB?oc=5",
-   "fecha": "2026-12-03T18:07-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-04T04:50-03:00",
-   "url_original": "https://www.tiempopopular.com.ar/2026/12/03/buscaban-un-caballo-perdido-en-barrio-jerusalen-y-descubrieron-que-habia-sido-faenado/",
-   "revisada": true
-  },
-  {
-   "id": "cf30c840dd7e",
-   "titulo": "Massa viajó a Misiones, respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
-   "medio": "La Nación",
-   "medio_url": "https://www.lanacion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTy1WWUJrSE9sU0JYdVFTUlJsNkVmc0J3VlM0UlE5cXBHcnFzQkxwYkwtVmYzQ2ZSQVcxZ1IxU0JqQVpsTUtXNTNRWFl5X2lYcnd1MVRZaEJnZi1qRlVNc1ZFZFQtaFNkX0tCdFJpQnBzcjgwR3BsaFBEWXVPbEd1dGVaeHkzRWd6eUNOUkdEcWJ0cFVsRWVfdV9VQ0VQdDVMWEJhSUxodXc4TjZJbjRFUi1ZOXluUTl1VkhaaDExblE1bnlmN0tkLVp0QjJIYzQwcUVZWmJjOUhtWUU?oc=5",
-   "fecha": "2026-12-03T18:06-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-03T19:59-03:00",
-   "url_original": "https://www.lanacion.com.ar/politica/massa-viajo-a-misiones-respaldo-a-passalacqua-y-dijo-que-la-desregulacion-de-milei-impacta-en-nid03122026/",
    "revisada": true
   }
  ]
