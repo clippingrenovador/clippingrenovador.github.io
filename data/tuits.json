@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-09T20:32-03:00",
- "total": 60,
+ "generado": "2026-12-09T23:12-03:00",
+ "total": 58,
  "tuits": [
+  {
+   "id": "2130798133089112358",
+   "usuario": "RubenEslaiman",
+   "visto": "2026-12-09T23:12-03:00",
+   "url": "https://twitter.com/RubenEslaiman/status/2130798133089112358",
+   "citado_en": [
+    {
+     "medio": "Ambito",
+     "titulo": "Reelecciones indefinidas: el Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como \"prioridad\"",
+     "nota_id": "58c41c082b47"
+    }
+   ]
+  },
   {
    "id": "2130460901815783826",
    "usuario": "cgtoficialra",
@@ -1045,80 +1058,6 @@
      "medio": "La Voz de Misiones",
      "titulo": "Martín Menem reelecto presidente de la Cámara de Diputados",
      "nota_id": "2f90c460592b"
-    }
-   ]
-  },
-  {
-   "id": "2128290106985357640",
-   "usuario": "Canal12web",
-   "visto": "2026-12-02T22:18-03:00",
-   "url": "https://twitter.com/Canal12web/status/2128290106985357640",
-   "citado_en": [
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    },
-    {
-     "medio": "Canal 12 Web",
-     "titulo": "Emanuel Coliñir busca la unidad en el PJ de cara a las elecciones generales del 2027",
-     "nota_id": "6582e102ca44"
-    }
-   ]
-  },
-  {
-   "id": "2127533969998528572",
-   "usuario": "El_vengaK",
-   "visto": "2026-12-02T22:18-03:00",
-   "url": "https://twitter.com/El_vengaK/status/2127533969998528572",
-   "citado_en": [
-    {
-     "medio": "La Política Online",
-     "titulo": "El peronismo tantea al decano viral de la Universidad de Córdoba y hay fricciones con el rector",
-     "nota_id": "59ecbfaba061"
-    },
-    {
-     "medio": "Visión Política",
-     "titulo": "El decano que le dijo basta a Milei ya reparte la cancha en Córdoba",
-     "nota_id": "47cdb5fd7249"
-    }
-   ]
-  },
-  {
-   "id": "2127820495009767544",
-   "usuario": "mariadelosamarq",
-   "visto": "2026-12-02T22:18-03:00",
-   "url": "https://twitter.com/mariadelosamarq/status/2127820495009767544",
-   "citado_en": [
-    {
-     "medio": "C5N",
-     "titulo": "Habló el empresario que le dio $1 millón a sus 300 empleados: la historia detrás de la decisión",
-     "nota_id": "aefd84ee93c1"
     }
    ]
   }
