@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-10T09:56-03:00",
- "total": 57,
+ "generado": "2026-12-10T12:13-03:00",
+ "total": 58,
  "tuits": [
+  {
+   "id": "2130771970606411819",
+   "usuario": "clarincom",
+   "visto": "2026-12-10T12:13-03:00",
+   "url": "https://twitter.com/clarincom/status/2130771970606411819",
+   "citado_en": [
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "Se re picó: Kicillof acelera por la reelección de los intendentes y el kirchnerismo le pone frenos",
+     "nota_id": "6f404e16e19c"
+    }
+   ]
+  },
   {
    "id": "2130798133089112358",
    "usuario": "RubenEslaiman",
