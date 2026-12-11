@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-11T12:03-03:00",
- "total": 51,
+ "generado": "2026-12-11T13:55-03:00",
+ "total": 54,
  "tuits": [
+  {
+   "id": "2131120625171497097",
+   "usuario": "Letra_P",
+   "visto": "2026-12-11T13:55-03:00",
+   "url": "https://twitter.com/Letra_P/status/2131120625171497097",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
+     "nota_id": "f3d198b978d9"
+    }
+   ]
+  },
+  {
+   "id": "2131177149214425582",
+   "usuario": "Letra_P",
+   "visto": "2026-12-11T13:55-03:00",
+   "url": "https://twitter.com/Letra_P/status/2131177149214425582",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
+     "nota_id": "f3d198b978d9"
+    }
+   ]
+  },
+  {
+   "id": "2131101682599919828",
+   "usuario": "KarenReichardt1",
+   "visto": "2026-12-11T13:55-03:00",
+   "url": "https://twitter.com/KarenReichardt1/status/2131101682599919828",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
+     "nota_id": "f3d198b978d9"
+    }
+   ]
+  },
   {
    "id": "2131152729191964801",
    "usuario": "DeudaStream",
@@ -38,6 +77,11 @@
      "medio": "Primer Plano Online",
      "titulo": "Rubén Eslaiman recibió el Premio Parlamentario 2026",
      "nota_id": "65f1b7e36af5"
+    },
+    {
+     "medio": "Primer Plano Online",
+     "titulo": "Ruben Eslaiman fue distinguido con el Premio Parlamentario 2026 por su labor legislativa",
+     "nota_id": "9fe02c1b506f"
     }
    ]
   },
