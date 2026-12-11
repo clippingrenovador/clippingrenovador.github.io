@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-11T17:43-03:00",
- "total": 52,
+ "generado": "2026-12-11T19:32-03:00",
+ "total": 47,
  "tuits": [
+  {
+   "id": "2131473892849918159",
+   "usuario": "AlexisGuerrera",
+   "visto": "2026-12-11T19:32-03:00",
+   "url": "https://twitter.com/AlexisGuerrera/status/2131473892849918159",
+   "citado_en": [
+    {
+     "medio": "Ambito",
+     "titulo": "El massista Alexis Guerrera vuelve a presidir la Cámara de Diputados bonaerense",
+     "nota_id": "85ddb24dfa0e"
+    }
+   ]
+  },
+  {
+   "id": "2131487276160979416",
+   "usuario": "AlexisGuerrera",
+   "visto": "2026-12-11T19:32-03:00",
+   "url": "https://twitter.com/AlexisGuerrera/status/2131487276160979416",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Cambio de mando: Guerrera asumió como presidente de la Cámara de Diputados",
+     "nota_id": "8c34cb792c0a"
+    }
+   ]
+  },
   {
    "id": "2131120625171497097",
    "usuario": "Letra_P",
@@ -774,97 +800,6 @@
      "medio": "Clarin.com",
      "titulo": "Este jueves inauguran un museo en la casa de Alfonsín: sus seis hijos donaron la vivienda y se podrán hacer visitas",
      "nota_id": "95b90e883b08"
-    }
-   ]
-  },
-  {
-   "id": "2128608975897665920",
-   "usuario": "radioconvos899",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/radioconvos899/status/2128608975897665920",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Cristian Jerónimo defendióel paro de cuatro horas convocado por la CGT y explicó porqué su corta duración",
-     "nota_id": "187cd0fafb68"
-    }
-   ]
-  },
-  {
-   "id": "2128845644173304241",
-   "usuario": "ceciliamoreauok",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/ceciliamoreauok/status/2128845644173304241",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
-     "nota_id": "a7d3ac72689e"
-    }
-   ]
-  },
-  {
-   "id": "2128891287625519292",
-   "usuario": "JMilei",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/JMilei/status/2128891287625519292",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
-     "nota_id": "ee5629812d75"
-    }
-   ]
-  },
-  {
-   "id": "2128849336305868869",
-   "usuario": "JMilei",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/JMilei/status/2128849336305868869",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
-     "nota_id": "ee5629812d75"
-    }
-   ]
-  },
-  {
-   "id": "2128480512255676682",
-   "usuario": "JMilei",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/JMilei/status/2128480512255676682",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Javier Milei tildó de “delincuente” al director del Observatorio de la UCA tras la polémica por la pobreza",
-     "nota_id": "ee5629812d75"
-    }
-   ]
-  },
-  {
-   "id": "2128684691641213155",
-   "usuario": "PJEntreRios",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/PJEntreRios/status/2128684691641213155",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "El PJ de Entre Ríos le puso fecha a una interna para dirimir candidaturas: 21 de febrero",
-     "nota_id": "e1b8079b12c5"
-    }
-   ]
-  },
-  {
-   "id": "2128226606703693924",
-   "usuario": "frigeriorogelio",
-   "visto": "2026-12-04T18:14-03:00",
-   "url": "https://twitter.com/frigeriorogelio/status/2128226606703693924",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "El PJ de Entre Ríos le puso fecha a una interna para dirimir candidaturas: 21 de febrero",
-     "nota_id": "e1b8079b12c5"
     }
    ]
   }
