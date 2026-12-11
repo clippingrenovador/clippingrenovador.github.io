@@ -1,32 +1,30 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Sergio Massa participó en Chascomús del homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática. La Nación destacó a Massa y al gobernador de Santiago del Estero, Gerardo Zamora, al frente del acto, y Letra P lo leyó como una foto que suma al perfil presidenciable de Massa.",
+   "texto": "Sergio Massa encabezó en Chascomús el homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, junto a dirigentes del peronismo y del radicalismo. Según La Noticia Web, los ministros Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector del gobernador.",
    "fuentes": [
     "5f40522fbdba",
-    "7e8e2051d40b",
-    "bab9aacf0377"
+    "f95f3dbf022a"
    ]
   },
   {
-   "texto": "Según El Chubut, el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a dar forma a una alianza en esa provincia de cara a 2027.",
+   "texto": "En el mismo acto, Victoria Tolosa Paz planteó la necesidad de construir un frente político amplio, según La Plata 1.",
+   "fuentes": [
+    "5cdd721531b7"
+   ]
+  },
+  {
+   "texto": "El gobernador Axel Kicillof avanza en el Senado bonaerense con la habilitación de las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó trabajar sobre el proyecto de Mario Ishii. El Frente Renovador mantiene su rechazo a la iniciativa.",
+   "fuentes": [
+    "70b4bda545e4",
+    "bd774c32d34b"
+   ]
+  },
+  {
+   "texto": "En Chubut, el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a dar forma a una alianza para 2027, según El Chubut.",
    "fuentes": [
     "31ace7005601"
-   ]
-  },
-  {
-   "texto": "Sigue la discusión por las reelecciones indefinidas de intendentes bonaerenses impulsada por el gobernador Axel Kicillof en la Legislatura, frente a la cual el Frente Renovador ratificó su rechazo.",
-   "fuentes": [
-    "cbe1260a7521",
-    "596c919a968b",
-    "247732864cfb"
-   ]
-  },
-  {
-   "texto": "El senador bonaerense Juan Malpeli afirmó que el Presupuesto provincial \"viene bien\" y que no se buscan problemas para aprobarlo.",
-   "fuentes": [
-    "310088a91002"
    ]
   }
  ],
@@ -35,21 +33,30 @@
   {
    "id": "massa-chascomus-alfonsin",
    "titulo": "Chascomús: Massa encabezó el homenaje a Raúl Alfonsín con dirigentes de distintos espacios",
-   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo. La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto, Letra P lo leyó como una foto que suma al perfil presidenciable de Massa e Infobae, como un avance del armado opositor. El Destape subrayó el llamado de Massa a la unidad y a fortalecer la democracia; La Izquierda Diario lo cuestionó como una foto de cúpula rumbo a 2027.",
+   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo. La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto e Infobae lo leyó como un avance del armado opositor. Según La Noticia Web, Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector de Axel Kicillof, y La Plata 1 informó que Victoria Tolosa Paz pidió construir un \"frente político amplio\".",
    "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa"
+    "Sergio Massa",
+    "Juan Andreotti"
    ],
    "principales": [
     "5f40522fbdba",
-    "7e8e2051d40b",
-    "bab9aacf0377"
+    "bab9aacf0377",
+    "f95f3dbf022a"
    ],
    "otras": [
+    "5cdd721531b7",
+    "ac62c69672fa",
+    "14647e8f7ca8",
+    "bb5baf025b11",
+    "5fa15f3699f1",
+    "eebca8a40f86",
+    "11668995a2de",
+    "c90b2c54ecc3",
+    "7e8e2051d40b",
     "17a993c73269",
     "362a0a7f9895",
     "c2bffd290f91",
-    "381c8c6c5f34",
     "4a01f6c78ac0",
     "652b2153792f",
     "5f5513a45e31",
@@ -76,7 +83,6 @@
     "4e2423dcbdd3",
     "3bcda23fb7c8",
     "ffd81ac9ddbb",
-    "c90b2c54ecc3",
     "f0d5d39997f8",
     "53bc1c4293de",
     "173b237c1edd",
@@ -86,30 +92,23 @@
    ]
   },
   {
-   "id": "chubut-alianza-2027",
-   "titulo": "Chubut: el PJ, el Frente Renovador y Chubut Somos Todos empiezan a armar una alianza para 2027",
-   "resumen": "El Chubut informó que el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a darle forma a una alianza en la provincia de cara a las elecciones de 2027.",
-   "tono": "positivo",
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: Kicillof busca votos en el Senado bonaerense y el FR sostiene su rechazo",
+   "resumen": "El gobernador Axel Kicillof reactivó en el Senado bonaerense el debate para habilitar las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó avanzar sobre el proyecto presentado por Mario Ishii. Política y Medios informó que busca el voto de La Cámpora para destrabar la iniciativa. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador marca distancia y mantiene su rechazo.",
+   "tono": "mixto",
    "dirigentes": [],
    "principales": [
-    "31ace7005601"
-   ],
-   "otras": []
-  },
-  {
-   "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: sigue el debate en el Senado bonaerense y el FR sostiene su rechazo",
-   "resumen": "El gobernador Axel Kicillof impulsa en la Legislatura bonaerense eliminar los límites a las reelecciones de intendentes y el senador Mario Ishii presentó un proyecto propio. Según Infobae, Kicillof pidió tratar el tema sin importar la autoría; Diario Río Negro tituló que Massa resiste. El Día de La Plata informó que resurgió la polémica, y el Frente Renovador ratificó su rechazo.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "cbe1260a7521",
-    "596c919a968b",
-    "247732864cfb"
+    "70b4bda545e4",
+    "bd774c32d34b",
+    "596c919a968b"
    ],
    "otras": [
+    "1125c7108fed",
+    "5aa6fe53beff",
+    "9cc05ed74517",
+    "cdd8aa400c1b",
+    "cbe1260a7521",
+    "247732864cfb",
     "2605bf89393f",
     "921c373f93ad",
     "46e1e1b7af27",
@@ -127,83 +126,38 @@
     "9bf8b59d1478",
     "982f2d0fe723",
     "dbb6e8d5f56d",
-    "5e17bd098c84",
-    "cdd8aa400c1b"
+    "5e17bd098c84"
    ]
   },
   {
-   "id": "malpeli-presupuesto",
-   "titulo": "Malpeli: \"El Presupuesto viene bien y no queremos problemas para aprobarlo\"",
-   "resumen": "El senador bonaerense Juan Malpeli se refirió en Realpolitik al tratamiento del Presupuesto provincial y afirmó que viene bien y que no buscan problemas para aprobarlo.",
+   "id": "san-fernando-presupuesto-2027",
+   "titulo": "San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+   "resumen": "San Fernando aprobó el Presupuesto 2027 por 321.000 millones de pesos junto con las ordenanzas Fiscal e Impositiva, según Zona Norte Diario.",
    "tono": "neutro",
-   "dirigentes": [
-    "Juan Malpeli"
-   ],
-   "principales": [
-    "310088a91002"
-   ],
-   "otras": []
-  },
-  {
-   "id": "avellaneda-renovador-pepo-diaz",
-   "titulo": "Avellaneda: Pepo Díaz presentó el bloque \"Avellaneda Renovador\"",
-   "resumen": "Data Conurbano informó que el concejal Arnaldo \"Pepo\" Díaz habló de su nuevo bloque \"Avellaneda Renovador\" y criticó a otros concejales del distrito.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Arnaldo Díaz"
-   ],
-   "principales": [
-    "a388d55265a7"
-   ],
-   "otras": []
-  },
-  {
-   "id": "andreotti-aprobacion",
-   "titulo": "Andreotti, el intendente con mejor aprobación de gestión",
-   "resumen": "Agencia Comunas informó que el intendente de San Fernando, Juan Andreotti, alcanza un 92% de aprobación de su gestión, dato que antes había publicado Diario Lo Nuestro.",
-   "tono": "positivo",
    "dirigentes": [
     "Juan Andreotti"
    ],
    "principales": [
-    "993d2ef19d84",
-    "02c3d446c75e"
+    "2b30d5c7761d"
    ],
    "otras": []
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Golía repasó su gestión en Chacabuco e inauguró obras viales",
-   "resumen": "El intendente de Chacabuco, Darío Golía, afirmó en el Chacabuquero que desde 2023 la gestión muestra lo que hace en el distrito. El Municipio informó que inauguró las dos primeras cuadras de la segunda etapa del aliviador vehicular sobre calle Paso.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    "c842a2e6da89",
-    "aa0f8682b961"
-   ],
-   "otras": [
-    "8ad871c7b74b"
-   ]
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/ceciliamoreauok/status/2131193607369502752",
-   "autor": "@ceciliamoreauok",
-   "nota": "Homenaje a Raúl Alfonsín en Chascomús."
+   "url": "https://x.com/FrenteRenovador/status/2131403878973297133",
+   "autor": "@FrenteRenovador",
+   "nota": "Mensaje del FR por el homenaje a Raúl Alfonsín a 43 años de la recuperación democrática."
   },
   {
-   "url": "https://x.com/MichelGuilleOK/status/2131201831426490621",
-   "autor": "@MichelGuilleOK",
-   "nota": "Saludo a la intendenta de Paraná por sus tres años de gestión."
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2131097514682053076",
-   "autor": "@felipemromeroo",
-   "nota": "Postura contra la reelección indefinida de intendentes."
+   "url": "https://x.com/DiegoGiuliano/status/2131393805915967775",
+   "autor": "@DiegoGiuliano",
+   "nota": "Datos del CEPA sobre empleo y empresas en Santa Fe tras tres años de gobierno de Pullaro."
   }
  ],
- "entrevistas": []
+ "entrevistas": [
+  {
+   "video_id": "9KESVvHKnnM"
+  }
+ ]
 }

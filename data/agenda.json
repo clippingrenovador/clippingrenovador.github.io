@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T09:00-03:00",
+ "actualizado": "2026-12-11T13:40-03:00",
  "eventos": [
   {
    "fecha": "2026-12-10",
@@ -13,6 +13,20 @@
    "fuente": {
     "medio": "Infobae",
     "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/"
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "",
+   "titulo": "Inauguración del Mercado Lomas con Sergio Massa y Axel Kicillof",
+   "detalle": "Según Perspectiva Sur, el Mercado Lomas se inaugurará el martes con la presencia de Sergio Massa y del gobernador Axel Kicillof.",
+   "lugar": "Lomas de Zamora, provincia de Buenos Aires",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "fuente": {
+    "medio": "Perspectiva Sur",
+    "url": "https://www.perspectivasur.com/111632-el-presidente-inaugurara-este-martes-el-mercado-lomas-junto-a-massa-y-kicillof"
    }
   }
  ]

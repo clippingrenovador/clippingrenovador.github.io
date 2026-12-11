@@ -1,57 +1,49 @@
 {
- "id": "2026-12-11-06",
- "generado": "2026-12-11T05:33-03:00",
- "hora": "06",
+ "id": "2026-12-11-14",
+ "generado": "2026-12-11T13:34-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Sergio Massa participó en Chascomús del homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática. La Nación destacó a Massa y al gobernador de Santiago del Estero, Gerardo Zamora, al frente del acto, y Letra P lo leyó como una foto que suma al perfil presidenciable de Massa.",
+   "texto": "Sergio Massa encabezó en Chascomús el homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, junto a dirigentes del peronismo y del radicalismo. Según La Noticia Web, los ministros Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector del gobernador.",
    "fuentes": [
     {
      "medio": "La Nación",
      "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/"
     },
     {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/la-foto-es-el-mensaje-massa-engordo-su-album-presidenciable-zamora-el-mas-peronista-los-radicales-n5428903/amp"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/"
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/"
     }
    ]
   },
   {
-   "texto": "Según El Chubut, el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a dar forma a una alianza en esa provincia de cara a 2027.",
+   "texto": "En el mismo acto, Victoria Tolosa Paz planteó la necesidad de construir un frente político amplio, según La Plata 1.",
+   "fuentes": [
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-12-11/tolosa-paz-junto-a-massa-y-ricardo-alfonsin-pidio-construir-un-frente-politico-amplio-127539/"
+    }
+   ]
+  },
+  {
+   "texto": "El gobernador Axel Kicillof avanza en el Senado bonaerense con la habilitación de las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó trabajar sobre el proyecto de Mario Ishii. El Frente Renovador mantiene su rechazo a la iniciativa.",
+   "fuentes": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/reeleccion-indefinida-intendentes-kicillof-ishii-senado/"
+    },
+    {
+     "medio": "NoticiaBAIRES",
+     "url": "https://noticiabaires.com.ar/kicillof-busca-votos-para-habilitar-las-reelecciones-indefinidas-y-el-massismo-marca-distancia/"
+    }
+   ]
+  },
+  {
+   "texto": "En Chubut, el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a dar forma a una alianza para 2027, según El Chubut.",
    "fuentes": [
     {
      "medio": "El Chubut",
      "url": "https://www.elchubut.com.ar/r/2026-12-10-20-19-0-el-pj-el-frente-renovador-y-chubut-somos-todos-empiezan-a-darle-forma-a-una-alianza-para-2027"
-    }
-   ]
-  },
-  {
-   "texto": "Sigue la discusión por las reelecciones indefinidas de intendentes bonaerenses impulsada por el gobernador Axel Kicillof en la Legislatura, frente a la cual el Frente Renovador ratificó su rechazo.",
-   "fuentes": [
-    {
-     "medio": "Diario El Día de La Plata",
-     "url": "https://www.eldia.com/politica-y-economia/resurge-la-polemica-por-la-reeleccion-indefinida-de-los-intendentes-politica-y-economia_1796966090/amp"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/interna-del-peronismo-kicillof-apura-las-reelecciones-y-massa-arma-acto-con-la-ucr-4831987/"
-    }
-   ]
-  },
-  {
-   "texto": "El senador bonaerense Juan Malpeli afirmó que el Presupuesto provincial \"viene bien\" y que no se buscan problemas para aprobarlo.",
-   "fuentes": [
-    {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75629/juan-malpeli-el-presupuesto-viene-bien-y-no-queremos-problemas-para-aprobarlo/"
     }
    ]
   }
@@ -60,10 +52,11 @@
   {
    "id": "massa-chascomus-alfonsin",
    "titulo": "Chascomús: Massa encabezó el homenaje a Raúl Alfonsín con dirigentes de distintos espacios",
-   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo. La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto, Letra P lo leyó como una foto que suma al perfil presidenciable de Massa e Infobae, como un avance del armado opositor. El Destape subrayó el llamado de Massa a la unidad y a fortalecer la democracia; La Izquierda Diario lo cuestionó como una foto de cúpula rumbo a 2027.",
+   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo. La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto e Infobae lo leyó como un avance del armado opositor. Según La Noticia Web, Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector de Axel Kicillof, y La Plata 1 informó que Victoria Tolosa Paz pidió construir un \"frente político amplio\".",
    "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa"
+    "Sergio Massa",
+    "Juan Andreotti"
    ],
    "principales": [
     {
@@ -74,21 +67,66 @@
      "dominio": "lanacion.com.ar"
     },
     {
-     "medio": "Letra P",
-     "titulo": "La foto es el mensaje: Massa engordó su álbum presidenciable con Zamora, el más peronista de los radicales",
-     "url": "https://www.letrap.com.ar/politica/la-foto-es-el-mensaje-massa-engordo-su-album-presidenciable-zamora-el-mas-peronista-los-radicales-n5428903/amp",
-     "fecha": "2026-12-10T21:22-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
      "medio": "Infobae",
      "titulo": "Un homenaje a Raúl Alfonsín encabezado por Massa sirvió para mostrar un nuevo avance del armado opositor",
      "url": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/",
      "fecha": "2026-12-10T20:36-03:00",
      "dominio": "infobae.com"
+    },
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Katopodis y Cascallares, los kicillofistas enviados al acto de Chascomus con Massa",
+     "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/",
+     "fecha": "2026-12-11T10:19-03:00",
+     "dominio": "lanoticiaweb.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-12-11/tolosa-paz-junto-a-massa-y-ricardo-alfonsin-pidio-construir-un-frente-politico-amplio-127539/",
+     "dominio": "laplata1.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59300/massa-sumo-una-nueva-foto-a-su-album-de-candidato-presidencial-reunion-con-dirigentes-radicales-y-kicillofistas/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "San Fernando Nuestro",
+     "url": "https://sanfernandonuestro.com.ar/dia-de-la-democracia-juan-andreotti-participo-del-homenaje-a-raul-alfonsin-en-chascomus/",
+     "dominio": "sanfernandonuestro.com.ar"
+    },
+    {
+     "medio": "Data eNe",
+     "url": "https://dataene.com.ar/nota/17422/massa-reunio-a-peronistas-y-radicales-en-un-homenaje-a-alfonsin",
+     "dominio": "dataene.com.ar"
+    },
+    {
+     "medio": "Infozona",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbEw4Vl83TzRwekEtbXd4OUF2UW02NDUtRlVpN3FpazZRNFJrT2ZHaDNQemZjNzVVSXBiTHJpazBsQ3dFUXlBcU1xeVRqalk5MTZNRVlZV3dHMTNJc0RVMlJsckl0bmMwMVlKMlJHS0UyQjFRWGE5N3g0ZElyT01MdTUyVGswWUh2MkJ3TUxHN2FYUVBJYl85MWFQTmdlZ1l2Y0ttQ29fZkhMWEpUSTV6OGtMdDNZUQ?oc=5",
+     "dominio": "infozona.com.ar"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/dia-de-la-democracia-diferentes-sectores-homenajearon-a-alfonsin",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "Deuda Prometida",
+     "url": "https://deudaprometida.com/multiples-sectores-homenajearon-a-alfonsin-en-el-dia-de-la-democracia/",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/1112202602201125/un-homenaje-a-ra-l-alfons-n-en-chascom-s-reuni-a-massa-y-dirigentes-de-distintos-sectores-opositores",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-foto-es-el-mensaje-massa-engordo-su-album-presidenciable-zamora-el-mas-peronista-los-radicales-n5428903/amp",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "La Nación",
      "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/",
@@ -98,11 +136,6 @@
      "medio": "Página|12",
      "url": "https://www.pagina12.com.ar/2026/12/11/un-acto-en-homenaje-a-alfonsin-en-chascomus-dejo-una-postal-politica-con-massa-y-zamora-en-primera-fila/",
      "dominio": "pagina12.com.ar"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/10/con-un-homenaje-a-raul-alfonsin-el-peronismo-busca-mostrar-una-foto-de-apertura-al-radicalismo/",
-     "dominio": "tn.com.ar"
     },
     {
      "medio": "TN",
@@ -240,11 +273,6 @@
      "dominio": "infoban.com.ar"
     },
     {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/1112202602201125/un-homenaje-a-ra-l-alfons-n-en-chascom-s-reuni-a-massa-y-dirigentes-de-distintos-sectores-opositores",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
      "medio": "La Noticia 1",
      "url": "https://www.lanoticia1.com/noticia/en-el-dia-de-la-democracia-con-la-presencia-de-diferentes-sectores-politicos-homenajearon-a-raul-alfonsin-en-chascomus",
      "dominio": "lanoticia1.com"
@@ -275,47 +303,31 @@
      "dominio": "elcronista.ar"
     }
    ],
-   "cantidad_notas": 40,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 47,
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-04T15:05-03:00"
   },
   {
-   "id": "chubut-alianza-2027",
-   "titulo": "Chubut: el PJ, el Frente Renovador y Chubut Somos Todos empiezan a armar una alianza para 2027",
-   "resumen": "El Chubut informó que el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a darle forma a una alianza en la provincia de cara a las elecciones de 2027.",
-   "tono": "positivo",
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: Kicillof busca votos en el Senado bonaerense y el FR sostiene su rechazo",
+   "resumen": "El gobernador Axel Kicillof reactivó en el Senado bonaerense el debate para habilitar las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó avanzar sobre el proyecto presentado por Mario Ishii. Política y Medios informó que busca el voto de La Cámpora para destrabar la iniciativa. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador marca distancia y mantiene su rechazo.",
+   "tono": "mixto",
    "dirigentes": [],
    "principales": [
     {
-     "medio": "El Chubut",
-     "titulo": "El PJ, el Frente Renovador y Chubut Somos Todos empiezan a darle forma a una alianza para 2027",
-     "url": "https://www.elchubut.com.ar/r/2026-12-10-20-19-0-el-pj-el-frente-renovador-y-chubut-somos-todos-empiezan-a-darle-forma-a-una-alianza-para-2027",
-     "fecha": "2026-12-11T00:07-03:00",
-     "dominio": "elchubut.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: sigue el debate en el Senado bonaerense y el FR sostiene su rechazo",
-   "resumen": "El gobernador Axel Kicillof impulsa en la Legislatura bonaerense eliminar los límites a las reelecciones de intendentes y el senador Mario Ishii presentó un proyecto propio. Según Infobae, Kicillof pidió tratar el tema sin importar la autoría; Diario Río Negro tituló que Massa resiste. El Día de La Plata informó que resurgió la polémica, y el Frente Renovador ratificó su rechazo.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof acepta el proyecto de Ishii para destrabar la reelección de intendentes",
+     "url": "https://www.infoplatense.com.ar/reeleccion-indefinida-intendentes-kicillof-ishii-senado/",
+     "fecha": "2026-12-11T09:36-03:00",
+     "dominio": "infoplatense.com.ar"
+    },
     {
-     "medio": "Diario El Día de La Plata",
-     "titulo": "Resúrge la polémica por la reelección indefinida de los intendentes",
-     "url": "https://www.eldia.com/politica-y-economia/resurge-la-polemica-por-la-reeleccion-indefinida-de-los-intendentes-politica-y-economia_1796966090/amp",
-     "fecha": "2026-12-11T02:14-03:00",
-     "dominio": "eldia.com"
+     "medio": "NoticiaBAIRES",
+     "titulo": "Kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
+     "url": "https://noticiabaires.com.ar/kicillof-busca-votos-para-habilitar-las-reelecciones-indefinidas-y-el-massismo-marca-distancia/",
+     "fecha": "2026-12-11T09:36-03:00",
+     "dominio": "noticiabaires.com.ar"
     },
     {
      "medio": "Infobae",
@@ -323,16 +335,39 @@
      "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
      "fecha": "2026-12-10T14:18-03:00",
      "dominio": "infobae.com"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "titulo": "Interna del peronismo: Kicillof impulsa la reelección de 80 intendentes y Massa resiste",
-     "url": "https://www.rionegro.com.ar/politica/interna-del-peronismo-kicillof-apura-las-reelecciones-y-massa-arma-acto-con-la-ucr-4831987/",
-     "fecha": "2026-12-10T12:40-03:00",
-     "dominio": "rionegro.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25114/kicillof-busca-el-voto-de-la-campora-a-las-reelecciones-indefinidas-para-destrabar-el-dialogo-con-cristina-kirchner/",
+     "dominio": "politicaymedios.com.ar"
+    },
+    {
+     "medio": "Ejes de Comunicación",
+     "url": "https://portal.ejes.com/noticias/politica/kicillof-vuelve-activar-proyecto-habilitar-reelecciones-indefinidas-19975",
+     "dominio": "portal.ejes.com"
+    },
+    {
+     "medio": "Punto Capital Noticias",
+     "url": "https://www.puntocapitalnoticias.com/kicillof-busca-avanzar-con-las-reelecciones-indefinidas-y-deja-abierta-la-via-legislativa/",
+     "dominio": "puntocapitalnoticias.com"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/1112202602120760/kicillof-impulsa-en-la-legislatura-bonaerense-la-eliminaci-n-de-los-l-mites-a-las-reelecciones-de-intendentes",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/resurge-la-polemica-por-la-reeleccion-indefinida-de-los-intendentes-politica-y-economia_1796966090/amp",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/interna-del-peronismo-kicillof-apura-las-reelecciones-y-massa-arma-acto-con-la-ucr-4831987/",
+     "dominio": "rionegro.com.ar"
+    },
     {
      "medio": "La Letra Chica",
      "url": "https://laletrachica.com.ar/nota/27105/el-frente-renovador-ratifico-su-rechazo-a-las-reelecciones-indefinidas/",
@@ -422,17 +457,56 @@
      "medio": "HOY ROJAS",
      "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
      "dominio": "hoyrojas.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/1112202602120760/kicillof-impulsa-en-la-legislatura-bonaerense-la-eliminaci-n-de-los-l-mites-a-las-reelecciones-de-intendentes",
-     "dominio": "pinamar24.com.ar"
     }
    ],
-   "cantidad_notas": 22,
+   "cantidad_notas": 27,
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "san-fernando-presupuesto-2027",
+   "titulo": "San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
+   "resumen": "San Fernando aprobó el Presupuesto 2027 por 321.000 millones de pesos junto con las ordenanzas Fiscal e Impositiva, según Zona Norte Diario.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "San Fernando aprobó el Presupuesto 2027 por $321.000 millones y las Ordenanzas Fiscal e Impositiva",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-fernando-aprobo-el-presupuesto-2027-por-321-000-millones-y-las-ordenanzas-fiscal-e-impositiva/",
+     "fecha": "2026-12-11T11:09-03:00",
+     "dominio": "zonanortediario.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-11T13:34-03:00"
+  },
+  {
+   "id": "chubut-alianza-2027",
+   "titulo": "Chubut: el PJ, el Frente Renovador y Chubut Somos Todos empiezan a armar una alianza para 2027",
+   "resumen": "El Chubut informó que el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a darle forma a una alianza en la provincia de cara a las elecciones de 2027.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "El Chubut",
+     "titulo": "El PJ, el Frente Renovador y Chubut Somos Todos empiezan a darle forma a una alianza para 2027",
+     "url": "https://www.elchubut.com.ar/r/2026-12-10-20-19-0-el-pj-el-frente-renovador-y-chubut-somos-todos-empiezan-a-darle-forma-a-una-alianza-para-2027",
+     "fecha": "2026-12-11T00:07-03:00",
+     "dominio": "elchubut.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
    "vigente_desde": "2026-12-11T05:33-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-09T21:34-03:00"
+   "sumado": "2026-12-11T05:33-03:00"
   },
   {
    "id": "malpeli-presupuesto",
@@ -750,32 +824,25 @@
    "vigente_desde": "2026-12-10T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-10T13:39-03:00"
-  },
-  {
-   "id": "galmarini-reglas-electorales",
-   "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales",
-   "resumen": "En Radio del Plata, Sebastián Galmarini criticó al Gobierno nacional por modificar las reglas electorales y afirmó que \"están tratando de hacer trampa\".",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "Radio del Plata",
-     "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales: “Están tratando de hacer trampa”",
-     "url": "https://amdelplata.com/sebastian-galmarini-cuestiono-al-gobierno-por-cambiar-las-reglas-electorales-estan-tratando-de-hacer-trampa/",
-     "fecha": "2026-12-10T09:44-03:00",
-     "dominio": "amdelplata.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-10T13:39-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-10T13:39-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/FrenteRenovador/status/2131403878973297133",
+   "autor": "@FrenteRenovador",
+   "nota": "Mensaje del FR por el homenaje a Raúl Alfonsín a 43 años de la recuperación democrática.",
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-11T13:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131393805915967775",
+   "autor": "@DiegoGiuliano",
+   "nota": "Datos del CEPA sobre empleo y empresas en Santa Fe tras tres años de gobierno de Pullaro.",
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-11T13:34-03:00"
+  },
   {
    "url": "https://x.com/MichelGuilleOK/status/2131201831426490621",
    "autor": "@MichelGuilleOK",
@@ -855,25 +922,20 @@
    "vigente_desde": "2026-12-10T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-10T13:39-03:00"
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2130832715259994170",
-   "autor": "@SebasGalmarini",
-   "nota": "Crítica a los economistas dolarizadores.",
-   "vigente_desde": "2026-12-10T05:34-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-10T05:34-03:00"
-  },
-  {
-   "url": "https://x.com/marinadorotea/status/2130826686241366321",
-   "autor": "@marinadorotea",
-   "nota": "Explica por qué el Frente Renovador defiende el límite de dos mandatos para los intendentes bonaerenses.",
-   "vigente_desde": "2026-12-10T05:34-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-10T05:34-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "9KESVvHKnnM",
+   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 30 min",
+   "duracion": "13:11",
+   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
+   "vigente_desde": "2026-12-11T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-11T13:34-03:00"
+  },
   {
    "youtube": "DDYN_SdaFzQ",
    "titulo": "\"NO TIENE LOS VOTOS\": Mayra Arena DESTAPA la INTERNA del PERONISMO entre KICILLOF y MASSA",
@@ -917,22 +979,11 @@
    "vigente_desde": "2026-12-10T13:39-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-10T13:39-03:00"
-  },
-  {
-   "youtube": "yerbI6laMYQ",
-   "titulo": "\"Deben dar tan mal los números que el tema es terminar con las PASO\" Diego Giuliano a Lucas Mella",
-   "canal": "Radio10",
-   "fecha_txt": "hace 2 h",
-   "duracion": "16:52",
-   "url": "https://www.youtube.com/watch?v=yerbI6laMYQ",
-   "vigente_desde": "2026-12-10T05:34-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-10T05:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 142,
-  "medios": 100,
+  "notas_analizadas": 124,
+  "medios": 93,
   "temas": 12
  }
 }
