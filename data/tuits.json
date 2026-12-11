@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-10T21:29-03:00",
- "total": 48,
+ "generado": "2026-12-11T00:05-03:00",
+ "total": 47,
  "tuits": [
+  {
+   "id": "2131140720358551771",
+   "usuario": "LLAenPBA",
+   "visto": "2026-12-11T00:05-03:00",
+   "url": "https://twitter.com/LLAenPBA/status/2131140720358551771",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Javier Milei participó del congreso de La Libertad Avanza en Pilar y apuntó a 2027",
+     "nota_id": "26b9ed4dfa4b"
+    }
+   ]
+  },
   {
    "id": "2131134837503177119",
    "usuario": "belurob_",
@@ -812,67 +825,6 @@
      "medio": "Cuestión Entrerriana",
      "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
      "nota_id": "f6df0e0e422f"
-    }
-   ]
-  },
-  {
-   "id": "2128471329963724954",
-   "usuario": "ANDigitalOK",
-   "visto": "2026-12-03T22:30-03:00",
-   "url": "https://twitter.com/ANDigitalOK/status/2128471329963724954",
-   "citado_en": [
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    },
-    {
-     "medio": "ANDigital",
-     "titulo": "Apuestas online: internas y cruces políticos frenaron la ley contra la ludopatía",
-     "nota_id": "91dff7857842"
-    }
-   ]
-  },
-  {
-   "id": "2128573837293867098",
-   "usuario": "radiolaplata909",
-   "visto": "2026-12-03T22:30-03:00",
-   "url": "https://twitter.com/radiolaplata909/status/2128573837293867098",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Massa salió a jugar en Misiones: respaldó a Passalacqua y apuntó contra el poder de Rovira",
-     "nota_id": "88b6764ccf71"
     }
    ]
   }
