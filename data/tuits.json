@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-11T09:48-03:00",
- "total": 50,
+ "generado": "2026-12-11T12:03-03:00",
+ "total": 51,
  "tuits": [
+  {
+   "id": "2131152729191964801",
+   "usuario": "DeudaStream",
+   "visto": "2026-12-11T12:03-03:00",
+   "url": "https://twitter.com/DeudaStream/status/2131152729191964801",
+   "citado_en": [
+    {
+     "medio": "Deuda Prometida",
+     "titulo": "Múltiples sectores homenajearon a Alfonsín en el Día de la Democracia",
+     "nota_id": "11668995a2de"
+    }
+   ]
+  },
+  {
+   "id": "2131178786150384119",
+   "usuario": "DeudaStream",
+   "visto": "2026-12-11T12:03-03:00",
+   "url": "https://twitter.com/DeudaStream/status/2131178786150384119",
+   "citado_en": [
+    {
+     "medio": "Deuda Prometida",
+     "titulo": "Múltiples sectores homenajearon a Alfonsín en el Día de la Democracia",
+     "nota_id": "11668995a2de"
+    }
+   ]
+  },
   {
    "id": "2127485067253444613",
    "usuario": "RubenEslaiman",
@@ -821,19 +847,6 @@
      "medio": "Data eNe",
      "titulo": "Massa llamó a la unidad del peronismo de cara al 2027",
      "nota_id": "a8b9658c1fe0"
-    }
-   ]
-  },
-  {
-   "id": "2128493841850188032",
-   "usuario": "alfreserramanci",
-   "visto": "2026-12-04T11:39-03:00",
-   "url": "https://twitter.com/alfreserramanci/status/2128493841850188032",
-   "citado_en": [
-    {
-     "medio": "El Ágora Digital",
-     "titulo": "Kicillof es el candidato favorito de la oposición con 30 puntos de diferencia",
-     "nota_id": "4b5096637286"
     }
    ]
   }
