@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-11T08:00-03:00",
- "total": 48,
+ "generado": "2026-12-11T09:48-03:00",
+ "total": 50,
  "tuits": [
+  {
+   "id": "2127485067253444613",
+   "usuario": "RubenEslaiman",
+   "visto": "2026-12-11T09:48-03:00",
+   "url": "https://twitter.com/RubenEslaiman/status/2127485067253444613",
+   "citado_en": [
+    {
+     "medio": "Primer Plano Online",
+     "titulo": "Rubén Eslaiman recibió el Premio Parlamentario 2026",
+     "nota_id": "65f1b7e36af5"
+    }
+   ]
+  },
+  {
+   "id": "2131132283763786063",
+   "usuario": "belurob_",
+   "visto": "2026-12-11T09:48-03:00",
+   "url": "https://twitter.com/belurob_/status/2131132283763786063",
+   "citado_en": [
+    {
+     "medio": "Data eNe",
+     "titulo": "Massa reunió a peronistas y radicales en un homenaje a Alfonsín",
+     "nota_id": "bb5baf025b11"
+    }
+   ]
+  },
+  {
+   "id": "2131137744403324975",
+   "usuario": "mdzol",
+   "visto": "2026-12-11T09:48-03:00",
+   "url": "https://twitter.com/mdzol/status/2131137744403324975",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Dirigentes de distintos espacios lo homenajearon a Raúl Alfonsín a 43 años del retorno de la democracia",
+     "nota_id": "e08d6319c79e"
+    }
+   ]
+  },
   {
    "id": "2131046301525856294",
    "usuario": "porquetendencia",
@@ -92,6 +131,11 @@
      "medio": "La Nota San Juan",
      "titulo": "El Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como prioridad",
      "nota_id": "03914beea096"
+    },
+    {
+     "medio": "NoticiaBAIRES",
+     "titulo": "Kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
+     "nota_id": "bd774c32d34b"
     }
    ]
   },
@@ -790,54 +834,6 @@
      "medio": "El Ágora Digital",
      "titulo": "Kicillof es el candidato favorito de la oposición con 30 puntos de diferencia",
      "nota_id": "4b5096637286"
-    }
-   ]
-  },
-  {
-   "id": "2128508709722583486",
-   "usuario": "RadioDelPlata",
-   "visto": "2026-12-04T09:27-03:00",
-   "url": "https://twitter.com/RadioDelPlata/status/2128508709722583486",
-   "citado_en": [
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
-    },
-    {
-     "medio": "Cuestión Entrerriana",
-     "titulo": "Martín Lousteau cuestionó las medidas económicas de Milei",
-     "nota_id": "f6df0e0e422f"
     }
    ]
   }
