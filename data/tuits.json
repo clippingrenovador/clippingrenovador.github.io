@@ -1,7 +1,25 @@
 {
- "generado": "2026-12-10T19:40-03:00",
- "total": 51,
+ "generado": "2026-12-10T21:29-03:00",
+ "total": 48,
  "tuits": [
+  {
+   "id": "2131134837503177119",
+   "usuario": "belurob_",
+   "visto": "2026-12-10T21:29-03:00",
+   "url": "https://twitter.com/belurob_/status/2131134837503177119",
+   "citado_en": [
+    {
+     "medio": "El Cronista | Chascomús",
+     "titulo": "Acto en Chascomús: la casa de Raúl Alfonsín ya es parte del patrimonio de todos y se convertirá en un museo de la democracia",
+     "nota_id": "5f5513a45e31"
+    },
+    {
+     "medio": "Página|12",
+     "titulo": "Un acto en homenaje a Alfonsín en Chascomús dejó una postal política con Massa y Zamora en primera fila",
+     "nota_id": "362a0a7f9895"
+    }
+   ]
+  },
   {
    "id": "2130733499069931888",
    "usuario": "facundocottet",
@@ -855,103 +873,6 @@
      "medio": "Codigo Baires",
      "titulo": "Massa salió a jugar en Misiones: respaldó a Passalacqua y apuntó contra el poder de Rovira",
      "nota_id": "88b6764ccf71"
-    }
-   ]
-  },
-  {
-   "id": "2128603779104719252",
-   "usuario": "passalacquaok",
-   "visto": "2026-12-03T20:00-03:00",
-   "url": "https://twitter.com/passalacquaok/status/2128603779104719252",
-   "citado_en": [
-    {
-     "medio": "Revista Códigos",
-     "titulo": "Passalacqua recibió a Sergio Massa con una agenda de diálogo federal",
-     "nota_id": "5d770943155c"
-    },
-    {
-     "medio": "Ambito",
-     "titulo": "Sergio Massa tendrá una foto política transversal en la casa de Raúl Alfonsín en Chascomús",
-     "nota_id": "9e389cbe26c4"
-    }
-   ]
-  },
-  {
-   "id": "2128605995404312647",
-   "usuario": "SergioMassa",
-   "visto": "2026-12-03T20:00-03:00",
-   "url": "https://twitter.com/SergioMassa/status/2128605995404312647",
-   "citado_en": [
-    {
-     "medio": "Primera Edición",
-     "titulo": "Massa respaldó a Passalacqua tras su ruptura con Rovira: “Sin ataduras ni fantasmas”",
-     "nota_id": "79526bd1e7e3"
-    },
-    {
-     "medio": "NewsDigitales",
-     "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
-     "nota_id": "d2c1bfcb560c"
-    },
-    {
-     "medio": "dataene.com.ar",
-     "titulo": "Massa respaldó a Passalacqua en Misiones y cuestionó la desregulación",
-     "nota_id": "67faee556661"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sergio Massa respaldó la reelección de Hugo Passalacqua y cuestionó la desregulación",
-     "nota_id": "8a1527e0c4e4"
-    },
-    {
-     "medio": "Ambito",
-     "titulo": "Sergio Massa viajó a Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
-     "nota_id": "1009a76e4c6b"
-    },
-    {
-     "medio": "El Cronista",
-     "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia de Kicillof para 2027 y los nombres en disputa",
-     "nota_id": "1ba2d94d0fdf"
-    },
-    {
-     "medio": "El Cronista",
-     "titulo": "Elecciones 2027| Un PERONISMO sin PASO: la hipótesis de MASSA, la estrategia de Kicillof y los nombres en disputa",
-     "nota_id": "98f20aba1489"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "Elecciones 2027: frente \"anti-Milei\" o \"gran frente amplio\"",
-     "nota_id": "969f1a9a2279"
-    }
-   ]
-  },
-  {
-   "id": "2128606945326338244",
-   "usuario": "mdzol",
-   "visto": "2026-12-03T20:00-03:00",
-   "url": "https://twitter.com/mdzol/status/2128606945326338244",
-   "citado_en": [
-    {
-     "medio": "NewsDigitales",
-     "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
-     "nota_id": "d2c1bfcb560c"
-    }
-   ]
-  },
-  {
-   "id": "2098042855784636865",
-   "usuario": "Letra_P",
-   "visto": "2026-12-03T20:00-03:00",
-   "url": "https://twitter.com/Letra_P/status/2098042855784636865",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
-     "nota_id": "631a111532c7"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Sergio Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
-     "nota_id": "b0429399e191"
     }
    ]
   }
