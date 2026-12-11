@@ -1,9 +1,66 @@
 {
- "generado": "2026-12-11T02:03-03:00",
- "total": 655,
- "nuevas_ultima_corrida": 23,
+ "generado": "2026-12-11T04:01-03:00",
+ "total": 663,
+ "nuevas_ultima_corrida": 27,
  "errores": [],
  "notas": [
+  {
+   "id": "c90b2c54ecc3",
+   "titulo": "Un homenaje a Raúl Alfonsín en Chascomús reunió a Massa y dirigentes de distintos sectores opositores",
+   "medio": "PINAMAR 24",
+   "medio_url": "https://www.pinamar24.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS2pua2xpdzZRYlZJNVNleUQtaTVFcGZ0VjBCZUxFTGl5T2s0bGFZZXY2Z29NSEpwVEUxcWNnMzctYjRhX2kwajkxQ0ViQkc1a1loNktMZWpMQWk4QUVLY05yenlLYk9oMGRoS3A0T0ZQSV9zOVhSVGppRjJVOXdBa1ZqY3RHWmpRM1ZXYTE1dnhYcEVCRlhseFlFMWFwaW02Vnp3VEgzVVJZMGxXc3k3STRnZEJLS0hFRHdSdk51eDBOdnNiUGt1WjJZeTJtdHZWVEduVEFCeHE1d1BuRmptbXR0UVpwdw?oc=5",
+   "fecha": "2026-12-11T02:49-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.pinamar24.com.ar/nota/1112202602201125/un-homenaje-a-ra-l-alfons-n-en-chascom-s-reuni-a-massa-y-dirigentes-de-distintos-sectores-opositores",
+   "revisada": true
+  },
+  {
+   "id": "cdd8aa400c1b",
+   "titulo": "Kicillof impulsa en la Legislatura bonaerense la eliminación de los límites a las reelecciones de intendentes",
+   "medio": "PINAMAR 24",
+   "medio_url": "https://www.pinamar24.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZG82c3BkTnVBT2lkc2tRZnJMcDVDXzN6aWNKWnZ4Qi1reE1PbVU4RWhPZWpBcTVibW90bUlldjd3SlpTN3NzOXh5VGdreVh6aHdsVzAtajdQV3AtYTBlQXBGVU45T3ZPbGp4OXZPSmlZdjhOZFE2bUR0THhRcWlOR3FUaTc2YU51dU9kTHdhSGw5VkM3NjRvWHpKdm9iRmlXd2N4STlPVU4xV1BGYk80RGJuSFdEZU83RDBzM1dKZE5UWU03V01aU3dqMGRVSkFCUjRLNWEtcThJM3NodE5jMkJCQmFfTVdDWjU0WXktOG9mUQ?oc=5",
+   "fecha": "2026-12-11T02:45-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.pinamar24.com.ar/nota/1112202602120760/kicillof-impulsa-en-la-legislatura-bonaerense-la-eliminaci-n-de-los-l-mites-a-las-reelecciones-de-intendentes",
+   "revisada": true
+  },
+  {
+   "id": "cbe1260a7521",
+   "titulo": "Resúrge la polémica por la reelección indefinida de los intendentes",
+   "medio": "Diario El Día de La Plata",
+   "medio_url": "https://www.eldia.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNE9xNmFLZ2ZhZFNIRzFvcXFrV1I4LU1Wc1NSV01HVnA2UXNsUFQteHhEMEZXVVlwV1RzQy1jaTNtZ3BEdGE1VUpRU3JqSFJ6dG1Id041eUtnZFNlRnNXQWc4STkyaUhJNGtiMFFqdmJ1NXdrU2lMOWFDX2Z1cWZOTzR3SWtuOEREUUdiQ3FRdVNPZGpmZGhaamUxa0hOZTV6MDhCNVhneEo3bTdSa09PajVkSkhsMGdteUw5YnI1TGJvZ2ZZVTFqVlRYREhtUUdiVDc0MmQ2M1hVd0tE?oc=5",
+   "fecha": "2026-12-11T02:14-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.eldia.com/politica-y-economia/resurge-la-polemica-por-la-reeleccion-indefinida-de-los-intendentes-politica-y-economia_1796966090/amp",
+   "revisada": true
+  },
+  {
+   "id": "7e48984395e4",
+   "titulo": "Las 62 Organizaciones activan su agenda política rumbo a 2027 y reciben a Sergio Uñac para debatir el futuro del peronismo",
+   "medio": "DeGremiales.com",
+   "medio_url": "https://www.degremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0lXZjlCX25VeTU5X0UtSDNOdUhkU3kwR3BEZzBMVEx3VExIdU9rWGdlNGcxbXh4VzBZbG1CQUtjU2QwcHpwa2xxSDNIWEJsVGx4b2VoMmcwekFLc3pPNzlkbzZybUpNMUd1T3RSYWFSOWROUmxEbnRnUmVEXzVJZXRHdEtnS1BHQmxJbHU4by1DcUlWZ3ZBRzU3NlNqc0hvZGEwUjdUTEQzTDNENFNpOUp3NWladl83SFJ1TThHTENPMU9aWk93OWFaWnFZZFlfd2hWbEJCdU5abEFTUUJyUmVzc2VlQU5kdEZn?oc=5",
+   "fecha": "2026-12-11T00:53-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.degremiales.com/Las-62-Organizaciones-activan-su-agenda-politica-rumbo-a-2027-y-reciben-a-Sergio-Unac-para-debatir-el-futuro-del-peronismo-5597",
+   "revisada": true
+  },
   {
    "id": "31ace7005601",
    "titulo": "El PJ, el Frente Renovador y Chubut Somos Todos empiezan a darle forma a una alianza para 2027",
@@ -735,6 +792,19 @@
    "revisada": true
   },
   {
+   "id": "a388d55265a7",
+   "titulo": "Arnaldo “Pepo” Díaz habló de su nuevo bloque \"Avellaneda Renovador\" y disparó contra los concejales: “Están medio perdidos y sin ideas propias”",
+   "medio": "Data Conurbano / NET",
+   "medio_url": "https://dataconurbano.net",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYlNkd05pSWY3WU8yTDFURnktaXl2U0QyT1lzbklJd1pKUG0wV2tLdkNNdVI3TEJYX2I1RGhBT3dvU2I2bGhGbmNhT2pkcmRHdXFMT1ZKMzJiYWpoaWNiS01XeE0xMXlkdEpYZTdiQ2ZkRHBncVI2bndrZ25UUm1YeUZuOEdEUnNLY1dQc2hzcnJfRHJwSlFNZERZQWpYbDRPcnVwNUR2ZDIycGxLN202TWdtc2gteXg2RF9FbGhWUlFqdVI1aXE0eS15UkR0RENPTEpndWt0X291MG1LN19BWFFOQzBydHlCNW5XbTdqRnZ6YXBBOThQS3pR?oc=5",
+   "fecha": "2026-12-10T17:18-03:00",
+   "busquedas": [
+    "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-11T04:00-03:00",
+   "revisada": true
+  },
+  {
    "id": "cb54ca39901c",
    "titulo": "Javier Gastón sobre la casa de Alfonsín: “Es un orgullo dejarla para el pueblo”",
    "medio": "Radio del Plata",
@@ -763,6 +833,19 @@
    ],
    "visto": "2026-12-11T00:03-03:00",
    "url_original": "https://www.lanoticia1.com/noticia/en-el-dia-de-la-democracia-con-la-presencia-de-diferentes-sectores-politicos-homenajearon-a-raul-alfonsin-en-chascomus",
+   "revisada": true
+  },
+  {
+   "id": "97011c1c8308",
+   "titulo": "Michel juró en el Consejo y suma peso del PJ en la Justicia",
+   "medio": "Informe Digital",
+   "medio_url": "https://informedigital.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1V1UEI1b3ZSdDNOSjFsdktMcGo0ZFpiVUlYM0hNODdNbHo0eVBlNmZKWUtFZ1k3YUc1Tjh0a0VBbHBmZ3BNd0d5VEd6NWNRS0NSRDRQcS12TngxeldSNmo2SDNMZU92dExXeGtSTldQOERxRUZCNWRGRmUwbG8wY0pmeEZ3all0dkRzbXYzM2lLWDVa?oc=5",
+   "fecha": "2026-12-10T17:11-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-11T04:00-03:00",
    "revisada": true
   },
   {
@@ -1010,6 +1093,33 @@
    "revisada": true
   },
   {
+   "id": "6e2bc6b4b84b",
+   "titulo": "Habrá en Moreno varias Ferias Navideñas",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkNzUzlXUUdfTmt3c2JRRndQWmlac1JpN3hneEdQeC1rOXVWVlhTdU52OGQ2ZW93TVNNeFdvZk5ERkxia0x0M2FHTzRaajBWRmVpR1Z5ckZab1VGVzRhektHWjNGeVNsNHN2ZHRWZFJGMVpvLTgxdHVPVXRacnNnVW5sa04?oc=5",
+   "fecha": "2026-12-10T14:44-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.infoban.com.ar/10/12/2026/habra-en-moreno-varias-ferias-navidenas/",
+   "revisada": true
+  },
+  {
+   "id": "31b8fd5a2f72",
+   "titulo": "Campana activó parte del plan de respuesta a la emergencia para mitigar el impacto del temporal",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaElUdXpYWjRWVnhackJ4VXVRT1dqeWM2dVIwVmdaQXUwcnc3N09zZVJtZ0xNSHJ2eXU5U1N5ZEVYVGRrUEFuV1FmNnlldVJVb2RaQkNNNUdDMXJ1LWdwUGVuY1JLWGRSNS1rWFYxWWIzMEdDLWg5VmM1NXhFZVNJemJCbXFObmVjRTlSTFpfOUwxU09oUEhweVVOZXdrdW9yZERPVWpKOVJwbDIwSF9CbVRwVlJDLVJDanJmQWRodVluTVdLbzBGU3h6bWlHUjg?oc=5",
+   "fecha": "2026-12-10T14:34-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "revisada": true
+  },
+  {
    "id": "9fb2507b983e",
    "titulo": "Con Karina Milei presente, juraron los nuevos representantes del Congreso en el Consejo de la Magistratura",
    "medio": "BAE Negocios",
@@ -1074,7 +1184,8 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW00aE1kT1RuT3hpeVNUNmZlSktZV0gwYjh0UW9IRmJYd2tDWWFkRTFWYWRzQTdSV1h2Wndra2lpQ1owaWtqSEdOZmFhYW0xMTJqUzBnREFRelQxa2VIb2ZNNWVid2FiTWp6NU9wNFJpb1VIakJ2bWluZzdwN25LYS1vTWMtTm93VjVYS2Q3WGs1VTVGS1JGem82NWxTcnBxMTRWYjR5UFdrcWkyc1ZaSkpZRHJNd1hxemJfYw?oc=5",
    "fecha": "2026-12-10T14:07-03:00",
    "busquedas": [
-    "\"Malena Galmarini\""
+    "\"Malena Galmarini\"",
+    "\"Sebastián Galmarini\""
    ],
    "visto": "2026-12-10T19:39-03:00",
    "url_original": "https://www.infoban.com.ar/10/12/2026/reelecciones-indefinidas-ishii-presento-un-proyecto-por-el-derecho-humano-al-voto/",
@@ -1280,6 +1391,21 @@
    ],
    "visto": "2026-12-10T12:11-03:00",
    "url_original": "https://www.cuartopolitico.com/nota/2026-12-10-10-42-0-premios-parlamentario-zurro-miranda-y-vaccarezza-los-representantes-de-la-cuarta-entre-los-legisladores-destacados",
+   "revisada": true
+  },
+  {
+   "id": "2b3f59320388",
+   "titulo": "Kicillof habilita gestiones en la Legislatura para revertir la ley que limita los mandatos de los intendentes",
+   "medio": "TresLineas.com.ar",
+   "medio_url": "https://www.treslineas.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0NManRFbU9nNnE2OXJvaFUxSjBNSDh1SkRrQ3ZIMjFPSUI5S1dDS2l5XzFMejdtbmlKbUlHNGpaMXpoVFdzVFVaSVI2RjZKZWJlc0xXOWE2bzJqUVlUUnpQOVdXcDFVZkU0cjNLWnNjUWxaZVFReTFRaUd0OUpRcGxWSjRtS2Z1MUVELVAwUkl5ZWVFR1ItUUdkNllJTDhWREgwQndjRFBQTkxmWmZKRG0wbi0tOUxRUnlocWdJRTA5bmZa?oc=5",
+   "fecha": "2026-12-10T11:56-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-11T03:59-03:00",
+   "url_original": "https://www.treslineas.com.ar/kicillof-habilita-gestiones-legislatura-para-revertir-limita-mandatos-intendentes-n-1766562.html",
    "revisada": true
   },
   {
@@ -1831,6 +1957,19 @@
    ],
    "visto": "2026-12-10T08:01-03:00",
    "url_original": "https://www.lapiramide.net/noticias/2026/12/10/368493-michel-se-reunio-con-el-embajador-de-paises-bajos-para-avanzar-en-un-programa-de-cooperacion-hidrica-y-prevencion-de-inundaciones",
+   "revisada": true
+  },
+  {
+   "id": "5489185b4e46",
+   "titulo": "Legislatura bonaerense vuelve a debatir la reelección indefinida de intendentes",
+   "medio": "Cadena Nueve - Diario Digital",
+   "medio_url": "https://www.cadenanueve.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDZvaENIRVRPY1FRYmlIaGhrOEI0Vi1JNDRvcjU4UHRlSXRaQkdCeE43cDJyTHRmbEFIaXRoTk5acVNLVDRQUWFSVkpEMVVFQV83RUtsMkE5ZnltZHU2aU1WUEpHNkhqRjlETzhBMVRyb0dicDV2dFFDUUJSRi1wdW5hemxhRjBGMUdGazJYUzktT094RGE5ZUd0c0YwdDdwcUJEZ1VmNE5mQUxfb2E2TzlIRm1DSlZDQ2Nn?oc=5",
+   "fecha": "2026-12-10T07:43-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-11T03:59-03:00",
    "revisada": true
   },
   {
@@ -9545,38 +9684,6 @@
    ],
    "visto": "2026-12-04T04:50-03:00",
    "url_original": "https://www.pinamar24.com.ar/nota/0412202604024121/sin-paso-en-2027-el-peronismo-analiza-siete-alternativas-para-elegir-candidato-y-evitar-una-ruptura",
-   "revisada": true
-  },
-  {
-   "id": "a853ad139301",
-   "titulo": "Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
-   "medio": "Tucuman24",
-   "medio_url": "https://tucuman24.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVThzeEphSWZuTUJLLVRUeklfS2U1QXBDTUFVTDB1UXVVZFNnaHdUeVl0OFAyR3MxQ01uMzBrbHVGTGtVRy1ESEE4cEtfMTNvbVJNOFYzYVhISjNYS25oRzFYT2xZcjVqRlRZVjRubVdWbWJJOUk0aDdWNDBER1E0ZV8zdHBGdHhNbm10MjhUcE5vUTBtZGZPMDNrY0hRMTRCd0JlVkYxOHQ0T3dEYjNRR2JpeEJOMHVUSlM4WlN3?oc=5",
-   "fecha": "2026-12-04T02:23-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-04T19:13-03:00",
-   "url_original": "https://tucuman24.com/nota/228920/massa-visito-misiones-con-traje-de-presidenciable-reunion-con-yerbateros-y-jovenes.html",
-   "revisada": true
-  },
-  {
-   "id": "28dcb96442ea",
-   "titulo": "Un 2027 sin PASO: el peronismo negocia entre siete opciones, un miedo y el fantasma de la ruptura",
-   "medio": "Infobae",
-   "medio_url": "https://www.infobae.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOFJCM0JaSXJXZzliTWN1ZFVYOWtRVHZ1UHVBQWh0MjR0MWZCRHQ4MmJrTVZxM2RDSTNCVTcyRGg4eDV0UE5RVEtjWFdZX0ltTlRqMlR6VkFTU2E5UHFsT0tOLVhjeS1ZR1d4clhPMk1DTzhMYUhyNHlSV1FxSVVKVFVOdDc0RGplVS1WOWhSTENUaW1tcWJrUmVXY2VZSHo1WEJXSm5valh5TjA2aElnVWFRLVE4RG5UaHJldFp2bVFMM1RTTVJjUXROZ25OYmlXQUVVVWFtY9IB8gFBVV95cUxQS210V09mVndJM0VLRzNfVDBaOXZncTdocWh2SE1KNF9LWW1CMmxvR0VUOHBTOVNFR0E1aXNZX2JjV25mVFJJZ2RVcVBRbWtlLTlSdEU1U1I4X3gwX2p6dW5NQWI1ZjJCT3cwdlNEYmhTNkFWcmtqSk9ITk5CcDE0RENaekxlaUVSelRoOFZfOVhkMmpFZlA3SDFiX1Uwb2M3UDhPajREZTg4c1NQZjBJbWtxNEprcGZaVFE0NDBPZFhlX2VFSEQtUTBqRFVaa2MzNG1LUDdTRmllUklBa0NoU1VvUS1xdmdJVmFUaC1RVDh4Zw?oc=5",
-   "fecha": "2026-12-04T02:19-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "massismo",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-04T02:31-03:00",
-   "url_original": "https://www.infobae.com/politica/2026/12/04/un-2027-sin-paso-el-peronismo-negocia-entre-siete-opciones-un-miedo-y-el-fantasma-de-la-ruptura/",
    "revisada": true
   }
  ]
