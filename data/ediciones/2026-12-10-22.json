@@ -1,0 +1,849 @@
+{
+ "id": "2026-12-10-22",
+ "generado": "2026-12-10T21:34-03:00",
+ "hora": "22",
+ "claves": [
+  {
+   "texto": "Sergio Massa participó en Chascomús del homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, junto a dirigentes del peronismo y del radicalismo. Infobae leyó el acto como un nuevo avance del armado opositor y TN, como una foto de apertura al radicalismo.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/10/con-un-homenaje-a-raul-alfonsin-el-peronismo-busca-mostrar-una-foto-de-apertura-al-radicalismo/"
+    },
+    {
+     "medio": "Página|12",
+     "url": "https://www.pagina12.com.ar/2026/12/11/un-acto-en-homenaje-a-alfonsin-en-chascomus-dejo-una-postal-politica-con-massa-y-zamora-en-primera-fila/"
+    }
+   ]
+  },
+  {
+   "texto": "Guillermo Michel juró ante el presidente de la Corte Suprema, Horacio Rosatti, como integrante del Consejo de la Magistratura de la Nación en representación del bloque del PJ en Diputados.",
+   "fuentes": [
+    {
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/nacionales/rosatti-le-tomo-juramento-a-guillermo-michel-como-integrante-del-consejo-de-la-magistratura_1796941860"
+    },
+    {
+     "medio": "Análisis Digital",
+     "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/10/guillermo-michel-juro-como-representante-del-bloque-del-pj-en-diputados-para-el-consejo-de-la-magistratura"
+    }
+   ]
+  },
+  {
+   "texto": "Continúa en el Senado bonaerense el debate por las reelecciones indefinidas de intendentes. Según Infobae, el gobernador Axel Kicillof pidió tratar el tema sin importar la autoría del proyecto; La Letra Chica informó que el Frente Renovador ratificó su rechazo.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/"
+    },
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27105/el-frente-renovador-ratifico-su-rechazo-a-las-reelecciones-indefinidas/"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/10/12/2026/reelecciones-indefinidas-ishii-presento-un-proyecto-por-el-derecho-humano-al-voto/"
+    }
+   ]
+  },
+  {
+   "texto": "Una encuesta difundida por Radio Mitre y Diario de Cuyo ubica a Sergio Massa cuatro puntos por encima de Javier Milei en un eventual balotaje de 2027.",
+   "fuentes": [
+    {
+     "medio": "Diario de Cuyo",
+     "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "massa-chascomus-alfonsin",
+   "titulo": "Chascomús: Massa encabezó el homenaje a Raúl Alfonsín con dirigentes de distintos espacios",
+   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que los hijos de Raúl Alfonsín entregaron la casa del expresidente al Municipio, que la convertirá en museo. Página/12 destacó la presencia de Massa y Gerardo Zamora en primera fila y TN describió una foto de apertura del peronismo al radicalismo. Infobae y La Nación leyeron el acto como un avance del armado opositor rumbo a 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Un homenaje a Raúl Alfonsín encabezado por Massa sirvió para mostrar un nuevo avance del armado opositor",
+     "url": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/",
+     "fecha": "2026-12-10T20:36-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "El massismo copa un acto de homenaje a Alfonsín en Chascomús y le hace un guiño al radicalismo",
+     "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/",
+     "fecha": "2026-12-10T13:27-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Página|12",
+     "titulo": "Un acto en homenaje a Alfonsín en Chascomús dejó una postal política con Massa y Zamora en primera fila",
+     "url": "https://www.pagina12.com.ar/2026/12/11/un-acto-en-homenaje-a-alfonsin-en-chascomus-dejo-una-postal-politica-con-massa-y-zamora-en-primera-fila/",
+     "fecha": "2026-12-10T16:05-03:00",
+     "dominio": "pagina12.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/10/con-un-homenaje-a-raul-alfonsin-el-peronismo-busca-mostrar-una-foto-de-apertura-al-radicalismo/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/10/con-un-homenaje-a-raul-alfonsin-el-peronismo-busca-mostrar-una-foto-de-apertura-al-radicalismo/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/politica/dirigentes-distintos-espacios-homenajearon-raul-alfonsin-chascomus-n6354659",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/con-massa-y-dirigentes-de-distintos-espacios-chascomus-homenajeo-a-alfonsin-a-43-anos-de-la-democracia-aXU1n6e0uDWt",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "El Cronista | Chascomús",
+     "url": "https://www.elcronista.ar/acto-en-chascomus-la-casa-de-raul-alfonsin-ya-es-parte-del-patrimonio-de-todos-y-se-convertira-en-un-museo-de-la-democracia",
+     "dominio": "elcronista.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/massa-se-sumo-al-homenaje-a-alfonsin-en-chascomus-junto-a-dirigentes-del-peronismo-y-el-radicalismo",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "ANDigital",
+     "url": "https://andigital.com.ar/nota/145512/massa-y-dirigentes-de-distintos-espacios-confluyeron-en-chascomus-para-homenajear-a-alfonsin/",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/10/12/2026/massa-compartio-una-foto-de-unidad-con-dirigentes-del-peronismo-y-el-radicalismo-en-el-homenaje-a-alfonsin/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-10/massa-sobre-la-democracia-en-la-interna-peronista-para-todos-y-para-siempre-252328/amp",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "MinutoUno",
+     "url": "https://www.minutouno.com/politica/referentes-diversos-espacios-politicos-ellos-massa-confluyeron-un-homenaje-raul-alfonsin-n6354679",
+     "dominio": "minutouno.com"
+    },
+    {
+     "medio": "0223.com.ar",
+     "url": "https://www.0223.com.ar/nota/2026-12-10-20-53-0-con-massa-y-dirigentes-de-otros-espacios-chascomus-homenajeo-a-alfonsin-a-43-anos-de-la-democracia",
+     "dominio": "0223.com.ar"
+    },
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/352235-massa-se-junto-con-dirigentes-de-kicillof-cfk-y-la-ucr-por-alfonsin-siempre-democracia/",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "Radio del Plata",
+     "url": "https://amdelplata.com/operativo-2027-massa-encabezo-un-acto-por-alfonsin-junto-al-kicillofismo-y-radicales-para-ensayar-un-frente-anti-milei/",
+     "dominio": "amdelplata.com"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/nacionales/diagonales/massa-participo-de-un-homenaje-a-alfonsin-y-respondio-a-los-rumores-sobre-el-2027/",
+     "dominio": "flipr.com.ar"
+    },
+    {
+     "medio": "DataClave",
+     "url": "https://www.dataclave.com.ar/poder/massismo-busca-una-postal-de-un-frente-anti-milei-desde--km-0-de-la-democracia--y-otro-sector-saca-la-carta-de-la-doctrina_a6b1983c555fdf4255b9afc1d",
+     "dominio": "dataclave.com.ar"
+    },
+    {
+     "medio": "Radio del Plata",
+     "url": "https://amdelplata.com/javier-gaston-sobre-la-casa-de-alfonsin-es-un-orgullo-dejarla-para-el-pueblo/",
+     "dominio": "amdelplata.com"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/10/sergio-massa-volvera-a-mostrarse-en-un-acto-en-donde-confluiran-sectores-del-pj-y-la-ucr/",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "El Cronista | Chascomús",
+     "url": "https://www.elcronista.ar/massa-participara-del-acto-por-la-casa-de-alfonsin-en-chascomus-kicillof-no-asistira-por-cuestiones-de-agenda",
+     "dominio": "elcronista.ar"
+    },
+    {
+     "medio": "Infozona",
+     "url": "https://www.infozona.com.ar/historica-jornada-en-chascomus-los-hijos-de-raul-alfonsin-entregan-al-municipio-la-casa-del-expresidente/",
+     "dominio": "infozona.com.ar"
+    },
+    {
+     "medio": "Radio Nacional Rock",
+     "url": "https://www.radionacional.com.ar/chascomus-conmemora-los-43-anos-de-la-recuperacion-democratica-con-la-recepcion-de-la-vivienda-de-alfonsin/",
+     "dominio": "radionacional.com.ar"
+    }
+   ],
+   "cantidad_notas": 23,
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "michel-consejo-magistratura",
+   "titulo": "Guillermo Michel juró como integrante del Consejo de la Magistratura",
+   "resumen": "El diputado nacional Guillermo Michel juró ante Horacio Rosatti como integrante del Consejo de la Magistratura de la Nación, en representación del bloque del PJ en Diputados. La ceremonia incluyó a los nuevos consejeros del Congreso y contó con la presencia de Karina Milei.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel",
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "Rosario3",
+     "titulo": "Guillermo Michel juró como integrante del Consejo de la Magistratura de la Nación",
+     "url": "https://www.rosario3.com/informaciongeneral/guillermo-michel-juro-como-integrante-del-consejo-de-la-magistratura-de-la-nacion-20261210-0046.html",
+     "fecha": "2026-12-10T14:50-03:00",
+     "dominio": "rosario3.com"
+    },
+    {
+     "medio": "Análisis Digital",
+     "titulo": "Guillermo Michel juró como representante del bloque del PJ en Diputados para el Consejo de la Magistratura",
+     "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/10/guillermo-michel-juro-como-representante-del-bloque-del-pj-en-diputados-para-el-consejo-de-la-magistratura",
+     "fecha": "2026-12-10T16:55-03:00",
+     "dominio": "analisisdigital.com.ar"
+    },
+    {
+     "medio": "0343 Noticias",
+     "titulo": "Rosatti le tomó juramento a Guillermo Michel como integrante del Consejo de la Magistratura",
+     "url": "https://0343.com.ar/nacionales/rosatti-le-tomo-juramento-a-guillermo-michel-como-integrante-del-consejo-de-la-magistratura_1796941860",
+     "fecha": "2026-12-10T19:31-03:00",
+     "dominio": "0343.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Argentino",
+     "url": "https://diarioelargentino.com/politica/guillermo-michel-asumio-como-integrante-del-consejo-de-la-magistratura-de-la-nacion.htm",
+     "dominio": "diarioelargentino.com"
+    },
+    {
+     "medio": "R2820",
+     "url": "https://www.r2820.com/noticias/2026/12/10/123465-guillermo-michel-asumio-como-representante-de-diputados-en-el-consejo-de-la-magistratura",
+     "dominio": "r2820.com"
+    },
+    {
+     "medio": "Uno Entre Rios",
+     "url": "https://www.unoentrerios.com.ar/el-pais/guillermo-michel-asumio-el-consejo-la-magistratura-la-nacion-n10296862.html",
+     "dominio": "unoentrerios.com.ar"
+    },
+    {
+     "medio": "Hoy Día Córdoba",
+     "url": "https://hoydia.com.ar/politica/nacional/libertarios-peronistas-y-cristinistas-juraron-en-el-consejo-de-la-magistratura/",
+     "dominio": "hoydia.com.ar"
+    },
+    {
+     "medio": "Diario Uno Santa Fe",
+     "url": "https://www.unosantafe.com.ar/el-pais/horacio-rosatti-encabezo-la-jura-los-nuevos-integrantes-del-consejo-la-magistratura-n10296852.html",
+     "dominio": "unosantafe.com.ar"
+    },
+    {
+     "medio": "BAE Negocios",
+     "url": "https://www.baenegocios.com/amp/con-karina-milei-presente-juraron-los-nuevos-representantes-del-congreso-en-el-consejo-de-la-magistratura/",
+     "dominio": "baenegocios.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/con-karina-milei-y-los-menem-presentes-diputados-y-senadores-asumieron-como-consejeros-de-la-magistratura-aQQ4g8A1aJ2M",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "0223.com.ar",
+     "url": "https://www.0223.com.ar/nota/2026-12-10-13-49-50-quienes-son-los-ocho-legisladores-designados-para-el-consejo-de-la-magistratura",
+     "dominio": "0223.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/karina-milei-presencio-la-jura-de-nuevos-consejeros/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/karina-milei-asistio-a-la-jura-de-los-nuevos-consejeros-del-congreso_a6b1aca82326e2e861e3e221e",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "cantidad_notas": 13,
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: sigue el debate en el Senado bonaerense y el FR sostiene su rechazo",
+   "resumen": "El Senado bonaerense comenzó a tratar en comisiones las reelecciones indefinidas de intendentes y el senador Mario Ishii presentó un nuevo proyecto. Según Infobae, el gobernador Axel Kicillof pidió tratar el tema sin importar la autoría; Diario Río Negro tituló que Kicillof impulsa la reelección de 80 intendentes y Massa resiste. La Letra Chica y LoQuePasa.net informaron que el Frente Renovador ratificó su rechazo.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
+     "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
+     "fecha": "2026-12-10T14:18-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Interna del peronismo: Kicillof impulsa la reelección de 80 intendentes y Massa resiste",
+     "url": "https://www.rionegro.com.ar/politica/interna-del-peronismo-kicillof-apura-las-reelecciones-y-massa-arma-acto-con-la-ucr-4831987/",
+     "fecha": "2026-12-10T12:40-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "La Letra Chica",
+     "titulo": "El Frente Renovador ratificó su rechazo a las reelecciones indefinidas",
+     "url": "https://laletrachica.com.ar/nota/27105/el-frente-renovador-ratifico-su-rechazo-a-las-reelecciones-indefinidas/",
+     "fecha": "2026-12-10T10:33-03:00",
+     "dominio": "laletrachica.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/10/12/2026/reelecciones-indefinidas-ishii-presento-un-proyecto-por-el-derecho-humano-al-voto/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25107/kicillof-reactivo-el-proyecto-de-reelecciones-indefinidas-en-el-senado-bonaerense-e-ishii-presento-una-iniciativa-propia/",
+     "dominio": "politicaymedios.com.ar"
+    },
+    {
+     "medio": "informenorte.com.ar",
+     "url": "https://informenorte.com.ar/massismo-kicillof-tension-x-reelecciones/",
+     "dominio": "informenorte.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-espera-que-la-campora-vote-las-reelecciones-indefinidas-para-abrir-un-dialogo-con-cristina/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "LA17",
+     "url": "https://lu17.com/contenido/161268/reelecciones-indefinidas-unos-80-intendentes-bonaerenses-podrian-volver-a-competir-si-prospera-el-pr",
+     "dominio": "lu17.com"
+    },
+    {
+     "medio": "elcomercioonline.com.ar",
+     "url": "https://www.elcomercioonline.com.ar/articulos/60109354-El-kicillofismo-busca-habilitar-la-reeleccion-indefinida-de-unos-80-intendentes-bonaerenses.html",
+     "dominio": "elcomercioonline.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/kicillof-impulsa-volver-a-las-reelecciones-indefinidas/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/kicillof-presiona-para-discutir-las-reelecciones-indefinidas",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "Conexión 7400",
+     "url": "https://lu32.com.ar/la-provincia/el-kicillofismo-presento-un-proyecto-para-habilitar-las-reelecciones-indefinidas-de-intendentes_a6b1b0ac6e87555fbe9bfea5c",
+     "dominio": "lu32.com.ar"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "url": "https://www.pilaradiario.com/politica/buscan-acelerar-eldebate-la-reeleccion-delos-intendentes-n5474051",
+     "dominio": "pilaradiario.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604180/reelecciones-indefinidas-un-nuevo-proyecto-agita-la-interna-peronista-y-mete-pre",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "LoQuePasa.net",
+     "url": "https://loquepasa.net/el-massismo-volvio-a-diferenciarse-de-kicillof-y-rechazo-las-reelecciones-indefinidas/",
+     "dominio": "loquepasa.net"
+    },
+    {
+     "medio": "NOVA Bonaerense",
+     "url": "https://www.novabonaerense.com/nota.asp?n=2026_12_10&id=92917&id_tiponota=4",
+     "dominio": "novabonaerense.com"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/nuevo-proyecto-reelecciones-intendentes-reflota-debate-senado-bonaerense-20261210110437",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Infobonaerenses",
+     "url": "https://infobonaerenses.com.ar/nota/45148/el-senado-bonaerense-reabre-el-debate-por-la-reeleccion-indefinida-de-los-intendentes/",
+     "dominio": "infobonaerenses.com.ar"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "url": "https://www.lanueva.com/puntaalta/nota/2026-12-10-8-43-0-el-kicillofismo-busca-habilitar-las-reelecciones-indefinidas-de-los-intendentes",
+     "dominio": "lanueva.com"
+    },
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
+     "dominio": "hoyrojas.com.ar"
+    }
+   ],
+   "cantidad_notas": 20,
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "eslaiman-premio-parlamentario",
+   "titulo": "Rubén Eslaiman ganó el Premio Parlamentario 2026",
+   "resumen": "El diputado bonaerense Rubén Eslaiman fue distinguido con el Premio Parlamentario 2026 por su labor legislativa durante el año, según InfoBAN y SM Noticias.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Rubén Eslaiman fue distinguido con el premio Parlamentario 2026",
+     "url": "https://www.infoban.com.ar/10/12/2026/ruben-eslaiman-fue-distinguido-con-el-premio-parlamentario-2026/",
+     "fecha": "2026-12-10T11:47-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "SM Noticias",
+     "titulo": "Por su labor legislativa durante este año, Rubén Eslaiman fue distinguido con el Premio Parlamentario",
+     "url": "https://www.smnoticias.com/noticias/292726",
+     "fecha": "2026-12-10T19:29-03:00",
+     "dominio": "smnoticias.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Golía repasó su gestión en Chacabuco",
+   "resumen": "El intendente de Chacabuco, Darío Golía, afirmó en el Chacabuquero que desde 2023 la gestión muestra lo que hace en el distrito. Diario Democracia informó sobre la inauguración de nuevas cuadras de pavimento en la ciudad.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Chacabuquero",
+     "titulo": "Golía: \"Desde el 2023 mostramos lo que hacemos en Chacabuco\"",
+     "url": "https://www.chacabuquero.com.ar/2026/12/golia-desde-el-2023-mostramos-lo-que.html",
+     "fecha": "2026-12-10T20:50-03:00",
+     "dominio": "chacabuquero.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Se inaugurarán nuevas cuadras de pavimentación en Chacabuco",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349221-se-inauguraran-nuevas-cuadras-de-pavimentacion-en/",
+     "fecha": "2026-12-10T10:43-03:00",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "id": "encuestas-2027-kicillof-massa",
+   "titulo": "Encuestas rumbo a 2027: Massa por encima de Milei en un balotaje",
+   "resumen": "Una nueva encuesta difundida por Radio Mitre y Diario de Cuyo ubica a Sergio Massa cuatro puntos por encima de Javier Milei en un eventual balotaje. El Destape reunió mediciones que muestran una derrota de Milei frente al peronismo, y Perfil publicó cómo se reparte la intención de voto entre hombres y mujeres.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Radio Mitre",
+     "titulo": "Elecciones 2027: una nueva encuesta midió un posible balotaje entre Javier Milei y Sergio Massa",
+     "url": "https://radiomitre.cienradios.com/politica/elecciones-2027-una-nueva-encuesta-midio-un-posible-balotaje-entre-javier-milei-y-sergio-massa/",
+     "fecha": "2026-12-10T07:30-03:00",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "Diario de Cuyo",
+     "titulo": "Giro electoral rumbo a 2027: una encuesta ubica a Massa cuatro puntos por encima de Milei en un balotaje",
+     "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815",
+     "fecha": "2026-12-10T10:34-03:00",
+     "dominio": "diariodecuyo.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Derrota con el peronismo y la interna con Bullrich: las encuestas que preocupan a Milei de cara al 2027",
+     "url": "https://www.eldestapeweb.com/politica/derrota-peronismo-interna-bullrich-encuestas-preocupan-milei-cara-2027-20261210000546",
+     "fecha": "2026-12-10T00:08-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Medios Rioja",
+     "url": "https://mediosrioja.com.ar/massa-frente-a-milei-una-encuesta-revela-como-cambio-el-escenario-electoral-de-cara-al-2027/",
+     "dominio": "mediosrioja.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/una-encuesta-midio-como-se-reparte-entre-hombres-y-mujeres-la-intencion-de-voto-para-2027-aAwsQ6b1kaET",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/clarin/politica/nueva-encuesta-midio-12-politicos-top-reprobaron-podio-quedo-mujeres_0_3ENFMEgZYD.html",
+     "dominio": "qpaso.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21693/encuesta-nacional-tres-mujeres-lideran-un-ranking-con-todos-reprobados",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/21684/milei-rumbo-a-2027-encuestas-adversas-y-tension-con-bullrich",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "ferraresi-malena-galmarini",
+   "titulo": "Ferraresi visitó a Malena Galmarini en Tigre",
+   "resumen": "El intendente de Almirante Brown, Jorge Ferraresi, visitó a Malena Galmarini en Tigre. Según InfoBAN, el encuentro se dio en medio de las tensiones entre el MDF y el Frente Renovador.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Jorge Ferraresi visitó a Malena Galmarini en Tigre en medio de las tensiones entre el MDF y el Frente Renovador",
+     "url": "https://www.infoban.com.ar/10/12/2026/jorge-ferraresi-visito-a-malena-galmarini-en-tigre-en-medio-de-las-tensiones-entre-el-mdf-y-el-frente-renovador/",
+     "fecha": "2026-12-10T11:36-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "galmarini-reglas-electorales",
+   "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales",
+   "resumen": "En Radio del Plata, Sebastián Galmarini criticó al Gobierno nacional por modificar las reglas electorales y afirmó que \"están tratando de hacer trampa\".",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Radio del Plata",
+     "titulo": "Sebastián Galmarini cuestionó al Gobierno por cambiar las reglas electorales: “Están tratando de hacer trampa”",
+     "url": "https://amdelplata.com/sebastian-galmarini-cuestiono-al-gobierno-por-cambiar-las-reglas-electorales-estan-tratando-de-hacer-trampa/",
+     "fecha": "2026-12-10T09:44-03:00",
+     "dominio": "amdelplata.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "barbaro-massa-presidente",
+   "titulo": "Misiones: Cacho Bárbaro trabajará para que Massa sea presidente",
+   "resumen": "Tras la visita de Sergio Massa a Misiones, Héctor \"Cacho\" Bárbaro aseguró a El Territorio que trabajará para que Massa sea presidente en 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Héctor Bárbaro"
+   ],
+   "principales": [
+    {
+     "medio": "El Territorio",
+     "titulo": "Cacho Bárbaro aseguró que trabajará para que Sergio Massa sea presidente en 2027",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/12/10/932313-cacho-barbaro-aseguro-que-trabajara-para-que-sergio-massa-sea-presidente-en-2027",
+     "fecha": "2026-12-10T12:04-03:00",
+     "dominio": "elterritorio.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "garate-presupuesto-2027",
+   "titulo": "Garate, a tres años de gestión: balance, Presupuesto 2027 y cruce con la oposición",
+   "resumen": "El intendente de Tres Arroyos, Pablo Garate, hizo en LU24 un balance de sus tres años de gestión, reclamó diálogo a la oposición y dijo que hoy no sabe si irá por la reelección. La Voz del Pueblo informó sobre un cruce con la oposición por la reunión sobre el Presupuesto 2027.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "titulo": "Garate a tres años de asumir: “Hoy no sé si voy por la reelección”",
+     "url": "https://www.lu24.com.ar/locales/garate-a-tres-anos-de-asumir-hoy-no-se-si-voy-por-la-reeleccion",
+     "fecha": "2026-12-10T09:51-03:00",
+     "dominio": "lu24.com.ar"
+    },
+    {
+     "medio": "La Voz del Pueblo",
+     "titulo": "Cruce entre Garate y la oposición por la reunión del Presupuesto 2027",
+     "url": "https://www.lavozdelpueblo.com.ar/cruce-entre-garate-y-la-oposicion-por-la-reunion-del-presupuesto-2027",
+     "fecha": "2026-12-10T08:50-03:00",
+     "dominio": "lavozdelpueblo.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "url": "https://www.lu24.com.ar/locales/audio-pablo-garate-hizo-un-balance-de-sus-tres-anos-de-gestion-obras-proyectos-y",
+     "dominio": "lu24.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T13:34-03:00"
+  },
+  {
+   "id": "michel-paises-bajos",
+   "titulo": "Guillermo Michel se reunió con el embajador de Países Bajos",
+   "resumen": "El diputado Guillermo Michel se reunió con el embajador de los Países Bajos para avanzar en un programa de cooperación hídrica y prevención de inundaciones.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Máxima Online",
+     "titulo": "Michel se reunió con el embajador de Países Bajos por cooperación hídrica y prevención de inundaciones",
+     "url": "https://www.maximaonline.com.ar/politica/michel-se-reunio-con-el-embajador-de-paises-bajos-por-cooperacion-hidrica-y-prevencion-de-inundaciones.htm",
+     "fecha": "2026-12-10T08:56-03:00",
+     "dominio": "maximaonline.com.ar"
+    },
+    {
+     "medio": "La Pirámide",
+     "titulo": "Michel se reunió con el embajador de Países Bajos para avanzar en un programa de cooperación hídrica y prevención de inundaciones",
+     "url": "https://www.lapiramide.net/noticias/2026/12/10/368493-michel-se-reunio-con-el-embajador-de-paises-bajos-para-avanzar-en-un-programa-de-cooperacion-hidrica-y-prevencion-de-inundaciones",
+     "fecha": "2026-12-10T07:58-03:00",
+     "dominio": "lapiramide.net"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "id": "andreotti-aprobacion",
+   "titulo": "Andreotti, el intendente con mejor aprobación de gestión",
+   "resumen": "Diario Lo Nuestro informó que el intendente de San Fernando, Juan Andreotti, registra un 92% de aceptación popular.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Lo Nuestro",
+     "titulo": "El intendente Juan Andreotti con 92% de aceptación popular",
+     "url": "https://www.diariolonuestro.com.ar/single-post/el-intendente-juan-andreotti-con-92-de-aceptaci%C3%B3n-popular",
+     "fecha": "2026-12-10T11:31-03:00",
+     "dominio": "diariolonuestro.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T05:33-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131133163569029197",
+   "autor": "@DiegoGiuliano",
+   "nota": "Recorrida en Santa Fe junto a Roque Sánchez.",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2131111403419251033",
+   "autor": "@felipemromeroo",
+   "nota": "Sobre la coparticipación de la provincia de Buenos Aires.",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2131104258174972025",
+   "autor": "@FrenteRenovador",
+   "nota": "Balance en números de los tres años del Gobierno nacional.",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2131083966396486068",
+   "autor": "@ceciliamoreauok",
+   "nota": "Acompañó la jura de Guillermo Michel en el Consejo de la Magistratura.",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131078473745920463",
+   "autor": "@DiegoGiuliano",
+   "nota": "Críticas al Gobierno por persecuciones a músicos, periodistas e investigadores.",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2131041203110211607",
+   "autor": "@felipemromeroo",
+   "nota": "Sobre seguridad: prevención y represión del delito.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2131012998873412028",
+   "autor": "@marinadorotea",
+   "nota": "Balance de los tres años del gobierno de Milei.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2130832715259994170",
+   "autor": "@SebasGalmarini",
+   "nota": "Crítica a los economistas dolarizadores.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2130826686241366321",
+   "autor": "@marinadorotea",
+   "nota": "Explica por qué el Frente Renovador defiende el límite de dos mandatos para los intendentes bonaerenses.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/felipemromeroo/status/2130779489516875871",
+   "autor": "@felipemromeroo",
+   "nota": "Cuestiona la prioridad de las reelecciones.",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2130699227592364209",
+   "autor": "@DiegoGiuliano",
+   "nota": "Críticas al extractivismo.",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "DDYN_SdaFzQ",
+   "titulo": "\"NO TIENE LOS VOTOS\": Mayra Arena DESTAPA la INTERNA del PERONISMO entre KICILLOF y MASSA",
+   "canal": "AHORA PLAY",
+   "fecha_txt": "hace 23 min",
+   "duracion": "25:56",
+   "url": "https://www.youtube.com/watch?v=DDYN_SdaFzQ",
+   "vigente_desde": "2026-12-10T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "youtube": "Bc8ntw2SPVQ",
+   "titulo": "Diego Giuliano, Dip. Nac.: trenes, escuela de oficios, gobernación, y más. Todo en Radiofonica 100.7",
+   "canal": "Radiofonica100.7",
+   "fecha_txt": "hace 57 min",
+   "duracion": "35:14",
+   "url": "https://www.youtube.com/watch?v=Bc8ntw2SPVQ",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "3afbW4mXjXY",
+   "titulo": "\"Al peronismo lo conduce el que gana las elecciones\" | Sebastián Galmarini en A las 7 AM",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 2 h",
+   "duracion": "22:13",
+   "url": "https://www.youtube.com/watch?v=3afbW4mXjXY",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "ri_qen2VwrM",
+   "titulo": "JULIO SCIASCIO   CONCEJAL F  RENOVADOR - EL DEBATE POR LAS TASAS Y EL PRESUPUESTO",
+   "canal": "Bragado TV",
+   "fecha_txt": "hace 10 h",
+   "duracion": "8:59",
+   "url": "https://www.youtube.com/watch?v=ri_qen2VwrM",
+   "vigente_desde": "2026-12-10T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-10T13:39-03:00"
+  },
+  {
+   "youtube": "yerbI6laMYQ",
+   "titulo": "\"Deben dar tan mal los números que el tema es terminar con las PASO\" Diego Giuliano a Lucas Mella",
+   "canal": "Radio10",
+   "fecha_txt": "hace 2 h",
+   "duracion": "16:52",
+   "url": "https://www.youtube.com/watch?v=yerbI6laMYQ",
+   "vigente_desde": "2026-12-10T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T05:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 116,
+  "medios": 83,
+  "temas": 12
+ }
+}
