@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-12T08:29-03:00",
- "total": 48,
+ "generado": "2026-12-12T10:48-03:00",
+ "total": 49,
  "tuits": [
+  {
+   "id": "1931143375576519083",
+   "usuario": "sharifmenem",
+   "visto": "2026-12-12T10:48-03:00",
+   "url": "https://twitter.com/sharifmenem/status/1931143375576519083",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La tropa de Karina Milei vs. Las Fuerzas del Cielo: las cinco diferencias entre las juventudes de Javier Milei",
+     "nota_id": "1ec1dbe2a0fc"
+    }
+   ]
+  },
   {
    "id": "2130996729025593498",
    "usuario": "Nardini_Leo",
