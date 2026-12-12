@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-12T12:29-03:00",
- "total": 48,
+ "generado": "2026-12-12T14:29-03:00",
+ "total": 51,
  "tuits": [
+  {
+   "id": "2131607029785788566",
+   "usuario": "slcaputo",
+   "visto": "2026-12-12T14:29-03:00",
+   "url": "https://twitter.com/slcaputo/status/2131607029785788566",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Santiago Caputo reapareció en medio de la interna libertaria: «Es irrelevante»",
+     "nota_id": "803e11fcebda"
+    }
+   ]
+  },
+  {
+   "id": "2131555664606470240",
+   "usuario": "ResistenciaNac_",
+   "visto": "2026-12-12T14:29-03:00",
+   "url": "https://twitter.com/ResistenciaNac_/status/2131555664606470240",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Santiago Caputo reapareció en medio de la interna libertaria: «Es irrelevante»",
+     "nota_id": "803e11fcebda"
+    }
+   ]
+  },
+  {
+   "id": "2131739129310552299",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-12-12T14:29-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2131739129310552299",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini apuntó contra Karina Milei por el crecimiento de Neuquén: «Todo falso»",
+     "nota_id": "e679c05f03a1"
+    }
+   ]
+  },
   {
    "id": "1931143375576519083",
    "usuario": "sharifmenem",
