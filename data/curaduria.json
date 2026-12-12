@@ -1,35 +1,128 @@
 {
- "hora": "14",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Sergio Massa encabezó en Chascomús el homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, junto a dirigentes del peronismo y del radicalismo. Según La Noticia Web, los ministros Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector del gobernador.",
+   "texto": "Alexis Guerrera volvió a asumir la presidencia de la Cámara de Diputados de la provincia de Buenos Aires, en reemplazo de Alejandro Dichiara, y pidió consensos para aprobar el Presupuesto.",
    "fuentes": [
-    "5f40522fbdba",
-    "f95f3dbf022a"
+    "7ebd8a118af8",
+    "a38488a4cf6d",
+    "8c34cb792c0a"
    ]
   },
   {
-   "texto": "En el mismo acto, Victoria Tolosa Paz planteó la necesidad de construir un frente político amplio, según La Plata 1.",
+   "texto": "Sergio Massa estuvo en Posadas, donde respaldó a los productores yerbateros y pidió reglas justas para el sector, según Identidad Correntina.",
    "fuentes": [
-    "5cdd721531b7"
+    "382d0c2a528d"
    ]
   },
   {
-   "texto": "El gobernador Axel Kicillof avanza en el Senado bonaerense con la habilitación de las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó trabajar sobre el proyecto de Mario Ishii. El Frente Renovador mantiene su rechazo a la iniciativa.",
+   "texto": "Según InfoPlatense, La Cámpora se mostró dispuesta a eliminar el tope a la reelección de intendentes, iniciativa que impulsa el gobernador Axel Kicillof y que el Frente Renovador rechaza.",
    "fuentes": [
-    "70b4bda545e4",
+    "d025eed16566",
     "bd774c32d34b"
    ]
   },
   {
-   "texto": "En Chubut, el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a dar forma a una alianza para 2027, según El Chubut.",
+   "texto": "Jorge Capitanich evitó respaldar a Axel Kicillof o a Sergio Massa en la interna del peronismo y afirmó preferir al candidato que surja por consenso, según Infobae.",
    "fuentes": [
-    "31ace7005601"
+    "0e3b10b599b9"
    ]
   }
  ],
  "retirar": [],
  "temas": [
+  {
+   "id": "guerrera-presidencia-diputados",
+   "titulo": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
+   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en reemplazo de Alejandro Dichiara. En su regreso pidió consensos para aprobar el Presupuesto, según la propia Cámara. Infocielo vinculó el cambio con el dictamen del Presupuesto en Diputados y una jugada de Fernando Cascallares.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    "7ebd8a118af8",
+    "85ddb24dfa0e",
+    "f0215f7e55cb"
+   ],
+   "otras": [
+    "8c34cb792c0a",
+    "a38488a4cf6d",
+    "786ef6f534fc",
+    "7acc496ce4cc",
+    "09b5bccba48b"
+   ]
+  },
+  {
+   "id": "massa-misiones-yerbateros",
+   "titulo": "Massa en Posadas: respaldo a los yerbateros",
+   "resumen": "Sergio Massa visitó Posadas, Misiones, donde respaldó a los productores yerbateros y pidió reglas justas para el sector, según Identidad Correntina.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "382d0c2a528d"
+   ],
+   "otras": []
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: La Cámpora se muestra dispuesta a eliminar el tope y el FR sostiene su rechazo",
+   "resumen": "El gobernador Axel Kicillof impulsa en el Senado bonaerense la habilitación de las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó avanzar sobre el proyecto de Mario Ishii. InfoPlatense informó luego que La Cámpora se mostró dispuesta a eliminar el tope, lo que cambia las cuentas en la Legislatura. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador mantiene su rechazo a la iniciativa.",
+   "tono": "mixto",
+   "dirigentes": [],
+   "principales": [
+    "d025eed16566",
+    "70b4bda545e4",
+    "bd774c32d34b"
+   ],
+   "otras": [
+    "596c919a968b",
+    "5066a67b1712",
+    "37266a86c892",
+    "1125c7108fed",
+    "5aa6fe53beff",
+    "9cc05ed74517",
+    "cdd8aa400c1b",
+    "cbe1260a7521",
+    "247732864cfb",
+    "2605bf89393f",
+    "921c373f93ad",
+    "46e1e1b7af27",
+    "43ddf5ad687d",
+    "f7e73cc9b891",
+    "0c4e7af3dbd3",
+    "fd83b060fdc3",
+    "fb69749eabd1",
+    "0a490b8c8ed3",
+    "407de62bc01a",
+    "938be2f80fe0",
+    "41fef963d6f0",
+    "1e2fb19b6597",
+    "6f404e16e19c",
+    "9bf8b59d1478",
+    "982f2d0fe723",
+    "dbb6e8d5f56d",
+    "5e17bd098c84"
+   ]
+  },
+  {
+   "id": "interna-pj-2027-capitanich",
+   "titulo": "Interna del peronismo: Capitanich evitó definirse entre Kicillof y Massa",
+   "resumen": "Jorge Capitanich habló de la interna del PJ, evitó respaldar a Axel Kicillof o a Sergio Massa y dijo preferir al que salga por consenso, según Infobae. Urgente24 publicó un análisis sobre el perfil multipartidario de Massa y Noticias Urbanas repasó quién encabeza la carrera por la gobernación bonaerense en 2027.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "0e3b10b599b9",
+    "da7cf6e1298f"
+   ],
+   "otras": [
+    "9bf375ae4482",
+    "207f500755d0"
+   ]
+  },
   {
    "id": "massa-chascomus-alfonsin",
    "titulo": "Chascomús: Massa encabezó el homenaje a Raúl Alfonsín con dirigentes de distintos espacios",
@@ -45,6 +138,8 @@
     "f95f3dbf022a"
    ],
    "otras": [
+    "9b9fafd97d86",
+    "65438d567101",
     "5cdd721531b7",
     "ac62c69672fa",
     "14647e8f7ca8",
@@ -92,44 +187,6 @@
    ]
   },
   {
-   "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: Kicillof busca votos en el Senado bonaerense y el FR sostiene su rechazo",
-   "resumen": "El gobernador Axel Kicillof reactivó en el Senado bonaerense el debate para habilitar las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó avanzar sobre el proyecto presentado por Mario Ishii. Política y Medios informó que busca el voto de La Cámpora para destrabar la iniciativa. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador marca distancia y mantiene su rechazo.",
-   "tono": "mixto",
-   "dirigentes": [],
-   "principales": [
-    "70b4bda545e4",
-    "bd774c32d34b",
-    "596c919a968b"
-   ],
-   "otras": [
-    "1125c7108fed",
-    "5aa6fe53beff",
-    "9cc05ed74517",
-    "cdd8aa400c1b",
-    "cbe1260a7521",
-    "247732864cfb",
-    "2605bf89393f",
-    "921c373f93ad",
-    "46e1e1b7af27",
-    "43ddf5ad687d",
-    "f7e73cc9b891",
-    "0c4e7af3dbd3",
-    "fd83b060fdc3",
-    "fb69749eabd1",
-    "0a490b8c8ed3",
-    "407de62bc01a",
-    "938be2f80fe0",
-    "41fef963d6f0",
-    "1e2fb19b6597",
-    "6f404e16e19c",
-    "9bf8b59d1478",
-    "982f2d0fe723",
-    "dbb6e8d5f56d",
-    "5e17bd098c84"
-   ]
-  },
-  {
    "id": "san-fernando-presupuesto-2027",
    "titulo": "San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
    "resumen": "San Fernando aprobó el Presupuesto 2027 por 321.000 millones de pesos junto con las ordenanzas Fiscal e Impositiva, según Zona Norte Diario.",
@@ -140,24 +197,37 @@
    "principales": [
     "2b30d5c7761d"
    ],
-   "otras": []
+   "otras": [
+    "b412122d1d1c",
+    "22c133a3287f"
+   ]
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/FrenteRenovador/status/2131403878973297133",
-   "autor": "@FrenteRenovador",
-   "nota": "Mensaje del FR por el homenaje a Raúl Alfonsín a 43 años de la recuperación democrática."
+   "url": "https://x.com/RubenEslaiman/status/2131505574915293626",
+   "autor": "@RubenEslaiman",
+   "nota": "La Comisión de Presupuesto e Impuestos de Diputados bonaerense aprobó los proyectos del Poder Ejecutivo para 2027."
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2131393805915967775",
-   "autor": "@DiegoGiuliano",
-   "nota": "Datos del CEPA sobre empleo y empresas en Santa Fe tras tres años de gobierno de Pullaro."
+   "url": "https://x.com/RubenEslaiman/status/2131461320943813107",
+   "autor": "@RubenEslaiman",
+   "nota": "Sesión de la Comisión de Legislación General de Diputados bonaerense, que preside."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131459475919769615",
+   "autor": "@MichelGuilleOK",
+   "nota": "Crítica a la venta de patrimonio del Estado."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131445620485357886",
+   "autor": "@MichelGuilleOK",
+   "nota": "Mensaje sobre Memoria, Verdad y Justicia como pilar del pacto democrático de 1983."
   }
  ],
  "entrevistas": [
   {
-   "video_id": "9KESVvHKnnM"
+   "video_id": "0BrjWw4Tqfg"
   }
  ]
 }
