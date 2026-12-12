@@ -1,35 +1,286 @@
 {
- "generado": "2026-12-12T16:43-03:00",
- "total": 674,
- "nuevas_ultima_corrida": 0,
- "errores": [
-  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "massismo: HTTP Error 503: Service Unavailable",
-  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
-  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
-  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
-  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
- ],
+ "generado": "2026-12-12T18:33-03:00",
+ "total": 690,
+ "nuevas_ultima_corrida": 42,
+ "errores": [],
  "notas": [
+  {
+   "id": "041f0b19bfa6",
+   "titulo": "Federico Sturzenegger destacó la llegada de Regional Air al sector aerocomercial",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUi1CQ1FiVmVzX2E5YVY2QjFzam9SN2lVbzNseFVRWC1zYnZ2enlWR0dETk9aVHdJZXpKNV9vS19tOVYxNXJ5Yl8tZmlNSE05YVJSajg2ZnRHYmpDSnJqbWpJYnZNaGhocWxRdW83dGNNR1RQZmlyRFlCZ2VlS3ZaOEh1emIyekhlZnFtT0dsaW9kRG41SkRkZ0lxMnpzV3BCWlBPUFFxMkdJcmc1OURINQ?oc=5",
+   "fecha": "2026-12-12T18:28-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-12T18:32-03:00",
+   "url_original": "https://elintransigente.com/2026/12/12/federico-sturzenegger-destaco-llegada-regional-air-sector-aerocomercial/",
+   "revisada": true
+  },
+  {
+   "id": "22140e5595e0",
+   "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUmZQNHVHZVM1dElEOU1EWjVraWxwRFVKS3B1WUtza1NrZjh5MlNIbDRseUhiaVZod0RMeXg0RGp2ZVNiV2w5bEE2ZW8xVjBWUDZaYXdNUFJ4ZWt0Q0tkUlhRUEVqYzVqRFNKYmNNV2pXalJTNk5YdzY5WXlYc0VibHJHMmhGMWtsOGhYRlZZNl9UQ3l1eDJUSDJLcVZTZmVfWF9uWHdYaWFRSXFyR0JjOG5ETFUtaWNlcjQ4ZHZoR3h5ektSOWZReWhqZEVDZlpvQWE1MVBNVQ?oc=5",
+   "fecha": "2026-12-12T18:23-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
+   "revisada": true
+  },
+  {
+   "id": "5c6fdd8e0a3c",
+   "titulo": "En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia",
+   "medio": "Clarin.com",
+   "medio_url": "https://www.clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmxyV0sxUnlmLXY4Y21DV3FMMjJETmhONXptVW4tN3hJTDU3a1BYRWV6Nk1XcDUtQmRPMTUycDlDU3JPWC1sZmk4cWVya1ZHUV90dTRCQ0NqUUhiVHJCR3ZIS0dlZUhIclI5d3FUWkp6elAzUlU4Y0RqYUJuSUxkS0pTT1c2b3NOTldwbzJ1RmJtcmw5SzlMMWNzSjQxaEVhUjVkSTdrTEFVWWE5SHpzM3MtM0Q?oc=5",
+   "fecha": "2026-12-12T18:22-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.clarin.com/politica/tono-electoral-sergio-massa-reunio-productores-rurales-provincia_0_nFoUNHrNtB.html",
+   "revisada": true
+  },
+  {
+   "id": "4688f782a050",
+   "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTHNTV0M5dXpNT0hNRlcwZVd6ODdqdTFpRmhid0FUMlE4RGFtSUJyWFltSU5KRE5GVmd5blZvWFoxb3U1a2dCcmpEODMtX2JfMjdsOE1CTVV1U3ZaTlFNWnFnVi1yOGlHTmdfT0NpaUl1ak1MaFFROVFFZ2lfcUhRaTBYZ05BN0dtc0hRSWlSNFFiZEZwUkJjUjlBUE1RMUR2RG1qZV84dEhvOUtDUndkZlE1dXZsMjhVLVFJOC10M1Y0X1dXYmdHOEZDMXREOFV2?oc=5",
+   "fecha": "2026-12-12T18:22-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://elintransigente.com/2026/12/12/sergio-massa-uso-video-hecho-ia-advertir-sobre-manipulacion-electoral-quien-acaban-ver-no-es-mi/",
+   "revisada": true
+  },
+  {
+   "id": "f683430306b6",
+   "titulo": "Reelección de intendentes: las condiciones del kirchnerismo, el freno del massismo y el rechazo de la oposición",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVk9CUnlNOWVPSTM4RFM2dnJNbUMyRXBQLW9KeEZQV3RpMXVLWEh6dzZRU09MaEhtWHdVc09CdTU3VjNkQkVkUHd4cFNGSTF5aWVaazVyVzRNaFZ0a0ZjSnlCSGI1X3RZNjBMZERpaGZGcDlNZUFKOUZEZHd0aTQyc0k3bVdJNjJaN2V6cmhFX0IzSEtMb1o5ZTBsOWk2VUdLQzlHVlU3RlRCckMxZlRlUVk0azdqTl9Sa2h1UXdnR04yN0k?oc=5",
+   "fecha": "2026-12-12T18:20-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "massismo",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu",
+   "revisada": true
+  },
+  {
+   "id": "9d47200c53d6",
+   "titulo": "Massa se sentó con productores y conversaron sobre la realidad del sector",
+   "medio": "El Cronista",
+   "medio_url": "https://www.cronista.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHduVkpqeWtrdU5YYUxqMVpzZFlad2F0UjIxbk1JVnVsUzJWc0pfTE55N3Rtb2tvV0xZZjdIVzVPU2k3NkEwR1NkSVJsNVpuV1FBQWxGTTFaZGlKbW4wYVZqU3MyWFVWakdjZEx0RktqNzFmTTRhWnctWE11VWJsVl9lanJUVUp6TmQyczN5dF96UzdvN0owV0d3QmxOLVZIXzRjb2k0aC1INUc5d1JpQVdoZnlDbE550gHTAUFVX3lxTE0wekkxZEVpbU5HQUVjZ0w5TEhKRkdCNm9rQUVIRkFpT1B5U2kxMFhCWVpyNVRJNWtZbXBsbWswS1UyZnBQZzlKSkdsenVOekptUnJ3MF93S2VEMktHcF9uOTU2Njc4cVlYSWh4XzlESUdfRG9kbGRUWC13VldRbHFpV3ozWC1rbktjelAxSnVnMFdONDFiOXdLdjk3YWNMU0FGY2hPU1J2MnhlTnZzNzFUNXhab3hjRC1kTHlVTlliOW1iWVE3SnRma0ZGNGR4Yl84eE0?oc=5",
+   "fecha": "2026-12-12T18:14-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.cronista.com/economia-politica/massa-se-sento-con-productores-y-conversaron-sobre-la-realidad-del-sector/",
+   "revisada": true
+  },
+  {
+   "id": "7239b680ec21",
+   "titulo": "Una multitudinaria jornada en Tigre: Malena Galmarini entregó más de 2.000 diplomas",
+   "medio": "Data Diario",
+   "medio_url": "https://www.datadiario.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN2lLTi1mSF9BNzl3ei04TnFvaHFscGFvUlBNbXEtSjlkTFRaWV8tTGQxQU12ZGcyWEV5eTd5b2QybWFvM2QzZGlaZTJVaGtRcFVyV1UzNloyNW91S2ItSHBIOFdfRzhLTzNhcnZjYmVsTXZHTnNVQURWRkN2NFNYYzM0V0h2X0tGTVFxaXRNR2dTUEIwamRzTUh6bFQ2ZFhjQ2pYOFhEeTdHWFFBQ2hjSkNBY3dINVVKVkNOSnFEWUljWHlOUVBEUWxDbXlEeWZ4c1htMWJCNUVWcmNhc3U4Z05zb3k5NWM?oc=5",
+   "fecha": "2026-12-12T18:01-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
+   "revisada": true
+  },
+  {
+   "id": "2f16da6f1fce",
+   "titulo": "Karina Milei respaldó a Bornoroni en Córdoba rumbo a 2027",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGZsTlBFaVRhM3FBbEJRXzF4a0lUQ21nSWxzbWtFb3AzQTBmVUhIM2gtbGxwMHQ3bi1TWnBCT3lEaTN1VmlhczhXQmN3X0pIa3hEUXJxRHRTbVZEOVVyelk0SFJOOElzeUxJTGZ2MEZ1RDNnQjFJbDR6U0NUUFlqX1VGVE4teHRNVDcxR2dwekhYTVFwMHFoc2lBMWM5RHQ0Z1dj?oc=5",
+   "fecha": "2026-12-12T18:00-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/21993/karina-milei-respaldo-a-bornoroni-en-cordoba-rumbo-a-2027",
+   "revisada": true
+  },
+  {
+   "id": "d943e911e0f6",
+   "titulo": "CEO de “Pedidos Ya” habló de una “reforma laboral de facto” y Michel lo trató de “salame”",
+   "medio": "Elentrerios",
+   "medio_url": "https://www.elentrerios.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcE9KeS1uYV96d2M0d2pwS0ZlSHBUUEEybEJySFJ3UkEydXFjQmxTWmlhclR3cTNPazE2NFowcmxyeGs2dURiRWdZUmF2NWlNYnZNbm1GLVU2LUdKaFlLN0J5QTFrQzJqQWthOU1NSkFLb0xINThna0h5bHVIMjNnWnFxTXg0Umk0WDJJSzJpLWhyVXNFUFJPek1Tdms4dUNxOEcxMktOcmdaTVZhXzhubzZ2LUxnOEFTUXljV2VWUXhtY3BS?oc=5",
+   "fecha": "2026-12-12T17:54-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:31-03:00",
+   "url_original": "https://www.elentrerios.com/actualidad/ceo-de-pedidos-ya-hablo-de-una-reforma-laboral-de-facto-y-michel-lo-trato-de-salame.htm",
+   "revisada": true
+  },
+  {
+   "id": "a6f880bb88d7",
+   "titulo": "Sergio Massa envía saludo al encuentro en La Rioja",
+   "medio": "Grupo de Puebla",
+   "medio_url": "https://www.grupodepuebla.org",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTZJSV85QWtSOFI1OFQ1SVljT1BKX1NJRTZDTWRmMDVpU2dwTm9sdFZrQTJNM0NzQlRNZGpVRjZvRXRZM0t5OE1XeVMzVTJXS0p6V1lNd3FOMXhPNF9JNWdDWkZzWG9NUVBqUEtIRU9MLVBGOThMYThqdE5mNlItQXB0RE9uTkQ4NTJESnBn?oc=5",
+   "fecha": "2026-12-12T17:32-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.grupodepuebla.org/sergio-massa-saludo-encuentro-grupo-de-puebla-la-rioja/",
+   "revisada": true
+  },
+  {
+   "id": "69adff7ae3cf",
+   "titulo": "Fractura en Río Negro: el vicegobernador Pesatti se distancia de Weretilneck y arma su propio proyecto político",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFRPVGh1M3pSeHhaaHBLdlljNlNIbnhhZURvTThiM0tJZXJTbjZvdGNVMVljOFRoOXJiMW9yMFZEb29sdGNxOHdnR2R6ZnVZYTNoNXdzdUh6bkV2XzhjbGNWVkp5d2FDb1AwQlJ6NndsS1Faak94Q0hUS0xuOHFDcXladlluMDIwTjFmRzZyeEtIUjI4a3FJNldYd3dJendTZktoMmhIeV8tSk9uenRwalJCcnlIQVgzZmV3cEVXMGJRUGlMQ2xMNFFyUzlEOVRVQlp4dTZHeEc0Zw?oc=5",
+   "fecha": "2026-12-12T17:31-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.lanacion.com.ar/politica/fractura-en-rio-negro-el-vicegobernador-pesatti-se-distancia-de-weretilneck-y-arma-su-propio-nid12122026/",
+   "revisada": true
+  },
+  {
+   "id": "1798c15cd306",
+   "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco y analizó la situación del sector",
+   "medio": "Zona Norte Diario Online",
+   "medio_url": "https://www.zonanortediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXVrV0ZpZ24wYi1WVVJHYm9UN2lIM3I5eFNfNVhwaWlyVHlfTzlPUFMxRTBEejViQ2U0czZ5X245UVpvT21WNms5dzVfYTVpNXAyYVZZREVRbzVXckJ0QTNDWFpJUXJCWUtVSFV2MG40QzZUd05DQW9nQzEzdEpna2xiUE9YNkFMeWhCY2ttTnVWYmhfT0IzbjlmdTBla0g0eTg3OFhFdU9CS29hYWw2VmhpcnFxY0oyQWpIeE5GcEZYOWNSbkFwTVJLaW9jTDhBZWFDU0lfaw?oc=5",
+   "fecha": "2026-12-12T17:29-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.zonanortediario.com.ar/12/12/2026/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-y-analizo-la-situacion-del-sector/",
+   "revisada": true
+  },
+  {
+   "id": "ab4b25143884",
+   "titulo": "Presentaron un reclamo internacional para que Cristina Kirchner recupere sus derechos políticos",
+   "medio": "DameNoticias",
+   "medio_url": "https://www.damenoticias.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWZLWmpuYTYwd280WjM5Z0pFcWFBTkF5ZGVCb3gzTy1zaF91NHYwbnB2TFZaXzFQeURCbVlhbGlNX191ekoxem82WjVZaVFJbGNfUXpEejRKdWF4QjRZTmxyZXh2UXNHd203QndRNFF6M0V3QnpJcUpnUlVrenpLb3c5Uzd4U1dPTUpzSnZuUFFMZlNBUUVUUGdjMlZDOHNKbnpIOUhiZ3FVVFBwbzc3UGppSzRULWN6LXJ3azFvRVI3bmJlVjZ1ZnA0c2xTTGJZN0E?oc=5",
+   "fecha": "2026-12-12T17:01-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.damenoticias.com/nota/662242-presentaron-un-reclamo-internacional-para-que-cristina-kirchner-recupere-sus-derechos-politicos",
+   "revisada": true
+  },
+  {
+   "id": "98ea4211cd02",
+   "titulo": "Un PJ dividido entre la construcción de un frente opositor y las peleas provinciales",
+   "medio": "El Diario de la Pampa",
+   "medio_url": "https://www.eldiariodelapampa.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWHgzb2tUbnhKWG96dEtKczNTejhSTGY5dllVZ045Y3QxaTRHM0ZGOTV6aFNmS0hhWFN4Q3hYejlDRmEyZ1VvaTdpdTFkMXJKZkRYXzA3WUZjVnZKbW0zMFdCdW13VmVEUzN5VkRKZXFucTVzMnE3cGZXdjUyZkIxY19zbThuS2VDN25FcXFOMElSTWtQX29JUjBQbXFGQTFUZTM2SENjQi1qV2JJdmgyN1BSd2h3MkxTU1VBM2Z3M3psQlFMWWc0bk5acWw?oc=5",
+   "fecha": "2026-12-12T16:47-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.eldiariodelapampa.com.ar/pais/84439/un-pj-dividido-entre-la-construccion-de-un-frente-opositor-y-las-peleas-provinciales",
+   "revisada": true
+  },
+  {
+   "id": "3daba8c4705a",
+   "titulo": "Cristina Fernández de Kirchner: dirigentes de América Latina reclamaron un pronunciamiento de Naciones Unidas",
+   "medio": "Sitio Andino",
+   "medio_url": "https://www.sitioandino.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNEVsSno5dDBXRUhROVJfWHZEV3ZqLVJIM2ZLbVZLcmZKWkFxLVg1ZHBHSG15bm45TjQ0WVlUQlRTQjJKMWJKY3BBN1NqcGlnMnJzaVYzR0g4NGViWlhUM3RzbVRZbmxyRWJIWjNsTjRCa2VrVzFSRVQwOGtaSkVpQVJRWWlMWmM3NGFmcm84aGhVYjRZZURSVk1yMXo5SUhZMHM4X2N3a21IQzlsMDdFTmJIXzdoR1JyZWtQSnotREZFR09KSS1rbVA5R2hreUtpSFEzc2JDdW9QT2g5TzU1NjZ30gHnAUFVX3lxTE0zbTF2Uk5ISWVRZXBPMEhyQVdTR3EyY1E5dEVmZkw0QWRCOTgxNFdESzVKdS16RkEzRHF1M0xxM2wzLTVEVGh1UzB0bU5oLUxNT0VtYktyT1JXc3VNV0k3QXM1MThPTDdYLXdtVEhRQ1dWN1Jxa3FqZTA1aDVFaVdXbEZNVHI1eDVHZ2xtaGowcnJvaHNIQ3l2LVpNVGtURTc5Z3pVc1JxdVJySnk0bXhYdEdNd19yblUyZ1dsMDVCTFV0SDNDMmZoMG5CclJ1ZTNxWmVMZW1yVXpIOUh0QTljWXJGR014Yw?oc=5",
+   "fecha": "2026-12-12T16:13-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.sitioandino.com.ar/politica/cristina-fernandez-kirchner-dirigentes-america-latina-reclamaron-un-pronunciamiento-naciones-unidas-n5735469",
+   "revisada": true
+  },
+  {
+   "id": "43950df6021b",
+   "titulo": "Video: el día que Sergio Massa le juró a Jorge Rial que el kirchnerismo “era una etapa superada”",
+   "medio": "Tribuna de Periodistas",
+   "medio_url": "https://periodicotribuna.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX2N1RU95NVdabzczM1JxZUxNSEtwSGkzNzBRNnBPSkhtRVpvWEJTOTJ4YktadVBHMXkzYXM4TTlUX2NZMVlqeERuR2tac3JNcmdieVRmQ1FLZDBHZHM0SnVWMTJqUEVwWHFFbDM0RW00U3FKWGoyYngxZWI4MGxOYzNrN3dHekttLVpkdm5rWVBmUU8ybW9LOXBmNFNOa0N4VmhTeG5lRDkwZmxNTi1Za3FIUl80ZEF6OUZrTTlCdVZOaUg4?oc=5",
+   "fecha": "2026-12-12T16:00-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://periodicotribuna.com.ar/video-el-dia-que-sergio-massa-le-juro-a-jorge-rial-que-el-kirchnerismo-era-una-etapa-superada/",
+   "revisada": true
+  },
+  {
+   "id": "5b8def5494e8",
+   "titulo": "El vice de Weretilneck se lanzó a gobernador y se bajó la peronista María Emilia Soria",
+   "medio": "La Política Online",
+   "medio_url": "https://www.lapoliticaonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkNGdXFld2RtYk9iVm5yZXBtYkNtbzVmZHYtUTB3Y3FpT0Zldm16Q2lmRXhnVWlnU3lGcTRtVnNuS0FYTFptZGRuOWlLOEdQWHhNM1pZSm9kbE1ZV1FPb0hOaXNmbWtFczB0X3I5aHpuN2NlbEExTjlMUDl6WGlncWgzTEdHUk1zNnQwSmN4UnJPRjF6ZFJJSFNlY0VEcmREaG9QR3U5ckswaVNxbWFWSlE1cThaT2NHOEhGY3BGbVBzS19JLWRwV1BCSdIBywFBVV95cUxPbkNGdXFld2RtYk9iVm5yZXBtYkNtbzVmZHYtUTB3Y3FpT0Zldm16Q2lmRXhnVWlnU3lGcTRtVnNuS0FYTFptZGRuOWlLOEdQWHhNM1pZSm9kbE1ZV1FPb0hOaXNmbWtFczB0X3I5aHpuN2NlbEExTjlMUDl6WGlncWgzTEdHUk1zNnQwSmN4UnJPRjF6ZFJJSFNlY0VEcmREaG9QR3U5ckswaVNxbWFWSlE1cThaT2NHOEhGY3BGbVBzS19JLWRwV1BCSQ?oc=5",
+   "fecha": "2026-12-12T15:00-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.lapoliticaonline.com/amp/364309-el-vice-de-weretilneck-se-lanzo-a-gobernador-y-se-bajo-la-peronista-maria-emilia-soria/",
+   "revisada": true
+  },
+  {
+   "id": "dc3018340100",
+   "titulo": "Qué figuras de América Latina pidieron a la ONU que se expida por Cristina Kirchner",
+   "medio": "NewsDigitales",
+   "medio_url": "https://www.newsdigitales.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVBiR1hSQjZlTXNMX0NyTldOalptNTdmVGJpYU9IRHdoSkJjNlEtZ3pHN0liOVlvR2NoU1p6d0VUbFQyWWtPV0YtV2loVnBlaDdPZ182T2xoMUFsd08wLUNsSzd4R00xaE9EYkUtd3NUeDZOTlVfTFV4bHo3TWZFOWt2RV9oZG1nSHdZcUJYdDJRbDU2Q3p0ak5hYl84SmNNNlhQb2FRTmZBTWNFc2hwdlBXNGc4Q3RNSTY2TWpYdGppeV8zMS1iSTZn?oc=5",
+   "fecha": "2026-12-12T14:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.newsdigitales.com/politica/352322-que-figuras-de-america-latina-pidieron-a-la-onu-que-se-expida-por-cristina-kirchner/",
+   "revisada": true
+  },
+  {
+   "id": "6b84cf850c11",
+   "titulo": "El PJ de Santa Fe acordó realizar un congreso virtual para definir su estrategia política",
+   "medio": "InfoVera",
+   "medio_url": "https://infovera.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY2ZScEQxT0gtUkdfTy1OTk05eHM3QkJzVzk5Z3EwTGdtREF2elNjS2tuaWVTaVFHT0NlQklmU3dWV0p4NUpPNHVxOGhXdEp5RUxUTXBRdjQxb0JKT2FrZi1oRmdzcGF6YmpLYUw3MF9UQWQtTzVpc3VYczY1WDlrMGJHcnI4RVFIRFFmSTFiV1dVZWFTd1pSSS1BRXhXWU5IaWJvNHlyc2VEWjBZc1hESWhBYkhLVUNjb0Y3bUZCVDEyNGxYQWs0Yw?oc=5",
+   "fecha": "2026-12-12T14:23-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://infovera.com.ar/web/2026/12/12/el-pj-de-santa-fe-acordo-realizar-un-congreso-virtual-para-definir-su-estrategia-politica/",
+   "revisada": true
+  },
   {
    "id": "e4cd54f0edb3",
    "titulo": "Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\"",
@@ -58,6 +309,20 @@
    ],
    "visto": "2026-12-12T14:29-03:00",
    "url_original": "https://www.canal13sanjuan.com/el-pais/cinco-expresidentes-latinoamericanos-reclamaron-ante-la-onu-por-los-derechos-politicos-de-cristina-kirchner_a6b1d6f68ee1342d1adf98944",
+   "revisada": true
+  },
+  {
+   "id": "4db55c899a53",
+   "titulo": "El PJ se encamina hacia 2027 entre un armado opositor nacional y profundas fracturas en las provincias",
+   "medio": "Página Central Jujuy",
+   "medio_url": "https://www.paginacentral.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQelNJZk8xSXFNelhZWjJ4UFdWdjZDYVE3N2lKNGpkZmlZZDRucnpybFF5aFVjV1ZZVGQycDNwMEtKNDFYUFJtMnVjZzRNT1BzbHhSa01qTUtJTmhMdElkVEdmUkN5RlljYXR3TUQyLVgzX21fVW95Ni1SaXNRWGR0S2tQMkpUV3FGc1dUQ0JudlEwYTU4dXZGUEh2NDBYbE80NlR6MUxGUlhkbVNmXzlEcU5VaXJZQkFvQVdlLURQbHdibFpLeEdaYkhiclZiSnV0YXRpUzFXV2dUdjNQWkHSAeMBQVVfeXFMTXJBVFMxY1BoSTlmVDB6VjhuMEFPajdhc2hDSmtFZXkzQWJJcVk2NE5rdzcyX1RTWDRrSW9ySHRrckJfNG92ZGJSVE8zWTEtS3FkMzk3RXpaNkhodWVzWVpMZmhZTEdUdjVNRHI5TWxxeWlNZWxfY193SVN1bnVvTi1LTjVBWTRVTVFCanlyem5yUUcyYml3eXZlalpnOEdQZmFBRVRHZEZEX0lCN2tQZ3QwaHBrQm5jMVh5UFB1Uzg4aDFTakxOazB5S2JLeDlpVlRzU016VWZuRVNta1NrZkR5VG8?oc=5",
+   "fecha": "2026-12-12T12:57-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.paginacentral.com.ar/politica/el-pj-se-encamina-hacia-2027-entre-un-armado-opositor-nacional-y-profundas-fracturas-en-las-provincias/",
    "revisada": true
   },
   {
@@ -101,6 +366,20 @@
    ],
    "visto": "2026-12-12T14:28-03:00",
    "url_original": "https://elintransigente.com/2026/12/12/sebastian-galmarini-apunto-contra-karina-milei-crecimiento-neuquen-todo-falso/",
+   "revisada": true
+  },
+  {
+   "id": "979c74169edb",
+   "titulo": "Aeronavegantes reunió en Tigre a los principales referentes sindicales del sector",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0VaaEFiSUFoYWhMaHVIa0M4Z1VRSnpILWVUR0NyLTFvdFp4aEFGZG9XZW1nQktwbGxzTGFHNlRPTDNWYVZ0dTZYMF9OX19kMWhSUUJURm5kNzEwV3A5SHpzTm5nM3RPREtleTdIT1d6NkVqakhjSUczRXpiVW1tY2tieGs0dlVpYlQ1elhKc25uczlabUwzS3ZmZkFwQ3h5WnEtMmlGb3RhU1JNQk9mLUxiOHlBZWMtWGRxNA?oc=5",
+   "fecha": "2026-12-12T12:49-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.infoban.com.ar/12/12/2026/aeronavegantes-reunio-en-tigre-a-los-principales-referentes-sindicales-del-sector/",
    "revisada": true
   },
   {
@@ -168,7 +447,8 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaG80cFExd0ZTdGlhSlRfR1VRN2x6OWxULUwtVHNRWmgwcXN0aEg4ZkdWYXBBUWZqSUdnZGhiSy02OWJwNUlTTVBRSTlFUHRWYTRuamt4clpGNVZRRlZldzVPR2FEWmVXekhhbzdBQ2ZqdVpsbjlKTTBlZGpuOTExRENHcFNnWXhtTDJoTkg1VzRvX1pfeENhUUg3elBYSnFjamVJSmJJRFZnQnZnZlRuZk1iaGpSTFZ6eEx2blI5R21NQmYzdjg0Q2F1VQ?oc=5",
    "fecha": "2026-12-12T11:50-03:00",
    "busquedas": [
-    "\"Frente Renovador\""
+    "\"Frente Renovador\"",
+    "\"Malena Galmarini\""
    ],
    "visto": "2026-12-12T12:28-03:00",
    "url_original": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/",
@@ -247,6 +527,20 @@
    "revisada": true
   },
   {
+   "id": "0aeb7721fbf2",
+   "titulo": "Kicillof, en modo candidato: el MDF acelera su armado para 2027",
+   "medio": "La Tecla Mar del Plata",
+   "medio_url": "https://www.lateclamardelplata.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWo1M2ZYYU9HdzZkVlBEdTBOUE5mOUNybDhLSEE0UjNBakxiTGhacmJJM2R6M25jOHNKaDVWbjBZanBfa2VFM1ljak1hdUR5WXdXd3pqUVdGZzh3SFZTRWZvWG9VN25tRnQtZC1DT0tfRmlfUHdJMmR4YU9NRXFBbHlsV2I0dWlXTUZadFJ6bmF6TG9obkMwQ2M3VGdCTGhac1N1dGJlLXg?oc=5",
+   "fecha": "2026-12-12T10:07-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.lateclamardelplata.com.ar/67978-kicillof-en-modo-candidato-el-mdf-acelera-su-armado-para-2027",
+   "revisada": true
+  },
+  {
    "id": "1d3fd93f515d",
    "titulo": "Guerrera volvió a presidir Diputados y abrió la negociación por el Presupuesto 2027",
    "medio": "Infonoroeste",
@@ -258,6 +552,20 @@
    ],
    "visto": "2026-12-12T10:46-03:00",
    "url_original": "https://infonoroeste.com.ar/nota/55887/guerrera-volvio-a-presidir-diputados-y-abrio-la-negociacion-por-el-presupuesto-2027/",
+   "revisada": true
+  },
+  {
+   "id": "c9c28add18ca",
+   "titulo": "Alexis Guerrera volvió a presidir Diputados y busca acuerdos para aprobar el Presupuesto 2027",
+   "medio": "2Urbanos",
+   "medio_url": "https://2urbanos.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUG1qN1puVjRvWXVCWFFNdGxrbnNYRFV0alNTMnpGLWFEREIzNzV6cmtWd0h4R1hmOFItal9fMmE0dXh5TTFGQ3ZDeU8zNVNwVVRMdWJMUGdYOEprc20wY1AzempTbW1iVTRLSjI4LThfZEMwNU0wektUdFFNSnRYT0MxbXpBQWsyTHZncFFhV3Y2UDdZZXl1aE9xbFBWM293am12LTUyRDEwOE9Hdm43REtWQzUzQkVQajdvYzdEN2JpeG1V?oc=5",
+   "fecha": "2026-12-12T09:44-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://2urbanos.com/nota/50760/alexis-guerrera-volvio-a-presidir-diputados-y-busca-acuerdos-para-aprobar-el-presupuesto-2027/",
    "revisada": true
   },
   {
@@ -317,7 +625,8 @@
     "\"Sergio Massa\"",
     "\"Frente Renovador\"",
     "massismo",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-12T12:28-03:00",
    "url_original": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp",
@@ -409,6 +718,20 @@
    ],
    "visto": "2026-12-12T12:28-03:00",
    "url_original": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
+   "revisada": true
+  },
+  {
+   "id": "bd0ccfae2299",
+   "titulo": "Tigre: intentó forzar la puerta de un auto en Ricardo Rojas y fue detenido",
+   "medio": "Zona Norte Diario Online",
+   "medio_url": "https://www.zonanortediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObU1SSEJ3WHZHbU9FS2VsTGNEcmdERXM4VGtpOV8xVUNtTWZ4NF9tWkgwcUwtRElCRm11REM2bXNsX0thMG56ZFhUSXBxU2RPZm54clp6NjJqcUNnUmpPeTBxQlRsSjl5VkM2clgxMXNDVjFwNVRoSm5JNjgtcGV2SDR4eldTQnJCZ3BqbmdXMk1UVkRwTW1IZlFua3NwOV8tczdNRnM1VS1CUlRtTWduQlFXNGFZYWZUVGlBNA?oc=5",
+   "fecha": "2026-12-12T08:15-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.zonanortediario.com.ar/12/12/2026/tigre-intento-forzar-la-puerta-de-un-auto-en-ricardo-rojas-y-fue-detenido/",
    "revisada": true
   },
   {
@@ -557,6 +880,20 @@
    "revisada": true
   },
   {
+   "id": "dff8b29c98d7",
+   "titulo": "José Ignacio López exvocero de Alfonsín destacó en Chascomús la recuperación de los documentos del expresidente",
+   "medio": "EL FUERTE DIARIO",
+   "medio_url": "https://elfuertediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYlN5OEYtbW9Cb2huampxQW1HQTJzNXdod1R6V1hzNExOSS1JQVE5N0Y2TkZQME9veXdpMWNMYlZnbHR2LU1SUTlYY1NEUk5xR2dlZy1qQ2FMMlVQT1J2UmNVaVhlYUVScnJqS1dKdW5TeWI1bTVBdW5BSjBIVGFZb1J3SjVXemkwWFltTDlqLThSRmczMlNJMzZWb2xTVUJsZ2xQZ0dmUjRheTMxZ2QwQVZCaGhwckRkZUtNVjFkN2NQVERvazJpNkdlZDJteFdwc3JUQlJ6MmdkUQ?oc=5",
+   "fecha": "2026-12-11T23:35-03:00",
+   "busquedas": [
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-12T18:32-03:00",
+   "url_original": "https://elfuertediario.com.ar/jose-ignacio-lopez-exvocero-de-alfonsin-destaco-en-chascomus-la-recuperacion-de-los-documentos-del-expresidente/",
+   "revisada": true
+  },
+  {
    "id": "57f59e8847e7",
    "titulo": "Malena Galmarini: “Lo que no nos pueden robar es la alegría”",
    "medio": "InfoBAN",
@@ -681,7 +1018,8 @@
    "fecha": "2026-12-11T20:42-03:00",
    "busquedas": [
     "\"Frente Renovador\"",
-    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-11T23:05-03:00",
    "url_original": "https://www.letrap.com.ar/politica/fumata-blanca-el-pj-santa-fe-todos-adentro-y-que-las-paso-resuelvan-las-diferencias-n5428942/amp",
@@ -755,7 +1093,8 @@
    "busquedas": [
     "\"Sergio Massa\"",
     "\"Cecilia Moreau\"",
-    "\"Frente Renovador\""
+    "\"Frente Renovador\"",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-12T08:28-03:00",
    "url_original": "https://laquintadigital.com.ar/nota/10182/presencia-de-massa-y-dirigentes-de-distintos-espacios--chascomus-homenajeo-a-alfonsin-a-43-anos-de-la-democracia",
@@ -9726,137 +10065,6 @@
    ],
    "visto": "2026-12-05T21:01-03:00",
    "url_original": "https://www.pagina12.com.ar/2026/12/05/la-dirigencia-politica-y-la-comunidad-cientifica-despiden-a-roberto-salvarezza/",
-   "revisada": true
-  },
-  {
-   "id": "670e35bc13c3",
-   "titulo": "Sergio Massa y Axel Kicillof aceleran sus agendas rumbo a 2027",
-   "medio": "» Cholila Online",
-   "medio_url": "https://cholilaonline.ar",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0tSOEh6Yjg0ZkhOekRQSFpGUFhKblhPU3V0ZnlLMjZqTW4zc0U5dHYxc0NFejZ2RnR2RldLMllCNDZmUUtZdXB4NnRPdndrQTUyck5GaHpqVDIxdkRYRVJxZVk1MWVfWHZXZWJvXzBiS05pOHlzaWhIUVVUWWxlV2JIS3FmQUZWQW9yVU1CZEk?oc=5",
-   "fecha": "2026-12-05T18:33-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T19:07-03:00",
-   "url_original": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
-   "revisada": true
-  },
-  {
-   "id": "d522c718f9b0",
-   "titulo": "Massa y Kicillof aceleran rumbo a 2027 y crece la tensión en el peronismo",
-   "medio": "» Cholila Online",
-   "medio_url": "https://cholilaonline.ar",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0tSOEh6Yjg0ZkhOekRQSFpGUFhKblhPU3V0ZnlLMjZqTW4zc0U5dHYxc0NFejZ2RnR2RldLMllCNDZmUUtZdXB4NnRPdndrQTUyck5GaHpqVDIxdkRYRVJxZVk1MWVfWHZXZWJvXzBiS05pOHlzaWhIUVVUWWxlV2JIS3FmQUZWQW9yVU1CZEk?oc=5",
-   "fecha": "2026-12-05T18:33-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T21:00-03:00",
-   "url_original": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
-   "revisada": true
-  },
-  {
-   "id": "8a2fb9261cf4",
-   "titulo": "Panorama político. Kicillof, a todo o nada, y Milei se pega tiros en los pies",
-   "medio": "La Voz del Interior",
-   "medio_url": "https://www.lavoz.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTU81Zk44OEJpRzNEMjN0MXZPbnFra1Y2WHdGeGN4MjN2Rl9mcEQ2bmRmbmVkRXpxb3JTOFZYWXJCU1BKbWNGaEF5dTV4dmNwdVVzZmR5N0wydjFBNjVseDNnRDBLd3phNWM1Vmo0UVJKNnk3ZldTWHRmU2tiZmg4ckJfZXdFaGx0VGc?oc=5",
-   "fecha": "2026-12-05T18:17-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-05T19:07-03:00",
-   "url_original": "https://www.lavoz.com.ar/politica/kicillof-milei-pega-tiros-pies_0_ktzB25dQwT.html",
-   "revisada": true
-  },
-  {
-   "id": "9bf1949a9c98",
-   "titulo": "Massa y Kicillof se posicionan ante la posible eliminación de las PASO",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVpaQ2pHeFhMQ3I0Q2xPTGxiZkFfd0JJbWRDeDdQdmttTmMzOUZYM0J5SFFxazA4cnRGTnVsYjFmck45SzMtR2VPZXFaRGo2aUY0Um4yZnBYeGRzTVBldjBSdTY1cHlNS25fS2NHWVpVanF2SEhSQjhHSkxxUVdqNHVkeWE2VUpXNjM4a0lhUE9ISnR3VFA3dWxxdWVqeUJhbnFWOGV3emJLN2RMcTBGWWdsdC1Ob29TaXc?oc=5",
-   "fecha": "2026-12-05T18:17-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-05T19:07-03:00",
-   "url_original": "https://holasalta.com/post/peronismo-massa-y-kicillof-intensifican-recorridas-ante-la-posible-eliminacion-de-las-paso/",
-   "revisada": true
-  },
-  {
-   "id": "7244e2b7dd4d",
-   "titulo": "Peronismo: Massa y Kicillof intensifican recorridas ante la posible eliminación de las PASO",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVpaQ2pHeFhMQ3I0Q2xPTGxiZkFfd0JJbWRDeDdQdmttTmMzOUZYM0J5SFFxazA4cnRGTnVsYjFmck45SzMtR2VPZXFaRGo2aUY0Um4yZnBYeGRzTVBldjBSdTY1cHlNS25fS2NHWVpVanF2SEhSQjhHSkxxUVdqNHVkeWE2VUpXNjM4a0lhUE9ISnR3VFA3dWxxdWVqeUJhbnFWOGV3emJLN2RMcTBGWWdsdC1Ob29TaXc?oc=5",
-   "fecha": "2026-12-05T18:17-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-06T01:23-03:00",
-   "url_original": "https://holasalta.com/post/peronismo-massa-y-kicillof-intensifican-recorridas-ante-la-posible-eliminacion-de-las-paso/",
-   "revisada": true
-  },
-  {
-   "id": "c326b51b3c74",
-   "titulo": "Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
-   "medio": "El Intransigente",
-   "medio_url": "https://elintransigente.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDBGUUhPd190OC1LR2lidFZyeXFRWnFmQ3BJOWFVWTk5cm5jS1NKdzFxc0VxQTRKWlIyM3lBYnVBOElQOHlId0lDWVVkWEFydVVBcng0UVJuYmhpODZRUGpJSVlLaXNXOHR3SnU0aHNsRkpfVDM2a1Joa2NLa0NHd2VvUGQzd2tqYzJwOGdqa2w2djBaTG5vMWU2ZjBVSnlKU0laeHc4Q1lHeEZlVWJr?oc=5",
-   "fecha": "2026-12-05T18:16-03:00",
-   "busquedas": [
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-05T19:08-03:00",
-   "url_original": "https://elintransigente.com/2026/12/05/guillermo-michel-presento-proyecto-crear-capellania-evangelica-federal/",
-   "revisada": true
-  },
-  {
-   "id": "7233ae3a7df2",
-   "titulo": "Juan Andreotti, el elegido de Massa para suceder a Kicillof",
-   "medio": "La Prensa Digital",
-   "medio_url": "https://www.laprensa.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeW5VNHRnUUdOS3dMVUZvSHRzbG9mbVJwVUZkV25hakZfZU5WMkw2dDFYVUNyZFFPTWRDOHd6OTkteXFtUUdmMlhaQ09TNmRZSERZZ2FEWS1yQlhNbldpZi0zaTRQbzFZNEN5RWlyR2pXMmJVUFo1RG1ObWx3SmtMWmpvS1c1QWNEeHZ1TDFEZU8xSksxTEpZbTVWODhSdmFlR010TWdn?oc=5",
-   "fecha": "2026-12-05T18:09-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-05T19:07-03:00",
-   "url_original": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx",
-   "revisada": true
-  },
-  {
-   "id": "1d486f465d26",
-   "titulo": "En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos de un acuerdo",
-   "medio": "La Nación",
-   "medio_url": "https://www.lanacion.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObEhWZXNScFVHRERXcVlMUlZpZUE5MFpRVWZRU29lal9oUlhIUUctdzJZQ2ZTdjhTeWZMYzVZSGF2RlRoUFdJR2otTDNiMXltRFVIVGl2T1llMFd2WWE0NjFKeXdET3FVaDNuVlN3RXlGUTlaT19RbjNlTTlKZmwxYW1obHpkVEVnWEVJZHRpNWFHdkZfVnVsQlBEa1RSYnVlbXZ3Y1IxdFhMUzBTZXRiWG5SVkc3dDMzMjhFOTVqOTBrb09mZWktVVJrdkY1NjdzekkyZ1JHVU1FcU9XNDZSYQ?oc=5",
-   "fecha": "2026-12-05T17:51-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-05T18:08-03:00",
-   "url_original": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
-   "revisada": true
-  },
-  {
-   "id": "c37718e57ae7",
-   "titulo": "Sergio Massa y Axel Kicillof aceleran sus movimientos rumbo al 2027 y crece la tensión por el liderazgo del peronismo",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVl93Y0FLZEtmSS1GRmxUN0tlbS1IWGVoY0pWV0NqWU9vOUh0WWdKV2QzRTBtbXhHNHhvQXo3a1FhZE16S1BaMjFHcV9fM2tzdVVMWFNYNzY0UFVkM3BwRXZhU3JJeWxEZXRuZmcxYnRKUFIzNnVXZjd5OHd3VFkzLUFKeENOTUd5T2c4RU1jYzRTejBETlI4NG9QM0QwZjQxNExwcmowX2QwTHNGb250Zng0TE12VE4yaGRBQUhRUlBLTEE1cGxHbnJLQVI5NDZKdEhPVVRJS1hCMmpib2pENzZCcFhsUWpabWMxM9IBgAJBVV95cUxQeXlvYm8teml5aENacjdNLUJINEJXX3gwYU4tYU45YkJWcUptTkN6eG5lelpOY2wxaVBFRzdSTmY0VXpGTFNBN2NWekdMZS1EdWVZVklnSm9WcW81MGxhVjM1RFlQZWNPeHRWX04tSW9Mb0RqTmJvNjJlTm4xcnMyWk1pUjBhOEZKVDVHNTVUUUtSd2JsVFJtempRcDkyeXJETWh6bkhCMFNhNVdQVzlqTzdKbmtTVEN5TzNXTkx2d1NwUkdIUWd6azJKQTJrSlZfYXpQbEQzcmNnaF9qMkJsWUhrUEF5T3NRVy1IQzc4MGU1OG9KNHZuQkxudk5HSjJo?oc=5",
-   "fecha": "2026-12-05T17:40-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T18:08-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/",
    "revisada": true
   }
  ]

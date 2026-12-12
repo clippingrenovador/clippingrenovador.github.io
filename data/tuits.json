@@ -1,7 +1,72 @@
 {
- "generado": "2026-12-12T16:43-03:00",
- "total": 51,
+ "generado": "2026-12-12T18:32-03:00",
+ "total": 56,
  "tuits": [
+  {
+   "id": "2131799041952350231",
+   "usuario": "fedesturze",
+   "visto": "2026-12-12T18:32-03:00",
+   "url": "https://twitter.com/fedesturze/status/2131799041952350231",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Federico Sturzenegger destacó la llegada de Regional Air al sector aerocomercial",
+     "nota_id": "041f0b19bfa6"
+    }
+   ]
+  },
+  {
+   "id": "2131777180115829101",
+   "usuario": "ProgresaLatam",
+   "visto": "2026-12-12T18:32-03:00",
+   "url": "https://twitter.com/ProgresaLatam/status/2131777180115829101",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
+     "nota_id": "4688f782a050"
+    }
+   ]
+  },
+  {
+   "id": "2131817093649600729",
+   "usuario": "MichelGuilleOK",
+   "visto": "2026-12-12T18:32-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2131817093649600729",
+   "citado_en": [
+    {
+     "medio": "Elentrerios",
+     "titulo": "CEO de “Pedidos Ya” habló de una “reforma laboral de facto” y Michel lo trató de “salame”",
+     "nota_id": "d943e911e0f6"
+    }
+   ]
+  },
+  {
+   "id": "2131181131672224149",
+   "usuario": "GZamoraSDE",
+   "visto": "2026-12-12T18:32-03:00",
+   "url": "https://twitter.com/GZamoraSDE/status/2131181131672224149",
+   "citado_en": [
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
+    }
+   ]
+  },
+  {
+   "id": "2131401461846151250",
+   "usuario": "MOVIMIENTODAF",
+   "visto": "2026-12-12T18:32-03:00",
+   "url": "https://twitter.com/MOVIMIENTODAF/status/2131401461846151250",
+   "citado_en": [
+    {
+     "medio": "La Tecla Mar del Plata",
+     "titulo": "Kicillof, en modo candidato: el MDF acelera su armado para 2027",
+     "nota_id": "0aeb7721fbf2"
+    }
+   ]
+  },
   {
    "id": "2131607029785788566",
    "usuario": "slcaputo",
