@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-12T18:32-03:00",
- "total": 56,
+ "generado": "2026-12-12T20:23-03:00",
+ "total": 55,
  "tuits": [
+  {
+   "id": "2131574360238358686",
+   "usuario": "LHDA16",
+   "visto": "2026-12-12T20:23-03:00",
+   "url": "https://twitter.com/LHDA16/status/2131574360238358686",
+   "citado_en": [
+    {
+     "medio": "El Destape",
+     "titulo": "ELECCIONES 2027 Milei cae sin fondos, la encuesta que mete miedo y la deriva fatal de la interna en PAMI-Santa Cruz",
+     "nota_id": "1a58e699bab5"
+    }
+   ]
+  },
   {
    "id": "2131799041952350231",
    "usuario": "fedesturze",
@@ -51,6 +64,11 @@
      "medio": "El Tribuno Web",
      "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
      "nota_id": "bd56f79eb682"
+    },
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
     }
    ]
   },
@@ -77,6 +95,11 @@
      "medio": "El Intransigente",
      "titulo": "Santiago Caputo reapareció en medio de la interna libertaria: «Es irrelevante»",
      "nota_id": "803e11fcebda"
+    },
+    {
+     "medio": "Vive Click",
+     "titulo": "Javier Milei, EN VIVO: Karina Milei desembarca en Córdoba para respaldar a Bornoroni, que busca la gobernación en 2027",
+     "nota_id": "709a166c6a16"
     }
    ]
   },
@@ -103,6 +126,11 @@
      "medio": "El Intransigente",
      "titulo": "Sebastián Galmarini apuntó contra Karina Milei por el crecimiento de Neuquén: «Todo falso»",
      "nota_id": "e679c05f03a1"
+    },
+    {
+     "medio": "Vive Click",
+     "titulo": "Javier Milei, EN VIVO: Karina Milei desembarca en Córdoba para respaldar a Bornoroni, que busca la gobernación en 2027",
+     "nota_id": "709a166c6a16"
     }
    ]
   },
@@ -801,92 +829,6 @@
      "medio": "Página|12",
      "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
      "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129320823022362766",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-12-05T19:08-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2129320823022362766",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
-     "nota_id": "c326b51b3c74"
-    },
-    {
-     "medio": "Elentrerios",
-     "titulo": "Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
-     "nota_id": "27f8f0437e19"
-    },
-    {
-     "medio": "Elonce.com",
-     "titulo": "Michel propuso crear una Capellanía Evangélica en las fuerzas federales",
-     "nota_id": "8170513c4e6b"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "El peronismo busca seducir el voto evangélico que se fue con Milei",
-     "nota_id": "323715e2ef45"
-    },
-    {
-     "medio": "NewsDigitales",
-     "titulo": "¿Pastores evangélicos en Gendarmería, Prefectura y PFA? El pedido que llegó a Diputados",
-     "nota_id": "8f52e151c534"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "El peronismo busca seducir el voto evangélico que se fue con Milei",
-     "nota_id": "323715e2ef45"
-    },
-    {
-     "medio": "NewsDigitales",
-     "titulo": "¿Pastores evangélicos en Gendarmería, Prefectura y PFA? El pedido que llegó a Diputados",
-     "nota_id": "8f52e151c534"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "El peronismo busca seducir el voto evangélico que se fue con Milei",
-     "nota_id": "323715e2ef45"
-    }
-   ]
-  },
-  {
-   "id": "2129029236946002188",
-   "usuario": "RPN_Oficial",
-   "visto": "2026-12-05T19:08-03:00",
-   "url": "https://twitter.com/RPN_Oficial/status/2129029236946002188",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Axel Kicillof se diferenció de Milei en Uruguay y dejó una definición sobre 2027",
-     "nota_id": "d193f62dbc6f"
     }
    ]
   }
