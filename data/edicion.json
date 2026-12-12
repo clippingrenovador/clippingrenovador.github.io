@@ -1,40 +1,31 @@
 {
- "id": "2026-12-11-22",
- "generado": "2026-12-11T22:08-03:00",
- "hora": "22",
+ "id": "2026-12-12-06",
+ "generado": "2026-12-12T06:09-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "Alexis Guerrera volvió a asumir la presidencia de la Cámara de Diputados de la provincia de Buenos Aires, en reemplazo de Alejandro Dichiara, y pidió consensos para aprobar el Presupuesto.",
+   "texto": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados bonaerense en el marco de la rotación pactada y pidió acelerar las negociaciones por el Presupuesto 2027.",
    "fuentes": [
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/elteclado/alexis-guerrera-vuelve-a-presidir-diputados-en-el-marco-de-la-rotacion-pactada/"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/alexis-guerrera-volvio-a-presidir-diputados-y-pidio-acelerar-las-negociaciones-por-el-presupuesto-2027/"
+    },
     {
      "medio": "Diputados Bonaerenses",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54R0djV2dqRWN5Y0ttX0NBcm9KZmR2TllOMG5BT01sbFluZ1h3cXljN3cyQ1ltRFRvNnZsYkh2T3RRS0dLaHNkRUF0NWttZlZWYUJPa1BjRVc2aW50YmdLdXZiOHFoWTJmREpiZ1RJaUxMMlg4cEJwUklsUlU2aDA?oc=5"
-    },
-    {
-     "medio": "Info Blanco Sobre Negro",
-     "url": "https://www.infoblancosobrenegro.com/nota/115965/alexis-guerrera-volvio-a-la-presidencia-de-diputados-bonaerenses-y-reemplazo-a-dichiara/"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/171795-cambio-de-mando-guerrera-asumio-como-presidente-de-la-camara-de-diputados"
     }
    ]
   },
   {
-   "texto": "Sergio Massa estuvo en Posadas, donde respaldó a los productores yerbateros y pidió reglas justas para el sector, según Identidad Correntina.",
+   "texto": "Según Perfil, el gobernador Axel Kicillof busca votos dentro y fuera del PJ para habilitar las reelecciones indefinidas de intendentes, iniciativa que el Frente Renovador rechaza.",
    "fuentes": [
     {
-     "medio": "Identidad Correntina",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/48714_massa-en-posadas-respaldo-a-yerbateros-y-pedido-de-reglas-justas.htm"
-    }
-   ]
-  },
-  {
-   "texto": "Según InfoPlatense, La Cámpora se mostró dispuesta a eliminar el tope a la reelección de intendentes, iniciativa que impulsa el gobernador Axel Kicillof y que el Frente Renovador rechaza.",
-   "fuentes": [
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/la-campora-se-mostro-dispuesta-a-eliminar-el-tope-a-la-reeleccion-de-intendentes-y-cambian-las-cuentas-en-la-legislatura/"
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg"
     },
     {
      "medio": "NoticiaBAIRES",
@@ -43,11 +34,24 @@
    ]
   },
   {
-   "texto": "Jorge Capitanich evitó respaldar a Axel Kicillof o a Sergio Massa en la interna del peronismo y afirmó preferir al candidato que surja por consenso, según Infobae.",
+   "texto": "Sebastián Galmarini afirmó que Sergio Massa es el mejor candidato para ganarle a Javier Milei, según Letra P.",
    "fuentes": [
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/11/jorge-capitanich-hablo-de-la-interna-del-pj-y-evito-respaldar-a-kicillof-o-massa-prefiero-al-que-salga-por-consenso/"
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914"
+    }
+   ]
+  },
+  {
+   "texto": "Malena Galmarini encabezó el cierre de año de Compromiso con Tigre.",
+   "fuentes": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/"
     }
    ]
   }
@@ -56,7 +60,7 @@
   {
    "id": "guerrera-presidencia-diputados",
    "titulo": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
-   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en reemplazo de Alejandro Dichiara. En su regreso pidió consensos para aprobar el Presupuesto, según la propia Cámara. Infocielo vinculó el cambio con el dictamen del Presupuesto en Diputados y una jugada de Fernando Cascallares.",
+   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en reemplazo de Alejandro Dichiara, en el marco de la rotación pactada, según Flipr. En su regreso pidió consensos para aprobar el Presupuesto y acelerar las negociaciones por el Presupuesto 2027. Infocielo vinculó el cambio con el dictamen del Presupuesto en Diputados y una jugada de Fernando Cascallares.",
    "tono": "positivo",
    "dirigentes": [
     "Alexis Guerrera"
@@ -109,55 +113,42 @@
      "medio": "Junín Digital",
      "url": "https://www.junindigital.com/provinciales/2026-12-11-17-37-0-alexis-guerrera-volvio-a-asumir-la-presidencia-de-la-camara-de-diputados-bonaerense",
      "dominio": "junindigital.com"
-    }
-   ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "id": "massa-misiones-yerbateros",
-   "titulo": "Massa en Posadas: respaldo a los yerbateros",
-   "resumen": "Sergio Massa visitó Posadas, Misiones, donde respaldó a los productores yerbateros y pidió reglas justas para el sector, según Identidad Correntina.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
+    },
     {
-     "medio": "Identidad Correntina",
-     "titulo": "Massa en Posadas: respaldo a yerbateros y pedido de reglas justas",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/48714_massa-en-posadas-respaldo-a-yerbateros-y-pedido-de-reglas-justas.htm",
-     "fecha": "2026-12-11T15:06-03:00",
-     "dominio": "identidadcorrentina.com.ar"
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/alexis-guerrera-volvio-a-presidir-diputados-y-pidio-acelerar-las-negociaciones-por-el-presupuesto-2027/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Flipr.news",
+     "url": "https://flipr.com.ar/buenos-aires/elteclado/alexis-guerrera-vuelve-a-presidir-diputados-en-el-marco-de-la-rotacion-pactada/",
+     "dominio": "flipr.com.ar"
     }
    ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-11T22:08-03:00"
   },
   {
    "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: La Cámpora se muestra dispuesta a eliminar el tope y el FR sostiene su rechazo",
-   "resumen": "El gobernador Axel Kicillof impulsa en el Senado bonaerense la habilitación de las reelecciones indefinidas de intendentes; según InfoPlatense, aceptó avanzar sobre el proyecto de Mario Ishii. InfoPlatense informó luego que La Cámpora se mostró dispuesta a eliminar el tope, lo que cambia las cuentas en la Legislatura. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador mantiene su rechazo a la iniciativa.",
+   "titulo": "Reelección indefinida de intendentes: Kicillof busca votos y el FR sostiene su rechazo",
+   "resumen": "El gobernador Axel Kicillof impulsa en el Senado bonaerense la habilitación de las reelecciones indefinidas de intendentes y, según Perfil, busca votos dentro y fuera del PJ. InfoPlatense informó que La Cámpora se mostró dispuesta a eliminar el tope, lo que cambia las cuentas en la Legislatura. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador mantiene su rechazo a la iniciativa.",
    "tono": "mixto",
    "dirigentes": [],
    "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Reelecciones indefinidas: Kicillof busca votos dentro y fuera del PJ",
+     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
+     "fecha": "2026-12-12T02:39-03:00",
+     "dominio": "perfil.com"
+    },
     {
      "medio": "InfoPlatense",
      "titulo": "La Cámpora se mostró dispuesta a eliminar el tope a la reelección de intendentes, y cambian las cuentas en la Legislatura",
      "url": "https://www.infoplatense.com.ar/la-campora-se-mostro-dispuesta-a-eliminar-el-tope-a-la-reeleccion-de-intendentes-y-cambian-las-cuentas-en-la-legislatura/",
      "fecha": "2026-12-11T19:58-03:00",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "Kicillof acepta el proyecto de Ishii para destrabar la reelección de intendentes",
-     "url": "https://www.infoplatense.com.ar/reeleccion-indefinida-intendentes-kicillof-ishii-senado/",
-     "fecha": "2026-12-11T09:36-03:00",
      "dominio": "infoplatense.com.ar"
     },
     {
@@ -169,6 +160,11 @@
     }
    ],
    "otras": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/reeleccion-indefinida-intendentes-kicillof-ishii-senado/",
+     "dominio": "infoplatense.com.ar"
+    },
     {
      "medio": "Infobae",
      "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
@@ -305,51 +301,34 @@
      "dominio": "hoyrojas.com.ar"
     }
    ],
-   "cantidad_notas": 30,
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 31,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-09T21:34-03:00"
   },
   {
-   "id": "interna-pj-2027-capitanich",
-   "titulo": "Interna del peronismo: Capitanich evitó definirse entre Kicillof y Massa",
-   "resumen": "Jorge Capitanich habló de la interna del PJ, evitó respaldar a Axel Kicillof o a Sergio Massa y dijo preferir al que salga por consenso, según Infobae. Urgente24 publicó un análisis sobre el perfil multipartidario de Massa y Noticias Urbanas repasó quién encabeza la carrera por la gobernación bonaerense en 2027.",
-   "tono": "neutro",
+   "id": "sebastian-galmarini-massa-candidato",
+   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" para ganarle a Milei",
+   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei.",
+   "tono": "positivo",
    "dirigentes": [
+    "Sebastián Galmarini",
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "Infobae",
-     "titulo": "Jorge Capitanich habló de la interna del PJ y evitó respaldar a Kicillof o Massa: “Prefiero al que salga por consenso”",
-     "url": "https://www.infobae.com/politica/2026/12/11/jorge-capitanich-hablo-de-la-interna-del-pj-y-evito-respaldar-a-kicillof-o-massa-prefiero-al-que-salga-por-consenso/",
-     "fecha": "2026-12-11T20:41-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "Urgente24",
-     "titulo": "Algunos no están viendo por dónde va el multipartidario Sergio Massa",
-     "url": "https://urgente24.com/actualidad/algunos-no-estan-viendo-donde-va-el-multipartidario-sergio-massa-n638459",
-     "fecha": "2026-12-11T18:38-03:00",
-     "dominio": "urgente24.com"
+     "medio": "Letra P",
+     "titulo": "Sebastián Galmarini: Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei",
+     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914",
+     "fecha": "2026-12-11T12:53-03:00",
+     "dominio": "letrap.com.ar"
     }
    ],
-   "otras": [
-    {
-     "medio": "Noticias Urbanas",
-     "url": "https://www.noticiasurbanas.com.ar/quien-pica-en-punta-para-gobernar-la-pba-en-2027",
-     "dominio": "noticiasurbanas.com.ar"
-    },
-    {
-     "medio": "Politicadesantafe",
-     "url": "https://politicadesantafe.com/el-peronismo-tiene-una-primera-definicion-todos-adentro-y-con-vocacion-de-poder/",
-     "dominio": "politicadesantafe.com"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T06:09-03:00"
   },
   {
    "id": "massa-chascomus-alfonsin",
@@ -613,12 +592,220 @@
      "medio": "El Cronista | Chascomús",
      "url": "https://www.elcronista.ar/la-democracia-no-se-hereda-se-construye-todos-los-dias-dijo-gaston-al-recibir-las-llaves-de-la-casa-de-alfonsin",
      "dominio": "elcronista.ar"
+    },
+    {
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/presencias-y-ausencias-peronistas-en-la-entrega-de-las-llaves-de-la-casa-de-alfonsin/",
+     "dominio": "elfuertediario.com.ar"
     }
    ],
-   "cantidad_notas": 49,
+   "cantidad_notas": 50,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "interna-pj-2027-capitanich",
+   "titulo": "Interna del peronismo: Capitanich evitó definirse entre Kicillof y Massa",
+   "resumen": "Jorge Capitanich habló de la interna del PJ, evitó respaldar a Axel Kicillof o a Sergio Massa y dijo preferir al que salga por consenso, según Infobae. Urgente24 publicó un análisis sobre el perfil multipartidario de Massa y Noticias Urbanas repasó quién encabeza la carrera por la gobernación bonaerense en 2027.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Jorge Capitanich habló de la interna del PJ y evitó respaldar a Kicillof o Massa: “Prefiero al que salga por consenso”",
+     "url": "https://www.infobae.com/politica/2026/12/11/jorge-capitanich-hablo-de-la-interna-del-pj-y-evito-respaldar-a-kicillof-o-massa-prefiero-al-que-salga-por-consenso/",
+     "fecha": "2026-12-11T20:41-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Urgente24",
+     "titulo": "Algunos no están viendo por dónde va el multipartidario Sergio Massa",
+     "url": "https://urgente24.com/actualidad/algunos-no-estan-viendo-donde-va-el-multipartidario-sergio-massa-n638459",
+     "fecha": "2026-12-11T18:38-03:00",
+     "dominio": "urgente24.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/quien-pica-en-punta-para-gobernar-la-pba-en-2027",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "Politicadesantafe",
+     "url": "https://politicadesantafe.com/el-peronismo-tiene-una-primera-definicion-todos-adentro-y-con-vocacion-de-poder/",
+     "dominio": "politicadesantafe.com"
+    },
+    {
+     "medio": "Radio del Plata",
+     "url": "https://amdelplata.com/el-pj-frente-a-2027-capitanich-esquiva-los-nombres-de-kicillof-y-massa-y-exige-reglas-de-consenso/",
+     "dominio": "amdelplata.com"
+    },
+    {
+     "medio": "Informe Digital",
+     "url": "https://informedigital.com.ar/capitanich-evito-elegir-entre-kicillof-y-massa-y-pidio-consenso/",
+     "dominio": "informedigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-11T22:08-03:00"
+  },
+  {
+   "id": "malena-galmarini-compromiso-tigre",
+   "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre",
+   "resumen": "Malena Galmarini encabezó el cierre de año de Compromiso con Tigre, donde afirmó que \"lo que no nos pueden robar es la alegría\", según Zona Norte Diario Online e InfoBAN.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "fecha": "2026-12-11T22:12-03:00",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "Malena Galmarini: “Lo que no nos pueden robar es la alegría”",
+     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "fecha": "2026-12-11T22:16-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "garate-nardini-provincia-que-viene",
+   "titulo": "\"La provincia que viene\": Garate y Nardini reunieron a dirigentes de 22 municipios",
+   "resumen": "Según La Postal de Mar del Plata, Pablo Garate y Leonardo Nardini reunieron en el Congreso a dirigentes de 22 municipios bajo la consigna \"La provincia que viene\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "La Postal de Mar del Plata",
+     "titulo": "\"La provincia que viene\": Nardini y Garate juntaron a dirigentes de 22 municipios en el Congreso",
+     "url": "https://lapostaldemardelplata.com/La-provincia-que-viene-Nardini-y-Garate-juntaron-a-dirigentes-de-22-municipios-en-el-Congreso-12834",
+     "fecha": "2026-12-12T00:45-03:00",
+     "dominio": "lapostaldemardelplata.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Golía en Chacabuco: gas natural, obras viales y reunión con el delegado de Castilla",
+   "resumen": "El intendente de Chacabuco, Darío Golía, firmó un contrato para extender la red de gas natural al barrio Los Cardales y se reunió con el delegado de Castilla, según Chacabuco en Red. El Municipio informó que inauguró las dos primeras cuadras de la segunda etapa del aliviador vehicular sobre calle Paso, y Golía afirmó en el Chacabuquero que desde 2023 la gestión muestra lo que hace en el distrito.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía firmó un contrato para extender la red de gas natural al barrio Los Cardales",
+     "url": "https://chacabucoenred.com/golia-firmo-un-contrato-para-extender-la-red-de-gas-natural-al-barrio-los-cardales/",
+     "fecha": "2026-12-11T09:28-03:00",
+     "dominio": "chacabucoenred.com"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "titulo": "Golía inauguró las dos primeras cuadras de la segunda etapa del aliviador vehicular sobre calle Paso",
+     "url": "https://chacabuco.gob.ar/golia-inauguro-las-dos-primeras-cuadras-de-la-segunda-etapa-del-aliviador-vehicular-sobre-calle-paso/",
+     "fecha": "2026-12-10T23:23-03:00",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Chacabuquero",
+     "titulo": "Golía: \"Desde el 2023 mostramos lo que hacemos en Chacabuco\"",
+     "url": "https://www.chacabuquero.com.ar/2026/12/golia-desde-el-2023-mostramos-lo-que.html",
+     "fecha": "2026-12-10T20:50-03:00",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-se-reunio-con-el-delegado-de-castilla/",
+     "dominio": "chacabucoenred.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349275-se-inauguraron-dos-cuadras-de-pavimento-en-chacabu/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/gran-convocatoria-en-la-mesa-de-trabajo-deportiva-en-chacabuco/",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-10T21:34-03:00"
+  },
+  {
+   "id": "andreotti-aprobacion",
+   "titulo": "Andreotti, el intendente con mejor aprobación de gestión",
+   "resumen": "Agencia Comunas informó que el intendente de San Fernando, Juan Andreotti, alcanza un 92% de aprobación de su gestión.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Comunas",
+     "titulo": "Juan Andreotti alcanza el 92% de aprobación de su gestión en San Fernando",
+     "url": "https://agenciacomunas.com.ar/juan-andreotti-alcanza-el-92-de-aprobacion-de-su-gestion-en-san-fernando/",
+     "fecha": "2026-12-10T23:17-03:00",
+     "dominio": "agenciacomunas.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T05:33-03:00"
+  },
+  {
+   "id": "massa-misiones-yerbateros",
+   "titulo": "Massa en Posadas: respaldo a los yerbateros",
+   "resumen": "Sergio Massa visitó Posadas, Misiones, donde respaldó a los productores yerbateros y pidió reglas justas para el sector, según Identidad Correntina.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Identidad Correntina",
+     "titulo": "Massa en Posadas: respaldo a yerbateros y pedido de reglas justas",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/48714_massa-en-posadas-respaldo-a-yerbateros-y-pedido-de-reglas-justas.htm",
+     "fecha": "2026-12-11T15:06-03:00",
+     "dominio": "identidadcorrentina.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
    "vigente_desde": "2026-12-11T22:08-03:00",
    "desde_hora": "22",
-   "sumado": "2026-12-04T15:05-03:00"
+   "sumado": "2026-12-11T22:08-03:00"
   },
   {
    "id": "san-fernando-presupuesto-2027",
@@ -653,139 +840,6 @@
    "vigente_desde": "2026-12-11T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-11T13:34-03:00"
-  },
-  {
-   "id": "chubut-alianza-2027",
-   "titulo": "Chubut: el PJ, el Frente Renovador y Chubut Somos Todos empiezan a armar una alianza para 2027",
-   "resumen": "El Chubut informó que el PJ, el Frente Renovador y Chubut Somos Todos comenzaron a darle forma a una alianza en la provincia de cara a las elecciones de 2027.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "El Chubut",
-     "titulo": "El PJ, el Frente Renovador y Chubut Somos Todos empiezan a darle forma a una alianza para 2027",
-     "url": "https://www.elchubut.com.ar/r/2026-12-10-20-19-0-el-pj-el-frente-renovador-y-chubut-somos-todos-empiezan-a-darle-forma-a-una-alianza-para-2027",
-     "fecha": "2026-12-11T00:07-03:00",
-     "dominio": "elchubut.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "id": "malpeli-presupuesto",
-   "titulo": "Malpeli: \"El Presupuesto viene bien y no queremos problemas para aprobarlo\"",
-   "resumen": "El senador bonaerense Juan Malpeli se refirió en Realpolitik al tratamiento del Presupuesto provincial y afirmó que viene bien y que no buscan problemas para aprobarlo.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Juan Malpeli"
-   ],
-   "principales": [
-    {
-     "medio": "REALPOLITIK",
-     "titulo": "Juan Malpeli: “El Presupuesto viene bien y no queremos problemas para aprobarlo”",
-     "url": "https://realpolitik.com.ar/nota/75629/juan-malpeli-el-presupuesto-viene-bien-y-no-queremos-problemas-para-aprobarlo/",
-     "fecha": "2026-12-11T00:00-03:00",
-     "dominio": "realpolitik.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "id": "avellaneda-renovador-pepo-diaz",
-   "titulo": "Avellaneda: Pepo Díaz presentó el bloque \"Avellaneda Renovador\"",
-   "resumen": "Data Conurbano informó que el concejal Arnaldo \"Pepo\" Díaz habló de su nuevo bloque \"Avellaneda Renovador\" y criticó a otros concejales del distrito.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Arnaldo Díaz"
-   ],
-   "principales": [
-    {
-     "medio": "Data Conurbano / NET",
-     "titulo": "Arnaldo “Pepo” Díaz habló de su nuevo bloque \"Avellaneda Renovador\" y disparó contra los concejales: “Están medio perdidos y sin ideas propias”",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYlNkd05pSWY3WU8yTDFURnktaXl2U0QyT1lzbklJd1pKUG0wV2tLdkNNdVI3TEJYX2I1RGhBT3dvU2I2bGhGbmNhT2pkcmRHdXFMT1ZKMzJiYWpoaWNiS01XeE0xMXlkdEpYZTdiQ2ZkRHBncVI2bndrZ25UUm1YeUZuOEdEUnNLY1dQc2hzcnJfRHJwSlFNZERZQWpYbDRPcnVwNUR2ZDIycGxLN202TWdtc2gteXg2RF9FbGhWUlFqdVI1aXE0eS15UkR0RENPTEpndWt0X291MG1LN19BWFFOQzBydHlCNW5XbTdqRnZ6YXBBOThQS3pR?oc=5",
-     "fecha": "2026-12-10T17:18-03:00",
-     "dominio": "dataconurbano.net"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "id": "andreotti-aprobacion",
-   "titulo": "Andreotti, el intendente con mejor aprobación de gestión",
-   "resumen": "Agencia Comunas informó que el intendente de San Fernando, Juan Andreotti, alcanza un 92% de aprobación de su gestión, dato que antes había publicado Diario Lo Nuestro.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "Agencia Comunas",
-     "titulo": "Juan Andreotti alcanza el 92% de aprobación de su gestión en San Fernando",
-     "url": "https://agenciacomunas.com.ar/juan-andreotti-alcanza-el-92-de-aprobacion-de-su-gestion-en-san-fernando/",
-     "fecha": "2026-12-10T23:17-03:00",
-     "dominio": "agenciacomunas.com.ar"
-    },
-    {
-     "medio": "Diario Lo Nuestro",
-     "titulo": "El intendente Juan Andreotti con 92% de aceptación popular",
-     "url": "https://www.diariolonuestro.com.ar/single-post/el-intendente-juan-andreotti-con-92-de-aceptaci%C3%B3n-popular",
-     "fecha": "2026-12-10T11:31-03:00",
-     "dominio": "diariolonuestro.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-09T05:33-03:00"
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Golía repasó su gestión en Chacabuco e inauguró obras viales",
-   "resumen": "El intendente de Chacabuco, Darío Golía, afirmó en el Chacabuquero que desde 2023 la gestión muestra lo que hace en el distrito. El Municipio informó que inauguró las dos primeras cuadras de la segunda etapa del aliviador vehicular sobre calle Paso.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Chacabuquero",
-     "titulo": "Golía: \"Desde el 2023 mostramos lo que hacemos en Chacabuco\"",
-     "url": "https://www.chacabuquero.com.ar/2026/12/golia-desde-el-2023-mostramos-lo-que.html",
-     "fecha": "2026-12-10T20:50-03:00",
-     "dominio": "chacabuquero.com.ar"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "titulo": "Golía inauguró las dos primeras cuadras de la segunda etapa del aliviador vehicular sobre calle Paso",
-     "url": "https://chacabuco.gob.ar/golia-inauguro-las-dos-primeras-cuadras-de-la-segunda-etapa-del-aliviador-vehicular-sobre-calle-paso/",
-     "fecha": "2026-12-10T23:23-03:00",
-     "dominio": "chacabuco.gob.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Democracia",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349221-se-inauguraran-nuevas-cuadras-de-pavimentacion-en/",
-     "dominio": "diariodemocracia.com"
-    }
-   ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-10T21:34-03:00"
   }
  ],
  "redes": [
@@ -822,6 +876,14 @@
    "sumado": "2026-12-11T22:08-03:00"
   },
   {
+   "url": "https://x.com/MichelGuilleOK/status/2131441627151376455",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel destacó a Emiliano Yacobitti como rector de la UBA.",
+   "vigente_desde": "2026-12-12T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
    "url": "https://x.com/FrenteRenovador/status/2131403878973297133",
    "autor": "@FrenteRenovador",
    "nota": "Mensaje del FR por el homenaje a Raúl Alfonsín a 43 años de la recuperación democrática.",
@@ -836,30 +898,6 @@
    "vigente_desde": "2026-12-11T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-11T13:34-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2131201831426490621",
-   "autor": "@MichelGuilleOK",
-   "nota": "Saludo a la intendenta de Paraná por sus tres años de gestión.",
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2131193607369502752",
-   "autor": "@ceciliamoreauok",
-   "nota": "Homenaje a Raúl Alfonsín en Chascomús.",
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
-  },
-  {
-   "url": "https://x.com/felipemromeroo/status/2131097514682053076",
-   "autor": "@felipemromeroo",
-   "nota": "Postura contra la reelección indefinida de intendentes.",
-   "vigente_desde": "2026-12-11T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-11T05:33-03:00"
   }
  ],
  "entrevistas": [
@@ -887,8 +925,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 97,
-  "medios": 72,
+  "notas_analizadas": 111,
+  "medios": 73,
   "temas": 11
  }
 }
