@@ -1,8 +1,34 @@
 {
- "generado": "2026-12-12T14:31-03:00",
- "total": 684,
- "nuevas_ultima_corrida": 33,
- "errores": [],
+ "generado": "2026-12-12T16:43-03:00",
+ "total": 674,
+ "nuevas_ultima_corrida": 0,
+ "errores": [
+  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "massismo: HTTP Error 503: Service Unavailable",
+  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
+  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
+  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
+  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
+  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
+  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
+  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
+  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
+ ],
  "notas": [
   {
    "id": "e4cd54f0edb3",
@@ -9831,150 +9857,6 @@
    ],
    "visto": "2026-12-05T18:08-03:00",
    "url_original": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/",
-   "revisada": true
-  },
-  {
-   "id": "3cc651dff21e",
-   "titulo": "¿Quién es el reemplazante de Carlos Rovira si deja su banca?: un ministro salpicado por las facturas truchas",
-   "medio": "revistaenterate.com.ar",
-   "medio_url": "https://revistaenterate.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TVE1Db3o2dnAybzJpQjM3bWdHOU1TcUpzOXF2VGU4WkJzY3dTUVZIZ0l6cURMa20tZkhLMFowTXZtS2R5ekxOTFY5c2pQQTEzU0hObG1ZeGZBSC15RnN3adIBaEFVX3lxTE52dDd0Ri1LX0ZhX0tvRVJHa2FDaW1INHU0enJhSFZTTzVsUFFzVThBRGJzZ2R1NjRwQnljVGltQVJGcU1pRXU4eTM0aldzemY1R05POFpJa0hfY2Zwd1VTeGNCcFk2M2Q4?oc=5",
-   "fecha": "2026-12-05T16:42-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T19:07-03:00",
-   "url_original": "https://revistaenterate.com.ar/reemplazante-rovira/",
-   "revisada": true
-  },
-  {
-   "id": "d419f12c2825",
-   "titulo": "Garate anticipó los principales lineamientos del presupuesto 2027 y respondió sobre obras en Claromecó",
-   "medio": "Onda Uno",
-   "medio_url": "https://ondauno.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOWpjRElWdTJqOTdOSGFITUQ0U2lOc2RLY1JSaHlDQzFULXVTcUVOb25WWHdkRjVfNjlVQ3pLTHN6SWp5YW1RREl3bEJVVE54bmN5OUp2ZlZ4WGZnWHQwYm1ISHBvTkZ2MmhRSHhobDAyVkhFb3lEV0lWTzhqc1RlNU45enQ3aDlYNElhcE1ReUd0U0F6bFhZRW4tMlRnMG8wcjlIQlJsQ2p1ME5KQ1JRSlZkcmFCMTBvR25ENUItaExNVHdYclBDVWlEdEFDRjdnVWdIejdkSC1zMjdrYWMzNA?oc=5",
-   "fecha": "2026-12-05T16:13-03:00",
-   "busquedas": [
-    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-05T16:20-03:00",
-   "url_original": "https://ondauno.com.ar/index.php/2026/12/05/garate-anticipo-los-principales-lineamientos-del-presupuesto-2027-y-respondio-sobre-obras-en-claromeco/",
-   "revisada": true
-  },
-  {
-   "id": "51a923e5827e",
-   "titulo": "Katopodis recorrió el centro comercial de San Fernando: \"Está para abajo el laburo, la actividad y el salario\"",
-   "medio": "Que Pasa Web",
-   "medio_url": "https://www.quepasaweb.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVp1eTlkelp6YkxYT2lHRnRSeXV2aEZtMVo2VUZIMmJmSWhSYU9oNldEeDlFdjFWcmhyTXRBT0MzMFBWSkdidHlkbWRIc1k3aGdBMXJVRU9tSXlmSm5mb05GaElOdkpRQVI4d0xLeE5XdXdEUzA0MHpHRDdqc3VnUW9MajJCaW9ySVQzLS1tZXZlSGdzVlhoU3BpT2tYalZJNW5PY2J0ekpUSnRmN3l1cVNqWmtnTkNVc1RTYVdhbWVCaERFeGhqeDltUjUxOWx3cE4w?oc=5",
-   "fecha": "2026-12-05T16:07-03:00",
-   "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-05T16:20-03:00",
-   "url_original": "https://www.quepasaweb.com.ar/katopodis-recorrio-el-centro-comercial-de-san-fernando-esta-para-abajo-el-laburo-la-actividad-y-el-salario/",
-   "revisada": true
-  },
-  {
-   "id": "b4768a62b6bf",
-   "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado Los tres dieron señales de sus intenciones en una semana con olor a campaña electoral. Se negocia la fecha de la tercera cumbre del PJ pa",
-   "medio": "Radio Gabal",
-   "medio_url": "https://www.radiogabal.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNeDlIQ0FnV1N6c2dmdWQxamR6LVdBeWdqdWltYWZUOGRfZk5nYlNUWTN6T280X0U1dHhSZGpUckJJaDl3UW55Mk55ZEhJYlp3VnJ1QUpiVmxPM29fc1FsS2JDeWhuamhObWRTM2JFSGVvTVFIaUxMODA5Z1FSdDJKUElGU25paVFmUDk2U0ctSjhmN0hkcHJnUzM5Uk5TSTVjUEtwd29TT0UxckxkS240RTl5N3FKbjYyNWljc0NhTGhmWEJqa2lXcmR2WUVNYTNCbWl0WWFmVHdfUTB3R2hCYURRTnJHNFhOWE9OYlJLakdOeF9xdHlhbjlZQlhjUnp0eXlnX3kzZDFCajZuSEpOa0VzTmEwZWFIdE1nNWd6U1lkNTc0VVVKdlZ0ZHpBQWJ1RzdQWHNiRm9tQVRXSnN1dG43UG0wRmttS2F5RlB0Z1VTbmR3R2NXZFBjM3F2SndYQXhHWVpCcTZTcUtXUHE0VkZlWnlPRmFFSEE1S09zcENwTVZWWm9FVFBacF9fRHVBbXI5UUlUTVRqLXpwdFNSanJlcVdNWG9RR3ZLMTJB?oc=5",
-   "fecha": "2026-12-05T16:06-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T16:19-03:00",
-   "url_original": "https://www.radiogabal.com.ar/index.php/el-pais/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado-los-tres-dieron-senales-de-sus-intenciones-en-una-semana-con-olor-a-campana-electoral-se-negocia-la-fecha-de-la-tercera-cumbre-del-pj-para-res",
-   "revisada": true
-  },
-  {
-   "id": "e6efa8773f2c",
-   "titulo": "Martín Menem abrochó su cuarta presidencia en Diputados, destacó el papel de Karina Milei y abre el dilema de 2027",
-   "medio": "eduardogerman.com",
-   "medio_url": "https://eduardogerman.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3p6bFE0d3F6SWVkMmt2WW5qSVVHdEVkYThfRUM5N2hOWWNfQll4dVNiQWVJZDFIYXFjdmgtY2VXd2VqRkw3NHpWV2pwUGx2c3hRNml4RmRYY0hXb2xyckhZWWVib0l6RTBocEg0RFBLY2FpQk5qSnNORHI3dkNJMTE3SlNCOGJfekF0SHZxOEY2cFRoNlFiN1FxdDEzc3c3a05MVzh0NUxtUQ?oc=5",
-   "fecha": "2026-12-05T15:46-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-05T16:19-03:00",
-   "url_original": "https://eduardogerman.com/2026/12/05/martin-menem-cuarta-presidencia-diputados-2027-karina-milei-la-rioja/",
-   "revisada": true
-  },
-  {
-   "id": "95a12b9443fa",
-   "titulo": "Menem retiene el poder en Diputados: ¿va por la Gobernación de La Rioja o por un lugar con Milei?",
-   "medio": "La página de Eduardo German",
-   "medio_url": "https://eduardogerman.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3p6bFE0d3F6SWVkMmt2WW5qSVVHdEVkYThfRUM5N2hOWWNfQll4dVNiQWVJZDFIYXFjdmgtY2VXd2VqRkw3NHpWV2pwUGx2c3hRNml4RmRYY0hXb2xyckhZWWVib0l6RTBocEg0RFBLY2FpQk5qSnNORHI3dkNJMTE3SlNCOGJfekF0SHZxOEY2cFRoNlFiN1FxdDEzc3c3a05MVzh0NUxtUQ?oc=5",
-   "fecha": "2026-12-05T15:46-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-05T22:39-03:00",
-   "url_original": "https://eduardogerman.com/2026/12/05/martin-menem-cuarta-presidencia-diputados-2027-karina-milei-la-rioja/",
-   "revisada": true
-  },
-  {
-   "id": "a891d451a3dd",
-   "titulo": "Cristina busca acercarse a Kicillof mientras crece la tensión económica",
-   "medio": "Impacto Castex",
-   "medio_url": "https://impactocastex.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmxmdmFTVGZ5RWx2NE1LaVJZaDBLdmNLWXo4MkFGVEtKWnZObGdpaDIydFhHbW5sRXJhcDBBenBZRXZiSldiY3diSk1jdzRyN0FncFhMc1ZyUjlHWUJfU21leE9zZkYyeXVxYUFXaUQ3VkotVGdvQ0lRelA5eXIzMGxaUVNlSmUtci15UnpnZ2ZtOTlJbVlPZDVmdzVoYTZyM0JmOW5YTTNHdDIxdkkyX1RyV1ZLUQ?oc=5",
-   "fecha": "2026-12-05T15:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T16:19-03:00",
-   "revisada": true
-  },
-  {
-   "id": "c7ba5ce844ad",
-   "titulo": "Grabois desembarcó en Moreno junto a la Liga de Intendentes para articular un frente contra Milei",
-   "medio": "Política y Medios",
-   "medio_url": "http://politicaymedios.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOekV6TUxiR3k1UzFlTkNsVmp4OVY4OUVWZXhqWFA0RDRxbkYtTEYtbVJQMkFQaEtHQ0s5TlA1ajZqbTFsY3dwdklfVmJNdlVjalZfbGpnNGh0c2dWaUd6dWx3dUliYWFZdVplWUFaSkliR2czWF9sa2tlVzNxTUVpNUNLaXN0TGlqMXA3Vkx5LUZJaVRlMzFBSDdlZXVOUTFvODlkdlE3WmlwVm9ZSGdXX1NCdno3NXhHZ0REWVRKckxrTVFQNlVQOXNqdnhfdFZrYjFEVjhn?oc=5",
-   "fecha": "2026-12-05T15:04-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-05T16:19-03:00",
-   "url_original": "http://politicaymedios.com.ar/nota/25070/grabois-desembarco-en-moreno-junto-a-la-liga-de-intendentes-para-articular-un-frente-contra-milei/",
-   "revisada": true
-  },
-  {
-   "id": "c741f6f6e500",
-   "titulo": "El 50% del electorado opositor ya tiene elegido a su candidato y, entre ellos, la mitad elige a Kicillof",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1JEeEZXR1diY19sd3ZGQ3ZjUVBVM0hFeHhFcGZ1eXRUWm5JQUt4SzhfbUVCb19kSUIyUG9hbWk0QlhQQkJVWndhMi1DejlVY0lJNTZHQll3dG9Fam9yc3BHbDRmYmFtZjZjbF9EdE1SNlN6ZHJQczZ0VnFzZEtIaW0xRkJhbG8yc0pZODhyTWhGeTF3Y2hpRkNoMnVEUW1adU5WRUdYb0xyX1h6?oc=5",
-   "fecha": "2026-12-05T14:37-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\"",
-    "encuesta \"Frente Renovador\"",
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-05T15:04-03:00",
-   "url_original": "https://www.perfil.com/politica/casi-el-50-del-electorado-opositor-tiene-elegido-a-su-candidato-a4MHT6x4GR7S",
-   "revisada": true
-  },
-  {
-   "id": "6a90aa280f32",
-   "titulo": "Mientras Kicillof mira a 2027, la Provincia cierra el año con paros, deudas y una ley trabada",
-   "medio": "InfoPlatense",
-   "medio_url": "https://www.infoplatense.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaHQzcndXWnZyZFI4RGV6dGs1ODFwUFVncmVUY2FtaHlrT25rU1ZyRkhzdTNycjVLWUtpcjV0VnAyeHZWTkxhbWEyaDdtTGZDRlh2OUVGeEhzdDRsTVNYc3BGcFdoS3UzeHRvdXRUdjJUY3dlTFVSNjQzMGdyaUF1ZnpLaWZ0eldyN1RKdU5nM1FVUFl3Y05Hb19ieThSQ1owR1FHdldDd3EtUEIyeW1BWTJNRWNPeGdmVW5QRUZiYzVSZw?oc=5",
-   "fecha": "2026-12-05T14:32-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-05T15:04-03:00",
-   "url_original": "https://www.infoplatense.com.ar/mientras-kicillof-mira-a-2027-la-provincia-cierra-el-ano-con-paros-deudas-y-una-ley-trabada/",
    "revisada": true
   }
  ]
