@@ -1,57 +1,49 @@
 {
- "id": "2026-12-12-06",
- "generado": "2026-12-12T06:09-03:00",
- "hora": "06",
+ "id": "2026-12-12-14",
+ "generado": "2026-12-12T14:08-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados bonaerense en el marco de la rotación pactada y pidió acelerar las negociaciones por el Presupuesto 2027.",
+   "texto": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense y abrió la negociación por el Presupuesto 2027.",
    "fuentes": [
     {
-     "medio": "Flipr.news",
-     "url": "https://flipr.com.ar/buenos-aires/elteclado/alexis-guerrera-vuelve-a-presidir-diputados-en-el-marco-de-la-rotacion-pactada/"
+     "medio": "Infonoroeste",
+     "url": "https://infonoroeste.com.ar/nota/55887/guerrera-volvio-a-presidir-diputados-y-abrio-la-negociacion-por-el-presupuesto-2027/"
     },
     {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/alexis-guerrera-volvio-a-presidir-diputados-y-pidio-acelerar-las-negociaciones-por-el-presupuesto-2027/"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54R0djV2dqRWN5Y0ttX0NBcm9KZmR2TllOMG5BT01sbFluZ1h3cXljN3cyQ1ltRFRvNnZsYkh2T3RRS0dLaHNkRUF0NWttZlZWYUJPa1BjRVc2aW50YmdLdXZiOHFoWTJmREpiZ1RJaUxMMlg4cEJwUklsUlU2aDA?oc=5"
+     "medio": "Zona Norte Hoy",
+     "url": "https://www.zonanortehoy.com/provincia/alexis-guerrera-volvio-a-presidir-diputados-bonaerenses-y-busca-consensos-para-aprobar-el-presupuesto-2027/"
     }
    ]
   },
   {
-   "texto": "Según Perfil, el gobernador Axel Kicillof busca votos dentro y fuera del PJ para habilitar las reelecciones indefinidas de intendentes, iniciativa que el Frente Renovador rechaza.",
+   "texto": "Según InfoBAN, La Cámpora respaldó la vuelta de las reelecciones indefinidas de los intendentes bonaerenses. Letra P describió el tratamiento en la Legislatura como la batalla final del tema.",
    "fuentes": [
     {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg"
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/"
     },
     {
-     "medio": "NoticiaBAIRES",
-     "url": "https://noticiabaires.com.ar/kicillof-busca-votos-para-habilitar-las-reelecciones-indefinidas-y-el-massismo-marca-distancia/"
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp"
     }
    ]
   },
   {
-   "texto": "Sebastián Galmarini afirmó que Sergio Massa es el mejor candidato para ganarle a Javier Milei, según Letra P.",
+   "texto": "TN analizó el frente opositor a Javier Milei que, según ese medio, arma Sergio Massa de cara a 2027.",
+   "fuentes": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/12/los-riesgos-de-la-estrategia-electoral-del-gobierno-el-frente-anti-milei-que-arma-massa-y-el-calculo-de-bullrich-para-2027/?outputType=amp"
+    }
+   ]
+  },
+  {
+   "texto": "Según Letra P, Koch vuelve a competir por la intendencia de Nogoyá, en Entre Ríos, con el auspicio de Sergio Massa y Juan José Bahillo.",
    "fuentes": [
     {
      "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914"
-    }
-   ]
-  },
-  {
-   "texto": "Malena Galmarini encabezó el cierre de año de Compromiso con Tigre.",
-   "fuentes": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/"
-    },
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/"
+     "url": "https://www.letrap.com.ar/politica/entre-rios-el-auspicio-massa-y-bahillo-koch-vuelve-pelear-la-intendencia-nogoya-n5428936"
     }
    ]
   }
@@ -60,12 +52,19 @@
   {
    "id": "guerrera-presidencia-diputados",
    "titulo": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
-   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en reemplazo de Alejandro Dichiara, en el marco de la rotación pactada, según Flipr. En su regreso pidió consensos para aprobar el Presupuesto y acelerar las negociaciones por el Presupuesto 2027. Infocielo vinculó el cambio con el dictamen del Presupuesto en Diputados y una jugada de Fernando Cascallares.",
+   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en el marco de la rotación pactada y pidió consensos para aprobar el Presupuesto. Infonoroeste y Zona Norte Hoy informaron que con su regreso se abrió la negociación por el Presupuesto 2027.",
    "tono": "positivo",
    "dirigentes": [
     "Alexis Guerrera"
    ],
    "principales": [
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Guerrera volvió a presidir Diputados y abrió la negociación por el Presupuesto 2027",
+     "url": "https://infonoroeste.com.ar/nota/55887/guerrera-volvio-a-presidir-diputados-y-abrio-la-negociacion-por-el-presupuesto-2027/",
+     "fecha": "2026-12-12T10:05-03:00",
+     "dominio": "infonoroeste.com.ar"
+    },
     {
      "medio": "Diputados Bonaerenses",
      "titulo": "Guerrera vuelve a presidir la Cámara de Diputados y pidió consensos para aprobar el Presupuesto",
@@ -79,16 +78,29 @@
      "url": "https://www.ambito.com/politica/el-massista-alexis-guerrera-vuelve-presidir-la-camara-diputados-bonaerense-n6355064",
      "fecha": "2026-12-11T18:45-03:00",
      "dominio": "ambito.com"
-    },
-    {
-     "medio": "Infocielo",
-     "titulo": "Presupuesto: dictamen en Diputados, regreso de Guerrera y jugada clave de Cascallares",
-     "url": "https://www.infocielo.com/politica-y-economia/presupuesto-dictamen-en-diputados-regreso-de-guerrera-y-jugada-clave-de-cascallares",
-     "fecha": "2026-12-11T17:12-03:00",
-     "dominio": "infocielo.com"
     }
    ],
    "otras": [
+    {
+     "medio": "Zona Norte Hoy",
+     "url": "https://www.zonanortehoy.com/provincia/alexis-guerrera-volvio-a-presidir-diputados-bonaerenses-y-busca-consensos-para-aprobar-el-presupuesto-2027/",
+     "dominio": "zonanortehoy.com"
+    },
+    {
+     "medio": "Distrito Interior",
+     "url": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
+     "dominio": "distritointerior.com.ar"
+    },
+    {
+     "medio": "Distrito Interior",
+     "url": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
+     "dominio": "distritointerior.com.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/presupuesto-dictamen-en-diputados-regreso-de-guerrera-y-jugada-clave-de-cascallares",
+     "dominio": "infocielo.com"
+    },
     {
      "medio": "La Tecla",
      "url": "https://www.latecla.info/171795-cambio-de-mando-guerrera-asumio-como-presidente-de-la-camara-de-diputados",
@@ -125,41 +137,56 @@
      "dominio": "flipr.com.ar"
     }
    ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-12T06:09-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-11T22:08-03:00"
   },
   {
    "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: Kicillof busca votos y el FR sostiene su rechazo",
-   "resumen": "El gobernador Axel Kicillof impulsa en el Senado bonaerense la habilitación de las reelecciones indefinidas de intendentes y, según Perfil, busca votos dentro y fuera del PJ. InfoPlatense informó que La Cámpora se mostró dispuesta a eliminar el tope, lo que cambia las cuentas en la Legislatura. NoticiaBAIRES y Diario Río Negro registraron que el Frente Renovador mantiene su rechazo a la iniciativa.",
+   "titulo": "Reelección indefinida de intendentes: La Cámpora respalda y el FR sostiene su rechazo",
+   "resumen": "Según InfoBAN, La Cámpora respaldó la vuelta de las reelecciones indefinidas de los intendentes bonaerenses, que el gobernador Axel Kicillof impulsa en la Legislatura buscando votos dentro y fuera del PJ, según Perfil. Letra P lo presentó como la batalla final en la Legislatura y El Cronista habló de intendentes en rebelión. El Frente Renovador mantiene su rechazo a la iniciativa, según NoticiaBAIRES.",
    "tono": "mixto",
    "dirigentes": [],
    "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "La Cámpora respaldó la vuelta de las reelecciones indefinidas de los intendentes bonaerenses",
+     "url": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/",
+     "fecha": "2026-12-12T11:50-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Reelecciones de intendentes: la batalla final en la Legislatura bonaerense",
+     "url": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp",
+     "fecha": "2026-12-12T09:25-03:00",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "Perfil",
      "titulo": "Reelecciones indefinidas: Kicillof busca votos dentro y fuera del PJ",
      "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
      "fecha": "2026-12-12T02:39-03:00",
      "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/columnistas/la-guerra-por-las-lapiceras-intendentes-en-rebelion-un-desplante-libertario-y-las-dudas-de-macri/",
+     "dominio": "cronista.com"
     },
     {
      "medio": "InfoPlatense",
-     "titulo": "La Cámpora se mostró dispuesta a eliminar el tope a la reelección de intendentes, y cambian las cuentas en la Legislatura",
      "url": "https://www.infoplatense.com.ar/la-campora-se-mostro-dispuesta-a-eliminar-el-tope-a-la-reeleccion-de-intendentes-y-cambian-las-cuentas-en-la-legislatura/",
-     "fecha": "2026-12-11T19:58-03:00",
      "dominio": "infoplatense.com.ar"
     },
     {
      "medio": "NoticiaBAIRES",
-     "titulo": "Kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
      "url": "https://noticiabaires.com.ar/kicillof-busca-votos-para-habilitar-las-reelecciones-indefinidas-y-el-massismo-marca-distancia/",
-     "fecha": "2026-12-11T09:36-03:00",
      "dominio": "noticiabaires.com.ar"
-    }
-   ],
-   "otras": [
+    },
     {
      "medio": "InfoPlatense",
      "url": "https://www.infoplatense.com.ar/reeleccion-indefinida-intendentes-kicillof-ishii-senado/",
@@ -301,39 +328,62 @@
      "dominio": "hoyrojas.com.ar"
     }
    ],
-   "cantidad_notas": 31,
-   "vigente_desde": "2026-12-12T06:09-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 34,
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-09T21:34-03:00"
   },
   {
-   "id": "sebastian-galmarini-massa-candidato",
-   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" para ganarle a Milei",
-   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei.",
+   "id": "massa-frente-nogoya-koch",
+   "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
+   "resumen": "Letra P informó que Koch vuelve para competir por la intendencia de Nogoyá, en Entre Ríos, con el auspicio de Sergio Massa y de Juan José Bahillo.",
    "tono": "positivo",
    "dirigentes": [
-    "Sebastián Galmarini",
-    "Sergio Massa"
+    "Sergio Massa",
+    "Juan José Bahillo"
    ],
    "principales": [
     {
      "medio": "Letra P",
-     "titulo": "Sebastián Galmarini: Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei",
-     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914",
-     "fecha": "2026-12-11T12:53-03:00",
+     "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve para pelear la intendencia de Nogoyá",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-el-auspicio-massa-y-bahillo-koch-vuelve-pelear-la-intendencia-nogoya-n5428936",
+     "fecha": "2026-12-12T09:41-03:00",
      "dominio": "letrap.com.ar"
     }
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-12T06:09-03:00"
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "id": "giuliano-general-obligado",
+   "titulo": "Diego Giuliano recorrió General Obligado",
+   "resumen": "Diego Giuliano visitó el departamento General Obligado, en el norte de Santa Fe, y afirmó que \"la victoria en 2027 se construye con la fuerza de todos los santafesinos\", según FM Renacer.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "FM Renacer",
+     "titulo": "DIEGO GIULIANO EN GENERAL OBLIGADO: “LA VICTORIA EN 2027 SE CONSTRUYE CON LA FUERZA DE TODOS LOS SANTAFESINOS”",
+     "url": "https://renacerfm.com.ar/contenido/24873/diego-giuliano-en-general-obligado-la-victoria-en-2027-se-construye-con-la-fuerz",
+     "fecha": "2026-12-12T10:40-03:00",
+     "dominio": "renacerfm.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
   },
   {
    "id": "massa-chascomus-alfonsin",
-   "titulo": "Chascomús: Massa encabezó el homenaje a Raúl Alfonsín con dirigentes de distintos espacios",
-   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo. La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto e Infobae lo leyó como un avance del armado opositor. Según La Noticia Web, Gabriel Katopodis y Fernando Cascallares asistieron en representación del sector de Axel Kicillof, y La Plata 1 informó que Victoria Tolosa Paz pidió construir un \"frente político amplio\".",
+   "titulo": "Chascomús: Massa encabezó el homenaje a Alfonsín y los medios leen un frente opositor",
+   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo; La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto. TN analizó el frente \"anti Milei\" que, según ese medio, arma Massa, y El Fuerte Diario repasó las presencias y ausencias peronistas en el acto.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa",
@@ -341,10 +391,17 @@
    ],
    "principales": [
     {
+     "medio": "TN",
+     "titulo": "Los riesgos de la estrategia electoral del Gobierno, el frente “anti Milei” que arma Massa y el cálculo de Bullrich para 2027",
+     "url": "https://tn.com.ar/politica/2026/12/12/los-riesgos-de-la-estrategia-electoral-del-gobierno-el-frente-anti-milei-que-arma-massa-y-el-calculo-de-bullrich-para-2027/?outputType=amp",
+     "fecha": "2026-12-12T05:13-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
      "medio": "La Nación",
-     "titulo": "Con Massa y Zamora a la cabeza, sectores del peronismo y la UCR coincidieron en un homenaje a Raúl Alfonsín en Chascomús",
+     "titulo": "El massismo copa un acto de homenaje a Alfonsín en Chascomús y le hace un guiño al radicalismo",
      "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/",
-     "fecha": "2026-12-10T22:05-03:00",
+     "fecha": "2026-12-10T13:27-03:00",
      "dominio": "lanacion.com.ar"
     },
     {
@@ -353,16 +410,24 @@
      "url": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/",
      "fecha": "2026-12-10T20:36-03:00",
      "dominio": "infobae.com"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Katopodis y Cascallares, los kicillofistas enviados al acto de Chascomus con Massa",
-     "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/",
-     "fecha": "2026-12-11T10:19-03:00",
-     "dominio": "lanoticiaweb.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/presencias-y-ausencias-peronistas-en-la-entrega-de-las-llaves-de-la-casa-de-alfonsin/",
+     "dominio": "elfuertediario.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-busca-ampliar-su-frente-contra-milei-pero-las-internas-provinciales-complican-el-armado-para-2027/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
     {
      "medio": "La Noticia Web",
      "url": "https://www.lanoticiaweb.com.ar/nelson-romero-participo-del-homenaje-a-alfonsin-en-chascomus-con-massa/",
@@ -417,11 +482,6 @@
      "medio": "Letra P",
      "url": "https://www.letrap.com.ar/politica/la-foto-es-el-mensaje-massa-engordo-su-album-presidenciable-zamora-el-mas-peronista-los-radicales-n5428903/amp",
      "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/",
-     "dominio": "lanacion.com.ar"
     },
     {
      "medio": "Página|12",
@@ -592,17 +652,36 @@
      "medio": "El Cronista | Chascomús",
      "url": "https://www.elcronista.ar/la-democracia-no-se-hereda-se-construye-todos-los-dias-dijo-gaston-al-recibir-las-llaves-de-la-casa-de-alfonsin",
      "dominio": "elcronista.ar"
-    },
-    {
-     "medio": "EL FUERTE DIARIO",
-     "url": "https://elfuertediario.com.ar/presencias-y-ausencias-peronistas-en-la-entrega-de-las-llaves-de-la-casa-de-alfonsin/",
-     "dominio": "elfuertediario.com.ar"
     }
    ],
-   "cantidad_notas": 50,
+   "cantidad_notas": 51,
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-04T15:05-03:00"
+  },
+  {
+   "id": "sebastian-galmarini-massa-candidato",
+   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" para ganarle a Milei",
+   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sebastián Galmarini: Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei",
+     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914",
+     "fecha": "2026-12-11T12:53-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
    "vigente_desde": "2026-12-12T06:09-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-04T15:05-03:00"
+   "sumado": "2026-12-12T06:09-03:00"
   },
   {
    "id": "interna-pj-2027-capitanich",
@@ -806,43 +885,25 @@
    "vigente_desde": "2026-12-11T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "id": "san-fernando-presupuesto-2027",
-   "titulo": "San Fernando aprobó el Presupuesto 2027 y las ordenanzas Fiscal e Impositiva",
-   "resumen": "San Fernando aprobó el Presupuesto 2027 por 321.000 millones de pesos junto con las ordenanzas Fiscal e Impositiva, según Zona Norte Diario.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "San Fernando aprobó el Presupuesto 2027 por $321.000 millones y las Ordenanzas Fiscal e Impositiva",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/san-fernando-aprobo-el-presupuesto-2027-por-321-000-millones-y-las-ordenanzas-fiscal-e-impositiva/",
-     "fecha": "2026-12-11T11:09-03:00",
-     "dominio": "zonanortediario.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/el-concejo-deliberante-de-san-fernando-aprobo-el-presupuesto-2027-y-las-ordenanzas-fiscal-e-impositiva/",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "Gazeta Norte",
-     "url": "https://www.gazetanorte.com.ar/2026/12/san-fernando-hcd-aprobo-presupuesto-2027-ordenanzas-fiscal-impositiva/",
-     "dominio": "gazetanorte.com.ar"
-    }
-   ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T13:34-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/SebasGalmarini/status/2131739129310552299",
+   "autor": "@SebasGalmarini",
+   "nota": "Sebastián Galmarini sobre la caída de la imagen de Milei en Neuquén.",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131734780865642712",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel, a tres años del gobierno de Milei: salud y educación públicas.",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
   {
    "url": "https://x.com/RubenEslaiman/status/2131505574915293626",
    "autor": "@RubenEslaiman",
@@ -874,33 +935,31 @@
    "vigente_desde": "2026-12-11T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2131441627151376455",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel destacó a Emiliano Yacobitti como rector de la UBA.",
-   "vigente_desde": "2026-12-12T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-12T06:09-03:00"
-  },
-  {
-   "url": "https://x.com/FrenteRenovador/status/2131403878973297133",
-   "autor": "@FrenteRenovador",
-   "nota": "Mensaje del FR por el homenaje a Raúl Alfonsín a 43 años de la recuperación democrática.",
-   "vigente_desde": "2026-12-11T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-11T13:34-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2131393805915967775",
-   "autor": "@DiegoGiuliano",
-   "nota": "Datos del CEPA sobre empleo y empresas en Santa Fe tras tres años de gobierno de Pullaro.",
-   "vigente_desde": "2026-12-11T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-11T13:34-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "RcG49-4_uXE",
+   "titulo": "Diego Giuliano: En Santa Fe Embanderan Las Ideas De Alfonsín, Y Aplican Las De Milei",
+   "canal": "Huber PNM",
+   "fecha_txt": "hace 1 h",
+   "duracion": "31:45",
+   "url": "https://www.youtube.com/watch?v=RcG49-4_uXE",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "youtube": "OvgRdwVNFrA",
+   "titulo": "EL GOBIERNO CONTRA LA UCA POR LA POBREZA | MARINA SALZMANN EN \"PROMESA DE CAMPAÑA\"",
+   "canal": "Laca Stream",
+   "fecha_txt": "Transmitido hace 49 min",
+   "duracion": "1:59:30",
+   "url": "https://www.youtube.com/watch?v=OvgRdwVNFrA",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
   {
    "youtube": "0BrjWw4Tqfg",
    "titulo": "Marina Salzmann, Diputada Nacional por la Provincia de Bs As  (UxP) Lunes otra Vez",
@@ -911,22 +970,11 @@
    "vigente_desde": "2026-12-11T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "youtube": "9KESVvHKnnM",
-   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
-   "canal": "Del Plata AM 1030",
-   "fecha_txt": "hace 30 min",
-   "duracion": "13:11",
-   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
-   "vigente_desde": "2026-12-11T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-11T13:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 111,
-  "medios": 73,
-  "temas": 11
+  "notas_analizadas": 78,
+  "medios": 51,
+  "temas": 12
  }
 }
