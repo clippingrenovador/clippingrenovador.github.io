@@ -1,40 +1,217 @@
 {
- "hora": "14",
+ "hora": "22",
  "claves": [
-  {"texto": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense y abrió la negociación por el Presupuesto 2027.", "fuentes": ["1d3fd93f515d", "778a5129f835"]},
-  {"texto": "Según InfoBAN, La Cámpora respaldó la vuelta de las reelecciones indefinidas de los intendentes bonaerenses. Letra P describió el tratamiento en la Legislatura como la batalla final del tema.", "fuentes": ["a1a8f096a20c", "92c21001ab9e"]},
-  {"texto": "TN analizó el frente opositor a Javier Milei que, según ese medio, arma Sergio Massa de cara a 2027.", "fuentes": ["7df4b7f149d3"]},
-  {"texto": "Según Letra P, Koch vuelve a competir por la intendencia de Nogoyá, en Entre Ríos, con el auspicio de Sergio Massa y Juan José Bahillo.", "fuentes": ["c651eace2edf"]}
+  {
+   "texto": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó sus reclamos por el aumento de los costos.",
+   "fuentes": [
+    "7f3bf54a084e",
+    "cec06825f962"
+   ]
+  },
+  {
+   "texto": "Sergio Massa envió al encuentro del Grupo de Puebla un mensaje realizado con inteligencia artificial para advertir sobre la manipulación digital y las campañas falsas.",
+   "fuentes": [
+    "22140e5595e0",
+    "ee41a0f22124"
+   ]
+  },
+  {
+   "texto": "Según La Política Online, Sergio Massa impulsa una fórmula integrada por Juan Andreotti y Alexis Guerrera para la provincia de Buenos Aires.",
+   "fuentes": [
+    "4d79700b02f4"
+   ]
+  },
+  {
+   "texto": "Expresidentes y dirigentes latinoamericanos reclamaron ante la ONU por los derechos políticos de Cristina Kirchner. Clarín consignó que Axel Kicillof y Sergio Massa no firmaron el pedido.",
+   "fuentes": [
+    "b3587a93f92f",
+    "545bdf8b1230"
+   ]
+  }
  ],
- "retirar": ["https://x.com/MichelGuilleOK/status/2131441627151376455"],
+ "retirar": [],
  "temas": [
-  {"id": "guerrera-presidencia-diputados", "titulo": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
-   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en el marco de la rotación pactada y pidió consensos para aprobar el Presupuesto. Infonoroeste y Zona Norte Hoy informaron que con su regreso se abrió la negociación por el Presupuesto 2027.",
-   "tono": "positivo", "dirigentes": ["Alexis Guerrera"],
-   "principales": ["1d3fd93f515d", "7ebd8a118af8", "85ddb24dfa0e"],
-   "otras": ["778a5129f835", "328ed3a8bf39", "9e43c744bec9", "f0215f7e55cb", "8c34cb792c0a", "a38488a4cf6d", "786ef6f534fc", "7acc496ce4cc", "09b5bccba48b", "2ad750cd0042", "0406ad1d9482"]},
-  {"id": "reeleccion-indefinida-intendentes", "titulo": "Reelección indefinida de intendentes: La Cámpora respalda y el FR sostiene su rechazo",
-   "resumen": "Según InfoBAN, La Cámpora respaldó la vuelta de las reelecciones indefinidas de los intendentes bonaerenses, que el gobernador Axel Kicillof impulsa en la Legislatura buscando votos dentro y fuera del PJ, según Perfil. Letra P lo presentó como la batalla final en la Legislatura y El Cronista habló de intendentes en rebelión. El Frente Renovador mantiene su rechazo a la iniciativa, según NoticiaBAIRES.",
-   "tono": "mixto", "dirigentes": [],
-   "principales": ["a1a8f096a20c", "92c21001ab9e", "5ebe5d647ac5"],
-   "otras": ["966f3aa57ae6", "d025eed16566", "bd774c32d34b", "70b4bda545e4", "596c919a968b", "5066a67b1712", "37266a86c892", "1125c7108fed", "5aa6fe53beff", "9cc05ed74517", "cdd8aa400c1b", "cbe1260a7521", "247732864cfb", "2605bf89393f", "921c373f93ad", "46e1e1b7af27", "43ddf5ad687d", "f7e73cc9b891", "0c4e7af3dbd3", "fd83b060fdc3", "fb69749eabd1", "0a490b8c8ed3", "407de62bc01a", "938be2f80fe0", "41fef963d6f0", "1e2fb19b6597", "6f404e16e19c", "9bf8b59d1478", "982f2d0fe723", "dbb6e8d5f56d", "5e17bd098c84"]},
-  {"id": "massa-frente-nogoya-koch", "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
-   "resumen": "Letra P informó que Koch vuelve para competir por la intendencia de Nogoyá, en Entre Ríos, con el auspicio de Sergio Massa y de Juan José Bahillo.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa", "Juan José Bahillo"],
-   "principales": ["c651eace2edf"], "otras": []},
-  {"id": "giuliano-general-obligado", "titulo": "Diego Giuliano recorrió General Obligado",
-   "resumen": "Diego Giuliano visitó el departamento General Obligado, en el norte de Santa Fe, y afirmó que \"la victoria en 2027 se construye con la fuerza de todos los santafesinos\", según FM Renacer.",
-   "tono": "positivo", "dirigentes": ["Diego Giuliano"],
-   "principales": ["1b5faa603717"], "otras": []},
-  {"id": "massa-chascomus-alfonsin", "titulo": "Chascomús: Massa encabezó el homenaje a Alfonsín y los medios leen un frente opositor",
-   "resumen": "Sergio Massa participó en Chascomús del acto por los 43 años de la recuperación democrática, en el que la casa de Raúl Alfonsín pasó al Municipio para convertirse en museo; La Nación destacó a Massa y Gerardo Zamora a la cabeza del acto. TN analizó el frente \"anti Milei\" que, según ese medio, arma Massa, y El Fuerte Diario repasó las presencias y ausencias peronistas en el acto.",
-   "tono": "positivo", "dirigentes": ["Sergio Massa", "Juan Andreotti"],
-   "principales": ["7df4b7f149d3", "17a993c73269", "bab9aacf0377"],
-   "otras": ["a7322d4b83e8", "4f52cf0309cd", "f95f3dbf022a", "9b9fafd97d86", "65438d567101", "5cdd721531b7", "ac62c69672fa", "14647e8f7ca8", "bb5baf025b11", "5fa15f3699f1", "eebca8a40f86", "11668995a2de", "c90b2c54ecc3", "7e8e2051d40b", "362a0a7f9895", "c2bffd290f91", "4a01f6c78ac0", "652b2153792f", "5f5513a45e31", "fe107d739b6c", "bfe152e63ace", "04b76fff40b0", "f8ec19556bd6", "31dd56a11d05", "32ec2d9cae72", "4be0ff439fcf", "a85eb47494e9", "f6b9c10c397a", "f3639fd65193", "cb54ca39901c", "1f8d8023d7ef", "ef5fc23413bd", "11969f321860", "5ce04e8d7531", "4a87027a9e36", "c8aeb1c2b3a3", "15280d411d0d", "2807f9785d0e", "a61f6b3b500c", "4e2423dcbdd3", "3bcda23fb7c8", "ffd81ac9ddbb", "f0d5d39997f8", "53bc1c4293de", "173b237c1edd", "ecd258b4dacb", "79d56c537cde", "5bce88774dcd"]}
+  {
+   "id": "massa-chacabuco-productores",
+   "titulo": "Massa se reunió con productores rurales en Chacabuco",
+   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "7f3bf54a084e",
+    "5c6fdd8e0a3c",
+    "9d47200c53d6"
+   ],
+   "otras": [
+    "cec06825f962",
+    "e6d5aaa8eeae",
+    "ab183f45d7a9",
+    "692c52b545b2",
+    "1798c15cd306"
+   ]
+  },
+  {
+   "id": "massa-ia-grupo-puebla",
+   "titulo": "Massa advirtió al Grupo de Puebla sobre la manipulación con inteligencia artificial",
+   "resumen": "Sergio Massa envió un saludo al encuentro del Grupo de Puebla en La Rioja con un video generado con inteligencia artificial, para advertir sobre las campañas falsas y los riesgos de la manipulación digital para la democracia. \"A quien acaban de ver no es a mí\", señaló, según El Intransigente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "22140e5595e0",
+    "4688f782a050",
+    "ee41a0f22124"
+   ],
+   "otras": [
+    "a6f880bb88d7"
+   ]
+  },
+  {
+   "id": "andreotti-guerrera-formula",
+   "titulo": "LPO: Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
+   "resumen": "Según La Política Online, Sergio Massa empuja una fórmula integrada por el intendente de San Fernando, Juan Andreotti, y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, para la provincia de Buenos Aires.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan Andreotti",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    "4d79700b02f4"
+   ],
+   "otras": []
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
+   "resumen": "La Cámpora salió a apoyar las reelecciones indefinidas de los intendentes bonaerenses, aunque le impone condiciones al gobernador Axel Kicillof, según Diputados Bonaerenses. Perfil repasó las condiciones del kirchnerismo, el freno del Frente Renovador y el rechazo de la oposición. Letra P lo presentó como la batalla final en la Legislatura.",
+   "tono": "mixto",
+   "dirigentes": [],
+   "principales": [
+    "f683430306b6",
+    "d8fff76873b0",
+    "92c21001ab9e"
+   ],
+   "otras": [
+    "a1a8f096a20c",
+    "453b7aa8b431",
+    "5ebe5d647ac5",
+    "966f3aa57ae6"
+   ]
+  },
+  {
+   "id": "cristina-onu-firmas",
+   "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
+   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "b3587a93f92f",
+    "545bdf8b1230"
+   ],
+   "otras": [
+    "6c7980e4cf32",
+    "aaaecf992186",
+    "76eb7e843c7c",
+    "3daba8c4705a"
+   ]
+  },
+  {
+   "id": "malena-galmarini-compromiso-tigre",
+   "titulo": "Malena Galmarini entregó más de 2.000 diplomas de Compromiso con Tigre",
+   "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, donde afirmó que \"lo que no nos pueden robar es la alegría\". Según Alternativa en Papel, el programa capacitó a más de 5.000 vecinos en el año.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    "3359da076a16",
+    "7239b680ec21",
+    "78802ee4f959"
+   ],
+   "otras": [
+    "a86a8543d4f2",
+    "05d86fd278c8",
+    "57f59e8847e7"
+   ]
+  },
+  {
+   "id": "sebastian-galmarini-massa-candidato",
+   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" y críticas a Karina Milei",
+   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei. El Intransigente informó que Galmarini cuestionó a Karina Milei por el crecimiento de La Libertad Avanza en Neuquén y lo calificó de \"todo falso\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "d3f3bea26cda",
+    "e679c05f03a1"
+   ],
+   "otras": []
+  },
+  {
+   "id": "katia-blanc-massa-chaco",
+   "titulo": "Katia Blanc y Massa llamaron a \"unir a los sectores y escuchar más\"",
+   "resumen": "Según Diario Norte, Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Katia Blanc",
+    "Sergio Massa"
+   ],
+   "principales": [
+    "e4cd54f0edb3"
+   ],
+   "otras": []
+  },
+  {
+   "id": "cgt-candidatos-2027",
+   "titulo": "La CGT mira a Kicillof, Massa, Gebel y Uñac para 2027",
+   "resumen": "Según La Postal de Mar del Plata, la CGT mueve sus fichas para 2027 y entre los candidatos que mira el poder sindical figuran Axel Kicillof, Sergio Massa, Dante Gebel y Sergio Uñac.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "1155c230ed63"
+   ],
+   "otras": []
+  },
+  {
+   "id": "tribuna-rial-kirchnerismo",
+   "titulo": "Tribuna de Periodistas recordó el video de Massa con Jorge Rial sobre el kirchnerismo",
+   "resumen": "Tribuna de Periodistas difundió un video en el que Sergio Massa le aseguraba a Jorge Rial que el kirchnerismo \"era una etapa superada\".",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "43950df6021b"
+   ],
+   "otras": []
+  }
  ],
  "redes": [
-  {"url": "https://x.com/SebasGalmarini/status/2131739129310552299", "autor": "@SebasGalmarini", "nota": "Sebastián Galmarini sobre la caída de la imagen de Milei en Neuquén."},
-  {"url": "https://x.com/MichelGuilleOK/status/2131734780865642712", "autor": "@MichelGuilleOK", "nota": "Guillermo Michel, a tres años del gobierno de Milei: salud y educación públicas."}
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131807543978496366",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano comparte la cobertura de su recorrida por General Obligado."
+  }
  ],
- "entrevistas": [{"video_id": "RcG49-4_uXE"}, {"video_id": "OvgRdwVNFrA"}]
+ "entrevistas": [
+  {
+   "video_id": "3afbW4mXjXY"
+  },
+  {
+   "video_id": "9KESVvHKnnM"
+  },
+  {
+   "video_id": "ri_qen2VwrM"
+  }
+ ]
 }
