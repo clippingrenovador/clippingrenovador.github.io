@@ -1,9 +1,54 @@
 {
- "generado": "2026-12-13T16:40-03:00",
- "total": 728,
- "nuevas_ultima_corrida": 27,
+ "generado": "2026-12-13T18:25-03:00",
+ "total": 736,
+ "nuevas_ultima_corrida": 21,
  "errores": [],
  "notas": [
+  {
+   "id": "96781a66724a",
+   "titulo": "Sergio Massa escuchó a productores sobre la caída de rentabilidad",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU2p5OVNPaXh5MXBIRUU0TFJvM1FOYUl2LWN1cW9QMVRPek1MRGRKbXM4QlBYbGNfdGtTRGp2M3I2bG9KTy1sZFViMmxfVXdUamozQ29MQ0FQaU9FN2l5QUlzMEVJLWFQdjlmSTNaeDZMRldGS1NKXzFsemp5Mk5aczRZSkQ0aWktQlZ0SUhpc25sVWRZU1pFc05tV0hFRHo3RXU5SE9pQTRTaV80UVE?oc=5",
+   "fecha": "2026-12-13T18:00-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-13T18:24-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/22101/sergio-massa-escucho-a-productores-sobre-la-caida-de-rentabilidad",
+   "revisada": true
+  },
+  {
+   "id": "1458f97c1164",
+   "titulo": "Juan Andreotti inauguró el Nuevo Parque “La Carbonilla” en San Fernando",
+   "medio": "San Fernando Municipio",
+   "medio_url": "https://www.sanfernando.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX29hQVdTQXNLLThJZUtRTE1PSU9KLWEtQktZMG1icjV5RnpMTHU0WmVzRzVfRVAyakd5a0wwNWhkbFgtMXdTUUZHX2o3amtZRmJDcjVEbDJGV3lTVVlWMURKSzJKWUdWUnJlTm1KSjdCa1AtdTM3akZFdWl1XzdSMmxoRFN4anZVM1BkcjJjRzhtQUYtMWZrTzlHT05QU2JTSHlaVzc3Z21CbC11WHMwU044Tm0yaS16TFlOc3l2aTNjeGha?oc=5",
+   "fecha": "2026-12-13T17:37-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-13T18:24-03:00",
+   "url_original": "https://www.sanfernando.gob.ar/noticias/obras-publicas/juan-andreotti-inauguro-el-nuevo-parque--la-carbonilla--en-san-fernando",
+   "revisada": true
+  },
+  {
+   "id": "d484bc2a644e",
+   "titulo": "Intendentes del PJ golpean la puerta del Frente Renovador de Sergio Massa",
+   "medio": "HDP Noticias",
+   "medio_url": "http://hdpnoticias.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1FVTFdVNjdxQmU5ZGZTVkJoY0o5U21uWFBUNXFfQ0lRVGxyUUl1WUVrOVdORFpBQ1pJZ0lRUHBDLWtwekdPNHJLLWdsbHoyek1Oc3VYSnI0Tl9Qc0l2dTZCWi0yOVBZSEktX040SGhxWHR5ejlldlpNT1AxcHVZUXc0WUE5RXEwNGVjNVRqdWF5U3NuX1Fsc3VlR1BnNXlpblE?oc=5",
+   "fecha": "2026-12-13T17:31-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-13T18:24-03:00",
+   "url_original": "http://hdpnoticias.com.ar/intendentes-del-pj-golpean-la-puerta-del-frente-renovador-de-sergio-massa/",
+   "revisada": true
+  },
   {
    "id": "2ff940a7654c",
    "titulo": "Sergio Massa se reunió con productores rurales y escuchó reclamos por los costos",
@@ -602,6 +647,21 @@
    ],
    "visto": "2026-12-13T06:15-03:00",
    "url_original": "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
+   "revisada": true
+  },
+  {
+   "id": "5ffb8d147240",
+   "titulo": "Milei inició su campaña en Buenos Aires mientras el peronismo busca ampliar alianzas | Radio Mega Entre Ríos",
+   "medio": "www.examedia.com.ar",
+   "medio_url": "https://www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xSlZiLU9FQk5iZHNfRm8xd2FzMTZlLTF2dndMM0VwZWM1c1dGbXJpcUVRWm1FOGJJNmtYTmcydWExSS01d3RaS1h2ZlFyVTlmR2l6MngzazNKYkR1NGc?oc=5",
+   "fecha": "2026-12-13T05:46-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-13T18:24-03:00",
+   "url_original": "https://www.examedia.com.ar/portada/post/88415442",
    "revisada": true
   },
   {
