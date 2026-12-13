@@ -1,9 +1,79 @@
 {
- "generado": "2026-12-13T02:25-03:00",
- "total": 706,
- "nuevas_ultima_corrida": 28,
+ "generado": "2026-12-13T04:25-03:00",
+ "total": 711,
+ "nuevas_ultima_corrida": 30,
  "errores": [],
  "notas": [
+  {
+   "id": "d94557cd2786",
+   "titulo": "OPINIÓN: Feliz cumple Javi",
+   "medio": "Diario del Oeste",
+   "medio_url": "https://www.diariodeloeste.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wZ3FxdS1BLXlZZ24yak9jS1NfOHN3UlVZcXZ0LVItRzA4TkQ0N2pvN0xFdExFcDdKblpkTG1HWTJYU0phZVNoS3hPRnIxQzdOZzBHUQ?oc=5",
+   "fecha": "2026-12-13T04:05-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
+   "url_original": "https://www.diariodeloeste.com.ar/opinion/",
+   "revisada": true
+  },
+  {
+   "id": "e65a0e6f477b",
+   "titulo": "Cristina Kirchner: dirigentes piden a la ONU que revise su caso",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHp6ZDBPMjN1ZjRvQWZEQ2xUNzNKQzF0cVg3Qk1ib2VXdkZTN2dpM2YxVzB4VVFzdGNPd0thN01QTFdhMHRNWUlnLWU4NnJBYkNhaURzWmc4RlkxTFVqS29pc1FySUV3RVZUN1lNTHFBSTctN25CbFdCSTBGdy1XYS04OHZqZ2pqUG9IZm5VRlhRT3NYSnBqaHc5Xy1lZjNOQmEydXdxWGlCZw?oc=5",
+   "fecha": "2026-12-13T03:00-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/22024/cristina-kirchner-dirigentes-piden-a-la-onu-que-revise-su-caso",
+   "revisada": true
+  },
+  {
+   "id": "ca4f6043cff8",
+   "titulo": "Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes",
+   "medio": "Infobae",
+   "medio_url": "https://www.infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV09EVklueXFIMGtPWUZReTJtb0l2bmtvak8wTjlIMkp0Y25mR2ZwbzZSSkIwQVRKd1RsaVZpTlJFTTJOUXRiTzFsS3JBWk16c2Jqak9ING1vb1VULUlJaERJSk9GRGtKQVZTREpQRERmbWNmUXpvcDVNOWVMWTBqZmRNRVE0N1otQUNCQVpZRU5rVTBOdWpOaHhLWmpQUXRpMkdlblRKXzJpQ2NtUE9DUWJZRUt6cXNIZnVaOHE3SENXd0pUVEs0UnpJM21fVkxDVnNQZkVBTW9NOU5ZQzlOU0dvVnptdmw0dlphZUh5REpQQdIBjAJBVV95cUxQWEdWWmtMQ3ZhaEFmSEhEN3hOUDVqUWV5ZVA0ZmV1cWJJSE5SUXVzb1ctVGtpYUJnV0k5eXZYdm5LanZ1eWdibjZXM1RzZm5adHNNeEpDRmJYQ1M2OUVXSlFWTWRCY0t2Tmd0dTlvTE5rWTR3QTJrOGJDMjZoazFJVUVWbVJSQVBfOW43QVEzWkpUYnUtYzFLajQtM2JaeVI2ZVVrdGIyai1YYWV2emVHZlFEOGd3VVNILVo5dGZhVUU4SWE4SGlzYXdvS3JXRXFLTnB3STVJeERZVjRRd0F1dFlYUVRNWTlPWnJWbmRRenMtYmdxT0tqdGQ4WUtxQmdmT2JtV2ZYTUxsUGZi?oc=5",
+   "fecha": "2026-12-13T02:51-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
+   "url_original": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/",
+   "revisada": true
+  },
+  {
+   "id": "2473efb05ac1",
+   "titulo": "La lista de Pablo Todero: todos los candidatos del peronismo sin el PJ en Neuquén",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdC1sOXdCSjEyVGpEcGdydmU0aGdkT19vX0plNGFVNmpYcDJMelZlanlUOG9TVVRRbTNGdHNwRnRvNWlwN3Zyd250Zy1MaTl5ek1xMU9zRzMxRkhKZFJqYnRFaFp2a04za1VSOV80QmdfUktKdFNoOEZGVkdTdE5ubndBejZwMGpySDRJN3d2bnRjZWxuTXBDeWNRM1ByWHJiWmJzRVlpNERTUUN5amRsNWhLTEbSAboBQVVfeXFMT3B5RW5rWG9BUmJkRG90anJaWktMUHJkWEVuUE14eVVwM3NKb0szcXJqcDA5cUFLa1ZiVUNGZlVRM0x6bDBvQzZ1bTJBS09JZC1OSlUzckM0UlJoQ3gzQ1paSWppSXJ0ZGZtUS1UTThFOVl4X0RpY0I4MWl6ZGtxRFBkVFlvX2txSXJlZzRuUHNUTVJVLVNJWlR2akN5MmF2YlhRUDRESlc5YTJIeTNCVmpwbVRXMmNVcXJB?oc=5",
+   "fecha": "2026-12-13T02:24-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/la-lista-pablo-todero-todos-los-candidatos-del-peronismo-el-pj-neuquen-n5428923",
+   "revisada": true
+  },
+  {
+   "id": "ba49cab25f61",
+   "titulo": "Otro intento por la re-re de intendentes",
+   "medio": "Diario El Día de La Plata",
+   "medio_url": "https://www.eldia.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVprUUxUcVpKRWtsaV9EaXdxMjJUTkVtVlhtYkdNWmRxeVV1WjduU05FSDlPTUI4eVZId1NBbkg2RlJnUlBqZl96YmpSekt0WHhsM3pPWGlqTEczb1F2dGdIWHJoYzNxZTFsT2JKTTNUOGxNZEIzbzFveVJvRjRFbUREdUJVd0VfUVp0dU8yaGhvY0VyeVlPLWpZc0F0N2h0aFVZTUl6a2xoNDg4dlkxOUNtbw?oc=5",
+   "fecha": "2026-12-13T02:19-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
+   "url_original": "https://www.eldia.com/politica-y-economia/otro-intento-por-la-re-re-de-intendentes-politica-y-economia_1797139163",
+   "revisada": true
+  },
   {
    "id": "2636ef2064c3",
    "titulo": "Milei lleva al Congreso la suspensión de las PASO, la Ley Malvinas y el Presupuesto: las piezas de su plan para la reelección",
@@ -559,6 +629,20 @@
     "\"Malena Galmarini\""
    ],
    "visto": "2026-12-12T18:30-03:00",
+   "url_original": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
+   "revisada": true
+  },
+  {
+   "id": "81ce27f4af29",
+   "titulo": "Malena Galmarini encabezó una entrega de más de 2.000 diplomas en Tigre y destacó el trabajo de su ONG",
+   "medio": "Data Diario",
+   "medio_url": "https://www.datadiario.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN2lLTi1mSF9BNzl3ei04TnFvaHFscGFvUlBNbXEtSjlkTFRaWV8tTGQxQU12ZGcyWEV5eTd5b2QybWFvM2QzZGlaZTJVaGtRcFVyV1UzNloyNW91S2ItSHBIOFdfRzhLTzNhcnZjYmVsTXZHTnNVQURWRkN2NFNYYzM0V0h2X0tGTVFxaXRNR2dTUEIwamRzTUh6bFQ2ZFhjQ2pYOFhEeTdHWFFBQ2hjSkNBY3dINVVKVkNOSnFEWUljWHlOUVBEUWxDbXlEeWZ4c1htMWJCNUVWcmNhc3U4Z05zb3k5NWM?oc=5",
+   "fecha": "2026-12-12T18:01-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-13T04:23-03:00",
    "url_original": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
    "revisada": true
   },
@@ -10290,21 +10374,6 @@
    ],
    "visto": "2026-12-06T13:08-03:00",
    "url_original": "https://www.diariolavanguardia.com/nacionales/20520-cfk-axel-kicillof-sergio-massa-y-otros-referentes-del-pj-celebraron-el-triunfo-electoral-de-lula-da-silva/",
-   "revisada": true
-  },
-  {
-   "id": "d0614e761880",
-   "titulo": "PJ: poroteo en Diputados, una muestra de buena voluntad y el desafío para 2027",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOWRSdnQ4Sjg2UW1uN0t6WVcwUDZxczlyYVlXZDVOUDExbktjampQbmdTSXlqV3JFUXJycDc3bVB1ZlZrZ0hXVElKMUNOUUdUN28wdXRZR1lVeENVWUR3dHVBNnlmZHRVRktCNnc5VVFuSERjYkQ4dnlfemJ6eFV2SktGM3JuWGY0WE9LY1FFTUJybHJLQU9SM3RHY2ZFWW0yWnA5c0hEYmZIcVZSZGZ0V1dwS0Foa05YTDlPb3p3?oc=5",
-   "fecha": "2026-12-06T03:36-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-06T04:39-03:00",
-   "url_original": "https://www.perfil.com/politica/pj-poroteo-en-diputados-una-muestra-de-buena-voluntad-y-el-desafio-para-2027-aX3Hv0N1wGwe",
    "revisada": true
   }
  ]

@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-13T02:24-03:00",
- "total": 46,
+ "generado": "2026-12-13T04:24-03:00",
+ "total": 45,
  "tuits": [
   {
    "id": "2131178110175621176",
@@ -8,6 +8,11 @@
    "visto": "2026-12-13T02:24-03:00",
    "url": "https://twitter.com/LLibertadAvanza/status/2131178110175621176",
    "citado_en": [
+    {
+     "medio": "C5N",
+     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
+     "nota_id": "45f418ca1001"
+    },
     {
      "medio": "C5N",
      "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
@@ -30,6 +35,11 @@
      "medio": "El Observador España",
      "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
      "nota_id": "8116e67c7a4d"
+    },
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
     }
    ]
   },
@@ -39,6 +49,11 @@
    "visto": "2026-12-13T00:08-03:00",
    "url": "https://twitter.com/alferdez/status/2131158542719627564",
    "citado_en": [
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
+    },
     {
      "medio": "El Observador España",
      "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
@@ -123,6 +138,16 @@
      "medio": "El Tribuno Web",
      "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
      "nota_id": "bd56f79eb682"
+    },
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
+    },
+    {
+     "medio": "C5N",
+     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
+     "nota_id": "45f418ca1001"
     },
     {
      "medio": "El Tribuno Web",
@@ -734,19 +759,6 @@
      "medio": "La Capital",
      "titulo": "El escudo del Capitán Milei, el salto de Kicillof y la lapicera de Pullaro",
      "nota_id": "afba7864f1e3"
-    }
-   ]
-  },
-  {
-   "id": "2125378936192348290",
-   "usuario": "Letra_P",
-   "visto": "2026-12-06T02:29-03:00",
-   "url": "https://twitter.com/Letra_P/status/2125378936192348290",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Las PASO, salvadoras del peronismo",
-     "nota_id": "67e0d7897ee8"
     }
    ]
   }
