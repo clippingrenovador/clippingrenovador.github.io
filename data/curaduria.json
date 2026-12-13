@@ -1,11 +1,11 @@
 {
- "hora": "22",
+ "hora": "06",
  "claves": [
   {
    "texto": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó sus reclamos por el aumento de los costos.",
    "fuentes": [
     "7f3bf54a084e",
-    "cec06825f962"
+    "424069f078bc"
    ]
   },
   {
@@ -16,25 +16,28 @@
    ]
   },
   {
-   "texto": "Según La Política Online, Sergio Massa impulsa una fórmula integrada por Juan Andreotti y Alexis Guerrera para la provincia de Buenos Aires.",
+   "texto": "Según Infobae, el gobernador Axel Kicillof se encamina a obtener dos leyes clave en la Legislatura bonaerense, mientras continúa la discusión por la reelección de los intendentes.",
    "fuentes": [
-    "4d79700b02f4"
+    "ca4f6043cff8",
+    "f683430306b6"
    ]
   },
   {
-   "texto": "Expresidentes y dirigentes latinoamericanos reclamaron ante la ONU por los derechos políticos de Cristina Kirchner. Clarín consignó que Axel Kicillof y Sergio Massa no firmaron el pedido.",
+   "texto": "El Gobierno nacional llevará al Congreso la suspensión de las PASO. elDiarioAR analizó que, sin primarias, el peronismo debe organizar una interna para definir candidaturas.",
    "fuentes": [
-    "b3587a93f92f",
-    "545bdf8b1230"
+    "2636ef2064c3",
+    "baf1e3d4ae26"
    ]
   }
  ],
- "retirar": [],
+ "retirar": [
+  "https://x.com/MichelGuilleOK/status/2131445620485357886"
+ ],
  "temas": [
   {
    "id": "massa-chacabuco-productores",
    "titulo": "Massa se reunió con productores rurales en Chacabuco",
-   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral.",
+   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral, y medios de distintas provincias replicaron la recorrida.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -45,6 +48,10 @@
     "9d47200c53d6"
    ],
    "otras": [
+    "424069f078bc",
+    "9225647173e5",
+    "a623d5b78e0c",
+    "d9b0afccfcf2",
     "cec06825f962",
     "e6d5aaa8eeae",
     "ab183f45d7a9",
@@ -53,49 +60,19 @@
    ]
   },
   {
-   "id": "massa-ia-grupo-puebla",
-   "titulo": "Massa advirtió al Grupo de Puebla sobre la manipulación con inteligencia artificial",
-   "resumen": "Sergio Massa envió un saludo al encuentro del Grupo de Puebla en La Rioja con un video generado con inteligencia artificial, para advertir sobre las campañas falsas y los riesgos de la manipulación digital para la democracia. \"A quien acaban de ver no es a mí\", señaló, según El Intransigente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "22140e5595e0",
-    "4688f782a050",
-    "ee41a0f22124"
-   ],
-   "otras": [
-    "a6f880bb88d7"
-   ]
-  },
-  {
-   "id": "andreotti-guerrera-formula",
-   "titulo": "LPO: Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
-   "resumen": "Según La Política Online, Sergio Massa empuja una fórmula integrada por el intendente de San Fernando, Juan Andreotti, y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, para la provincia de Buenos Aires.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa",
-    "Juan Andreotti",
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    "4d79700b02f4"
-   ],
-   "otras": []
-  },
-  {
    "id": "reeleccion-indefinida-intendentes",
    "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
-   "resumen": "La Cámpora salió a apoyar las reelecciones indefinidas de los intendentes bonaerenses, aunque le impone condiciones al gobernador Axel Kicillof, según Diputados Bonaerenses. Perfil repasó las condiciones del kirchnerismo, el freno del Frente Renovador y el rechazo de la oposición. Letra P lo presentó como la batalla final en la Legislatura.",
+   "resumen": "Según Infobae, el gobernador Axel Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes. La Cámpora salió a apoyar las reelecciones indefinidas con condiciones, y Perfil repasó el freno del Frente Renovador y el rechazo de la oposición. El Día lo presentó como otro intento por la re-reelección.",
    "tono": "mixto",
    "dirigentes": [],
    "principales": [
+    "ca4f6043cff8",
     "f683430306b6",
-    "d8fff76873b0",
-    "92c21001ab9e"
+    "d8fff76873b0"
    ],
    "otras": [
+    "ba49cab25f61",
+    "92c21001ab9e",
     "a1a8f096a20c",
     "453b7aa8b431",
     "5ebe5d647ac5",
@@ -105,7 +82,7 @@
   {
    "id": "cristina-onu-firmas",
    "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
-   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa.",
+   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y Cuestión Entrerriana habló de respaldo y fisuras.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -115,6 +92,8 @@
     "545bdf8b1230"
    ],
    "otras": [
+    "b6f76ce536d7",
+    "e65a0e6f477b",
     "6c7980e4cf32",
     "aaaecf992186",
     "76eb7e843c7c",
@@ -122,96 +101,53 @@
    ]
   },
   {
-   "id": "malena-galmarini-compromiso-tigre",
-   "titulo": "Malena Galmarini entregó más de 2.000 diplomas de Compromiso con Tigre",
-   "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, donde afirmó que \"lo que no nos pueden robar es la alegría\". Según Alternativa en Papel, el programa capacitó a más de 5.000 vecinos en el año.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    "3359da076a16",
-    "7239b680ec21",
-    "78802ee4f959"
-   ],
-   "otras": [
-    "a86a8543d4f2",
-    "05d86fd278c8",
-    "57f59e8847e7"
-   ]
-  },
-  {
-   "id": "sebastian-galmarini-massa-candidato",
-   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" y críticas a Karina Milei",
-   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei. El Intransigente informó que Galmarini cuestionó a Karina Milei por el crecimiento de La Libertad Avanza en Neuquén y lo calificó de \"todo falso\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sebastián Galmarini",
-    "Sergio Massa"
-   ],
-   "principales": [
-    "d3f3bea26cda",
-    "e679c05f03a1"
-   ],
-   "otras": []
-  },
-  {
-   "id": "katia-blanc-massa-chaco",
-   "titulo": "Katia Blanc y Massa llamaron a \"unir a los sectores y escuchar más\"",
-   "resumen": "Según Diario Norte, Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Katia Blanc",
-    "Sergio Massa"
-   ],
-   "principales": [
-    "e4cd54f0edb3"
-   ],
-   "otras": []
-  },
-  {
-   "id": "cgt-candidatos-2027",
-   "titulo": "La CGT mira a Kicillof, Massa, Gebel y Uñac para 2027",
-   "resumen": "Según La Postal de Mar del Plata, la CGT mueve sus fichas para 2027 y entre los candidatos que mira el poder sindical figuran Axel Kicillof, Sergio Massa, Dante Gebel y Sergio Uñac.",
+   "id": "paso-interna-peronismo",
+   "titulo": "Suspensión de las PASO: el peronismo ante una interna sin primarias",
+   "resumen": "El Gobierno nacional enviará al Congreso la suspensión de las PASO, junto con la Ley Malvinas y el Presupuesto, según PalpaláInforma. elDiarioAR analizó que, sin primarias, el peronismo organiza una interna que, a juicio del medio, nadie quiere.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "1155c230ed63"
+    "baf1e3d4ae26",
+    "2636ef2064c3"
    ],
    "otras": []
   },
   {
-   "id": "tribuna-rial-kirchnerismo",
-   "titulo": "Tribuna de Periodistas recordó el video de Massa con Jorge Rial sobre el kirchnerismo",
-   "resumen": "Tribuna de Periodistas difundió un video en el que Sergio Massa le aseguraba a Jorge Rial que el kirchnerismo \"era una etapa superada\".",
-   "tono": "negativo",
+   "id": "massa-frente-nogoya-koch",
+   "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
+   "resumen": "Según Letra P, con el auspicio de Sergio Massa y Juan José Bahillo, Koch vuelve a competir por la intendencia de Nogoyá, en Entre Ríos.",
+   "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa"
+    "Sergio Massa",
+    "Juan José Bahillo"
    ],
    "principales": [
-    "43950df6021b"
+    "c651eace2edf"
    ],
    "otras": []
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/DiegoGiuliano/status/2131807543978496366",
-   "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano comparte la cobertura de su recorrida por General Obligado."
+   "url": "https://x.com/felipemromeroo/status/2131933472126312730",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero comparte la nota de La Política Online sobre la fórmula Andreotti-Guerrera."
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131891482084675802",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel participó junto a Juan José Bahillo del encuentro de equipos técnicos del PJ en Villaguay."
+  },
+  {
+   "tuit_id": "2131777180115829101",
+   "nota": "Progresa Latam difundió el mensaje de Sergio Massa al encuentro del Grupo de Puebla."
   }
  ],
  "entrevistas": [
   {
-   "video_id": "3afbW4mXjXY"
-  },
-  {
-   "video_id": "9KESVvHKnnM"
-  },
-  {
-   "video_id": "ri_qen2VwrM"
+   "video_id": "5YgIukEchSo"
   }
  ]
 }

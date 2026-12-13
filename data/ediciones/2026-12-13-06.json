@@ -1,0 +1,670 @@
+{
+ "id": "2026-12-13-06",
+ "generado": "2026-12-13T05:34-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó sus reclamos por el aumento de los costos.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8"
+    }
+   ]
+  },
+  {
+   "texto": "Sergio Massa envió al encuentro del Grupo de Puebla un mensaje realizado con inteligencia artificial para advertir sobre la manipulación digital y las campañas falsas.",
+   "fuentes": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/"
+    },
+    {
+     "medio": "Radio y Televisión Riojana",
+     "url": "https://radioytelevisionriojana.com.ar/articulo/sergio-massa-alerto-sobre-la-manipulacion-digital-y-los-riesgos-para-la-democracia-en-un-mensaje-al-grupo-de-puebla.php"
+    }
+   ]
+  },
+  {
+   "texto": "Según Infobae, el gobernador Axel Kicillof se encamina a obtener dos leyes clave en la Legislatura bonaerense, mientras continúa la discusión por la reelección de los intendentes.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu"
+    }
+   ]
+  },
+  {
+   "texto": "El Gobierno nacional llevará al Congreso la suspensión de las PASO. elDiarioAR analizó que, sin primarias, el peronismo debe organizar una interna para definir candidaturas.",
+   "fuentes": [
+    {
+     "medio": "PalpaláInforma",
+     "url": "https://palpalainforma.com/milei-congreso-suspension-paso-ley-malvinas-presupuesto-2027-acuerdo-estados-unidos-reeleccion/"
+    },
+    {
+     "medio": "elDiarioAR.com",
+     "url": "https://www.eldiarioar.com/politica/paso-peronismo-organiza-interna-nadie-quiere_1_13731478.html"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "massa-chacabuco-productores",
+   "titulo": "Massa se reunió con productores rurales en Chacabuco",
+   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral, y medios de distintas provincias replicaron la recorrida.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
+     "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
+     "fecha": "2026-12-12T19:24-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia",
+     "url": "https://www.clarin.com/politica/tono-electoral-sergio-massa-reunio-productores-rurales-provincia_0_nFoUNHrNtB.html",
+     "fecha": "2026-12-12T18:22-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "Massa se sentó con productores y conversaron sobre la realidad del sector",
+     "url": "https://www.cronista.com/economia-politica/massa-se-sento-con-productores-y-conversaron-sobre-la-realidad-del-sector/",
+     "fecha": "2026-12-12T18:14-03:00",
+     "dominio": "cronista.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/massa-se-reunio-con-productores-en-buenos-aires-por-la-suba-de-costos/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Radio El Condor",
+     "url": "https://fmradioelcondor.com.ar/massa-dialoga-con-productores-rurales-sobre-el-aumento-de-costos/",
+     "dominio": "fmradioelcondor.com.ar"
+    },
+    {
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/nacionales/massa-se-reunio-con-productores-rurales-para-escuchar-la-realidad-del-sector-preocupacion-por-el-aumento-de-costos-y-la-caida-de-la-rentabilidad_1797121020",
+     "dominio": "0343.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/12/12/2026/massa-se-reunio-con-productores-rurales-en-chacabuco-y-escucho-sus-reclamos-por-el-aumento-de-los-costos/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "url": "https://infonoroeste.com.ar/nota/55888/massa-se-reunio-con-productores-en-chacabuco-y-escucho-reclamos-por-los-costos-del-sector/",
+     "dominio": "infonoroeste.com.ar"
+    },
+    {
+     "medio": "0223.com.ar",
+     "url": "http://www.0223.com.ar/nota/2026-12-12-19-29-0-massa-se-sento-con-productores-y-escucho-sobre-la-realidad-del-sector",
+     "dominio": "0223.com.ar"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/de-gira-rural-sergio-massa-chacabuco-capital-del-maiz-n638474",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/12/12/2026/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-y-analizo-la-situacion-del-sector/",
+     "dominio": "zonanortediario.com.ar"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
+   "resumen": "Según Infobae, el gobernador Axel Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes. La Cámpora salió a apoyar las reelecciones indefinidas con condiciones, y Perfil repasó el freno del Frente Renovador y el rechazo de la oposición. El Día lo presentó como otro intento por la re-reelección.",
+   "tono": "mixto",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes",
+     "url": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/",
+     "fecha": "2026-12-13T02:51-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Reelección de intendentes: las condiciones del kirchnerismo, el freno del massismo y el rechazo de la oposición",
+     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu",
+     "fecha": "2026-12-12T18:20-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "La Campora salió a apoyar las reelecciones indefinidas, pero le impone condiciones a Kicillof",
+     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
+     "fecha": "2026-12-12T18:40-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/otro-intento-por-la-re-re-de-intendentes-politica-y-economia_1797139163",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/columnistas/la-guerra-por-las-lapiceras-intendentes-en-rebelion-un-desplante-libertario-y-las-dudas-de-macri/",
+     "dominio": "cronista.com"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "cristina-onu-firmas",
+   "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
+   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y Cuestión Entrerriana habló de respaldo y fisuras.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
+     "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
+     "fecha": "2026-12-12T18:37-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Referentes de América Latina pidieron a la ONU una definición sobre los derechos políticos de Cristina Kirchner",
+     "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/",
+     "fecha": "2026-12-12T12:32-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "url": "https://cuestionentrerriana.com.ar/lideres-regionales-reclaman-por-los-derechos-politicos-de-cristina-kirchner/",
+     "dominio": "cuestionentrerriana.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22024/cristina-kirchner-dirigentes-piden-a-la-onu-que-revise-su-caso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "BAE Negocios",
+     "url": "https://www.baenegocios.com/amp/cinco-expresidentes-pidieron-a-la-onu-que-se-pronuncie-a-favor-de-cristina-kirchner/",
+     "dominio": "baenegocios.com"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/12/12/2026/cinco-expresidentes-latinoamericanos-y-mas-de-un-centenar-de-dirigentes-reclamaron-ante-la-onu-por-los-derechos-politicos-de-cristina-kirchner/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/firman-una-carta-por-el-derecho-de-cristina-kirchner-a-elegir-y-ser-elegida-a5Dar2c3zYYH",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Sitio Andino",
+     "url": "https://www.sitioandino.com.ar/politica/cristina-fernandez-kirchner-dirigentes-america-latina-reclamaron-un-pronunciamiento-naciones-unidas-n5735469",
+     "dominio": "sitioandino.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "paso-interna-peronismo",
+   "titulo": "Suspensión de las PASO: el peronismo ante una interna sin primarias",
+   "resumen": "El Gobierno nacional enviará al Congreso la suspensión de las PASO, junto con la Ley Malvinas y el Presupuesto, según PalpaláInforma. elDiarioAR analizó que, sin primarias, el peronismo organiza una interna que, a juicio del medio, nadie quiere.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Sin PASO, el peronismo organiza una interna que nadie quiere",
+     "url": "https://www.eldiarioar.com/politica/paso-peronismo-organiza-interna-nadie-quiere_1_13731478.html",
+     "fecha": "2026-12-13T00:01-03:00",
+     "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "PalpaláInforma",
+     "titulo": "Milei lleva al Congreso la suspensión de las PASO, la Ley Malvinas y el Presupuesto: las piezas de su plan para la reelección",
+     "url": "https://palpalainforma.com/milei-congreso-suspension-paso-ley-malvinas-presupuesto-2027-acuerdo-estados-unidos-reeleccion/",
+     "fecha": "2026-12-13T02:05-03:00",
+     "dominio": "palpalainforma.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "id": "massa-frente-nogoya-koch",
+   "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
+   "resumen": "Según Letra P, con el auspicio de Sergio Massa y Juan José Bahillo, Koch vuelve a competir por la intendencia de Nogoyá, en Entre Ríos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan José Bahillo"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve para pelear la intendencia de Nogoyá",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-el-auspicio-massa-y-bahillo-koch-vuelve-pelear-la-intendencia-nogoya-n5428936",
+     "fecha": "2026-12-12T09:41-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "id": "massa-ia-grupo-puebla",
+   "titulo": "Massa advirtió al Grupo de Puebla sobre la manipulación con inteligencia artificial",
+   "resumen": "Sergio Massa envió un saludo al encuentro del Grupo de Puebla en La Rioja con un video generado con inteligencia artificial, para advertir sobre las campañas falsas y los riesgos de la manipulación digital para la democracia. \"A quien acaban de ver no es a mí\", señaló, según El Intransigente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
+     "url": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
+     "fecha": "2026-12-12T18:23-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
+     "url": "https://elintransigente.com/2026/12/12/sergio-massa-uso-video-hecho-ia-advertir-sobre-manipulacion-electoral-quien-acaban-ver-no-es-mi/",
+     "fecha": "2026-12-12T18:22-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Radio y Televisión Riojana",
+     "titulo": "Sergio Massa alertó sobre la manipulación digital y los riesgos para la democracia en un mensaje al Grupo de Puebla",
+     "url": "https://radioytelevisionriojana.com.ar/articulo/sergio-massa-alerto-sobre-la-manipulacion-digital-y-los-riesgos-para-la-democracia-en-un-mensaje-al-grupo-de-puebla.php",
+     "fecha": "2026-12-12T19:33-03:00",
+     "dominio": "radioytelevisionriojana.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo de Puebla",
+     "url": "https://www.grupodepuebla.org/sergio-massa-saludo-encuentro-grupo-de-puebla-la-rioja/",
+     "dominio": "grupodepuebla.org"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "andreotti-guerrera-formula",
+   "titulo": "LPO: Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
+   "resumen": "Según La Política Online, Sergio Massa empuja una fórmula integrada por el intendente de San Fernando, Juan Andreotti, y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, para la provincia de Buenos Aires.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan Andreotti",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
+     "url": "https://www.lapoliticaonline.com/provincia/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/",
+     "fecha": "2026-12-12T19:29-03:00",
+     "dominio": "lapoliticaonline.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "malena-galmarini-compromiso-tigre",
+   "titulo": "Malena Galmarini entregó más de 2.000 diplomas de Compromiso con Tigre",
+   "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, donde afirmó que \"lo que no nos pueden robar es la alegría\". Según Alternativa en Papel, el programa capacitó a más de 5.000 vecinos en el año.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de Compromiso con Tigre",
+     "url": "https://www.infoban.com.ar/12/12/2026/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-compromiso-con-tigre/",
+     "fecha": "2026-12-12T20:11-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Data Diario",
+     "titulo": "Una multitudinaria jornada en Tigre: Malena Galmarini entregó más de 2.000 diplomas",
+     "url": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
+     "fecha": "2026-12-12T18:01-03:00",
+     "dominio": "datadiario.com"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "fecha": "2026-12-11T22:12-03:00",
+     "dominio": "zonanortediario.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Que Pasa Web",
+     "url": "https://www.quepasaweb.com.ar/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-capacitaciones-laborales-a-vecinos-de-tigre-szn1/",
+     "dominio": "quepasaweb.com.ar"
+    },
+    {
+     "medio": "Alternativa en Papel",
+     "url": "https://alternativaenpapel.com.ar/2026/12/12/compromiso-con-tigre-cerro-el-ano-con-mas-de-5-000-vecinos-capacitados/",
+     "dominio": "alternativaenpapel.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "sebastian-galmarini-massa-candidato",
+   "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" y críticas a Karina Milei",
+   "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei. El Intransigente informó que Galmarini cuestionó a Karina Milei por el crecimiento de La Libertad Avanza en Neuquén y lo calificó de \"todo falso\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sebastián Galmarini: Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei",
+     "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914",
+     "fecha": "2026-12-11T12:53-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini apuntó contra Karina Milei por el crecimiento de Neuquén: «Todo falso»",
+     "url": "https://elintransigente.com/2026/12/12/sebastian-galmarini-apunto-contra-karina-milei-crecimiento-neuquen-todo-falso/",
+     "fecha": "2026-12-12T12:53-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "katia-blanc-massa-chaco",
+   "titulo": "Katia Blanc y Massa llamaron a \"unir a los sectores y escuchar más\"",
+   "resumen": "Según Diario Norte, Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Katia Blanc",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Norte",
+     "titulo": "Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\"",
+     "url": "https://www.diarionorte.com/338205-katia-blanc-y-sergio-massa-llamaron-a-unir-a-los-sectores-y-escuchar-mas",
+     "fecha": "2026-12-12T13:35-03:00",
+     "dominio": "diarionorte.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "cgt-candidatos-2027",
+   "titulo": "La CGT mira a Kicillof, Massa, Gebel y Uñac para 2027",
+   "resumen": "Según La Postal de Mar del Plata, la CGT mueve sus fichas para 2027 y entre los candidatos que mira el poder sindical figuran Axel Kicillof, Sergio Massa, Dante Gebel y Sergio Uñac.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Postal de Mar del Plata",
+     "titulo": "La CGT mueve sus fichas para 2027: Kicillof, Massa, Dante Gebel y Uñac, entre los candidatos que mira el poder sindical",
+     "url": "https://lapostaldemardelplata.com/La-CGT-mueve-sus-fichas-para-2027-Kicillof-Massa-Dante-Gebel-y-Unac-entre-los-candidatos-que-mira-el-poder-sindical-12849",
+     "fecha": "2026-12-12T15:53-03:00",
+     "dominio": "lapostaldemardelplata.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "tribuna-rial-kirchnerismo",
+   "titulo": "Tribuna de Periodistas recordó el video de Massa con Jorge Rial sobre el kirchnerismo",
+   "resumen": "Tribuna de Periodistas difundió un video en el que Sergio Massa le aseguraba a Jorge Rial que el kirchnerismo \"era una etapa superada\".",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Tribuna de Periodistas",
+     "titulo": "Video: el día que Sergio Massa le juró a Jorge Rial que el kirchnerismo “era una etapa superada”",
+     "url": "https://periodicotribuna.com.ar/video-el-dia-que-sergio-massa-le-juro-a-jorge-rial-que-el-kirchnerismo-era-una-etapa-superada/",
+     "fecha": "2026-12-12T16:00-03:00",
+     "dominio": "periodicotribuna.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/felipemromeroo/status/2131933472126312730",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero comparte la nota de La Política Online sobre la fórmula Andreotti-Guerrera.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131891482084675802",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel participó junto a Juan José Bahillo del encuentro de equipos técnicos del PJ en Villaguay.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131807543978496366",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano comparte la cobertura de su recorrida por General Obligado.",
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "url": "https://twitter.com/ProgresaLatam/status/2131777180115829101",
+   "autor": "@ProgresaLatam",
+   "nota": "Progresa Latam difundió el mensaje de Sergio Massa al encuentro del Grupo de Puebla.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2131739129310552299",
+   "autor": "@SebasGalmarini",
+   "nota": "Sebastián Galmarini sobre la caída de la imagen de Milei en Neuquén.",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131734780865642712",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel, a tres años del gobierno de Milei: salud y educación públicas.",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "5YgIukEchSo",
+   "titulo": "VICTORIA DE MILEI? BANCO CENTRAL 📉📚/ charla con PIMPI COLOMBO y Felipe Romero 🇦🇷",
+   "canal": "Punto De Fuga",
+   "fecha_txt": "Transmitido hace 13 h",
+   "duracion": "1:04:47",
+   "url": "https://www.youtube.com/watch?v=5YgIukEchSo",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "youtube": "3afbW4mXjXY",
+   "titulo": "\"Al peronismo lo conduce el que gana las elecciones\" | Sebastián Galmarini en A las 7 AM",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 2 h",
+   "duracion": "22:13",
+   "url": "https://www.youtube.com/watch?v=3afbW4mXjXY",
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "youtube": "9KESVvHKnnM",
+   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 30 min",
+   "duracion": "13:11",
+   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "youtube": "ri_qen2VwrM",
+   "titulo": "JULIO SCIASCIO   CONCEJAL F  RENOVADOR - EL DEBATE POR LAS TASAS Y EL PRESUPUESTO",
+   "canal": "Bragado TV",
+   "fecha_txt": "hace 10 h",
+   "duracion": "8:59",
+   "url": "https://www.youtube.com/watch?v=ri_qen2VwrM",
+   "vigente_desde": "2026-12-12T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "youtube": "RcG49-4_uXE",
+   "titulo": "Diego Giuliano: En Santa Fe Embanderan Las Ideas De Alfonsín, Y Aplican Las De Milei",
+   "canal": "Huber PNM",
+   "fecha_txt": "hace 1 h",
+   "duracion": "31:45",
+   "url": "https://www.youtube.com/watch?v=RcG49-4_uXE",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  },
+  {
+   "youtube": "OvgRdwVNFrA",
+   "titulo": "EL GOBIERNO CONTRA LA UCA POR LA POBREZA | MARINA SALZMANN EN \"PROMESA DE CAMPAÑA\"",
+   "canal": "Laca Stream",
+   "fecha_txt": "Transmitido hace 49 min",
+   "duracion": "1:59:30",
+   "url": "https://www.youtube.com/watch?v=OvgRdwVNFrA",
+   "vigente_desde": "2026-12-12T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T14:08-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 97,
+  "medios": 61,
+  "temas": 12
+ }
+}

@@ -1,7 +1,7 @@
 {
- "id": "2026-12-12-22",
- "generado": "2026-12-12T21:34-03:00",
- "hora": "22",
+ "id": "2026-12-13-06",
+ "generado": "2026-12-13T05:34-03:00",
+ "hora": "06",
  "claves": [
   {
    "texto": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó sus reclamos por el aumento de los costos.",
@@ -11,8 +11,8 @@
      "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/"
     },
     {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/12/12/2026/massa-se-reunio-con-productores-rurales-en-chacabuco-y-escucho-sus-reclamos-por-el-aumento-de-los-costos/"
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8"
     }
    ]
   },
@@ -30,24 +30,28 @@
    ]
   },
   {
-   "texto": "Según La Política Online, Sergio Massa impulsa una fórmula integrada por Juan Andreotti y Alexis Guerrera para la provincia de Buenos Aires.",
+   "texto": "Según Infobae, el gobernador Axel Kicillof se encamina a obtener dos leyes clave en la Legislatura bonaerense, mientras continúa la discusión por la reelección de los intendentes.",
    "fuentes": [
     {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/provincia/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/"
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu"
     }
    ]
   },
   {
-   "texto": "Expresidentes y dirigentes latinoamericanos reclamaron ante la ONU por los derechos políticos de Cristina Kirchner. Clarín consignó que Axel Kicillof y Sergio Massa no firmaron el pedido.",
+   "texto": "El Gobierno nacional llevará al Congreso la suspensión de las PASO. elDiarioAR analizó que, sin primarias, el peronismo debe organizar una interna para definir candidaturas.",
    "fuentes": [
     {
-     "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html"
+     "medio": "PalpaláInforma",
+     "url": "https://palpalainforma.com/milei-congreso-suspension-paso-ley-malvinas-presupuesto-2027-acuerdo-estados-unidos-reeleccion/"
     },
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/"
+     "medio": "elDiarioAR.com",
+     "url": "https://www.eldiarioar.com/politica/paso-peronismo-organiza-interna-nadie-quiere_1_13731478.html"
     }
    ]
   }
@@ -56,7 +60,7 @@
   {
    "id": "massa-chacabuco-productores",
    "titulo": "Massa se reunió con productores rurales en Chacabuco",
-   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral.",
+   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral, y medios de distintas provincias replicaron la recorrida.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -86,6 +90,26 @@
    ],
    "otras": [
     {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/massa-se-reunio-con-productores-en-buenos-aires-por-la-suba-de-costos/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Radio El Condor",
+     "url": "https://fmradioelcondor.com.ar/massa-dialoga-con-productores-rurales-sobre-el-aumento-de-costos/",
+     "dominio": "fmradioelcondor.com.ar"
+    },
+    {
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/nacionales/massa-se-reunio-con-productores-rurales-para-escuchar-la-realidad-del-sector-preocupacion-por-el-aumento-de-costos-y-la-caida-de-la-rentabilidad_1797121020",
+     "dominio": "0343.com.ar"
+    },
+    {
      "medio": "InfoBAN",
      "url": "https://www.infoban.com.ar/12/12/2026/massa-se-reunio-con-productores-rurales-en-chacabuco-y-escucho-sus-reclamos-por-el-aumento-de-los-costos/",
      "dominio": "infoban.com.ar"
@@ -111,10 +135,191 @@
      "dominio": "zonanortediario.com.ar"
     }
    ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
+   "resumen": "Según Infobae, el gobernador Axel Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes. La Cámpora salió a apoyar las reelecciones indefinidas con condiciones, y Perfil repasó el freno del Frente Renovador y el rechazo de la oposición. El Día lo presentó como otro intento por la re-reelección.",
+   "tono": "mixto",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes",
+     "url": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/",
+     "fecha": "2026-12-13T02:51-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Reelección de intendentes: las condiciones del kirchnerismo, el freno del massismo y el rechazo de la oposición",
+     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu",
+     "fecha": "2026-12-12T18:20-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "La Campora salió a apoyar las reelecciones indefinidas, pero le impone condiciones a Kicillof",
+     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
+     "fecha": "2026-12-12T18:40-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/otro-intento-por-la-re-re-de-intendentes-politica-y-economia_1797139163",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/columnistas/la-guerra-por-las-lapiceras-intendentes-en-rebelion-un-desplante-libertario-y-las-dudas-de-macri/",
+     "dominio": "cronista.com"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "cristina-onu-firmas",
+   "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
+   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y Cuestión Entrerriana habló de respaldo y fisuras.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
+     "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
+     "fecha": "2026-12-12T18:37-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Referentes de América Latina pidieron a la ONU una definición sobre los derechos políticos de Cristina Kirchner",
+     "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/",
+     "fecha": "2026-12-12T12:32-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "url": "https://cuestionentrerriana.com.ar/lideres-regionales-reclaman-por-los-derechos-politicos-de-cristina-kirchner/",
+     "dominio": "cuestionentrerriana.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22024/cristina-kirchner-dirigentes-piden-a-la-onu-que-revise-su-caso",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "BAE Negocios",
+     "url": "https://www.baenegocios.com/amp/cinco-expresidentes-pidieron-a-la-onu-que-se-pronuncie-a-favor-de-cristina-kirchner/",
+     "dominio": "baenegocios.com"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/12/12/2026/cinco-expresidentes-latinoamericanos-y-mas-de-un-centenar-de-dirigentes-reclamaron-ante-la-onu-por-los-derechos-politicos-de-cristina-kirchner/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/firman-una-carta-por-el-derecho-de-cristina-kirchner-a-elegir-y-ser-elegida-a5Dar2c3zYYH",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Sitio Andino",
+     "url": "https://www.sitioandino.com.ar/politica/cristina-fernandez-kirchner-dirigentes-america-latina-reclamaron-un-pronunciamiento-naciones-unidas-n5735469",
+     "dominio": "sitioandino.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "paso-interna-peronismo",
+   "titulo": "Suspensión de las PASO: el peronismo ante una interna sin primarias",
+   "resumen": "El Gobierno nacional enviará al Congreso la suspensión de las PASO, junto con la Ley Malvinas y el Presupuesto, según PalpaláInforma. elDiarioAR analizó que, sin primarias, el peronismo organiza una interna que, a juicio del medio, nadie quiere.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Sin PASO, el peronismo organiza una interna que nadie quiere",
+     "url": "https://www.eldiarioar.com/politica/paso-peronismo-organiza-interna-nadie-quiere_1_13731478.html",
+     "fecha": "2026-12-13T00:01-03:00",
+     "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "PalpaláInforma",
+     "titulo": "Milei lleva al Congreso la suspensión de las PASO, la Ley Malvinas y el Presupuesto: las piezas de su plan para la reelección",
+     "url": "https://palpalainforma.com/milei-congreso-suspension-paso-ley-malvinas-presupuesto-2027-acuerdo-estados-unidos-reeleccion/",
+     "fecha": "2026-12-13T02:05-03:00",
+     "dominio": "palpalainforma.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "id": "massa-frente-nogoya-koch",
+   "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
+   "resumen": "Según Letra P, con el auspicio de Sergio Massa y Juan José Bahillo, Koch vuelve a competir por la intendencia de Nogoyá, en Entre Ríos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan José Bahillo"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve para pelear la intendencia de Nogoyá",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-el-auspicio-massa-y-bahillo-koch-vuelve-pelear-la-intendencia-nogoya-n5428936",
+     "fecha": "2026-12-12T09:41-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-12T14:08-03:00"
   },
   {
    "id": "massa-ia-grupo-puebla",
@@ -180,113 +385,6 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "id": "reeleccion-indefinida-intendentes",
-   "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
-   "resumen": "La Cámpora salió a apoyar las reelecciones indefinidas de los intendentes bonaerenses, aunque le impone condiciones al gobernador Axel Kicillof, según Diputados Bonaerenses. Perfil repasó las condiciones del kirchnerismo, el freno del Frente Renovador y el rechazo de la oposición. Letra P lo presentó como la batalla final en la Legislatura.",
-   "tono": "mixto",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "Reelección de intendentes: las condiciones del kirchnerismo, el freno del massismo y el rechazo de la oposición",
-     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu",
-     "fecha": "2026-12-12T18:20-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "La Campora salió a apoyar las reelecciones indefinidas, pero le impone condiciones a Kicillof",
-     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
-     "fecha": "2026-12-12T18:40-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Reelecciones de intendentes: la batalla final en la Legislatura bonaerense",
-     "url": "https://www.letrap.com.ar/politica/reelecciones-intendentes-la-batalla-final-la-legislatura-bonaerense-n5428938/amp",
-     "fecha": "2026-12-12T09:25-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/12/12/2026/la-campora-respaldo-la-vuelta-de-las-reelecciones-indefinidas-de-los-intendentes-bonaerenses/",
-     "dominio": "infoban.com.ar"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "El Cronista",
-     "url": "https://www.cronista.com/columnistas/la-guerra-por-las-lapiceras-intendentes-en-rebelion-un-desplante-libertario-y-las-dudas-de-macri/",
-     "dominio": "cronista.com"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-09T21:34-03:00"
-  },
-  {
-   "id": "cristina-onu-firmas",
-   "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
-   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
-     "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
-     "fecha": "2026-12-12T18:37-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Referentes de América Latina pidieron a la ONU una definición sobre los derechos políticos de Cristina Kirchner",
-     "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/",
-     "fecha": "2026-12-12T12:32-03:00",
-     "dominio": "infobae.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "BAE Negocios",
-     "url": "https://www.baenegocios.com/amp/cinco-expresidentes-pidieron-a-la-onu-que-se-pronuncie-a-favor-de-cristina-kirchner/",
-     "dominio": "baenegocios.com"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/12/12/2026/cinco-expresidentes-latinoamericanos-y-mas-de-un-centenar-de-dirigentes-reclamaron-ante-la-onu-por-los-derechos-politicos-de-cristina-kirchner/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/firman-una-carta-por-el-derecho-de-cristina-kirchner-a-elegir-y-ser-elegida-a5Dar2c3zYYH",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Sitio Andino",
-     "url": "https://www.sitioandino.com.ar/politica/cristina-fernandez-kirchner-dirigentes-america-latina-reclamaron-un-pronunciamiento-naciones-unidas-n5735469",
-     "dominio": "sitioandino.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
    "vigente_desde": "2026-12-12T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-12T21:34-03:00"
@@ -444,126 +542,25 @@
    "vigente_desde": "2026-12-12T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "id": "guerrera-presidencia-diputados",
-   "titulo": "Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
-   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados de la provincia de Buenos Aires en el marco de la rotación pactada y pidió consensos para aprobar el Presupuesto. Infonoroeste y Zona Norte Hoy informaron que con su regreso se abrió la negociación por el Presupuesto 2027.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    {
-     "medio": "Infonoroeste",
-     "titulo": "Guerrera volvió a presidir Diputados y abrió la negociación por el Presupuesto 2027",
-     "url": "https://infonoroeste.com.ar/nota/55887/guerrera-volvio-a-presidir-diputados-y-abrio-la-negociacion-por-el-presupuesto-2027/",
-     "fecha": "2026-12-12T10:05-03:00",
-     "dominio": "infonoroeste.com.ar"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Guerrera vuelve a presidir la Cámara de Diputados y pidió consensos para aprobar el Presupuesto",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54R0djV2dqRWN5Y0ttX0NBcm9KZmR2TllOMG5BT01sbFluZ1h3cXljN3cyQ1ltRFRvNnZsYkh2T3RRS0dLaHNkRUF0NWttZlZWYUJPa1BjRVc2aW50YmdLdXZiOHFoWTJmREpiZ1RJaUxMMlg4cEJwUklsUlU2aDA?oc=5",
-     "fecha": "2026-12-11T18:25-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Ambito",
-     "titulo": "El massista Alexis Guerrera vuelve a presidir la Cámara de Diputados bonaerense",
-     "url": "https://www.ambito.com/politica/el-massista-alexis-guerrera-vuelve-presidir-la-camara-diputados-bonaerense-n6355064",
-     "fecha": "2026-12-11T18:45-03:00",
-     "dominio": "ambito.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Zona Norte Hoy",
-     "url": "https://www.zonanortehoy.com/provincia/alexis-guerrera-volvio-a-presidir-diputados-bonaerenses-y-busca-consensos-para-aprobar-el-presupuesto-2027/",
-     "dominio": "zonanortehoy.com"
-    },
-    {
-     "medio": "Distrito Interior",
-     "url": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
-     "dominio": "distritointerior.com.ar"
-    },
-    {
-     "medio": "Distrito Interior",
-     "url": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
-     "dominio": "distritointerior.com.ar"
-    },
-    {
-     "medio": "Infocielo",
-     "url": "https://www.infocielo.com/politica-y-economia/presupuesto-dictamen-en-diputados-regreso-de-guerrera-y-jugada-clave-de-cascallares",
-     "dominio": "infocielo.com"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/171795-cambio-de-mando-guerrera-asumio-como-presidente-de-la-camara-de-diputados",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "Info Blanco Sobre Negro",
-     "url": "https://www.infoblancosobrenegro.com/nota/115965/alexis-guerrera-volvio-a-la-presidencia-de-diputados-bonaerenses-y-reemplazo-a-dichiara/",
-     "dominio": "infoblancosobrenegro.com"
-    },
-    {
-     "medio": "Diario Democracia",
-     "url": "https://www.diariodemocracia.com/provinciales/349282-alexis-guerrera-vuelve-a-presidir-la-camara-de-dip/",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "La Posta del Noroeste",
-     "url": "https://lapostadelnoroeste.com.ar/alexis-guerrera-volvio-a-la-presidencia-de-la-camara-de-diputados-bonaerense/",
-     "dominio": "lapostadelnoroeste.com.ar"
-    },
-    {
-     "medio": "Junín Digital",
-     "url": "https://www.junindigital.com/provinciales/2026-12-11-17-37-0-alexis-guerrera-volvio-a-asumir-la-presidencia-de-la-camara-de-diputados-bonaerense",
-     "dominio": "junindigital.com"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/alexis-guerrera-volvio-a-presidir-diputados-y-pidio-acelerar-las-negociaciones-por-el-presupuesto-2027/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "Flipr.news",
-     "url": "https://flipr.com.ar/buenos-aires/elteclado/alexis-guerrera-vuelve-a-presidir-diputados-en-el-marco-de-la-rotacion-pactada/",
-     "dominio": "flipr.com.ar"
-    }
-   ],
-   "cantidad_notas": 14,
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "id": "massa-frente-nogoya-koch",
-   "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve a pelear la intendencia de Nogoyá",
-   "resumen": "Letra P informó que Koch vuelve para competir por la intendencia de Nogoyá, en Entre Ríos, con el auspicio de Sergio Massa y de Juan José Bahillo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Juan José Bahillo"
-   ],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Entre Ríos: con el auspicio de Massa y Bahillo, Koch vuelve para pelear la intendencia de Nogoyá",
-     "url": "https://www.letrap.com.ar/politica/entre-rios-el-auspicio-massa-y-bahillo-koch-vuelve-pelear-la-intendencia-nogoya-n5428936",
-     "fecha": "2026-12-12T09:41-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-12T14:08-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/felipemromeroo/status/2131933472126312730",
+   "autor": "@felipemromeroo",
+   "nota": "Felipe Romero comparte la nota de La Política Online sobre la fórmula Andreotti-Guerrera.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2131891482084675802",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel participó junto a Juan José Bahillo del encuentro de equipos técnicos del PJ en Villaguay.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
   {
    "url": "https://x.com/DiegoGiuliano/status/2131807543978496366",
    "autor": "@DiegoGiuliano",
@@ -571,6 +568,14 @@
    "vigente_desde": "2026-12-12T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "url": "https://twitter.com/ProgresaLatam/status/2131777180115829101",
+   "autor": "@ProgresaLatam",
+   "nota": "Progresa Latam difundió el mensaje de Sergio Massa al encuentro del Grupo de Puebla.",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
   },
   {
    "url": "https://x.com/SebasGalmarini/status/2131739129310552299",
@@ -587,41 +592,20 @@
    "vigente_desde": "2026-12-12T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T14:08-03:00"
-  },
-  {
-   "url": "https://x.com/RubenEslaiman/status/2131505574915293626",
-   "autor": "@RubenEslaiman",
-   "nota": "La Comisión de Presupuesto e Impuestos de Diputados bonaerense aprobó los proyectos del Poder Ejecutivo para 2027.",
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "url": "https://x.com/RubenEslaiman/status/2131461320943813107",
-   "autor": "@RubenEslaiman",
-   "nota": "Sesión de la Comisión de Legislación General de Diputados bonaerense, que preside.",
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2131459475919769615",
-   "autor": "@MichelGuilleOK",
-   "nota": "Crítica a la venta de patrimonio del Estado.",
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2131445620485357886",
-   "autor": "@MichelGuilleOK",
-   "nota": "Mensaje sobre Memoria, Verdad y Justicia como pilar del pacto democrático de 1983.",
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "5YgIukEchSo",
+   "titulo": "VICTORIA DE MILEI? BANCO CENTRAL 📉📚/ charla con PIMPI COLOMBO y Felipe Romero 🇦🇷",
+   "canal": "Punto De Fuga",
+   "fecha_txt": "Transmitido hace 13 h",
+   "duracion": "1:04:47",
+   "url": "https://www.youtube.com/watch?v=5YgIukEchSo",
+   "vigente_desde": "2026-12-13T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-13T05:34-03:00"
+  },
   {
    "youtube": "3afbW4mXjXY",
    "titulo": "\"Al peronismo lo conduce el que gana las elecciones\" | Sebastián Galmarini en A las 7 AM",
@@ -676,22 +660,11 @@
    "vigente_desde": "2026-12-12T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T14:08-03:00"
-  },
-  {
-   "youtube": "0BrjWw4Tqfg",
-   "titulo": "Marina Salzmann, Diputada Nacional por la Provincia de Bs As  (UxP) Lunes otra Vez",
-   "canal": "Eco Medios",
-   "fecha_txt": "hace 28 min",
-   "duracion": "23:29",
-   "url": "https://www.youtube.com/watch?v=0BrjWw4Tqfg",
-   "vigente_desde": "2026-12-11T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-11T22:08-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 88,
-  "medios": 55,
+  "notas_analizadas": 97,
+  "medios": 61,
   "temas": 12
  }
 }
