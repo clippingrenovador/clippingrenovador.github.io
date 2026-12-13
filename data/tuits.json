@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-12T20:23-03:00",
- "total": 55,
+ "generado": "2026-12-12T21:29-03:00",
+ "total": 44,
  "tuits": [
   {
    "id": "2131574360238358686",
@@ -60,6 +60,11 @@
    "visto": "2026-12-12T18:32-03:00",
    "url": "https://twitter.com/GZamoraSDE/status/2131181131672224149",
    "citado_en": [
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
+    },
     {
      "medio": "El Tribuno Web",
      "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
@@ -686,149 +691,6 @@
      "medio": "elDiarioAR.com",
      "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
      "nota_id": "db4eba4f2947"
-    }
-   ]
-  },
-  {
-   "id": "2129319703361524074",
-   "usuario": "FilmusDaniel",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/FilmusDaniel/status/2129319703361524074",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129339114474324133",
-   "usuario": "Kicillofok",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/Kicillofok/status/2129339114474324133",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129355518883832056",
-   "usuario": "alferdez",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/alferdez/status/2129355518883832056",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129340310945746999",
-   "usuario": "trottanico",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/trottanico/status/2129340310945746999",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129322741711163431",
-   "usuario": "norabar",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/norabar/status/2129322741711163431",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129340755982299501",
-   "usuario": "nkreplak",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/nkreplak/status/2129340755982299501",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129327723952722413",
-   "usuario": "LicDanielArroyo",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/LicDanielArroyo/status/2129327723952722413",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129328523424735299",
-   "usuario": "unlp",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/unlp/status/2129328523424735299",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129334280157348170",
-   "usuario": "ceciliamoreauok",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/ceciliamoreauok/status/2129334280157348170",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129334340903752099",
-   "usuario": "RossiAgustinOk",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/RossiAgustinOk/status/2129334340903752099",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
-    }
-   ]
-  },
-  {
-   "id": "2129336425946423641",
-   "usuario": "CrisAlvarezRod",
-   "visto": "2026-12-05T21:02-03:00",
-   "url": "https://twitter.com/CrisAlvarezRod/status/2129336425946423641",
-   "citado_en": [
-    {
-     "medio": "Página|12",
-     "titulo": "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza",
-     "nota_id": "ee8e6bdf421f"
     }
    ]
   }
