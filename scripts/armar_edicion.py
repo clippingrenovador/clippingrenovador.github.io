@@ -244,7 +244,8 @@ def armar_semanal(cur, temas, redes, entrevistas, notas, ahora, claves=None):
     sid = hasta.strftime("%Y-%m-%d")
     semana = {
         "id": sid, "generado": ahora.isoformat(timespec="minutes"),
-        "titulo_semana": f"Semana del {desde.day} de {MESES[desde.month - 1]} al {hasta.day} de {MESES[hasta.month - 1]}",
+        "titulo_semana": (f"Semana del {desde.day} al {hasta.day} de {MESES[hasta.month - 1]}" if desde.month == hasta.month
+                          else f"Semana del {desde.day} de {MESES[desde.month - 1]} al {hasta.day} de {MESES[hasta.month - 1]}"),
         "rango_dias": rango, "rango_mes": mes if desde.month == hasta.month else "",
         "claves": claves if claves is not None else cur.get("claves", []), "temas": temas, "redes": redes, "entrevistas": entrevistas,
         "metricas": {"notas_analizadas": len(en_semana), "medios": len({n["medio"] for n in en_semana}),

@@ -1,6 +1,6 @@
 {
  "id": "2026-12-13-14",
- "generado": "2026-12-13T13:39-03:00",
+ "generado": "2026-12-13T17:19-03:00",
  "hora": "14",
  "claves": [
   {
@@ -163,7 +163,7 @@
     }
    ],
    "cantidad_notas": 19,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T21:34-03:00"
   },
@@ -209,9 +209,9 @@
     }
    ],
    "cantidad_notas": 5,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-13T13:39-03:00"
+   "sumado": "2026-12-13T17:19-03:00"
   },
   {
    "id": "ituzaingo-acuerdo-fr",
@@ -230,9 +230,9 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-13T13:39-03:00"
+   "sumado": "2026-12-13T17:19-03:00"
   },
   {
    "id": "reeleccion-indefinida-intendentes",
@@ -296,7 +296,7 @@
     }
    ],
    "cantidad_notas": 9,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-09T21:34-03:00"
   },
@@ -364,7 +364,7 @@
     }
    ],
    "cantidad_notas": 9,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T21:34-03:00"
   },
@@ -427,7 +427,7 @@
     }
    ],
    "cantidad_notas": 8,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T06:09-03:00"
   },
@@ -459,7 +459,7 @@
    ],
    "otras": [],
    "cantidad_notas": 2,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-12T21:34-03:00"
   },
@@ -482,9 +482,9 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-13T13:39-03:00"
+   "sumado": "2026-12-13T17:19-03:00"
   },
   {
    "id": "paso-interna-peronismo",
@@ -620,9 +620,9 @@
    "url": "https://x.com/MichelGuilleOK/status/2132085669312798787",
    "autor": "@MichelGuilleOK",
    "nota": "Guillermo Michel advierte sobre el impacto de la tensión con Brasil en el comercio de trigo.",
-   "vigente_desde": "2026-12-13T13:39-03:00",
+   "vigente_desde": "2026-12-13T17:19-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-13T13:39-03:00"
+   "sumado": "2026-12-13T17:19-03:00"
   },
   {
    "url": "https://x.com/felipemromeroo/status/2131933472126312730",
@@ -655,22 +655,6 @@
    "vigente_desde": "2026-12-13T05:34-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-13T05:34-03:00"
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2131739129310552299",
-   "autor": "@SebasGalmarini",
-   "nota": "Sebastián Galmarini sobre la caída de la imagen de Milei en Neuquén.",
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-12T14:08-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2131734780865642712",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel, a tres años del gobierno de Milei: salud y educación públicas.",
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-12T14:08-03:00"
   }
  ],
  "entrevistas": [
@@ -717,33 +701,11 @@
    "vigente_desde": "2026-12-12T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "youtube": "RcG49-4_uXE",
-   "titulo": "Diego Giuliano: En Santa Fe Embanderan Las Ideas De Alfonsín, Y Aplican Las De Milei",
-   "canal": "Huber PNM",
-   "fecha_txt": "hace 1 h",
-   "duracion": "31:45",
-   "url": "https://www.youtube.com/watch?v=RcG49-4_uXE",
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-12T14:08-03:00"
-  },
-  {
-   "youtube": "OvgRdwVNFrA",
-   "titulo": "EL GOBIERNO CONTRA LA UCA POR LA POBREZA | MARINA SALZMANN EN \"PROMESA DE CAMPAÑA\"",
-   "canal": "Laca Stream",
-   "fecha_txt": "Transmitido hace 49 min",
-   "duracion": "1:59:30",
-   "url": "https://www.youtube.com/watch?v=OvgRdwVNFrA",
-   "vigente_desde": "2026-12-12T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-12T14:08-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 90,
-  "medios": 63,
+  "notas_analizadas": 98,
+  "medios": 68,
   "temas": 12
  }
 }
