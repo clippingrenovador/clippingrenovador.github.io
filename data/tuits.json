@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-12T21:29-03:00",
- "total": 44,
+ "generado": "2026-12-13T00:08-03:00",
+ "total": 46,
  "tuits": [
+  {
+   "id": "2128483681190686870",
+   "usuario": "ProgresaLatam",
+   "visto": "2026-12-13T00:08-03:00",
+   "url": "https://twitter.com/ProgresaLatam/status/2128483681190686870",
+   "citado_en": [
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
+    }
+   ]
+  },
+  {
+   "id": "2131158542719627564",
+   "usuario": "alferdez",
+   "visto": "2026-12-13T00:08-03:00",
+   "url": "https://twitter.com/alferdez/status/2131158542719627564",
+   "citado_en": [
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
+    }
+   ]
+  },
   {
    "id": "2131574360238358686",
    "usuario": "LHDA16",
@@ -60,6 +86,11 @@
    "visto": "2026-12-12T18:32-03:00",
    "url": "https://twitter.com/GZamoraSDE/status/2131181131672224149",
    "citado_en": [
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
+    },
     {
      "medio": "El Tribuno Web",
      "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
