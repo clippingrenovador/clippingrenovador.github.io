@@ -1,13 +1,31 @@
 {
- "generado": "2026-12-13T00:08-03:00",
+ "generado": "2026-12-13T02:24-03:00",
  "total": 46,
  "tuits": [
+  {
+   "id": "2131178110175621176",
+   "usuario": "LLibertadAvanza",
+   "visto": "2026-12-13T02:24-03:00",
+   "url": "https://twitter.com/LLibertadAvanza/status/2131178110175621176",
+   "citado_en": [
+    {
+     "medio": "C5N",
+     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
+     "nota_id": "45f418ca1001"
+    }
+   ]
+  },
   {
    "id": "2128483681190686870",
    "usuario": "ProgresaLatam",
    "visto": "2026-12-13T00:08-03:00",
    "url": "https://twitter.com/ProgresaLatam/status/2128483681190686870",
    "citado_en": [
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
+    },
     {
      "medio": "El Observador España",
      "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
@@ -21,6 +39,11 @@
    "visto": "2026-12-13T00:08-03:00",
    "url": "https://twitter.com/alferdez/status/2131158542719627564",
    "citado_en": [
+    {
+     "medio": "El Observador España",
+     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
+     "nota_id": "8116e67c7a4d"
+    },
     {
      "medio": "El Observador España",
      "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
@@ -105,6 +128,16 @@
      "medio": "El Tribuno Web",
      "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
      "nota_id": "bd56f79eb682"
+    },
+    {
+     "medio": "C5N",
+     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
+     "nota_id": "45f418ca1001"
+    },
+    {
+     "medio": "El Tribuno Web",
+     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
+     "nota_id": "bd56f79eb682"
     }
    ]
   },
@@ -118,6 +151,11 @@
      "medio": "La Tecla Mar del Plata",
      "titulo": "Kicillof, en modo candidato: el MDF acelera su armado para 2027",
      "nota_id": "0aeb7721fbf2"
+    },
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Sin PASO, el peronismo organiza una interna que nadie quiere",
+     "nota_id": "baf1e3d4ae26"
     }
    ]
   },
@@ -709,19 +747,6 @@
      "medio": "Letra P",
      "titulo": "Las PASO, salvadoras del peronismo",
      "nota_id": "67e0d7897ee8"
-    }
-   ]
-  },
-  {
-   "id": "2128603254053335246",
-   "usuario": "X",
-   "visto": "2026-12-06T01:24-03:00",
-   "url": "https://twitter.com/X/status/2128603254053335246",
-   "citado_en": [
-    {
-     "medio": "elDiarioAR.com",
-     "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
-     "nota_id": "db4eba4f2947"
     }
    ]
   }

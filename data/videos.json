@@ -1,8 +1,18 @@
 {
- "generado": "2026-12-13T00:06-03:00",
- "total": 123,
+ "generado": "2026-12-13T02:22-03:00",
+ "total": 122,
  "errores": [],
  "videos": [
+  {
+   "id": "3cqxpbV-mcM",
+   "titulo": "Majul paseó a Massa con los datos | «¿Terminó con los datos?» «No»",
+   "canal": "VivaPerdon",
+   "publicado": "hace 7 h",
+   "duracion": "0:55",
+   "busqueda": "Sergio Massa",
+   "url": "https://www.youtube.com/watch?v=3cqxpbV-mcM",
+   "visto": "2026-12-13T02:22-03:00"
+  },
   {
    "id": "-thlQtyjfig",
    "titulo": "¿El sueldo es ganancia? Massa, Milei y lo que nadie dice",
@@ -1212,26 +1222,6 @@
    "busqueda": "Sergio Massa",
    "url": "https://www.youtube.com/watch?v=Dti2GHwRwcE",
    "visto": "2026-12-06T06:13-03:00"
-  },
-  {
-   "id": "_VLw4bh_GdE",
-   "titulo": "DESCANSA",
-   "canal": "FELIPE RAFAEL RAMOS ROMERO",
-   "publicado": "hace 24 min",
-   "duracion": "4:20",
-   "busqueda": "Felipe Romero",
-   "url": "https://www.youtube.com/watch?v=_VLw4bh_GdE",
-   "visto": "2026-12-06T01:22-03:00"
-  },
-  {
-   "id": "VH668QEMSX8",
-   "titulo": "Sergio Massa: \"Con PASO, o sin PASO, el Peronismo va a estar unido para ganarle a Milei\" - LS",
-   "canal": "ls clipping",
-   "publicado": "hace 43 min",
-   "duracion": "0:28",
-   "busqueda": "Sergio Massa",
-   "url": "https://www.youtube.com/watch?v=VH668QEMSX8",
-   "visto": "2026-12-06T00:13-03:00"
   }
  ]
 }
