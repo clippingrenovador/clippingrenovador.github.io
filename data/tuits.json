@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-13T14:31-03:00",
- "total": 42,
+ "generado": "2026-12-13T16:39-03:00",
+ "total": 43,
  "tuits": [
+  {
+   "id": "2132150460958052538",
+   "usuario": "ProgresaLatam",
+   "visto": "2026-12-13T16:39-03:00",
+   "url": "https://twitter.com/ProgresaLatam/status/2132150460958052538",
+   "citado_en": [
+    {
+     "medio": "Ambito",
+     "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
+     "nota_id": "6ce688f7aa8b"
+    }
+   ]
+  },
   {
    "id": "2131178110175621176",
    "usuario": "LLibertadAvanza",
@@ -132,6 +145,11 @@
      "medio": "El Intransigente",
      "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
      "nota_id": "4688f782a050"
+    },
+    {
+     "medio": "Ambito",
+     "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
+     "nota_id": "6ce688f7aa8b"
     }
    ]
   },
