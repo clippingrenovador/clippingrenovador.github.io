@@ -1,57 +1,49 @@
 {
- "id": "2026-12-13-06",
- "generado": "2026-12-13T05:34-03:00",
- "hora": "06",
+ "id": "2026-12-13-14",
+ "generado": "2026-12-13T13:39-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó sus reclamos por el aumento de los costos.",
+   "texto": "Sergio Massa recibió en Chacabuco los reclamos de productores agropecuarios por la caída de la rentabilidad y, según Infocielo, habló de construir una alternativa para 2027.",
    "fuentes": [
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/"
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/massa-escucho-los-reclamos-del-campo-en-chacabuco-y-hablo-de-construir-una-alternativa-para-2027"
     },
     {
-     "medio": "Agencia Noticias Argentinas",
-     "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8"
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/sergio-massa-reunio-productores-agropecuarios-le-advirtieron-cada-campana-reduce-rentabilidad-20261213114522"
     }
    ]
   },
   {
-   "texto": "Sergio Massa envió al encuentro del Grupo de Puebla un mensaje realizado con inteligencia artificial para advertir sobre la manipulación digital y las campañas falsas.",
+   "texto": "Clarín publicó una nueva encuesta que midió escenarios de primera vuelta y de balotaje entre Javier Milei, Patricia Bullrich, Sergio Massa y Axel Kicillof.",
    "fuentes": [
     {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/"
-    },
-    {
-     "medio": "Radio y Televisión Riojana",
-     "url": "https://radioytelevisionriojana.com.ar/articulo/sergio-massa-alerto-sobre-la-manipulacion-digital-y-los-riesgos-para-la-democracia-en-un-mensaje-al-grupo-de-puebla.php"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html"
     }
    ]
   },
   {
-   "texto": "Según Infobae, el gobernador Axel Kicillof se encamina a obtener dos leyes clave en la Legislatura bonaerense, mientras continúa la discusión por la reelección de los intendentes.",
+   "texto": "Según Primer Plano Online, el Frente Renovador y el kirchnerismo avanzan en un acuerdo para presentar una opción electoral en Ituzaingó.",
    "fuentes": [
     {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/"
-    },
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/reeleccion-intendentes-condiciones-kirchnerismo-freno-massismo-rechazo-oposicion-aof3b4W6s6Lu"
+     "medio": "Primer Plano Online",
+     "url": "https://primerplanoonline.com.ar/el-massismo-y-el-kirchnerismo-avanzan-en-un-acuerdo-para-presentar-opcion-electoral-en-ituzaingo/"
     }
    ]
   },
   {
-   "texto": "El Gobierno nacional llevará al Congreso la suspensión de las PASO. elDiarioAR analizó que, sin primarias, el peronismo debe organizar una interna para definir candidaturas.",
+   "texto": "La ONG Compromiso con Tigre, de Malena Galmarini, cerró el año con más de 5.000 vecinos capacitados.",
    "fuentes": [
     {
-     "medio": "PalpaláInforma",
-     "url": "https://palpalainforma.com/milei-congreso-suspension-paso-ley-malvinas-presupuesto-2027-acuerdo-estados-unidos-reeleccion/"
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/5-000-vecinos-capacitados-largo-2026-ong-malena-galmarini-celebro-cierre-ano-historico-20261213121405"
     },
     {
-     "medio": "elDiarioAR.com",
-     "url": "https://www.eldiarioar.com/politica/paso-peronismo-organiza-interna-nadie-quiere_1_13731478.html"
+     "medio": "infocronos.com.ar",
+     "url": "https://infocronos.com.ar/nota/59331/con-mas-de-5-000-vecinos-capacitados-la-ong-de-malena-galmarini-celebro-un-cierre-de-ano-historico/"
     }
    ]
   }
@@ -60,12 +52,19 @@
   {
    "id": "massa-chacabuco-productores",
    "titulo": "Massa se reunió con productores rurales en Chacabuco",
-   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense y escuchó reclamos por el aumento de los costos del sector. Clarín describió la reunión como una actividad en tono electoral, y medios de distintas provincias replicaron la recorrida.",
+   "resumen": "Sergio Massa mantuvo un encuentro con productores rurales en Chacabuco, que le plantearon el aumento de los costos y le advirtieron que en cada campaña se reduce la rentabilidad, según El Destape. Infocielo informó que Massa habló de construir una alternativa para 2027, y Clarín describió la reunión como una actividad en tono electoral.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Infocielo",
+     "titulo": "Massa escuchó los reclamos del campo en Chacabuco y habló de construir una alternativa para 2027",
+     "url": "https://www.infocielo.com/politica-y-economia/massa-escucho-los-reclamos-del-campo-en-chacabuco-y-hablo-de-construir-una-alternativa-para-2027",
+     "fecha": "2026-12-13T10:29-03:00",
+     "dominio": "infocielo.com"
+    },
     {
      "medio": "Infobae",
      "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
@@ -74,21 +73,49 @@
      "dominio": "infobae.com"
     },
     {
+     "medio": "El Destape",
+     "titulo": "Sergio Massa se reunió con productores agropecuarios y le advirtieron que en cada campaña se reduce la rentabilidad",
+     "url": "https://www.eldestapeweb.com/politica/sergio-massa-reunio-productores-agropecuarios-le-advirtieron-cada-campana-reduce-rentabilidad-20261213114522",
+     "fecha": "2026-12-13T11:49-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
      "medio": "Clarin.com",
-     "titulo": "En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia",
      "url": "https://www.clarin.com/politica/tono-electoral-sergio-massa-reunio-productores-rurales-provincia_0_nFoUNHrNtB.html",
-     "fecha": "2026-12-12T18:22-03:00",
      "dominio": "clarin.com"
     },
     {
      "medio": "El Cronista",
-     "titulo": "Massa se sentó con productores y conversaron sobre la realidad del sector",
      "url": "https://www.cronista.com/economia-politica/massa-se-sento-con-productores-y-conversaron-sobre-la-realidad-del-sector/",
-     "fecha": "2026-12-12T18:14-03:00",
      "dominio": "cronista.com"
-    }
-   ],
-   "otras": [
+    },
+    {
+     "medio": "Chacabuquero",
+     "url": "https://www.chacabuquero.com.ar/2026/12/se-supo-que-le-plantearon-massa-los.html",
+     "dominio": "chacabuquero.com.ar"
+    },
+    {
+     "medio": "Ecos Diarios Necochea",
+     "url": "https://elecos.com.ar/sergio-massa-analizo-la-situacion-del-sector-rural-junto-a-productores",
+     "dominio": "elecos.com.ar"
+    },
+    {
+     "medio": "dataene.com.ar",
+     "url": "https://dataene.com.ar/nota/17445/massa-se-reunio-en-chacabuco-con-productores-por-el-alza-de-costos",
+     "dominio": "dataene.com.ar"
+    },
+    {
+     "medio": "primeraplana.com.ar",
+     "url": "https://primeraplana.com.ar/94677-politica-massa-se-reunio-con-productores-y-escucho-los-reclamos-por-el-aumento-de-los-costos",
+     "dominio": "primeraplana.com.ar"
+    },
+    {
+     "medio": "Mendoza Today",
+     "url": "https://mendozatoday.com.ar/nacionales/en-modo-candidato-sergio-massa-se-reunio-con-productores-rurales-y-transportistas/",
+     "dominio": "mendozatoday.com.ar"
+    },
     {
      "medio": "Agencia Noticias Argentinas",
      "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
@@ -135,15 +162,82 @@
      "dominio": "zonanortediario.com.ar"
     }
    ],
-   "cantidad_notas": 12,
-   "vigente_desde": "2026-12-13T05:34-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 19,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "encuesta-clarin-balotaje",
+   "titulo": "Nueva encuesta presidencial: Massa, entre los medidos en primera vuelta y balotaje",
+   "resumen": "Clarín difundió una encuesta que midió escenarios de primera vuelta y de balotaje entre Javier Milei, Patricia Bullrich, Sergio Massa y Axel Kicillof. Según Radio Cataratas e Impacto Castex, Milei lidera la primera vuelta y Kicillof lo supera en un eventual balotaje. Perfil señaló señales favorables y un alto nivel de rechazo en el camino de Milei a la reelección.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Nueva encuesta electoral: midieron para primera vuelta y balotaje a Milei vs. Bullrich vs. Massa vs. Kicillof",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
+     "fecha": "2026-12-13T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Encuesta: aparecen señales favorables pero también un alto nivel de rechazo en el camino de Milei a la reelección",
+     "url": "https://www.perfil.com/politica/encuesta-buenas-perspectivas-pero-tambien-rechazo-para-la-reeleccion-de-milei-aBAwR4u0v5Tz",
+     "fecha": "2026-12-13T09:25-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/431122/elecciones-presidenciales-nueva-encuesta-midio-la-intencion-de-voto-y-tres-posibles-escenarios-de-balotaje.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Radio Cataratas",
+     "url": "https://radiocataratas.com/2026/12/13/milei-lidera-en-primera-vuelta-pero-kicillof-lo-supera-en-un-eventual-balotaje/",
+     "dominio": "radiocataratas.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22043/encuesta-milei-lidera-la-primera-vuelta-pero-cae-ante-kicillof",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T13:39-03:00"
+  },
+  {
+   "id": "ituzaingo-acuerdo-fr",
+   "titulo": "Ituzaingó: el Frente Renovador y el kirchnerismo avanzan hacia una opción electoral común",
+   "resumen": "Según Primer Plano Online, el Frente Renovador y el kirchnerismo avanzan en un acuerdo para presentar una opción electoral en Ituzaingó.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Primer Plano Online",
+     "titulo": "El massismo y el kirchnerismo avanzan en un acuerdo para presentar opción electoral en Ituzaingó",
+     "url": "https://primerplanoonline.com.ar/el-massismo-y-el-kirchnerismo-avanzan-en-un-acuerdo-para-presentar-opcion-electoral-en-ituzaingo/",
+     "fecha": "2026-12-13T08:17-03:00",
+     "dominio": "primerplanoonline.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T13:39-03:00"
   },
   {
    "id": "reeleccion-indefinida-intendentes",
    "titulo": "Reelección indefinida de intendentes: La Cámpora respalda con condiciones y el FR sostiene su rechazo",
-   "resumen": "Según Infobae, el gobernador Axel Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes. La Cámpora salió a apoyar las reelecciones indefinidas con condiciones, y Perfil repasó el freno del Frente Renovador y el rechazo de la oposición. El Día lo presentó como otro intento por la re-reelección.",
+   "resumen": "Según Infobae, el gobernador Axel Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes. La Cámpora salió a apoyar las reelecciones indefinidas con condiciones, y Perfil repasó el freno del Frente Renovador y el rechazo de la oposición. La Tecla analizó la discusión en la Legislatura entre la caja, el poder y las reelecciones.",
    "tono": "mixto",
    "dirigentes": [],
    "principales": [
@@ -162,14 +256,19 @@
      "dominio": "perfil.com"
     },
     {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "La Campora salió a apoyar las reelecciones indefinidas, pero le impone condiciones a Kicillof",
-     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
-     "fecha": "2026-12-12T18:40-03:00",
-     "dominio": "diputadosbsas.com.ar"
+     "medio": "La Tecla",
+     "titulo": "Legislatura: entre la caja, el poder y las reelecciones",
+     "url": "https://www.latecla.info/171815-legislatura-entre-la-caja-el-poder-y-las-reelecciones",
+     "fecha": "2026-12-13T09:00-03:00",
+     "dominio": "latecla.info"
     }
    ],
    "otras": [
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
+     "dominio": "diputadosbsas.com.ar"
+    },
     {
      "medio": "Diario El Día de La Plata",
      "url": "https://www.eldia.com/politica-y-economia/otro-intento-por-la-re-re-de-intendentes-politica-y-economia_1797139163",
@@ -186,11 +285,6 @@
      "dominio": "infoban.com.ar"
     },
     {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/la-campora-apoyo-reelecciones-indefinidas/",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
      "medio": "Perfil",
      "url": "https://www.perfil.com/politica/reelecciones-indefinidas-kicillof-busca-votos-dentro-y-fuera-del-pj-aA0Fu9a4xwgg",
      "dominio": "perfil.com"
@@ -202,14 +296,14 @@
     }
    ],
    "cantidad_notas": 9,
-   "vigente_desde": "2026-12-13T05:34-03:00",
-   "desde_hora": "06",
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-09T21:34-03:00"
   },
   {
    "id": "cristina-onu-firmas",
    "titulo": "Reclamo ante la ONU por Cristina Kirchner: Clarín señaló que Massa y Kicillof no firmaron",
-   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y Cuestión Entrerriana habló de respaldo y fisuras.",
+   "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y LA17 replicó que ambos quedaron fuera de la carta regional.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -217,7 +311,7 @@
    "principales": [
     {
      "medio": "Clarin.com",
-     "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
+     "titulo": "Diputados y dirigentes latinoamericanos apoyan con una carta el reclamo de Cristina Kirchner a la ONU: por qué no firmaron Kicillof, ni Massa",
      "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
      "fecha": "2026-12-12T18:37-03:00",
      "dominio": "clarin.com"
@@ -228,6 +322,13 @@
      "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/",
      "fecha": "2026-12-12T12:32-03:00",
      "dominio": "infobae.com"
+    },
+    {
+     "medio": "LA17",
+     "titulo": "Kicillof y Massa quedaron fuera de la carta regional que respalda a Cristina Kirchner ante la ONU",
+     "url": "https://lu17.com/contenido/161557/kicillof-y-massa-quedaron-fuera-de-la-carta-regional-que-respalda-a-cristina-kirchner-ante-la-onu",
+     "fecha": "2026-12-13T12:15-03:00",
+     "dominio": "lu17.com"
     }
    ],
    "otras": [
@@ -262,10 +363,128 @@
      "dominio": "sitioandino.com.ar"
     }
    ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-13T05:34-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "malena-galmarini-compromiso-tigre",
+   "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
+   "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre. Según El Destape e infocronos, la ONG capacitó a más de 5.000 vecinos a lo largo de 2026.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "Con más de 5.000 vecinos capacitados a lo largo del 2026, la ONG de Malena Galmarini celebró un cierre de año histórico",
+     "url": "https://www.eldestapeweb.com/politica/5-000-vecinos-capacitados-largo-2026-ong-malena-galmarini-celebro-cierre-ano-historico-20261213121405",
+     "fecha": "2026-12-13T12:21-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de Compromiso con Tigre",
+     "url": "https://www.infoban.com.ar/12/12/2026/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-compromiso-con-tigre/",
+     "fecha": "2026-12-12T20:11-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Data Diario",
+     "titulo": "Malena Galmarini encabezó una entrega de más de 2.000 diplomas en Tigre y destacó el trabajo de su ONG",
+     "url": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
+     "fecha": "2026-12-12T18:01-03:00",
+     "dominio": "datadiario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "infocronos.com.ar",
+     "url": "https://infocronos.com.ar/nota/59331/con-mas-de-5-000-vecinos-capacitados-la-ong-de-malena-galmarini-celebro-un-cierre-de-ano-historico/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Que Pasa Web",
+     "url": "https://www.quepasaweb.com.ar/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-capacitaciones-laborales-a-vecinos-de-tigre-szn1/",
+     "dominio": "quepasaweb.com.ar"
+    },
+    {
+     "medio": "Alternativa en Papel",
+     "url": "https://alternativaenpapel.com.ar/2026/12/12/compromiso-con-tigre-cerro-el-ano-con-mas-de-5-000-vecinos-capacitados/",
+     "dominio": "alternativaenpapel.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "andreotti-guerrera-formula",
+   "titulo": "LPO: Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
+   "resumen": "Según La Política Online, Sergio Massa empuja una fórmula integrada por el intendente de San Fernando, Juan Andreotti, y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, para la provincia de Buenos Aires. La Tecla repasó los cinco candidatos que aspiran a suceder a Axel Kicillof.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan Andreotti",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
+     "url": "https://www.lapoliticaonline.com/provincia/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/",
+     "fecha": "2026-12-12T19:29-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "La Tecla",
+     "titulo": "Todos quieren el sillón de Kicillof: cinco candidatos para un solo lugar",
+     "url": "https://www.latecla.info/171814-todos-quieren-el-sillon-de-kicillof-cinco-candidatos-para-un-solo-lugar",
+     "fecha": "2026-12-13T08:55-03:00",
+     "dominio": "latecla.info"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "michel-pedidosya",
+   "titulo": "Guillermo Michel respondió al CEO de PedidosYa por la \"reforma laboral de facto\"",
+   "resumen": "El CEO de PedidosYa habló de una \"reforma laboral de facto\" y Guillermo Michel le respondió en redes, según Elentrerios.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Elentrerios",
+     "titulo": "CEO de “Pedidos Ya” habló de una “reforma laboral de facto” y Michel lo trató de “salame”",
+     "url": "https://www.elentrerios.com/actualidad/ceo-de-pedidos-ya-hablo-de-una-reforma-laboral-de-facto-y-michel-lo-trato-de-salame.htm",
+     "fecha": "2026-12-12T17:54-03:00",
+     "dominio": "elentrerios.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T13:39-03:00"
   },
   {
    "id": "paso-interna-peronismo",
@@ -365,84 +584,6 @@
    "sumado": "2026-12-12T21:34-03:00"
   },
   {
-   "id": "andreotti-guerrera-formula",
-   "titulo": "LPO: Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
-   "resumen": "Según La Política Online, Sergio Massa empuja una fórmula integrada por el intendente de San Fernando, Juan Andreotti, y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, para la provincia de Buenos Aires.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa",
-    "Juan Andreotti",
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    {
-     "medio": "La Política Online",
-     "titulo": "Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
-     "url": "https://www.lapoliticaonline.com/provincia/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/",
-     "fecha": "2026-12-12T19:29-03:00",
-     "dominio": "lapoliticaonline.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "id": "malena-galmarini-compromiso-tigre",
-   "titulo": "Malena Galmarini entregó más de 2.000 diplomas de Compromiso con Tigre",
-   "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, donde afirmó que \"lo que no nos pueden robar es la alegría\". Según Alternativa en Papel, el programa capacitó a más de 5.000 vecinos en el año.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "InfoBAN",
-     "titulo": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de Compromiso con Tigre",
-     "url": "https://www.infoban.com.ar/12/12/2026/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-compromiso-con-tigre/",
-     "fecha": "2026-12-12T20:11-03:00",
-     "dominio": "infoban.com.ar"
-    },
-    {
-     "medio": "Data Diario",
-     "titulo": "Una multitudinaria jornada en Tigre: Malena Galmarini entregó más de 2.000 diplomas",
-     "url": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
-     "fecha": "2026-12-12T18:01-03:00",
-     "dominio": "datadiario.com"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
-     "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/",
-     "fecha": "2026-12-11T22:12-03:00",
-     "dominio": "zonanortediario.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Que Pasa Web",
-     "url": "https://www.quepasaweb.com.ar/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-capacitaciones-laborales-a-vecinos-de-tigre-szn1/",
-     "dominio": "quepasaweb.com.ar"
-    },
-    {
-     "medio": "Alternativa en Papel",
-     "url": "https://alternativaenpapel.com.ar/2026/12/12/compromiso-con-tigre-cerro-el-ano-con-mas-de-5-000-vecinos-capacitados/",
-     "dominio": "alternativaenpapel.com.ar"
-    },
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
-     "dominio": "infoban.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T06:09-03:00"
-  },
-  {
    "id": "sebastian-galmarini-massa-candidato",
    "titulo": "Sebastián Galmarini: Massa \"es el mejor candidato\" y críticas a Karina Milei",
    "resumen": "Según Letra P, Sebastián Galmarini afirmó que Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei. El Intransigente informó que Galmarini cuestionó a Karina Milei por el crecimiento de La Libertad Avanza en Neuquén y lo calificó de \"todo falso\".",
@@ -472,79 +613,17 @@
    "vigente_desde": "2026-12-12T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-12T06:09-03:00"
-  },
-  {
-   "id": "katia-blanc-massa-chaco",
-   "titulo": "Katia Blanc y Massa llamaron a \"unir a los sectores y escuchar más\"",
-   "resumen": "Según Diario Norte, Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Katia Blanc",
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Norte",
-     "titulo": "Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\"",
-     "url": "https://www.diarionorte.com/338205-katia-blanc-y-sergio-massa-llamaron-a-unir-a-los-sectores-y-escuchar-mas",
-     "fecha": "2026-12-12T13:35-03:00",
-     "dominio": "diarionorte.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "id": "cgt-candidatos-2027",
-   "titulo": "La CGT mira a Kicillof, Massa, Gebel y Uñac para 2027",
-   "resumen": "Según La Postal de Mar del Plata, la CGT mueve sus fichas para 2027 y entre los candidatos que mira el poder sindical figuran Axel Kicillof, Sergio Massa, Dante Gebel y Sergio Uñac.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Postal de Mar del Plata",
-     "titulo": "La CGT mueve sus fichas para 2027: Kicillof, Massa, Dante Gebel y Uñac, entre los candidatos que mira el poder sindical",
-     "url": "https://lapostaldemardelplata.com/La-CGT-mueve-sus-fichas-para-2027-Kicillof-Massa-Dante-Gebel-y-Unac-entre-los-candidatos-que-mira-el-poder-sindical-12849",
-     "fecha": "2026-12-12T15:53-03:00",
-     "dominio": "lapostaldemardelplata.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T21:34-03:00"
-  },
-  {
-   "id": "tribuna-rial-kirchnerismo",
-   "titulo": "Tribuna de Periodistas recordó el video de Massa con Jorge Rial sobre el kirchnerismo",
-   "resumen": "Tribuna de Periodistas difundió un video en el que Sergio Massa le aseguraba a Jorge Rial que el kirchnerismo \"era una etapa superada\".",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Tribuna de Periodistas",
-     "titulo": "Video: el día que Sergio Massa le juró a Jorge Rial que el kirchnerismo “era una etapa superada”",
-     "url": "https://periodicotribuna.com.ar/video-el-dia-que-sergio-massa-le-juro-a-jorge-rial-que-el-kirchnerismo-era-una-etapa-superada/",
-     "fecha": "2026-12-12T16:00-03:00",
-     "dominio": "periodicotribuna.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-12T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-12T21:34-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132085669312798787",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel advierte sobre el impacto de la tensión con Brasil en el comercio de trigo.",
+   "vigente_desde": "2026-12-13T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T13:39-03:00"
+  },
   {
    "url": "https://x.com/felipemromeroo/status/2131933472126312730",
    "autor": "@felipemromeroo",
@@ -663,8 +742,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 97,
-  "medios": 61,
+  "notas_analizadas": 90,
+  "medios": 63,
   "temas": 12
  }
 }
