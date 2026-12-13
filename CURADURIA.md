@@ -64,9 +64,9 @@ Además de Massa y los dirigentes que aparecen en el material, seguir a **Felipe
 - No tocar `index.html`, los scripts ni el workflow.
 - Ser austero: leer los JSON con scripts cortos, sin abrir cada nota. Usar búsqueda web solo si un tema central no se entiende con los títulos.
 
-## Clipping Semanal (sábados)
+## Clipping Semanal (domingos)
 
-1. La semana son SIEMPRE los 7 días completos hacia atrás: de domingo a sábado (`desde` = sábado − 6 días, `hasta` = el sábado de la corrida). Nunca armar el semanal solo con lo del último día.
+1. El semanal sale los DOMINGOS y cubre SIEMPRE desde el domingo anterior hasta el domingo de la corrida, inclusive (`desde` = hoy − 7 días, `hasta` = hoy, domingo). Nunca armar el semanal solo con lo del último día.
    - Leer todas las ediciones de esos 7 días en `data/ediciones/` y todo lo que haya en `data/crudo.json`, `data/videos.json` y `data/tuits.json` (guardan 7 días).
    - Si faltan días (por ejemplo, la primera semana), completar con búsquedas web de esos días (Google Noticias, YouTube) antes de elegir. El resumen tiene que cubrir la semana entera.
 2. Escribir `data/semanal/curaduria.json` con el mismo formato que la diaria más `"desde": "AAAA-MM-DD"` y `"hasta": "AAAA-MM-DD"`.

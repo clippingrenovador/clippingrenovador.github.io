@@ -20,7 +20,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 CRUDO = RAIZ / "data" / "crudo.json"
-DIAS_GUARDADOS = 7
+DIAS_GUARDADOS = 10
 # Si existe este archivo, la corrida busca los ultimos 7 dias (relleno de semana) y lo borra.
 RELLENO = Path(__file__).resolve().parent.parent / "data" / "rellenar_semana"
 VENTANA = "7d" if RELLENO.exists() else "1d"
