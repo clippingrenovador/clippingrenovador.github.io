@@ -1,28 +1,63 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {"texto": "Sergio Massa se reunió en Chacabuco con productores rurales, que le plantearon reclamos por el aumento de los costos y la caída de la rentabilidad.", "fuentes": ["dda57fce86ef", "b8a59dce13eb"]},
-    {"texto": "Según Primera Página, Sergio Massa utilizó un clon generado con inteligencia artificial para mostrar ante el Grupo de Puebla cómo se fabrica una mentira electoral.", "fuentes": ["cbfca847c3c2", "3161fc110c2e"]},
-    {"texto": "Diario Hoy destacó que Sergio Massa continúa con un perfil alto, y la columna «Charlas de quincho» de Ámbito se refirió a él como «boina blanca».", "fuentes": ["28357d286172", "a790103d284d"]},
-    {"texto": "Bichos de Campo publicó una nota crítica de los planteos del diputado Guillermo Michel sobre el trigo, en la que sostiene que Canadá no representa un peligro para la producción argentina.", "fuentes": ["8d9de7f3e1a6"]}
+    {"texto": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas, que le plantearon reclamos por la caída de la rentabilidad del sector.", "fuentes": ["c5811b2656c4", "3588aeb04893", "cc968056a973"]},
+    {"texto": "Según Diputados Bonaerenses, el exministro Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027.", "fuentes": ["de0c10a55a49", "3a0c33e14554"]},
+    {"texto": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el espacio evalúa usar las PASO bonaerenses para elegir candidato presidencial.", "fuentes": ["3b2911ee5bf3", "df951619cd0b"]},
+    {"texto": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús.", "fuentes": ["d429499cbbc9", "93f2579b4c1d"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-perfil-alto", "titulo": "Massa sostiene un perfil alto, según Diario Hoy y Ámbito", "resumen": "Diario Hoy publicó que Sergio Massa continúa con su perfil alto. La columna «Charlas de quincho» de Ámbito incluyó a Massa bajo el título «Sergio Massa boina blanca», junto a referencias a Javier Milei y Rolando Figueroa.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["28357d286172", "a790103d284d"], "otras": []},
-    {"id": "massa-ia-grupo-puebla", "titulo": "Grupo de Puebla: Massa advirtió sobre la manipulación con inteligencia artificial y coincidió con Kicillof", "resumen": "Sergio Massa usó un clon hecho con inteligencia artificial para mostrar cómo se fabrica una mentira electoral, según Primera Página. Perfil señaló que Massa y Axel Kicillof coincidieron en el evento del progresismo latinoamericano en medio de la interna del peronismo, y Ámbito informó que Ricardo Quintela fue el anfitrión y que hubo un pedido de libertad para Cristina Kirchner.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["cbfca847c3c2", "3161fc110c2e", "6ce688f7aa8b"], "otras": []},
-    {"id": "michel-trigo-canada", "titulo": "Bichos de Campo cuestionó a Guillermo Michel por sus advertencias sobre el trigo", "resumen": "Bichos de Campo publicó una nota crítica de Guillermo Michel en la que sostiene que Canadá no representa un peligro para el trigo argentino.", "tono": "negativo", "dirigentes": ["Guillermo Michel"], "principales": ["8d9de7f3e1a6"], "otras": []},
-    {"id": "malena-galmarini-compromiso-tigre", "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados", "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, según Noticias Argentinas. El Destape, infocronos y El Comercio Online informaron que la ONG capacitó a más de 5.000 vecinos a lo largo de 2026.", "tono": "positivo", "dirigentes": ["Malena Galmarini"], "principales": ["ed14cf62aa30", "9f2d642e01c4", "3359da076a16"], "otras": ["054698b5e6ea", "81ce27f4af29", "b5e395e828b3", "78802ee4f959", "a86a8543d4f2", "05d86fd278c8", "57f59e8847e7"]},
-    {"id": "andreotti-parque-carbonilla", "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando", "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio verde junto a las vías del Mitre, según el Municipio, Informe Norte y El Comercio Online.", "tono": "positivo", "dirigentes": ["Juan Andreotti"], "principales": ["1458f97c1164", "bf8c915fddc2"], "otras": ["06fe28b63a7f"]}
+    {"id": "massa-chacabuco-productores", "titulo": "Massa se reunió con productores rurales en Chacabuco",
+     "resumen": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas por la caída de la rentabilidad, según La Letra Chica y Diario Democracia. Portal El Toro informó que Massa advirtió sobre el deterioro de la rentabilidad del sector, y La Noticia Web repasó los reclamos al Gobierno y el armado hacia 2027.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["cc968056a973", "3588aeb04893", "e287dc5a2a85"], "otras": ["c839822bc194", "c5811b2656c4", "7a21b7560bfc", "ad171330e9ae"]},
+    {"id": "berni-massa-2027", "titulo": "Berni cuestionó a Kicillof y mencionó a Massa de cara a 2027",
+     "resumen": "Según Diputados Bonaerenses, Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027. Diario Popular informó que Berni acusó a Kicillof de intentar fabricar una pelea con Cristina Kirchner, y Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["de0c10a55a49", "3a0c33e14554"], "otras": ["b2e4b5d12f71", "fbd21a873c64", "ec84a8caefca", "c109daa4b60e"]},
+    {"id": "andreotti-guerrera-formula", "titulo": "Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
+     "resumen": "Según InfoPlatense e Identidad Correntina, Sergio Massa impulsa al intendente de San Fernando, Juan Andreotti, y al presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, como fórmula del Frente Renovador para la gobernación. Junín Digital y OesteBA destacaron que el nombre de Guerrera gana lugar en el tablero electoral bonaerense.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa", "Juan Andreotti", "Alexis Guerrera"],
+     "principales": ["804b23b6554e", "42f31c6aaf97"], "otras": []},
+    {"id": "paso-peronismo-2027", "titulo": "Suspensión de las PASO: el peronismo debate cómo definir candidaturas",
+     "resumen": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el peronismo evalúa usar las PASO bonaerenses para elegir candidato presidencial. Perfil analizó el desafío del peronismo.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["3b2911ee5bf3", "df951619cd0b"], "otras": ["a26b35f3f2b1"]},
+    {"id": "reeleccion-indefinida-intendentes", "titulo": "Reelección de intendentes y Legislatura: el FR, factor en la discusión bonaerense",
+     "resumen": "El Cronista describió la encrucijada de los intendentes bonaerenses para 2027, sin PASO y con la reelección en debate. Agencia NOVA sostuvo que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["2dc38cb944aa", "20c88a1ee816"], "otras": []},
+    {"id": "sebastian-galmarini-newsdigitales", "titulo": "Sebastián Galmarini habló del rol de Massa y de las chances de Milei",
+     "resumen": "NewsDigitales publicó declaraciones de Sebastián Galmarini sobre el rol de Sergio Massa, en las que sostuvo que «es muy difícil que Milei llegue a los 40 puntos».",
+     "tono": "positivo", "dirigentes": ["Sebastián Galmarini", "Sergio Massa"],
+     "principales": ["49ed161dfe81"], "otras": []},
+    {"id": "malena-galmarini-2027", "titulo": "Malena Galmarini, entre 2027 y la construcción territorial",
+     "resumen": "La Noticia Web publicó una nota sobre Malena Galmarini, el desafío de 2027 y la construcción territorial, con su frase «Hay que darle a la gente seguridad».",
+     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
+     "principales": ["f85307d547b1"], "otras": []},
+    {"id": "san-isidro-tasas", "titulo": "San Isidro: el Frente Renovador rechazó el aumento de tasas de Lanús",
+     "resumen": "Según Zona Norte Diario, el Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús. Redacción Norte informó que se cuestionan los seis aumentos de tasas previstos para 2027 y se reclama una reducción del gasto político.",
+     "tono": "positivo", "dirigentes": [],
+     "principales": ["d429499cbbc9", "93f2579b4c1d"], "otras": []},
+    {"id": "encuesta-clarin-balotaje", "titulo": "Nuevas encuestas presidenciales: Massa, entre los medidos rumbo a 2027",
+     "resumen": "Perfil publicó cuánto miden Javier Milei, Axel Kicillof, Sergio Massa y Patricia Bullrich rumbo a la Presidencia. Según La Nueva Comuna y PalpaláInforma, Milei lidera en primera vuelta y Kicillof lo supera en un eventual balotaje; PalpaláInforma agregó que casi la mitad del país califica al Gobierno con un 1.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["68e681a805cc", "9b23609abf1c"], "otras": ["c320432c31f5"]},
+    {"id": "andreotti-parque-carbonilla", "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando",
+     "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio público junto a las vías del tren Mitre, según El Conurbano y Que Pasa Web.",
+     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
+     "principales": ["529767860293", "132447851ed2"], "otras": []},
+    {"id": "malena-galmarini-compromiso-tigre", "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
+     "resumen": "La Noticia Web e Impacto Castex informaron que Compromiso con Tigre, la ONG fundada por Malena Galmarini, capacitó a más de 5.000 vecinos durante 2026.",
+     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
+     "principales": ["2549df07a987", "99d0a6ea1681"], "otras": []}
   ],
   "redes": [
-    {"url": "https://x.com/SebasGalmarini/status/2132165169660989885", "autor": "@SebasGalmarini"},
-    {"url": "https://x.com/RubenEslaiman/status/2131505574915293626", "autor": "@RubenEslaiman"},
-    {"url": "https://x.com/DiegoGiuliano/status/2131393805915967775", "autor": "@DiegoGiuliano"}
+    {"url": "https://x.com/FrenteRenovador/status/2132488493737628131", "autor": "@FrenteRenovador", "nota": "Sobre la reunión con productores en Chacabuco."},
+    {"url": "https://x.com/marinadorotea/status/2132490460409323657", "autor": "@marinadorotea", "nota": ""}
   ],
   "entrevistas": [
-    {"video_id": "3xKtMnWhecc"},
-    {"video_id": "9KESVvHKnnM"},
-    {"video_id": "ri_qen2VwrM"},
-    {"video_id": "0BrjWw4Tqfg"}
+    {"video_id": "OvgRdwVNFrA"}
   ]
 }

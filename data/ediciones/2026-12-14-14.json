@@ -1,0 +1,607 @@
+{
+ "id": "2026-12-14-14",
+ "generado": "2026-12-14T14:09-03:00",
+ "hora": "14",
+ "claves": [
+  {
+   "texto": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas, que le plantearon reclamos por la caída de la rentabilidad del sector.",
+   "fuentes": [
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27125/massa-se-reunio-con-productores-agropecuarios-y-transportistas-por-la-caida-de-la-rentabilidad/"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/nacionales/349359-sergio-massa-encabezo-una-reunion-con-productores/"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/massa-visito-chacabuco-y-se-reunio-con-productores-rurales-los-reclamos-al-gobierno-y-el-armado-hacia-2027/"
+    }
+   ]
+  },
+  {
+   "texto": "Según Diputados Bonaerenses, el exministro Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027.",
+   "fuentes": [
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/sergio-berni-cuestiona-armado-kicillof-mdf/"
+    },
+    {
+     "medio": "Diario Popular",
+     "url": "https://www.diariopopular.com.ar/politica/berni-acuso-kicillof-intentar-fabricar-una-pelea-cristina-kirchner-n933948"
+    }
+   ]
+  },
+  {
+   "texto": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el espacio evalúa usar las PASO bonaerenses para elegir candidato presidencial.",
+   "fuentes": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/suspension-paso-peronismo-espera-sesion-resignacion-prepara-discutir-resolver-interna_0_BXZga34pOb.html"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49019_el-peronismo-evala-usar-las-paso-bonaerenses-para-elegir-candidato-presidencial.htm"
+    }
+   ]
+  },
+  {
+   "texto": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús.",
+   "fuentes": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVN0aWRNeklWOVBEc1loOXNLTFRhc0VOQ3BPb1AxZzRwU2MtNWtaLXc5LVBocHdEdEozZ0Q1bzlCeWdScWhibC1hX2xkMTlMTzgzTUMxMGthWVZELXk4YkRtbFFJMHpkd0JXQ0tNM0ljUVpBemhFNU51ZnNUMnVfckFBSGctM2luMHlLY3I4dk8wSE00TW53SEJ1V2cwYVp6ZGhvV0hjblY4RFNUcTViT0ttMURuRmk4d0dhSXpINFRGS21kd0dRM3N4ZjdNUXc?oc=5"
+    },
+    {
+     "medio": "Redacción Norte",
+     "url": "https://www.redaccionnorte.com.ar/san-isidro-cuestionan-a-lanus-por-los-seis-aumentos-de-tasas-previstos-para-2027-y-reclaman-que-reduzca-el-gasto-politico/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "massa-chacabuco-productores",
+   "titulo": "Massa se reunió con productores rurales en Chacabuco",
+   "resumen": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas por la caída de la rentabilidad, según La Letra Chica y Diario Democracia. Portal El Toro informó que Massa advirtió sobre el deterioro de la rentabilidad del sector, y La Noticia Web repasó los reclamos al Gobierno y el armado hacia 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Massa visitó Chacabuco y se reunió con productores rurales: los reclamos al Gobierno y el armado hacia 2027",
+     "url": "https://www.lanoticiaweb.com.ar/massa-visito-chacabuco-y-se-reunio-con-productores-rurales-los-reclamos-al-gobierno-y-el-armado-hacia-2027/",
+     "fecha": "2026-12-14T10:52-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Sergio Massa encabezó una reunión con productores rurales en Chacabuco",
+     "url": "https://www.diariodemocracia.com/nacionales/349359-sergio-massa-encabezo-una-reunion-con-productores/",
+     "fecha": "2026-12-14T10:29-03:00",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "portaleltoro.com",
+     "titulo": "Sergio Massa se reunió en Chacabuco con productores rurales y advirtió sobre el deterioro de la rentabilidad del sector",
+     "url": "https://portaleltoro.com/2026/campo/sergio-massa-se-reunio-en-chacabuco-con-productores-rurales-y-advirtio-sobre-el-deterioro-de-la-rentabilidad-del-sector/",
+     "fecha": "2026-12-14T10:35-03:00",
+     "dominio": "portaleltoro.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Deuda Prometida",
+     "url": "https://deudaprometida.com/massaconverso-con-productores-sobre-la-realidad-del-sector-rural/",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27125/massa-se-reunio-con-productores-agropecuarios-y-transportistas-por-la-caida-de-la-rentabilidad/",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "Semanario de Junín",
+     "url": "https://semanariodejunin.com.ar/nota/77514/sergio-massa-escucho-los-reclamos-del-campo-en-un-encuentro-en-chacabuco/",
+     "dominio": "semanariodejunin.com.ar"
+    },
+    {
+     "medio": "CONFIRMADO NECOCHEA",
+     "url": "https://www.confirmadonecochea.com/sergio-massa-se-reunio-con-productores-agropecuarios-en-chacabuco",
+     "dominio": "confirmadonecochea.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "berni-massa-2027",
+   "titulo": "Berni cuestionó a Kicillof y mencionó a Massa de cara a 2027",
+   "resumen": "Según Diputados Bonaerenses, Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027. Diario Popular informó que Berni acusó a Kicillof de intentar fabricar una pelea con Cristina Kirchner, y Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "Berni cruzó a Kicillof y puso a Massa en carrera para 2027",
+     "url": "https://diputadosbsas.com.ar/sergio-berni-cuestiona-armado-kicillof-mdf/",
+     "fecha": "2026-12-14T11:40-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "Berni acusó a Kicillof de intentar fabricar una pelea con Cristina Kirchner",
+     "url": "https://www.diariopopular.com.ar/politica/berni-acuso-kicillof-intentar-fabricar-una-pelea-cristina-kirchner-n933948",
+     "fecha": "2026-12-13T18:58-03:00",
+     "dominio": "diariopopular.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59338/berni-volvio-a-acusar-a-kicillof-de-romper-al-peronismo-tildo-de-engendro-al-mdf-y-alento-una-candidatura-de-massa/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "25 se Informa",
+     "url": "https://25seinforma.com.ar/berni-cuestiono-la-estrategia-de-kicillof-en-la-interna-peronista-califico-al-mdf-de-engendro-y-proyecto-a-massa-para-2027/",
+     "dominio": "25seinforma.com.ar"
+    },
+    {
+     "medio": "todobasquet.com.ar",
+     "url": "https://www.todobasquet.com.ar/articulo/2026/12/berni-apunto-contra-kicillof-por-la-interna-del-pj-y-afirmo-que-su-entorno-esta-integrado-por-el-albertismo-residual.php",
+     "dominio": "todobasquet.com.ar"
+    },
+    {
+     "medio": "Reconquista Radios",
+     "url": "https://reconquistaradios.com.ar/a-nota/236343/interna-del-pj-berni-dijo-que-kicillof",
+     "dominio": "reconquistaradios.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "id": "andreotti-guerrera-formula",
+   "titulo": "Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
+   "resumen": "Según InfoPlatense e Identidad Correntina, Sergio Massa impulsa al intendente de San Fernando, Juan Andreotti, y al presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, como fórmula del Frente Renovador para la gobernación. Junín Digital y OesteBA destacaron que el nombre de Guerrera gana lugar en el tablero electoral bonaerense.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Juan Andreotti",
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "Junín Digital",
+     "titulo": "La apuesta de Massa para la vicegobernación: Alexis Guerrera, en la fórmula con Andreotti",
+     "url": "https://www.junindigital.com/politica/2026-12-14-13-3-0-la-apuesta-de-massa-para-la-vice-alexis-guerrera-en-la-formula-con-andreotti",
+     "fecha": "2026-12-14T13:08-03:00",
+     "dominio": "junindigital.com"
+    },
+    {
+     "medio": "OesteBA",
+     "titulo": "El nombre de Alexis Guerrera empezó a ganar lugar en el tablero electoral bonaerense. El Frente Renovador lo proyecta como posible candidato a vicegobernador, en una fórmula encabezada por el intendente de San Fernando, Juan Andreotti, que busca p",
+     "url": "https://oesteba.com.ar/actualidad/el-nombre-de-alexis-guerrera-empezo-a-ganar-lugar-en-el-tablero-electoral-bonaerense-el-frente-renovador-lo-proyecta-como-posible-candidato-a-vicegobernador-en-una-formula-encabezada-por-el-intenden/",
+     "fecha": "2026-12-14T13:46-03:00",
+     "dominio": "oesteba.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T21:34-03:00"
+  },
+  {
+   "id": "paso-peronismo-2027",
+   "titulo": "Suspensión de las PASO: el peronismo debate cómo definir candidaturas",
+   "resumen": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el peronismo evalúa usar las PASO bonaerenses para elegir candidato presidencial. Perfil analizó el desafío del peronismo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Suspensión de las PASO: el peronismo espera la sesión casi con resignación y se prepara para discutir cómo resolver su interna",
+     "url": "https://www.clarin.com/politica/suspension-paso-peronismo-espera-sesion-resignacion-prepara-discutir-resolver-interna_0_BXZga34pOb.html",
+     "fecha": "2026-12-14T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "titulo": "El peronismo evalúa usar las PASO bonaerenses para elegir candidato presidencial",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49019_el-peronismo-evala-usar-las-paso-bonaerenses-para-elegir-candidato-presidencial.htm",
+     "fecha": "2026-12-14T12:06-03:00",
+     "dominio": "identidadcorrentina.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/el-desafio-del-peronismo-aDOsi4c5D3pz",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección de intendentes y Legislatura: el FR, factor en la discusión bonaerense",
+   "resumen": "El Cronista describió la encrucijada de los intendentes bonaerenses para 2027, sin PASO y con la reelección en debate. Agencia NOVA sostuvo que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Cronista",
+     "titulo": "Sin PASO y con la reelección en debate: la encrucijada de los intendentes bonaerenses para 2027",
+     "url": "https://www.cronista.com/economia-politica/sin-paso-y-con-la-reeleccion-en-debate-la-encrucijada-de-los-intendentes-bonaerenses-para-2027/",
+     "fecha": "2026-12-14T09:03-03:00",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "titulo": "El enano keynesiano, entre la espada y la pared: Massa pueden darle una derrota a Kicillof en la Legislatura",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_14&id=176570&id_tiponota=30",
+     "fecha": "2026-12-14T11:19-03:00",
+     "dominio": "agencianova.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "sebastian-galmarini-newsdigitales",
+   "titulo": "Sebastián Galmarini habló del rol de Massa y de las chances de Milei",
+   "resumen": "NewsDigitales publicó declaraciones de Sebastián Galmarini sobre el rol de Sergio Massa, en las que sostuvo que «es muy difícil que Milei llegue a los 40 puntos».",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Sebastián Galmarini: del rol de Massa al \"es muy difícil que Milei llegue a los 40 puntos\"",
+     "url": "https://www.newsdigitales.com/politica/352478-sebastian-galmarini-del-rol-de-massa-al-es-muy-dificil-que-milei-llegue-a-los-40-puntos/",
+     "fecha": "2026-12-14T11:00-03:00",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "id": "malena-galmarini-2027",
+   "titulo": "Malena Galmarini, entre 2027 y la construcción territorial",
+   "resumen": "La Noticia Web publicó una nota sobre Malena Galmarini, el desafío de 2027 y la construcción territorial, con su frase «Hay que darle a la gente seguridad».",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Malena Galmarini, entre el desafío de 2027 y la construcción territorial: “Hay que darle a la gente seguridad”",
+     "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-entre-el-desafio-de-2027-y-la-construccion-territorial-hay-que-darle-a-la-gente-seguridad/",
+     "fecha": "2026-12-14T11:58-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "id": "san-isidro-tasas",
+   "titulo": "San Isidro: el Frente Renovador rechazó el aumento de tasas de Lanús",
+   "resumen": "Según Zona Norte Diario, el Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús. Redacción Norte informó que se cuestionan los seis aumentos de tasas previstos para 2027 y se reclama una reducción del gasto político.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por Ramón Lanús",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVN0aWRNeklWOVBEc1loOXNLTFRhc0VOQ3BPb1AxZzRwU2MtNWtaLXc5LVBocHdEdEozZ0Q1bzlCeWdScWhibC1hX2xkMTlMTzgzTUMxMGthWVZELXk4YkRtbFFJMHpkd0JXQ0tNM0ljUVpBemhFNU51ZnNUMnVfckFBSGctM2luMHlLY3I4dk8wSE00TW53SEJ1V2cwYVp6ZGhvV0hjblY4RFNUcTViT0ttMURuRmk4d0dhSXpINFRGS21kd0dRM3N4ZjdNUXc?oc=5",
+     "fecha": "2026-12-14T09:02-03:00",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Redacción Norte",
+     "titulo": "San Isidro: cuestionan a Lanús por los seis aumentos de tasas previstos para 2027 y reclaman que reduzca el gasto político",
+     "url": "https://www.redaccionnorte.com.ar/san-isidro-cuestionan-a-lanus-por-los-seis-aumentos-de-tasas-previstos-para-2027-y-reclaman-que-reduzca-el-gasto-politico/",
+     "fecha": "2026-12-14T07:26-03:00",
+     "dominio": "redaccionnorte.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "id": "encuesta-clarin-balotaje",
+   "titulo": "Nuevas encuestas presidenciales: Massa, entre los medidos rumbo a 2027",
+   "resumen": "Perfil publicó cuánto miden Javier Milei, Axel Kicillof, Sergio Massa y Patricia Bullrich rumbo a la Presidencia. Según La Nueva Comuna y PalpaláInforma, Milei lidera en primera vuelta y Kicillof lo supera en un eventual balotaje; PalpaláInforma agregó que casi la mitad del país califica al Gobierno con un 1.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia",
+     "url": "https://www.perfil.com/cordoba/encuesta-electoral-2027-cuanto-miden-milei-kicillof-massa-y-bullrich-rumbo-a-la-presidencia-a5l773D4a9XF",
+     "fecha": "2026-12-14T11:43-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "La Nueva Comuna",
+     "titulo": "Encuesta nacional rumbo a 2027: Milei lidera en primera vuelta, pero Kicillof lo supera en un eventual balotaje",
+     "url": "https://www.lanuevacomuna.com/nota/67133/encuesta-nacional-rumbo-a-2027-milei-lidera-en-primera-vuelta-pero-kicillof-lo-supera-en-un-eventual-balotaje/",
+     "fecha": "2026-12-14T08:47-03:00",
+     "dominio": "lanuevacomuna.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "PalpaláInforma",
+     "url": "https://palpalainforma.com/encuesta-elecciones-2027-kicillof-supera-milei-balotaje-explanans/",
+     "dominio": "palpalainforma.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T17:19-03:00"
+  },
+  {
+   "id": "andreotti-parque-carbonilla",
+   "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando",
+   "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio público junto a las vías del tren Mitre, según El Conurbano y Que Pasa Web.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "elconurbano.com.ar",
+     "titulo": "Juan Andreotti inauguró el parque La Carbonilla en San Fernando",
+     "url": "https://elconurbano.com.ar/juan-andreotti-inauguro-el-nuevo-parque-la-carbonilla-en-san-fernando/88691/",
+     "fecha": "2026-12-14T10:14-03:00",
+     "dominio": "elconurbano.com.ar"
+    },
+    {
+     "medio": "Que Pasa Web",
+     "titulo": "San Fernando: inauguraron un espacio público junto a las vías del tren Mitre",
+     "url": "https://www.quepasaweb.com.ar/san-fernando-inauguraron-un-espacio-publico-junto-a-las-vias-del-tren-mitre/",
+     "fecha": "2026-12-14T07:39-03:00",
+     "dominio": "quepasaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T21:34-03:00"
+  },
+  {
+   "id": "malena-galmarini-compromiso-tigre",
+   "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
+   "resumen": "La Noticia Web e Impacto Castex informaron que Compromiso con Tigre, la ONG fundada por Malena Galmarini, capacitó a más de 5.000 vecinos durante 2026.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "La ONG fundada por Malena Galmarini capacitó a más de 5.000 vecinos de Tigre durante 2026",
+     "url": "https://www.lanoticiaweb.com.ar/la-ong-fundada-por-malena-galmarini-capacito-a-mas-de-5-000-vecinos-de-tigre-durante-2026/",
+     "fecha": "2026-12-14T10:52-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "titulo": "Compromiso con Tigre capacitó a más de 5.000 vecinos en 2026",
+     "url": "https://impactocastex.com.ar/politica/22188/compromiso-con-tigre-capacito-a-mas-de-5-000-vecinos-en-2026",
+     "fecha": "2026-12-14T11:30-03:00",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-12T06:09-03:00"
+  },
+  {
+   "id": "massa-perfil-alto",
+   "titulo": "Massa sostiene un perfil alto, según Diario Hoy y Ámbito",
+   "resumen": "Diario Hoy publicó que Sergio Massa continúa con su perfil alto. La columna «Charlas de quincho» de Ámbito incluyó a Massa bajo el título «Sergio Massa boina blanca», junto a referencias a Javier Milei y Rolando Figueroa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Hoy En la noticia",
+     "titulo": "Massa continúa con su perfil alto",
+     "url": "https://diariohoy.net/n291263",
+     "fecha": "2026-12-14T00:00-03:00",
+     "dominio": "diariohoy.net"
+    },
+    {
+     "medio": "Ambito",
+     "titulo": "Charlas de quincho: Javier Milei, hípico y épico, Sergio Massa boina blanca y la apuesta de Rolando Figueroa",
+     "url": "https://www.ambito.com/politica/charlas-quincho-javier-milei-hipico-y-epico-sergio-massa-boina-blanca-y-la-apuesta-rolando-figueroa-n6355076/amp",
+     "fecha": "2026-12-14T00:00-03:00",
+     "dominio": "ambito.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/marinadorotea/status/2132490460409323657",
+   "autor": "@marinadorotea",
+   "nota": "",
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2132488493737628131",
+   "autor": "@FrenteRenovador",
+   "nota": "Sobre la reunión con productores en Chacabuco.",
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2132165169660989885",
+   "autor": "@SebasGalmarini",
+   "nota": "",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132085669312798787",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel advierte sobre el impacto de la tensión con Brasil en el comercio de trigo.",
+   "vigente_desde": "2026-12-13T17:19-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-13T17:19-03:00"
+  },
+  {
+   "url": "https://x.com/RubenEslaiman/status/2131505574915293626",
+   "autor": "@RubenEslaiman",
+   "nota": "",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2131393805915967775",
+   "autor": "@DiegoGiuliano",
+   "nota": "",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "OvgRdwVNFrA",
+   "titulo": "EL GOBIERNO CONTRA LA UCA POR LA POBREZA | MARINA SALZMANN EN \"PROMESA DE CAMPAÑA\"",
+   "canal": "Laca Stream",
+   "fecha_txt": "Transmitido hace 49 min",
+   "duracion": "1:59:30",
+   "url": "https://www.youtube.com/watch?v=OvgRdwVNFrA",
+   "vigente_desde": "2026-12-14T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  },
+  {
+   "youtube": "3xKtMnWhecc",
+   "titulo": "\"El Gobierno hace trampa con las PASO\" | Sebastián Galmarini | 7020 HOY 13/12/2026",
+   "canal": "Red Cube",
+   "fecha_txt": "hace 1 h",
+   "duracion": "18:33",
+   "url": "https://www.youtube.com/watch?v=3xKtMnWhecc",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "youtube": "9KESVvHKnnM",
+   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 30 min",
+   "duracion": "13:11",
+   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "youtube": "ri_qen2VwrM",
+   "titulo": "JULIO SCIASCIO   CONCEJAL F  RENOVADOR - EL DEBATE POR LAS TASAS Y EL PRESUPUESTO",
+   "canal": "Bragado TV",
+   "fecha_txt": "hace 10 h",
+   "duracion": "8:59",
+   "url": "https://www.youtube.com/watch?v=ri_qen2VwrM",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "youtube": "0BrjWw4Tqfg",
+   "titulo": "Marina Salzmann, Diputada Nacional por la Provincia de Bs As  (UxP) Lunes otra Vez",
+   "canal": "Eco Medios",
+   "fecha_txt": "hace 28 min",
+   "duracion": "23:29",
+   "url": "https://www.youtube.com/watch?v=0BrjWw4Tqfg",
+   "vigente_desde": "2026-12-14T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T05:34-03:00"
+  },
+  {
+   "youtube": "eIDYgTH8z74",
+   "titulo": "Galmarini: “Sergio le gana a Kicillof en una hipótesis de interna”",
+   "canal": "Letra P",
+   "fecha_txt": "hace 21 min",
+   "duracion": "34:48",
+   "url": "https://www.youtube.com/watch?v=eIDYgTH8z74",
+   "vigente_desde": "2026-12-13T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-13T21:34-03:00"
+  },
+  {
+   "youtube": "RcG49-4_uXE",
+   "titulo": "Diego Giuliano: En Santa Fe Embanderan Las Ideas De Alfonsín, Y Aplican Las De Milei",
+   "canal": "Huber PNM",
+   "fecha_txt": "hace 1 h",
+   "duracion": "31:45",
+   "url": "https://www.youtube.com/watch?v=RcG49-4_uXE",
+   "vigente_desde": "2026-12-13T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-13T21:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 80,
+  "medios": 62,
+  "temas": 12
+ }
+}
