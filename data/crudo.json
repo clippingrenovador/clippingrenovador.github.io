@@ -1,9 +1,393 @@
 {
- "generado": "2026-12-14T17:46-03:00",
- "total": 852,
- "nuevas_ultima_corrida": 37,
+ "generado": "2026-12-14T19:38-03:00",
+ "total": 884,
+ "nuevas_ultima_corrida": 53,
  "errores": [],
  "notas": [
+  {
+   "id": "046b0a6387c9",
+   "titulo": "Lula convocó a expresidentes argentinos y excluyó al gobierno de Milei",
+   "medio": "El Zonda",
+   "medio_url": "https://www.diarioelzondasj.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEMwZmxvNzlPOGpOWmNwaEgtRjgzLWk4b3BzUml4d25seFhqd0JJSUtfM3dUQ3FPQ01RMHczb3BPQzBaN0hseTNuUGpGUy1CUGVPNW1yelptZXZheWhadlRwVUZuMEpqVUFsRDAyRHFuSG1YSkQ3enBzWFV2RXc1c1RheDc0Z2dPX1oxaVdIcDFxck5JUzRvQllSS0pwYkwzbDMxNXY2VnduTVNYeUE4NUU0R1o?oc=5",
+   "fecha": "2026-12-14T19:33-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.diarioelzondasj.com.ar/politica/lula-convoco-a-expresidentes-argentinos-y-excluyo-al-gobierno-de-milei",
+   "revisada": true
+  },
+  {
+   "id": "7ddcdac691d4",
+   "titulo": "Lula invitó a Cristina Kirchner a su reasunción como presidente",
+   "medio": "El Eco",
+   "medio_url": "https://www.eleco.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVFNuM3lWTTkxQUtXTEROU0RJdXJrRU1nNHlLa1NuMTB1YkM1OXdmYXdhVXRQV3Vib3F2UEsyUHpPTmNGYnJvb3NLOWlwSG5JQXhrUUdCSy01TUppdnM1UkZ1Y09lWHVwcC0ybkk2QWN1NDVvTDJwMTlLQ3Q3Ujh2WmxYSDZrZTJtZjVfWDRRRmc1U3k2elR5OHRQRzE5bVFB?oc=5",
+   "fecha": "2026-12-14T19:17-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.eleco.com.ar/nacionales/lula-invito-a-cristina-kirchner-a-su-reasuncion-como-presidente",
+   "revisada": true
+  },
+  {
+   "id": "0f618d539ee7",
+   "titulo": "Sergio Massa confirmó su asistencia a la asunción presidencial de Lula da Silva en Brasil",
+   "medio": "ECO MEDIOS",
+   "medio_url": "https://ecomedios.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGFhOVNqNkFxVXNXYml3NHVjUXRwbUFpTUhTUlVDQXdrbkgwWTY1R3RNNUs3amVtWkJpSV9QdUJHejY3R2pSU1BhYUNyZFlaRUhOa2NRcnp1ZVVtSnB1TmwtWW5xWVgtU0wwRHllSHRYQjhCZXVySHpCcldHN2lWeExzNVdtVmpIcUZac0cyT0R6X1N5SUZ6NUVOanFGMmhuaVplSHNVS3BlUHNlWFNhektn?oc=5",
+   "fecha": "2026-12-14T19:16-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://ecomedios.com/sergio-massa-confirmo-su-asistencia-a-la-asuncion-presidencial-de-lula-da-silva-en-brasil/",
+   "revisada": true
+  },
+  {
+   "id": "2a42a06b26a7",
+   "titulo": "Milei, afuera de la asunción de Lula: Cristina Kirchner, Sergio Massa y Mauricio Macri, entre los invitados",
+   "medio": "Data Diario",
+   "medio_url": "https://www.datadiario.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVDR0UjltWGphZnJDd01vdERUR2loS05TNU9aUk16b2NEMVNhNDFEYl9zYlFpdVgyQWRVTkRQVlA2cmdGbEZEVkdYMVp6VE9BY3EwRGJHc3pwUlpzS242cUdITjJDNmJDV0FTbXdhTnF6NnJlOUE1NHB3RENoQ0RxalZoN25mVlh4OG1aX3VaajlNTTRwOEthOHBNaHV0Y3Z0R0p0d09DQzQ1d3hKY3duT0xOanlzR2JoQVdEMElWRWRnUFgwRmNVYkprSTlrbWlMS1JUTmF2MDhFRmJQcWtka1BwNFV2SGpkcEtlTnZLRGd4OTNRS1ZqTk5KdXYteVE?oc=5",
+   "fecha": "2026-12-14T19:16-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.datadiario.com/internacional/fuerte-gesto-de-lula-dejo-afuera-a-milei-de-su-asuncion-e-invito-a-cristina-kircher-sergio-massa-y-a-mauricio-macri-2026121418340",
+   "revisada": true
+  },
+  {
+   "id": "b89d3cd13514",
+   "titulo": "Lula excluyó a Milei de su asunción e invitó a Cristina y Máximo Kirchner, Macri, Kicillof y Massa",
+   "medio": "La Opinión Austral",
+   "medio_url": "https://laopinionaustral.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ1VhSDZnQjQ5cXN6MEZwRU1jandma2NXQWRnUVQtLWItUTNzRlB2cGZnQ2NUMHJrRkx0X2ZEYW5oN19BSEFrSmswWUxMSndCWkpJNS1RZVd5QzlHQTJjZFFsZkpnMERHTUwwRVVYMDVvdzJHT1BqbWJpS3paZnlyWnRKaTVHeFozeG9sTE1XWDBrQkNwS0xhbWp4bXZfUzRCT3lUN2J3TVpscE9ZSXp4RXBHM3V1TXhmR1FBRUxCcFVyZDdQTHF4cm41cjNtMkkydjhlZHI0Y0RkTkJLazBxZk1ZSVg?oc=5",
+   "fecha": "2026-12-14T19:11-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://laopinionaustral.com.ar/argentina/lula-excluyo-a-milei-de-su-asuncion-e-invito-a-cristina-y-maximo-kirchner-macri-kicillof-y-massa-744047.html",
+   "revisada": true
+  },
+  {
+   "id": "c46ab8bff305",
+   "titulo": "En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la jura de su nuevo mandato",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERNRDVFU0FKLWZzbkZodlRadjhpNzJnMXhvSER5UkRkdTM3LW5tVExCVmdRYjU1LVVleklsVGlxU3NPR2MxU0t5dmVSM0puNFp1WE9OSjJWREg2aXhSX0ZDamRVUjhrVEVBaEhEZ0dzZUZYUFhSQnJTdU5Ic2dvZWFUQXhTREFiNmx2RHl6VW9HXzFJbnRIaE15M3MybE95anBLMVFlLTB5UDBBNERISTRMQ2xhMzlNOVhMU3gwZFE4NVFDRXM0dmRXcFpqbXRuX0pWaUoxRExKUWxXMHc?oc=5",
+   "fecha": "2026-12-14T19:09-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/",
+   "revisada": true
+  },
+  {
+   "id": "9e552e473657",
+   "titulo": "Lula dejó afuera a Milei de su asunción, pero invitó a Cristina, Máximo, Massa, Kicillof y Macri",
+   "medio": "DataClave",
+   "medio_url": "https://www.dataclave.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzQtYUtzRnlMZURCSmxCQnA3aHc2Tk1hRXdEWkUzLXBXaFNBQWZSaGhqc0xNSXp6Ym9hN1pIWXI2ekV5RjBZLTY5aTdwZlNiRzhWRXhfOVIyeWNuTTBidlg2eGpXaXJ5WVU5OE5zVXlvT1lEQkhNTzg3ZXE2UDJQNHlJMURONU5JZ0FvVHgtd0NRdU40XzJIY19waDFweGsyUXNWMFRkUUl3U3pkMkRjR2kzalAxaE9zd0Nqb3BPeU9jY3FCWG1CZWpOa2Z5SklWaW12Y3QxSGpBaHo2YWtQSElwLUNtUTVRSVRfZFJB?oc=5",
+   "fecha": "2026-12-14T19:07-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.dataclave.com.ar/poder/lula-dejo-afuera-a-milei-de-su-asuncion--pero-invito-a-cristina--maximo--massa--kicillof-y-macri_a6b2051e90ee52ef04ac02e19",
+   "revisada": true
+  },
+  {
+   "id": "97c0dca4a01e",
+   "titulo": "Lula dejó fuera de su jura a Milei: invitó a Cristina Kirchner, Mauricio Macri y Axel Kicillof",
+   "medio": "Diario Popular",
+   "medio_url": "https://www.diariopopular.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3NCZUVDOFpjeF8xSkhkNDVtYXFudGJ5SlNBcVE1WGpnTjdhanhzVWtDbzFMb2R0cVpVU1E2YnMyRndlX0NjQUZ6U3hWT3NfX1lNQlBfcWlTZ19TekNvLXR2YWIyZWYzWVpteEF5d3dtV1ZPUTU0OUxidnR2N1hKY2NHY3Z1YTd5MDZRNGRzLUhscVp2WFBkMDNEVlNDaXlhWnI5S2ZnVTl3eDlMb0RLVmxxb1ZhSzFWbjlOOUxKSnIxTHpfV2o5MVNrUjBOY0Jh?oc=5",
+   "fecha": "2026-12-14T19:04-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.diariopopular.com.ar/politica/lula-dejo-fuera-su-jura-milei-invito-cristina-kirchner-mauricio-macri-y-axel-kicillof-n934068",
+   "revisada": true
+  },
+  {
+   "id": "dab17eff26a4",
+   "titulo": "Lula da Silva excluyó a Javier Milei de su asunción, pero invitó a Cristina Kirchner, Axel Kicillof, Sergio Massa y Mauricio Macri",
+   "medio": "Ambito",
+   "medio_url": "https://www.ambito.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUjBHa0tRdF9DeXRCSnpHckF6cnA3SEYzMEFlellnamprZ2YxMDFlVTlqLXdUWGJDM1NaazRrZ2pvQlZqeVV5UVVFWmxpVFY2dE1XR1R6dDRlM2lXVWZfY3FhTEF1X1RUcHpVVXdJdGNhLXFJMENQbER2Z0pNVjl3bkx5SHQ1WDlmNTEzWXRTMzBua0pnN0NaMDVoVzd2SDhQWE5iUm1vNUdCbnlqVk4zX01SWFptRzcyX05ieXF4V3RadkJ4ZlM5eHpSMUZJMk84OUxGNUNST1R0WG1lbmZmZDE5bDJjTENySEp3cGkya9IB9AFBVV95cUxQWGkwVnh0QzlqWkRBZmdKM1M5QW9Bbm15QVdacVdaTXZLejF2a0ljLXdsYlJyQTd2QnBHbW9XekhETVl4R2hfczJNLVk4X0RmaFNuRGpwTlppajNhRkNaWVNlTWJoSTlwdlNnbEZPRjhLZGI3TmUwMVlGTGJfdUZEeVJzQ1N4TXJnNWpoMEJVSXpNRlkxVVRFSGt6dEM3QWVNUkM3VXNiVVV3aHM5RWJxckJrQnBpSnV6ZlJjankwcDR2ZlhrVXhsQTFyNGk5VC1yRnpNZ2YwcGd6UHNYMml4Q3N2NnBqM0s1bUFjTjhVWTk4V0hl?oc=5",
+   "fecha": "2026-12-14T19:03-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.ambito.com/mundo/lula-da-silva-excluyo-javier-milei-su-asuncion-pero-invito-cristina-kirchner-axel-kicillof-sergio-massa-y-mauricio-macri-n6355808",
+   "revisada": true
+  },
+  {
+   "id": "1f5a02442896",
+   "titulo": "Lula excluye a Milei de su asunción presidencial e invita a expresidentes y opositores argentinos",
+   "medio": "Radio LV11",
+   "medio_url": "https://www.radiolv11.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb0lwRzJkSDlBTXZoOGg1UzBxd2pZZnJORG83Vmg2Y3Jwb1BoR29Vd1BXOVVjQWgyQ1UyS3BzQUx5U21nX0dlUFFtMDNWTzdKOVZnTWxBWWdWRWN1bzUwRnhJNUhBdmJMdnVkQVl0bzZSNjkzT3dzSmVsVXpfUlRKOXA3LVlEVW1YUXA1b3AzN3RicTZPVVh1bGk3MFRMN3pZSkJneDBNQzdJazNvRHhzbFBTNmZ2VkZlQ29XTDFOMnp2VVhFWkc0RjJBTmpSZVU?oc=5",
+   "fecha": "2026-12-14T19:03-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.radiolv11.com.ar/noticia/lula-excluye-a-milei-de-su-asuncion-presidencial-e-invita-a-expresidentes-y-opositores-argentinos",
+   "revisada": true
+  },
+  {
+   "id": "4591bce69d6d",
+   "titulo": "Sin funcionarios de Milei y con Macri, Kicillof y Massa invitados: la lista argentina para la asunción de Lula",
+   "medio": "Nuevo Diario Web",
+   "medio_url": "https://nuevodiarioweb.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQzA1Y2N3VEZzN3l5UUo0X1VIMC1EOEpJLTU1eUdYNzBJdWd3SHdPOUpfN1praTVOMVZwWUJxLW1FZXBSYWNZOUxGZG81MmxFblFrMVlYSVM1VlRqWTlLREZEdm9UUm5fUUVMUUJORGpMU3BFanItOUt0Q3h1cHRkZ2d3dUNqemEzaWlMVXlzZVp6Umx0dzk0QjBaOVhoT2lrRU1JeWZUeTJCdzFWZEdKLWJ4RVhRUmxmb1poZ1c5TTItdy1sZGVBVUc0c012b2kwRzdZdHBPZmpPcHJjd08xUTMweE52Zw?oc=5",
+   "fecha": "2026-12-14T19:01-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://nuevodiarioweb.com.ar/el-mundo/sin-funcionarios-de-milei-y-con-macri-kicillof-y-massa-invitados-la-lista-argentina-para-la-asuncion-de-lula.htm",
+   "revisada": true
+  },
+  {
+   "id": "2945543e07fc",
+   "titulo": "Lula invitó a Cristina Kirchner, Massa y Kicillof a su asunción y excluyó a Milei",
+   "medio": "A24.com",
+   "medio_url": "https://www.a24.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTJpaS1wdl9IRE5JSEo5THFrME0tRFVaWUJaRmVRS3RtLUJjZjFLLXlqQzlRelFTa1ZVTE5lVDZoME1Cc3VQOEdhelRscUUwVHZ0Z01MVjNsdjRvODRWS0tQRDY2QmgxdHJzMnBLenNFQkx0SG1CVV9CZEdLNng0Y0dERnlOeWVtYlV2VEhiSUFMdzdUNW1lZXVpZy01eG5YOUY0ZmhWT0Z1eE4xR1HSAbMBQVVfeXFMT21kZG1fcHVPVjZjUzJQcmpjOUlWVTRWalNOc0gyb3YtblF0V3ZQUmI4TWRsSDdDU2dxbEF3cC1QSXdhVENuVXp4MVNpU1ZJM2xSVE9mYVNrRHhMUDVnenNXTWkxSTF2Q1RRblgzTWN5WlAzWlJSWXpHMEtyaUl4VHV1NlF6bFU5RTEyZG52ZzF6QTA2RG9zODRLbDVFYU1BRHdMOVM3QzVIaHI2aGZSTkFCeTA?oc=5",
+   "fecha": "2026-12-14T18:59-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.a24.com/mundo/lula-invito-cristina-kirchner-massa-y-kicillof-su-asuncion-y-excluyo-milei-n1625761",
+   "revisada": true
+  },
+  {
+   "id": "31073999b269",
+   "titulo": "Lula da Silva invitó a Cristina Kirchner, Axel Kicilloff y Sergio Massa a su asunción pero excluyó a Javier Milei",
+   "medio": "La 100",
+   "medio_url": "https://la100.cienradios.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS3JiNHV6Vl9ld1NoZmNTSWJIaDVZbkZTejE1WXpwX1RLS0Q1UEJVeEwwM0VKSEN6NlgxbDZhN0pHaEVHOTVGajJjWF9Sa3FzSGRneXJrU3hSMFRicWNOdHZHanhYQVBNcTlVT00xUTFOdTczV055RXprQTgxZG8wNFY4cHByZXp1ZVZoeHljV3Nnc2VBajRSN2hUMzhzME54NVFEenZKZkxQUlJ0X1ZPYTl5YU9tSEYxQm5wbDdMMUpKd1ZIUEZpRkd1clhCVTJkRkEtbXdpVTBjUGZXV2I1M3ZpYVdqUlJzblQzVXZqcw?oc=5",
+   "fecha": "2026-12-14T18:54-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://la100.cienradios.com/internacionales/lula-da-silva-invito-a-cristina-kirchner-axel-kicilloff-y-sergio-massa-a-su-asuncion-pero-excluyo-a-javier-milei/",
+   "revisada": true
+  },
+  {
+   "id": "5deb6f5d0f69",
+   "titulo": "Lula invitó a su reasunción presidencial a CFK, a Máximo y a Massa",
+   "medio": "Mendoza Post",
+   "medio_url": "https://www.mendozapost.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW5TQ2FmR0xLYUdINHFLWnlIZDBleVlXVTNrSXdkWkx0N1lyVklGWGVwWFF6LU9McS16ak8zUWI2QU5qLTNKSVJnZ1d0V3hwZXZ0d0NhbS1jaVFIY3IzNUs5QndWUmxMazV4SHpUTlZINkpWQ0x1Z000RGM3a2N6SHJzOUJoV184dENfRFR4LUnSAZABQVVfeXFMUFFuU0NhZkdMS2FHSDRxS1p5SGQwZXlZV1Uza0l3ZFpMdDdZclZJRlhlcFhRei1PTHEtempPM1FiNkFOai0zSklSZ2dXdFd4cGV2dHdDYW0tY2lRSGNyMzVLOUJ3VlJsTGs1eEh6VE5WSDZKVkNMdWdNNERjN2tjekhyczlCaFdfOHRDX0RUeC1J?oc=5",
+   "fecha": "2026-12-14T18:51-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.mendozapost.com/mundo/lula-invito-a-su-reasuncion-a-cfk-a-maximo-y-a-massa/",
+   "revisada": true
+  },
+  {
+   "id": "360462fe92fc",
+   "titulo": "Lula da Silva le moja la oreja a Javier Milei con las invitaciones a su asunción",
+   "medio": "C5N",
+   "medio_url": "https://www.c5n.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWTJjeWx3bFJPajhQTDhqSzBDc2l0bWc4Mmt2SlFoQk92U1RFMUp3ME93S1NiZXdBQllIZE1jSlFXR2hQSGdpMy1odnp1ckhKOFROc3VFZGJFaDA2WjdBV0p0Q1RpMWZYcktJTFpYd2s0a0hKanhwTG1BdDVzT01oRzBvSEVkeGQxRWhlSkc3d3VlTDhLVmRQM3lCZ01Ub01vbThrdThlU1lkdXZWbmfSAbMBQVVfeXFMTnBWLWpFdGNjTG5VelFlVlQ1MWpNbnIycW1kUEZibmVfTE5oY3hIaGFDaUtEakxtbm91VEExNUdlWkRCOE11dFRfTExhNzJtQ2RJQVRLeTc0SG1icGkzYjR0eldMR3h4ZFNjNzVtMXhPQ0xlSllWY1FtVHhKSXAtRV9pOUd6ZWJiV2lBVHd4Y1dPUXpqU2ZxV210WWliOHBUcXVaRDVkTUt1Z05hWVM2alI5ajQ?oc=5",
+   "fecha": "2026-12-14T18:49-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.c5n.com/politica/lula-da-silva-le-moja-la-oreja-javier-milei-las-invitaciones-su-asuncion-n257044",
+   "revisada": true
+  },
+  {
+   "id": "48d8f7e56929",
+   "titulo": "Lula excluyó a Milei de la asunción a su cuarto mandato",
+   "medio": "Border Periodismo",
+   "medio_url": "https://borderperiodismo.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWU1TN3pSX1hadkdHcXNyMWtiazhMcW1FQ1ZOY1psVTBuWTI4NEpGTkdaaHUzc0dLTlNBUTF4bTk2RDlUam1fSzJMdmtJM0NXUmNzOVVQU2N5U21XU1lHOTdnOHpKV3RzNXdNNG5oWWI2NnB3eVZSWmhZQTN6LWd5VDM4dmlpQXJDYUVFaFcyRnBuNk9YY1ZfX2FVNXNoeFE1WFZCNWJoM3MzZEtTN0ZMOXNia0t5ZEdkRVpib29wcGVLZnpPaTlXNA?oc=5",
+   "fecha": "2026-12-14T18:47-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://borderperiodismo.com/politica/lula-convoco-a-cristina-kirchner-macri-kicillof-y-massa-para-su-asuncion-y-excluyo-a-milei/",
+   "revisada": true
+  },
+  {
+   "id": "c24c041e6027",
+   "titulo": "Quiénes son los productores que recibieron a Massa en el campo",
+   "medio": "Agrofy News",
+   "medio_url": "https://news.agrofy.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTE1TjIwd2NxLTh2a0hfdkhqWldVUGZFNF92aUZLOVdQMHZ2cV9EUGpKWlpnOU5PUnQ1aDVxNUVyakZHM290VFBiblQ5X1VPaEZ6dF9VZkR3VzVCY1hGSUxweGo4d2pRSlFBT21WNV96VkFLVFgxSkZfdE9XdFB0eDM0bl92d00?oc=5",
+   "fecha": "2026-12-14T18:32-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://news.agrofy.com.ar/noticia/217201/son-productores-recibieron-massa-campo",
+   "revisada": true
+  },
+  {
+   "id": "f8a917b7cf6f",
+   "titulo": "Lula Da Silva definió su lista de invitados para su asunción como presidente de Brasil y dejó afuera a Javier Milei",
+   "medio": "Radio Mitre",
+   "medio_url": "https://radiomitre.cienradios.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPckVBQTJJcWtDWHpUajBUX0RFSThWY1Q5S25GMlJ3MEp3cWRsLVY4cFVadUtUSzk1S01DdlBJSU9oYXRlZXh1aVAtR0taRUNrei00bDJYbTZEUE1vbERSQmthN00xS2dSUkh1NXcxQTE5U3ZqQ0NvLTRIbzYySEZ2aDQ2OUVaTGM0MXBSYUlLWWdJSjJCaWh0UnI4eFdweElmWmU1bGhsZjVvWGVsbmlyWUdPZGd4dy05UXZMNmxwYmY4VTN6RUs2d05hSURVTVVuTDRNNWNEcDRMMXh4bUF0TGZCT2ptX3lTbVNTaTBUbUU?oc=5",
+   "fecha": "2026-12-14T18:22-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://radiomitre.cienradios.com/politica/lula-da-silva-definio-su-lista-de-invitados-para-su-asuncion-como-presidente-de-brasil-y-dejo-afuera-a-javier-milei/",
+   "revisada": true
+  },
+  {
+   "id": "724e52770de8",
+   "titulo": "Guillermo Michel cuestionó a Pablo Quirno por el Mercosur y el trigo canadiense",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVFpZDFVN1dIVGFKNzA3Tll4THFrWVFpVWwyTWpYR0JmcG85eThsTngxR3RoQlJ5bzktQl9UVmZnS2plSWNMX2xmLWcwSHNINkRhbndoTkgxWDdxWnl4TUVwbjU1bEh5bHZwNVZ3bjg1WnVuNmtVSThQdDkycVdnYXhVZmhuQ01SYm5VVkxOMDE4bVF4cmg5MW9rSWozWEdjUi1Hc3RPZ2o?oc=5",
+   "fecha": "2026-12-14T18:20-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-14T19:37-03:00",
+   "url_original": "https://elintransigente.com/2026/12/14/guillermo-michel-cuestiono-pablo-quirno-mercosur-trigo-canadiense/",
+   "revisada": true
+  },
+  {
+   "id": "8e71fc6278dd",
+   "titulo": "Andreotti pidió una base permanente de la UTOI en San Jorge tras el ataque al nene baleado en San Fernando",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnk2d3R4RHN3SW16TVlFV09DZE0zSlN0Qm5BckYyLV8zTzlmSk1TZVo4YTJtTEVCQ1ZMMXU5N083ZzZ4NDNHQ2hVRzVzSm9QczVteXdXV1htM2F0bzFzdjF0clAtQ3ZwUzFTdlhOQnpORzI4OUtUbWVpTC1FOFFwNnlfYUttSFQ3TUdyaHM0Vi1xLU9zRU1aLVhDR1ZoY2g2emp5WFVvcHNRWENfWEc3czJoN3ZYSTBrMENfd0JITVIwbnkzZjZoS0tXOWpkR3JYN2NXZUYyWlpoeEtleHc?oc=5",
+   "fecha": "2026-12-14T18:19-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.infoban.com.ar/14/12/2026/andreotti-pidio-una-base-permanente-de-la-utoi-en-san-jorge-tras-el-ataque-al-nene-baleado-en-san-fernando/",
+   "revisada": true
+  },
+  {
+   "id": "7d6fd6063808",
+   "titulo": "Lula invitó a su asunción a Cristina y Máximo Kirchner, Massa y Kicillof: Milei, afuera de la lista",
+   "medio": "Los Andes",
+   "medio_url": "https://www.losandes.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUhObEdkbmxuNWRpYnI1RlB3TUJXNmpIMDFvT0FfaHk3RHF0UzNSV3NCeTduUUpPQXY1SUxlbkRVNnpIQjFubmRIWUxiWlZfXzFpeUxBOU1XY3NoSHhSQzlURkZMTEtRTkRBNWNNVHVYdGtzUm0yU0kzX1ZpY0VFNTB0TFdTSjVkY3VKOFFVRHNNQmZ1OVItM05zblUta0RIa2p4ckplU2NFb1BGalVxSEtsWGtJS2NyaGtjN2VOekh2NlBrdmxaZVJTXzJGYkhH?oc=5",
+   "fecha": "2026-12-14T18:15-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.losandes.com.ar/politica/lula-invito-su-asuncion-cristina-y-maximo-kirchner-massa-y-kicillof-milei-afuera-la-lista-n6017878",
+   "revisada": true
+  },
+  {
+   "id": "2415dabc51b8",
+   "titulo": "Lula envió una señal: sin Milei, pero con Cristina, Massa, Kicillof y Macri",
+   "medio": "Noticias Urbanas",
+   "medio_url": "https://www.noticiasurbanas.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXg1ZExSRFJTSk5CYWZxeFlRYXZHWlEteGZ6ZVBPZnBYUHdjX05LaFMwbGpzaGlPc1JycFVXN1FMemJvTmFVZ1Jpd0xvMWdSRTlnQzNSc0dlaVBBNzlBV282ZWNTUmdSWi1YTkdObVVrYjJuNWNoamVqdkpPYkZYR0tjWm5uRnlQLWxMREZEQ3N4NlRzNXBFTWsxTjJYdlJlRG0yM0JkU1dSUQ?oc=5",
+   "fecha": "2026-12-14T18:04-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.noticiasurbanas.com.ar/lula-envio-una-senal-sin-milei-pero-con-cristina-massa-kicillof-y-macri",
+   "revisada": true
+  },
+  {
+   "id": "3a25b1938919",
+   "titulo": "Lula convoca a la oposición argentina a su asunción en Brasilia sin invitar a Milei",
+   "medio": "LA17",
+   "medio_url": "https://lu17.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGwzQXZ3TmZiYlNMVWhOcDV3NWlPeEM4R0NfZFY2el9ZRm1IYXdxOTF6bzlscE12UUZYc1BXT3NlQ3FsQkR1aWFxT1REN0tPa05yTWR5NkJsc0FKaFlKTzFVWHpvZXhWWGVsdzY4U2pnenU0X2I1X3BIRGtyYTg0YjYwNERoRklMNG9uZmtJdHZiTnREa3NNb0lGWmNQY1FzbHpHM1p0RHlQVVVCQmh0VGhPZ3dfSkpJ?oc=5",
+   "fecha": "2026-12-14T18:03-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://lu17.com/contenido/161777/lula-convoca-a-la-oposicion-argentina-a-su-asuncion-en-brasilia-sin-invitar-a-milei",
+   "revisada": true
+  },
+  {
+   "id": "e4f6f8da8cb2",
+   "titulo": "Golía contó quienes se reunieron con Massa en Chacabuco",
+   "medio": "Chacabuquero",
+   "medio_url": "https://www.chacabuquero.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVgzbGRLTzB2SjhuYW5hRFdWeTdsVm1rY3d4dl9ubEFmUVhQVURhU3NNSlNRUGhUdkFVSmhNcGxwYUdqUEZYcWVjR3RyWHFpTFFFbXJINkJjTHdONnRxSUxGQU5YSkF6MG9TQ2o4cTdRWU03cWpHam9IMjhwM1NiU0N6dGJqRkVv?oc=5",
+   "fecha": "2026-12-14T18:02-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.chacabuquero.com.ar/2026/12/golia-conto-quienes-se-reunieron-con.html",
+   "revisada": true
+  },
+  {
+   "id": "04843c7ca607",
+   "titulo": "Lula invitó a CFK, Kicillof, Massa e incluso Macri a su asunción, pero excluyó a Milei | 14 de diciembre de",
+   "medio": "Hoy Día Córdoba",
+   "medio_url": "https://hoydia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzZIcHpVUENQYS0wcmdFM0syYXI4eGc0NHNQeFE1M2t2cnRhOGV3NmF1OFdlOUFRaDBBdzh5MnlzUjUzQTNMdmVnbnVUQVU4QXZkWW1NcHN4WnZfT1pLU0Z3bndPU2p4cXdOVHdTUWgwa1lvbVhZaU0wMnhOM0NXSFNmWXJlcGE2dksxRHJxVXpPLUo5TDlhZFJzVUc1UW04dkcxQnQ1QXNMU2FDNUNreE1rVVV5aGtyWjhjS2tqMmpod9IBxwFBVV95cUxOYzlDa0ZHTFA3bWFqTUpoOFlBN2hVQUdvanNtTTdwQWNRc01XUk9jSHlJMTlkR1NvdFlPcTljUXZrU2NTTnNXV2Flb0FSZ3VCblBveU5Tck1FM2dFY2w0UHpKSWF5d3V4LVhrZTYyTC1lWG9EUVY2ODNyNno0R2JHNHRFWElMbnBIZVYwRl9aZTVrWmVXN05xeVF3SnM0MEExS0RqWjBvLVdQR1FXdnZCbzlFYWl1blZJOHdRSmc5MFJuWjRFenpn?oc=5",
+   "fecha": "2026-12-14T17:54-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://hoydia.com.ar/politica/nacional/lula-invito-a-cfk-kicillof-massa-e-incluso-macri-a-su-asuncion-pero-excluyo-a-milei/",
+   "revisada": true
+  },
+  {
+   "id": "713136e3cfe2",
+   "titulo": "Cristina Kirchner, Kicillof y Massa fueron invitados a la asunción de Lula: Milei quedó afuera",
+   "medio": "Diario Panorama",
+   "medio_url": "https://www.diariopanorama.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGtSZ2NMQzc5Tjd3Wm8wLTdGcmVLdlNnQ0tENFJwaXhocHF6Q2ZHNkdtcUlRcFVsMDVOTHVRXy1ZTl9RdmJNcWFYWGJaWUpIT0hCazZrRFFPTnpFbnFyeVRpMWRMeW9WWUdraFdPS1kxSk9xeDl6bWM2YkpFczMzMXhFYU9TTVRHU0hTOE14YWRqWjNPUkdLdWE5OU9FREZuS3NUMUEzdkkyLXMtZ05mV0N3RTRmYjNFNl9ZLVAyT3I2ZzZ5b2Zr?oc=5",
+   "fecha": "2026-12-14T17:47-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.diariopanorama.com/noticia/576247/cristina-kirchner-kicillof-massa-fueron-invitados-asuncion-lula-milei-quedo-afuera",
+   "revisada": true
+  },
+  {
+   "id": "a5df628d1234",
+   "titulo": "Lula excluyó a Milei de su ceremonia de asunción e invitó a Cristina, Macri, Kicillof y Massa",
+   "medio": "Radiofonica 100.7",
+   "medio_url": "https://radiofonica.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXNSb2dDWGNIWmdLZnlWSGZkYXNlRk94cEpEODY5S3Y0aUZ3dW5PRy1Gd2ZYNnpuQ3l1SUlBeFVER3VIT0RiVUxvQVhSblQ5dUFjN2Z1NFBFUVpUY2VzdTJBYXEtc29uZTVyZUdqcGpiN0JONHFVQ0J6Y1dJUUpjMHZydHZoVmNNTFpldFR3YTlHa2wwbXFYN2IycXZsdmY1V29BRmU3akpDMzRGSDhkZHVxUlFZcjg?oc=5",
+   "fecha": "2026-12-14T17:45-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://radiofonica.com/lula-excluyo-a-milei-de-su-ceremonia-de-asuncion-e-invito-a-cristina-macri-kicillof-y-massa/",
+   "revisada": true
+  },
   {
    "id": "f1dda7f0c439",
    "titulo": "Candelaria de la Sota sobre el peronismo: “Una interna es lo mejor”",
@@ -47,6 +431,34 @@
    ],
    "visto": "2026-12-14T17:44-03:00",
    "url_original": "https://noticiasd.com/argentina/buenos-aires/chascomus/chascomus-reunio-a-dirigentes-politicos-en-un-homenaje-a-raul-alfonsin-201348218",
+   "revisada": true
+  },
+  {
+   "id": "eef576fd84e9",
+   "titulo": "El guiño político de Lula a Cristina: la invitó a su asunción en Brasil y lo dejó afuera a Milei",
+   "medio": "Mendoza Today",
+   "medio_url": "https://mendozatoday.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmJueWt5SXpRM0FLaEQ1THdGdnpGTzhtaVhDOWU1M3NTNFZzVlF0VlRkMlJ2WGUwSzJfR3gzYkFRbDlONWJQWkxIOWcyQ0xRTm1LcmVaeE93QnE5LU54QUluWl93ZGZNZzVwUGNwS0xuZ1FnMzhLdDNHWVZ3NE5LTkJwQ3lnRHpWZV80UjBnZzNuTmV5ZGpDZE1VWEdxb0tOR01CS3pESVdMV0NFc1JCS2p2UDRHakJZeE52bzZqQ0c2TmVSMFFQcnlYcnNHaFd60gHHAUFVX3lxTE5hOTR2aHZxaFdackFLeHRYOC1PY2M3cUVFTmc2WjdkNEFUWjkwaTFzQ3VMUzJpTWRJcWMyR2R2SGZKNFRfVldyTXpaWEFrRkhEZ0dkWlNnd2ZTZGtzYWZ0RElMY19FR1F4ek9aZzRvdW1wOHFBaVQ4WVM0VWNJYXE0UzZZa2s2V0UxUDhsaUFQS25OaVFack1XSjQzYW5La2NtcHBFQlZ3QVlicmdiSDZxUjExV0JSU3JJSERmV3FjWVM1N2F3U2c?oc=5",
+   "fecha": "2026-12-14T17:18-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://mendozatoday.com.ar/nacionales/el-guino-politico-de-lula-a-cristina-la-invito-a-su-asuncion-en-brasil-y-lo-dejo-afuera-a-milei/",
+   "revisada": true
+  },
+  {
+   "id": "d34880e5e7db",
+   "titulo": "El Senado bonaerense ya analiza los pliegos judiciales enviados por Axel Kicillof",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQanc1UGJuOW5wRVVGOE9sTDZaTVRzYklQOUgyU1lMVTE5cDRiU1AyaUtrOENjUExRazV2SXVFeDdiUjcyelI5N3NYQkFqNUVqUlowVTdacTFYZkMya09qVmtKal9jOEdfNUdtSm5KQjdVb0RqWEozd0dBeEQwcHRGem8wNks5emRHQXVtZHphMEtGSE9lTDY1aXl2cGtwX1VnLTBJOU04U1ZxOUFleTlnWHZ5N0xaVGFoOE53aC10c9IBxAFBVV95cUxNbGE2aHp5NmJ1dlBFQ3JvejU1RXVhelJnQnQzQ3YyNFdqWmpNYlJyeUxwZzF1cWROMXh3eXBlZ215b2FFelRHZXc0YjY3Zml1T3o0SnhxVXNOdlczLXZKR3M0Uzh4WFhEemdHdjd3N3JlelJXSnF5NnRJR2FWMHdoY2dfVl9kM3lKeU9MUHg5WnpYb211SWxKSEdWVVR2S3g3Yy0zaU1icV9qT1p5WXlab1djdU5vLUk0S3VGTHA1Y0FjQW1v?oc=5",
+   "fecha": "2026-12-14T17:16-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.letrap.com.ar/conurbano/el-senado-bonaerense-ya-analiza-los-pliegos-judiciales-enviados-axel-kicillof-n5428981",
    "revisada": true
   },
   {
@@ -183,6 +595,20 @@
    "revisada": true
   },
   {
+   "id": "01ddee93d5bf",
+   "titulo": "En medio de la tensión con Milei, Lula invitó a Cristina Kirchner a su asunción",
+   "medio": "Filo News",
+   "medio_url": "https://www.filo.news",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakwyb21PaW9LRUF1eV9jRjJFWGZGMXRJSi0ybGp4XzN0anhXTzdxdkY2N1Z6dDRiZElOTW5MN21od3RrZzFmQkcybHEwODRUSm9NSm9JblNmVWN5VWN5X3JZVkx6eDdvRnQ2bUhMdnFEbkVtcFRtZ0dmbjhpSXdoVmJUWXA3VmZTMnhyaFBfZTJ6TmI0YlhoeS12a1Q5WnJLTVpESnFQYlNLaGJDb212QnJUVHZnNHh6MXFuSWtEa29xVS1FcUZscw?oc=5",
+   "fecha": "2026-12-14T16:05-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.filo.news/noticia/2026/12/14/lula-invito-a-cristina-kirchner-a-su-asuncion-en-brasil-en-medio-de-la-tension-con-milei",
+   "revisada": true
+  },
+  {
    "id": "595b0c104849",
    "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
    "medio": "InfoBAN",
@@ -191,7 +617,8 @@
    "fecha": "2026-12-14T15:46-03:00",
    "busquedas": [
     "\"Frente Renovador\"",
-    "encuesta \"Frente Renovador\""
+    "encuesta \"Frente Renovador\"",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-14T17:44-03:00",
    "url_original": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
@@ -310,7 +737,11 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGVIRjVveFNBQ01WaE9NUmljTlZIU1JEcktSNTRoQU5MUTZ4TGRBYThfeGZfMVBFUEoyN1BiZFA1dlQzN3o0X2lqa2JPaldOMXpfRF93S2FfemZuaGFQeXpwT1h4a1pVOWZPV0NoVUEzQ2dQNjFwZ0NzbFNJMjdIbzhpTkVnM0VxZmNZMTk1UFBuUWlQcnA2TDBBMkRjbnU1bWd1RzM5VE1KY0xySWdWMGdUbHI2S3ZPTURPZU9laVFNNklXdjMyNFNRSdIB0AFBVV95cUxQcmFxX0p3UDNuQUlkbjktbnZYRmh4RWxlaE9naURkMFdsLXNPaVdpcm81dVZSRDZIVERlMTlmRjc2YkJwbE9QSkdpYVd2T2VZTGc3U01tOG44V1dLYll4bk8zb21sSG5EMzJBaG9IMXVQVlNERTc5c2VPU21YYWM0Sy11QXRSc21LRTQ2SmtTOVp2TEwwVWtveG9kZ28tVnNXVUFYUlBnNkNsRFU3NTNOMElfVDRKUnVKZGcxV2Rzb21mTHRUT05RVEpvUk1kTF9O?oc=5",
    "fecha": "2026-12-14T14:45-03:00",
    "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "massismo",
+    "\"Cecilia Moreau\""
    ],
    "visto": "2026-12-14T17:44-03:00",
    "url_original": "https://www.bragadotv.com.ar/noticias/2026/12/14/27481-la-apuesta-de-massa-para-la-vice-alexis-guerrera-en-la-formula-con-andreotti",
@@ -432,6 +863,20 @@
    "revisada": true
   },
   {
+   "id": "4f5e16ffa8f6",
+   "titulo": "Todo lo que tenés que saber sobre la puesta en marcha del TramBus en CABA",
+   "medio": "NewsDigitales",
+   "medio_url": "https://www.newsdigitales.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUppRl9FNlhOZGt0dkdpS2xCMHROazdaSGo1WU81QWhNRGVZTjlvbjFQbVBlc3g0WXdiczJCMGlTYVkxMmktbmxiNVZzWHI5X2x2bmYzWjN6QUJlc3FIRURVTHMzeWF6U3NXRTkxdlRqRm1BWnVjakRfTHl3VVhuX2o0OVd4WWp6dkxUZldIVzB1dFhTQkZNT2tEMFEtbzNhSkFnVVNuRFBES1ZNd2hYdVhNTGpwT3BFMGs0Tg?oc=5",
+   "fecha": "2026-12-14T13:49-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.newsdigitales.com/sociedad/352445-todo-lo-que-tenes-que-saber-sobre-la-puesta-en-marcha-del-trambus-en-caba/",
+   "revisada": true
+  },
+  {
    "id": "42f31c6aaf97",
    "titulo": "El nombre de Alexis Guerrera empezó a ganar lugar en el tablero electoral bonaerense. El Frente Renovador lo proyecta como posible candidato a vicegobernador, en una fórmula encabezada por el intendente de San Fernando, Juan Andreotti, que busca p",
    "medio": "OesteBA",
@@ -514,7 +959,8 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWNBV3JGTEVwM0w0N3pJU1lPd0V0aXc4YzhGWU1xOHAxU1gtcm5feVc0U3Q1MWpqd043SzhmQmFrVENEM0pwQWo4SE1ORGZuZEFRQmlWbEZ2UkhnV19XaXAtS0x6VlltcDM3Qy1SSjdzRnRxdnZOUUNPclhTajdIUUV2c0ZUQzV5X3FZb0xyVWxfMjQ4d1FB?oc=5",
    "fecha": "2026-12-14T12:39-03:00",
    "busquedas": [
-    "encuesta \"Sergio Massa\""
+    "encuesta \"Sergio Massa\"",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-14T17:44-03:00",
    "url_original": "https://elagora.digital/argentina/encuesta-explanans-diciembre-2026-kicillof-milei-balotaje/",
@@ -881,6 +1327,20 @@
    ],
    "visto": "2026-12-14T13:58-03:00",
    "url_original": "https://www.datachaco.com/655833-que-dicen-las-encuestas-sobre-las-elecciones-2027-milei-kicillof-y-las-diferencias-entre-los-sondeos",
+   "revisada": true
+  },
+  {
+   "id": "e084073c9ab7",
+   "titulo": "Abella recibió a los alumnos de la Escuela Técnica N°1 que participaron de la Olimpíada Informática Argentina",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbmVvc2l0Zk80UEdHX3l2U1p0QzFQaTdjemR4bFBTYWZoTE1XVVNjN0I3YlVPb1dGZEtqdkljdXBiUmxyZUhxcE5rRk96a0RKZkVJTWZLdUdTOWNhVkZhSkFVWEdhZWxNdDRJcy1QaFpZNm5nbkt0aVd0OUZ5Ylo1VHpBa1JwWEVzWllEaVJyUlc1YVFaQjFYS1BXT0hCMGpfTmwxV0tNNGtaeU54VW5Ud2s1X1luUnVVOG5jTnZHbzV3WDVxaGRXT2xHOFFxaFFnRUUxM3JreUhZOW1XTmV3Zw?oc=5",
+   "fecha": "2026-12-14T09:44-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.infoban.com.ar/14/12/2026/abella-recibio-a-los-alumnos-de-la-escuela-tecnica-n1-que-participaron-de-la-olimpiada-informatica-argentina/",
    "revisada": true
   },
   {

@@ -1,7 +1,111 @@
 {
- "generado": "2026-12-14T17:45-03:00",
- "total": 59,
+ "generado": "2026-12-14T19:37-03:00",
+ "total": 67,
  "tuits": [
+  {
+   "id": "2114509843717399011",
+   "usuario": "CFKArgentina",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/CFKArgentina/status/2114509843717399011",
+   "citado_en": [
+    {
+     "medio": "Diario Popular",
+     "titulo": "Lula dejó fuera de su jura a Milei: invitó a Cristina Kirchner, Mauricio Macri y Axel Kicillof",
+     "nota_id": "97c0dca4a01e"
+    }
+   ]
+  },
+  {
+   "id": "2132230955712839981",
+   "usuario": "garquetazo",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/garquetazo/status/2132230955712839981",
+   "citado_en": [
+    {
+     "medio": "Agrofy News",
+     "titulo": "Quiénes son los productores que recibieron a Massa en el campo",
+     "nota_id": "c24c041e6027"
+    }
+   ]
+  },
+  {
+   "id": "2132573412250009681",
+   "usuario": "Mariolugones_ar",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/Mariolugones_ar/status/2132573412250009681",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Mario Lugones advirtió que investigará posibles sabotajes al Hospital Garrahan",
+     "nota_id": "6c5f6f423097"
+    }
+   ]
+  },
+  {
+   "id": "2132575655263084806",
+   "usuario": "MichelGuilleOK",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2132575655263084806",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Guillermo Michel cuestionó a Pablo Quirno por el Mercosur y el trigo canadiense",
+     "nota_id": "724e52770de8"
+    }
+   ]
+  },
+  {
+   "id": "2132577419382923300",
+   "usuario": "radiomitre",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/radiomitre/status/2132577419382923300",
+   "citado_en": [
+    {
+     "medio": "Noticias Urbanas",
+     "titulo": "Lula envió una señal: sin Milei, pero con Cristina, Massa, Kicillof y Macri",
+     "nota_id": "2415dabc51b8"
+    }
+   ]
+  },
+  {
+   "id": "2131142873168973994",
+   "usuario": "PatoBullrich",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/PatoBullrich/status/2131142873168973994",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "En medio de la tensión con Milei, Lula invitó a Cristina Kirchner a su asunción",
+     "nota_id": "01ddee93d5bf"
+    }
+   ]
+  },
+  {
+   "id": "2132288718127910914",
+   "usuario": "Independiente",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/Independiente/status/2132288718127910914",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "En medio de la tensión con Milei, Lula invitó a Cristina Kirchner a su asunción",
+     "nota_id": "01ddee93d5bf"
+    }
+   ]
+  },
+  {
+   "id": "2132305839083954544",
+   "usuario": "Independiente",
+   "visto": "2026-12-14T19:37-03:00",
+   "url": "https://twitter.com/Independiente/status/2132305839083954544",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "En medio de la tensión con Milei, Lula invitó a Cristina Kirchner a su asunción",
+     "nota_id": "01ddee93d5bf"
+    }
+   ]
+  },
   {
    "id": "2132524965253550422",
    "usuario": "GoliaDarioR",
@@ -17,6 +121,11 @@
      "medio": "Cuarto Político",
      "titulo": "Dura respuesta de Golía a un reposteo de Galperín: \"Para hablar del campo, primero hay que conocer a quienes lo trabajan y viven de él\"",
      "nota_id": "a17654da6b3e"
+    },
+    {
+     "medio": "Agrofy News",
+     "titulo": "Quiénes son los productores que recibieron a Massa en el campo",
+     "nota_id": "c24c041e6027"
     }
    ]
   },
@@ -30,6 +139,11 @@
      "medio": "Infobrisas",
      "titulo": "El Senado bonaerense comenzó a analizar 225 pliegos para cubrir vacantes judiciales",
      "nota_id": "e6d923f9754e"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "El Senado bonaerense ya analiza los pliegos judiciales enviados por Axel Kicillof",
+     "nota_id": "d34880e5e7db"
     }
    ]
   },
