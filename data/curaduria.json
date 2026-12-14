@@ -1,43 +1,28 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "Sergio Massa se reunió en Chacabuco con productores rurales y transportistas, que le plantearon reclamos por el aumento de los costos y la caída de la rentabilidad. Según Infocielo, habló de construir una alternativa para 2027.", "fuentes": ["dda57fce86ef", "41973054bd52", "c6d99dbbb414"]},
-    {"texto": "Según InfoPlatense e Identidad Correntina, Sergio Massa impulsa a Juan Andreotti y Alexis Guerrera como fórmula del Frente Renovador para la gobernación bonaerense.", "fuentes": ["2ba65197e297", "e9fde34a3333"]},
-    {"texto": "HDP Noticias informó que intendentes del Partido Justicialista se acercan al Frente Renovador que conduce Sergio Massa.", "fuentes": ["d484bc2a644e"]},
-    {"texto": "Según Perfil, Axel Kicillof y Sergio Massa coincidieron en un evento del progresismo latinoamericano en medio de la interna del peronismo. Ámbito informó que Ricardo Quintela fue anfitrión del encuentro del Grupo de Puebla.", "fuentes": ["3161fc110c2e", "6ce688f7aa8b"]}
+    {"texto": "Sergio Massa se reunió en Chacabuco con productores rurales, que le plantearon reclamos por el aumento de los costos y la caída de la rentabilidad.", "fuentes": ["dda57fce86ef", "b8a59dce13eb"]},
+    {"texto": "Según Primera Página, Sergio Massa utilizó un clon generado con inteligencia artificial para mostrar ante el Grupo de Puebla cómo se fabrica una mentira electoral.", "fuentes": ["cbfca847c3c2", "3161fc110c2e"]},
+    {"texto": "Diario Hoy destacó que Sergio Massa continúa con un perfil alto, y la columna «Charlas de quincho» de Ámbito se refirió a él como «boina blanca».", "fuentes": ["28357d286172", "a790103d284d"]},
+    {"texto": "Bichos de Campo publicó una nota crítica de los planteos del diputado Guillermo Michel sobre el trigo, en la que sostiene que Canadá no representa un peligro para la producción argentina.", "fuentes": ["8d9de7f3e1a6"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-chacabuco-productores", "titulo": "Massa se reunió con productores rurales en Chacabuco",
-     "resumen": "Sergio Massa recorrió Chacabuco y se reunió con productores rurales y transportistas, que le plantearon reclamos por el aumento de los costos y la pérdida de rentabilidad, según Diario Democracia y Hoy Rojas. Infocielo informó que Massa habló de construir una alternativa para 2027.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["dda57fce86ef", "c6d99dbbb414", "6e7f6929163e"],
-     "otras": ["41973054bd52", "b8a59dce13eb", "96781a66724a", "2ff940a7654c", "a08ffb82434e", "1593046362dd", "7f3bf54a084e", "5c6fdd8e0a3c", "9d47200c53d6", "c0ae404bdc79", "9c8d50847aad", "ebf56f2d87f3", "4a703bf9d2f6", "85d29f8a3600", "424069f078bc", "9225647173e5", "a623d5b78e0c", "d9b0afccfcf2", "cec06825f962", "e6d5aaa8eeae", "ab183f45d7a9", "692c52b545b2", "1798c15cd306"]},
-    {"id": "andreotti-guerrera-formula", "titulo": "Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
-     "resumen": "Según InfoPlatense e Identidad Correntina, Sergio Massa impulsa al intendente de San Fernando, Juan Andreotti, y al presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, como fórmula del Frente Renovador para la gobernación, y acelera el armado del espacio. La versión había sido publicada por La Política Online.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa", "Juan Andreotti", "Alexis Guerrera"],
-     "principales": ["2ba65197e297", "e9fde34a3333", "4d79700b02f4"], "otras": ["ac35f0043c28"]},
-    {"id": "intendentes-pj-frente-renovador", "titulo": "HDP Noticias: intendentes del PJ se acercan al Frente Renovador",
-     "resumen": "HDP Noticias publicó que intendentes del Partido Justicialista golpean la puerta del Frente Renovador que conduce Sergio Massa.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["d484bc2a644e"], "otras": []},
-    {"id": "massa-ia-grupo-puebla", "titulo": "Grupo de Puebla: Massa advirtió sobre la manipulación con inteligencia artificial y coincidió con Kicillof",
-     "resumen": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con inteligencia artificial para advertir sobre las campañas falsas. Perfil señaló que Massa y Axel Kicillof coincidieron en el evento del progresismo latinoamericano en medio de la interna del peronismo, y Ámbito informó que Ricardo Quintela fue el anfitrión y que hubo un pedido de libertad para Cristina Kirchner.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["3161fc110c2e", "6ce688f7aa8b"], "otras": []},
-    {"id": "cristina-onu-firmas", "titulo": "Reclamo ante la ONU por Cristina Kirchner: Massa y Kicillof no firmaron",
-     "resumen": "Cinco expresidentes y más de un centenar de dirigentes latinoamericanos pidieron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner. Clarín analizó por qué no firmaron el pedido Axel Kicillof ni Sergio Massa, y Mendoza Today y LA17 replicaron que ambos quedaron fuera de la carta regional.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["85359f45b216", "c72b2dbfaeed", "cc24f1ec3023"], "otras": ["545bdf8b1230", "b6f76ce536d7", "e65a0e6f477b", "6c7980e4cf32", "aaaecf992186", "76eb7e843c7c", "3daba8c4705a", "50b1eaaf246f"]},
-    {"id": "andreotti-parque-carbonilla", "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando",
-     "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio verde del distrito, según el Municipio e Informe Norte.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["1458f97c1164", "bf8c915fddc2"], "otras": []},
-    {"id": "malena-galmarini-compromiso-tigre", "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
-     "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, según Noticias Argentinas. El Destape e infocronos informaron que la ONG capacitó a más de 5.000 vecinos a lo largo de 2026.",
-     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
-     "principales": ["ed14cf62aa30", "9f2d642e01c4", "3359da076a16"], "otras": ["81ce27f4af29", "b5e395e828b3", "78802ee4f959", "a86a8543d4f2", "05d86fd278c8", "57f59e8847e7"]}
+    {"id": "massa-perfil-alto", "titulo": "Massa sostiene un perfil alto, según Diario Hoy y Ámbito", "resumen": "Diario Hoy publicó que Sergio Massa continúa con su perfil alto. La columna «Charlas de quincho» de Ámbito incluyó a Massa bajo el título «Sergio Massa boina blanca», junto a referencias a Javier Milei y Rolando Figueroa.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["28357d286172", "a790103d284d"], "otras": []},
+    {"id": "massa-ia-grupo-puebla", "titulo": "Grupo de Puebla: Massa advirtió sobre la manipulación con inteligencia artificial y coincidió con Kicillof", "resumen": "Sergio Massa usó un clon hecho con inteligencia artificial para mostrar cómo se fabrica una mentira electoral, según Primera Página. Perfil señaló que Massa y Axel Kicillof coincidieron en el evento del progresismo latinoamericano en medio de la interna del peronismo, y Ámbito informó que Ricardo Quintela fue el anfitrión y que hubo un pedido de libertad para Cristina Kirchner.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["cbfca847c3c2", "3161fc110c2e", "6ce688f7aa8b"], "otras": []},
+    {"id": "michel-trigo-canada", "titulo": "Bichos de Campo cuestionó a Guillermo Michel por sus advertencias sobre el trigo", "resumen": "Bichos de Campo publicó una nota crítica de Guillermo Michel en la que sostiene que Canadá no representa un peligro para el trigo argentino.", "tono": "negativo", "dirigentes": ["Guillermo Michel"], "principales": ["8d9de7f3e1a6"], "otras": []},
+    {"id": "malena-galmarini-compromiso-tigre", "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados", "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre en el cierre de año de Compromiso con Tigre, según Noticias Argentinas. El Destape, infocronos y El Comercio Online informaron que la ONG capacitó a más de 5.000 vecinos a lo largo de 2026.", "tono": "positivo", "dirigentes": ["Malena Galmarini"], "principales": ["ed14cf62aa30", "9f2d642e01c4", "3359da076a16"], "otras": ["054698b5e6ea", "81ce27f4af29", "b5e395e828b3", "78802ee4f959", "a86a8543d4f2", "05d86fd278c8", "57f59e8847e7"]},
+    {"id": "andreotti-parque-carbonilla", "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando", "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio verde junto a las vías del Mitre, según el Municipio, Informe Norte y El Comercio Online.", "tono": "positivo", "dirigentes": ["Juan Andreotti"], "principales": ["1458f97c1164", "bf8c915fddc2"], "otras": ["06fe28b63a7f"]}
   ],
-  "redes": [],
-  "entrevistas": [{"video_id": "eIDYgTH8z74"}, {"video_id": "RcG49-4_uXE"}]
+  "redes": [
+    {"url": "https://x.com/SebasGalmarini/status/2132165169660989885", "autor": "@SebasGalmarini"},
+    {"url": "https://x.com/RubenEslaiman/status/2131505574915293626", "autor": "@RubenEslaiman"},
+    {"url": "https://x.com/DiegoGiuliano/status/2131393805915967775", "autor": "@DiegoGiuliano"}
+  ],
+  "entrevistas": [
+    {"video_id": "3xKtMnWhecc"},
+    {"video_id": "9KESVvHKnnM"},
+    {"video_id": "ri_qen2VwrM"},
+    {"video_id": "0BrjWw4Tqfg"}
+  ]
 }
