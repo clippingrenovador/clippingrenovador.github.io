@@ -1,202 +1,105 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
     {
-      "texto": "El presidente de Brasil, Luiz Inácio Lula da Silva, invitó a Sergio Massa a su asunción, junto con Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y no incluyó al presidente Javier Milei. Según ECO Medios, Massa confirmó su asistencia.",
-      "fuentes": [
-        "d87bc637473e",
-        "4eb5fb6f9307",
-        "0f618d539ee7"
-      ]
+      "texto": "El ministro de Seguridad bonaerense, Javier Alonso, respondió al intendente de San Fernando, Juan Andreotti, quien había reclamado a la Provincia mayor presencia policial tras la muerte de un niño baleado en el barrio San Jorge.",
+      "fuentes": ["b7eb143ffbf8", "3e2b6162dab6", "367ff2622f53"]
     },
     {
-      "texto": "El intendente de Chacabuco, Darío Golía, respondió a un reposteo de Marcos Galperin sobre la reunión de Sergio Massa con productores rurales. Infocielo y Agrofy News informaron quiénes fueron los productores que participaron del encuentro.",
-      "fuentes": [
-        "a55849810ecd",
-        "34a757d072d5",
-        "c24c041e6027"
-      ]
+      "texto": "Sergio Massa confirmó su asistencia a la asunción de Luiz Inácio Lula da Silva, prevista para el 5 de enero de 2027 en Brasilia. El presidente Javier Milei no fue invitado.",
+      "fuentes": ["0f618d539ee7", "d8f9bce89929", "d87bc637473e"]
     },
     {
-      "texto": "Según Código Baires, el Frente Renovador sostiene que la prioridad es la unidad, pero que, si hay interna, la fórmula para la Provincia sería la de Juan Andreotti y Alexis Guerrera.",
-      "fuentes": [
-        "84950370ae40",
-        "a9ef7b9bbb02"
-      ]
+      "texto": "Según Infobae, el espacio del gobernador Axel Kicillof lanzó afiches de campaña antes de negociar con Sergio Massa y el kirchnerismo.",
+      "fuentes": ["0c92f448ec47", "493e082ccb3b"]
     },
     {
-      "texto": "El intendente de San Fernando, Juan Andreotti, pidió una base permanente de la UTOI en San Jorge, y Guillermo Michel cuestionó al canciller Pablo Quirno por el Mercosur y el trigo canadiense.",
-      "fuentes": [
-        "8e71fc6278dd",
-        "724e52770de8"
-      ]
+      "texto": "Según Infocielo y Código Baires, el Frente Renovador plantea la fórmula Juan Andreotti–Alexis Guerrera para la gobernación bonaerense en caso de una interna.",
+      "fuentes": ["5fc734e2208b", "84950370ae40"]
     }
   ],
   "retirar": [],
   "temas": [
     {
-      "id": "lula-asuncion-invitacion",
-      "titulo": "Lula invitó a Massa a su asunción y dejó afuera a Milei",
-      "resumen": "Lula da Silva invitó a su asunción a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y excluyó al gobierno de Javier Milei, según Infobae, Clarín y Ámbito. Clarín destacó que Kicillof, Massa y Máximo Kirchner coincidirán en la ceremonia, y ECO Medios informó que Massa confirmó su asistencia.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "d87bc637473e",
-        "4eb5fb6f9307",
-        "0f618d539ee7"
-      ],
-      "otras": [
-        "dab17eff26a4",
-        "c46ab8bff305",
-        "f5ceed143316",
-        "2945543e07fc",
-        "9e552e473657",
-        "b89d3cd13514",
-        "7d6fd6063808",
-        "0cbb91f44c0d",
-        "fa8fc647e7da",
-        "2a42a06b26a7",
-        "2415dabc51b8",
-        "5deb6f5d0f69",
-        "4591bce69d6d",
-        "31073999b269",
-        "04843c7ca607",
-        "713136e3cfe2",
-        "a5df628d1234",
-        "3a25b1938919",
-        "f8a917b7cf6f",
-        "360462fe92fc"
-      ]
+      "id": "andreotti-utoi-san-jorge",
+      "titulo": "San Fernando: Andreotti y el ministro de Seguridad bonaerense, enfrentados por el caso del niño baleado",
+      "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó a la Provincia mayor presencia policial y una base permanente de la UTOI en el barrio San Jorge tras la muerte de un niño baleado, según InfoBAN. El ministro de Seguridad bonaerense, Javier Alonso, le respondió; Clarín y Perfil presentaron el episodio como un cruce entre el sector del gobernador Axel Kicillof y el de Sergio Massa.",
+      "tono": "mixto",
+      "dirigentes": ["Juan Andreotti"],
+      "principales": ["b7eb143ffbf8", "d0404eb3b90c", "e0fbc18e0068"],
+      "otras": ["8e71fc6278dd", "3e2b6162dab6", "a61b4425eb78", "367ff2622f53", "88cffba42e6b"]
     },
     {
-      "id": "massa-chacabuco-productores",
-      "titulo": "Chacabuco: Golía respondió a Galperin por la reunión de Massa con productores",
-      "resumen": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas por la caída de la rentabilidad, según La Letra Chica y Diario Democracia. Tras las críticas de Milei y Galperin, Infocielo y Agrofy News informaron quiénes fueron los productores del encuentro, y el intendente Darío Golía respondió a Galperin: «Para hablar del campo, primero hay que conocer a quienes lo trabajan».",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa",
-        "Darío Golía"
-      ],
-      "principales": [
-        "a55849810ecd",
-        "34a757d072d5",
-        "c24c041e6027"
-      ],
-      "otras": [
-        "97fa3b101f50",
-        "a17654da6b3e",
-        "e4f6f8da8cb2",
-        "a7a43b0ab691",
-        "cc968056a973",
-        "3588aeb04893",
-        "e287dc5a2a85",
-        "c5811b2656c4"
-      ]
+      "id": "lula-asuncion-invitacion",
+      "titulo": "Lula invitó a Massa a su asunción y dejó afuera a Milei",
+      "resumen": "Lula da Silva invitó a su asunción a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y excluyó al gobierno de Javier Milei, según Infobae, Clarín y Ámbito. ECO Medios informó que Massa confirmó su asistencia y Agencia Noticias Argentinas precisó que la ceremonia será el 5 de enero de 2027 en Brasilia. El Destape leyó la convocatoria como un respaldo de Lula a la unidad del peronismo.",
+      "tono": "positivo",
+      "dirigentes": ["Sergio Massa"],
+      "principales": ["d87bc637473e", "4eb5fb6f9307", "0f618d539ee7"],
+      "otras": ["d8f9bce89929", "40688f57cdb7", "dab17eff26a4", "c46ab8bff305", "f5ceed143316", "c318105ec258", "2945543e07fc", "9e552e473657", "b89d3cd13514", "7d6fd6063808", "0cbb91f44c0d", "fa8fc647e7da", "a2409c582cd7", "2a42a06b26a7", "2415dabc51b8", "5deb6f5d0f69", "4591bce69d6d", "31073999b269", "c9e75adb3ee8", "bf8e58a200a1", "081657763390", "32a54f675462", "c816386c6617"]
     },
     {
       "id": "andreotti-guerrera-formula",
       "titulo": "Andreotti-Guerrera, la fórmula del FR si hay interna en la Provincia",
-      "resumen": "Según Código Baires, en el Frente Renovador sostienen que la prioridad es la unidad, pero que si hay interna la fórmula para la gobernación sería Juan Andreotti y Alexis Guerrera. Bragado TV, Cadena Nueve y Junín Digital informaron que Sergio Massa apuesta por el presidente de la Cámara de Diputados bonaerense como candidato a vicegobernador.",
+      "resumen": "Según Código Baires, en el Frente Renovador sostienen que la prioridad es la unidad, pero que si hay interna la fórmula para la gobernación sería Juan Andreotti y Alexis Guerrera. Infocielo informó que el FR pone esa fórmula sobre la mesa para suceder a Axel Kicillof, y Primera Página la presentó como la apuesta de Sergio Massa para disputar la Provincia.",
       "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa",
-        "Juan Andreotti",
-        "Alexis Guerrera"
-      ],
-      "principales": [
-        "84950370ae40",
-        "a9ef7b9bbb02",
-        "e81adefbcbc8"
-      ],
-      "otras": [
-        "804b23b6554e",
-        "42f31c6aaf97"
-      ]
+      "dirigentes": ["Sergio Massa", "Juan Andreotti", "Alexis Guerrera"],
+      "principales": ["84950370ae40", "5fc734e2208b", "a9ef7b9bbb02"],
+      "otras": ["e81adefbcbc8", "804b23b6554e", "42f31c6aaf97", "ecb02018af7b", "3ed5c85c8d3a"]
     },
     {
-      "id": "andreotti-utoi-san-jorge",
-      "titulo": "Andreotti pidió una base permanente de la UTOI en San Jorge",
-      "resumen": "Según InfoBAN, el intendente de San Fernando, Juan Andreotti, pidió una base permanente de la UTOI en el barrio San Jorge tras el ataque a un niño baleado en el distrito.",
+      "id": "kicillof-afiches-campana",
+      "titulo": "Kicillof lanzó afiches de campaña antes de negociar con Massa y el kirchnerismo",
+      "resumen": "Según Infobae, el espacio del gobernador Axel Kicillof lanzó afiches de campaña antes de negociar con Sergio Massa y el kirchnerismo. Medios AZ informó la aparición de carteles «Axel presidente» en el centro porteño.",
       "tono": "neutro",
-      "dirigentes": [
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "8e71fc6278dd"
-      ],
-      "otras": []
+      "dirigentes": ["Sergio Massa"],
+      "principales": ["0c92f448ec47", "493e082ccb3b"],
+      "otras": ["b29d403d1a39"]
     },
     {
-      "id": "michel-quirno-mercosur",
-      "titulo": "Guillermo Michel cuestionó a Quirno por el Mercosur y el trigo canadiense",
-      "resumen": "Según El Intransigente, Guillermo Michel cuestionó al canciller Pablo Quirno por la política hacia el Mercosur y por el ingreso de trigo canadiense.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Guillermo Michel"
-      ],
-      "principales": [
-        "724e52770de8"
-      ],
-      "otras": []
-    },
-    {
-      "id": "galmarini-neuquen",
-      "titulo": "Sebastián Galmarini, tras la elección en Neuquén",
-      "resumen": "Según Diario Lo Nuestro, Sebastián Galmarini se refirió al resultado de La Libertad Avanza en Neuquén y afirmó que «el país se teñirá de celeste y blanco».",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sebastián Galmarini"
-      ],
-      "principales": [
-        "91fb654fadb8"
-      ],
-      "otras": []
-    },
-    {
-      "id": "san-isidro-tasas",
-      "titulo": "San Isidro: el Frente Renovador rechazó los aumentos de tasas de Lanús",
-      "resumen": "Según Zona Norte Diario e InfoBAN, el Frente Renovador de San Isidro rechazó los seis aumentos de tasas previstos para 2027 por el intendente Ramón Lanús. Redacción Norte informó que se reclama una reducción del gasto político.",
-      "tono": "positivo",
-      "dirigentes": [],
-      "principales": [
-        "595b0c104849",
-        "d429499cbbc9",
-        "93f2579b4c1d"
-      ],
-      "otras": []
+      "id": "reeleccion-indefinida-intendentes",
+      "titulo": "Reelección de intendentes y Legislatura: el FR, factor en la discusión bonaerense",
+      "resumen": "El Cronista describió la encrucijada de los intendentes bonaerenses para 2027, sin PASO y con la reelección en debate. Agencia NOVA sostuvo que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura. En tono crítico, Flipr.news afirmó que Massa «prefiere abrazarse a Vidal» antes que permitir la reelección de los intendentes peronistas.",
+      "tono": "mixto",
+      "dirigentes": ["Sergio Massa"],
+      "principales": ["2dc38cb944aa", "20c88a1ee816", "93169836f9df"],
+      "otras": ["92a71728bc73"]
     },
     {
       "id": "berni-massa-2027",
       "titulo": "Berni cuestionó a Kicillof y mencionó a Massa de cara a 2027",
-      "resumen": "Según Diputados Bonaerenses y La Noticia Web, Sergio Berni volvió a cuestionar al gobernador Axel Kicillof y puso a Sergio Massa en carrera para la presidencia. Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF.",
+      "resumen": "Según Diputados Bonaerenses y La Noticia Web, Sergio Berni volvió a cuestionar al gobernador Axel Kicillof y puso a Sergio Massa en carrera para la presidencia. Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF, y 0223 recogió su frase «el que hizo un rancho aparte fue él».",
       "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "de0c10a55a49",
-        "d11dd755aae3"
-      ],
-      "otras": [
-        "3a0c33e14554",
-        "b2e4b5d12f71",
-        "fbd21a873c64",
-        "ec84a8caefca",
-        "c109daa4b60e"
-      ]
+      "dirigentes": ["Sergio Massa"],
+      "principales": ["de0c10a55a49", "d11dd755aae3", "fe9014dfd161"],
+      "otras": ["3a0c33e14554", "b2e4b5d12f71", "fbd21a873c64", "ec84a8caefca", "c109daa4b60e", "3ddf1270f361", "d0e036f762b0"]
+    },
+    {
+      "id": "michel-entre-rios-bahillo",
+      "titulo": "Entre Ríos: Michel acompaña la candidatura de Bahillo",
+      "resumen": "Según La Política Online, el peronismo de Entre Ríos avanza en la candidatura de Juan José Bahillo con el apoyo de Guillermo Michel y Gustavo Bordet.",
+      "tono": "neutro",
+      "dirigentes": ["Guillermo Michel"],
+      "principales": ["35b9b1781de2"],
+      "otras": []
+    },
+    {
+      "id": "javier-rodriguez-cordoba",
+      "titulo": "Javier Rodríguez, en Córdoba: armado hacia 2027 y diálogo con el sector de Massa",
+      "resumen": "Según El Diario de Oliva, el ministro bonaerense Javier Rodríguez proyectó el armado nacional hacia 2027, destacó el diálogo con el sector de Sergio Massa y cuestionó el rumbo económico del gobierno de Javier Milei.",
+      "tono": "neutro",
+      "dirigentes": ["Sergio Massa"],
+      "principales": ["573bed7fed67"],
+      "otras": []
     }
   ],
   "redes": [
-    {
-      "tuit_id": "2132575655263084806",
-      "nota": "Michel, sobre el Mercosur y el trigo canadiense."
-    },
-    {
-      "tuit_id": "2132524965253550422",
-      "nota": "Golía responde a Galperin por la reunión de Massa con productores."
-    }
+    {"url": "https://x.com/MichelGuilleOK/status/2132620543094317136", "autor": "@MichelGuilleOK", "nota": "Michel, sobre la presión de Ingresos Brutos en Entre Ríos."},
+    {"url": "https://x.com/MichelGuilleOK/status/2132520006168584545", "autor": "@MichelGuilleOK", "nota": "Michel, sobre la inflación en dólares."},
+    {"tuit_id": "2130351040050405779", "nota": "Giuliano reclamó respuestas por el incendio en la sede del PJ de Rosario."}
   ],
-  "entrevistas": []
+  "entrevistas": [
+    {"video_id": "22WMbOuKKok"},
+    {"video_id": "U_lfMBx6sgI"}
+  ]
 }
