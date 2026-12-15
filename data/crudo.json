@@ -1,9 +1,51 @@
 {
- "generado": "2026-12-15T02:04-03:00",
- "total": 931,
- "nuevas_ultima_corrida": 31,
+ "generado": "2026-12-15T04:04-03:00",
+ "total": 938,
+ "nuevas_ultima_corrida": 30,
  "errores": [],
  "notas": [
+  {
+   "id": "90e4d3f6c3b3",
+   "titulo": "Las grandes incógnitas para 2027",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFF6aVAwb094ajBfa0JIMmxldWtyWjAzNUN6TXl2OUhUa1JjZnJTcm51ZjNrOHFaWmNKMFo1bGUtU3d3T3hlTGpSZ2JiTlNCY1hYOGxndlZFQm9UakhGSjZncE1ZaG9LVm5EbmkzSFk0akhWVmlLRHRWNm5vMWhqd21GNTQ0Y1ZuRXc?oc=5",
+   "fecha": "2026-12-15T03:52-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-15T04:02-03:00",
+   "url_original": "https://www.lanacion.com.ar/politica/las-grandes-incognitas-para-2027-nid15122026/",
+   "revisada": true
+  },
+  {
+   "id": "367ff2622f53",
+   "titulo": "San Fernando: cruce entre Alonso y Andreotti por el niño baleado",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVFo5N2stVWdvWWZYcnBOaUMwLXBETkItVUY2OWtvdmhqNzFmSU1pQWVyQkdOVDlLZjJJaENINTNiLWY4Vk9GSlBUT19WZDFOOFdicDI1WWdqS0ptcW91WTJYNGRNbVEwVG9zQmxsX2w5Zno5a2hBNTVvSm42ZmRPMFR2RHlhTC1sbFRGeWxfSU9VSUxycU5kUlRjb3ZUdlJfTGdfVV9GRjh2UVU?oc=5",
+   "fecha": "2026-12-15T03:00-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-15T04:03-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/22245/san-fernando-cruce-entre-alonso-y-andreotti-por-el-nino-baleado",
+   "revisada": true
+  },
+  {
+   "id": "493e082ccb3b",
+   "titulo": "Áxel Kicillof lanzó su candidatura con afiches en la vía pública",
+   "medio": "El Diario de Carlos Paz",
+   "medio_url": "https://www.eldiariodecarlospaz.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQllrdnBLWDBDNFFZZWxsV05hemp3UjRTaTlJOFpYcU9TMW4tM3YwRmhUQXZnRW5TdGRCYmxRZXpXSjBWRWtZdHRfZ1BIODVmODdQNWNMeGN0V2FHRXFvSl82a1BvU3ZIeDd3SmpGWGN4dUdwUHNYeEljWTV5U0FPZjhLY25DVWdGZ2dDazNYa1VHQmJ2TW1xakxZUDZ1OWdHdndmeURsWkFMZThjRk44VmUycHhCdVZmMjJGOGt4WUUtQWpFemQ5ckR0cTNCSmpu?oc=5",
+   "fecha": "2026-12-15T02:21-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-15T04:02-03:00",
+   "url_original": "https://www.eldiariodecarlospaz.com.ar/politica/2026/12/15/axel-kicillof-lanzo-su-candidatura-con-afiches-en-la-via-publica-266658.html",
+   "revisada": true
+  },
   {
    "id": "40688f57cdb7",
    "titulo": "Lula apadrina la unidad del peronismo en una asunción a la que Milei no fue invitado",
@@ -159,6 +201,20 @@
    ],
    "visto": "2026-12-15T00:02-03:00",
    "url_original": "https://www.infocielo.com/politica-y-economia/andreoti-y-el-frente-renovador-pone-sobre-la-mesa-su-formula-para-suceder-a-kicillof",
+   "revisada": true
+  },
+  {
+   "id": "5e578f9d3020",
+   "titulo": "Lula da Silva excluyó a Javier Milei de su asunción, pero invitó a Cristina Kirchner y Mauricio Macri - Internacionales",
+   "medio": "Salta Comparativa",
+   "medio_url": "https://www.saltacomparativa.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFNhalg3QXVISU5MaGtaVm9DZVE3TV80RmN4cGc2clRBdFdJcWNBc2VOV21oVHZlVlJyMFl6MjlxLTFWVGNqWEpqekR4R21IdXBab01oN09HaVlFSUwtdkszTksxSWQwcFBSdlM0ZkZnaks3Y2tSNnJrODN1WHI0T2dUZ0xGM3FKNUIzeU1ZWUtaOG1pX1dhM0VQbmRPQTB6UHZOX3RkTlpRNWpuZ3MwTEVISTZkU0lCWmdJSmxZM2FmTHhyWlNmRENRYkMxS1lKMG9xT1I0dTZ6YW5vdnJ0bFVGczFxaEpXZ1c1TkhhV21xM0k2S0VzNGwyWHNUUQ?oc=5",
+   "fecha": "2026-12-14T21:57-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-15T04:02-03:00",
+   "url_original": "https://www.saltacomparativa.com.ar/noticias/internacionales-3/lula-da-silva-excluyo-a-javier-milei-de-su-asuncion-pero-invito-a-cristina-kirchner-y-mauricio-macri-86000",
    "revisada": true
   },
   {
@@ -694,6 +750,20 @@
    "revisada": true
   },
   {
+   "id": "19bdb43eb072",
+   "titulo": "Lula le moja la oreja a Milei con las invitaciones a su asunción",
+   "medio": "C5N",
+   "medio_url": "https://www.c5n.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzlpbGh5TURNTG5naHkwYThVbFBsbEFQbXVNMVV4ZWV4bUI0aURRMU9YRW4tajB5MWFtRnBla0pUYWhKdW9kSEIzdkRuYk9ZUDJEUU02czdaRHg0UmdHV1BPVFRpZ0c4dzA5N3VINExIQlhaOXhiQ2Z2RlVKUEdYYWl0QXhFLVdVSllDR1dkVDBIQTdmVjVpMdIBngFBVV95cUxQUTZYVTJqaC0tMmpYOGpKa0o3eC1Ob0d5d3JzM3hET2sxNEhwdUFfTTExbDZNcWxXU1JveFljc3NTUVZJZU1BZGZDblh1Z3ZMMUhfQzVDaVl5UlRReDVtSWcyeF9fcDRjUEZaQlhlVTJQSVBqUUdhaWJuTVVwTjVRQ2tRbkg5Z3RUWEIzdkZpN0hnVVR5Sm5IbEZNXzBEZw?oc=5",
+   "fecha": "2026-12-14T18:49-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-15T04:02-03:00",
+   "url_original": "https://www.c5n.com/politica/lula-le-moja-la-oreja-milei-las-invitaciones-su-asuncion-n257044",
+   "revisada": true
+  },
+  {
    "id": "48d8f7e56929",
    "titulo": "Lula excluyó a Milei de la asunción a su cuarto mandato",
    "medio": "Border Periodismo",
@@ -804,6 +874,20 @@
     "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-14T19:36-03:00",
+   "url_original": "https://www.infoban.com.ar/14/12/2026/andreotti-pidio-una-base-permanente-de-la-utoi-en-san-jorge-tras-el-ataque-al-nene-baleado-en-san-fernando/",
+   "revisada": true
+  },
+  {
+   "id": "e0fbc18e0068",
+   "titulo": "Nene baleado en San Fernando: Andreotti reclamó mayor presencia policial a la Provincia",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnk2d3R4RHN3SW16TVlFV09DZE0zSlN0Qm5BckYyLV8zTzlmSk1TZVo4YTJtTEVCQ1ZMMXU5N083ZzZ4NDNHQ2hVRzVzSm9QczVteXdXV1htM2F0bzFzdjF0clAtQ3ZwUzFTdlhOQnpORzI4OUtUbWVpTC1FOFFwNnlfYUttSFQ3TUdyaHM0Vi1xLU9zRU1aLVhDR1ZoY2g2emp5WFVvcHNRWENfWEc3czJoN3ZYSTBrMENfd0JITVIwbnkzZjZoS0tXOWpkR3JYN2NXZUYyWlpoeEtleHc?oc=5",
+   "fecha": "2026-12-14T18:19-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-15T04:03-03:00",
    "url_original": "https://www.infoban.com.ar/14/12/2026/andreotti-pidio-una-base-permanente-de-la-utoi-en-san-jorge-tras-el-ataque-al-nene-baleado-en-san-fernando/",
    "revisada": true
   },
@@ -932,6 +1016,20 @@
    ],
    "visto": "2026-12-14T17:43-03:00",
    "url_original": "https://amdelplata.com/candelaria-de-la-sota-sobre-el-peronismo-una-interna-es-lo-mejor/",
+   "revisada": true
+  },
+  {
+   "id": "34f19223ac76",
+   "titulo": "Golía le respondió a Galperín con nombres, apellidos y hectáreas: “Hay que conocer el campo”",
+   "medio": "Todo Provincial",
+   "medio_url": "https://www.todoprovincial.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHZzak8tMFB2TTBoVGVNWWF5bUFMS0RSc3ZQX1BTc3Y1ZkNqdVB6TDNFa19KUVNaTnh3TVRIbjh1SXdUZHdQSVpvbG1BMmc3djk4SHZaektqMG5LSGZKRGVBZHQ3Rk9TdE9KdThqUDlHQTVBdU1IRDMyN1pYZnFlX0l4OGlTeVZBdTRWMXFnRmpiZVhUNmRfMm1hYmJ2VnFYRTZnbTloNHZrQmxKWTU2cHI5ZkFicURpNUt4Tw?oc=5",
+   "fecha": "2026-12-14T17:32-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-15T04:03-03:00",
+   "url_original": "https://www.todoprovincial.com/golia-le-respondio-a-galperin-con-nombres-apellidos-y-hectareas-hay-que-conocer-el-campo/",
    "revisada": true
   },
   {
