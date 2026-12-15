@@ -1,63 +1,202 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas, que le plantearon reclamos por la caída de la rentabilidad del sector.", "fuentes": ["c5811b2656c4", "3588aeb04893", "cc968056a973"]},
-    {"texto": "Según Diputados Bonaerenses, el exministro Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027.", "fuentes": ["de0c10a55a49", "3a0c33e14554"]},
-    {"texto": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el espacio evalúa usar las PASO bonaerenses para elegir candidato presidencial.", "fuentes": ["3b2911ee5bf3", "df951619cd0b"]},
-    {"texto": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús.", "fuentes": ["d429499cbbc9", "93f2579b4c1d"]}
+    {
+      "texto": "El presidente de Brasil, Luiz Inácio Lula da Silva, invitó a Sergio Massa a su asunción, junto con Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y no incluyó al presidente Javier Milei. Según ECO Medios, Massa confirmó su asistencia.",
+      "fuentes": [
+        "d87bc637473e",
+        "4eb5fb6f9307",
+        "0f618d539ee7"
+      ]
+    },
+    {
+      "texto": "El intendente de Chacabuco, Darío Golía, respondió a un reposteo de Marcos Galperin sobre la reunión de Sergio Massa con productores rurales. Infocielo y Agrofy News informaron quiénes fueron los productores que participaron del encuentro.",
+      "fuentes": [
+        "a55849810ecd",
+        "34a757d072d5",
+        "c24c041e6027"
+      ]
+    },
+    {
+      "texto": "Según Código Baires, el Frente Renovador sostiene que la prioridad es la unidad, pero que, si hay interna, la fórmula para la Provincia sería la de Juan Andreotti y Alexis Guerrera.",
+      "fuentes": [
+        "84950370ae40",
+        "a9ef7b9bbb02"
+      ]
+    },
+    {
+      "texto": "El intendente de San Fernando, Juan Andreotti, pidió una base permanente de la UTOI en San Jorge, y Guillermo Michel cuestionó al canciller Pablo Quirno por el Mercosur y el trigo canadiense.",
+      "fuentes": [
+        "8e71fc6278dd",
+        "724e52770de8"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-chacabuco-productores", "titulo": "Massa se reunió con productores rurales en Chacabuco",
-     "resumen": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas por la caída de la rentabilidad, según La Letra Chica y Diario Democracia. Portal El Toro informó que Massa advirtió sobre el deterioro de la rentabilidad del sector, y La Noticia Web repasó los reclamos al Gobierno y el armado hacia 2027.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["cc968056a973", "3588aeb04893", "e287dc5a2a85"], "otras": ["c839822bc194", "c5811b2656c4", "7a21b7560bfc", "ad171330e9ae"]},
-    {"id": "berni-massa-2027", "titulo": "Berni cuestionó a Kicillof y mencionó a Massa de cara a 2027",
-     "resumen": "Según Diputados Bonaerenses, Sergio Berni cuestionó al gobernador Axel Kicillof y puso a Sergio Massa en carrera para 2027. Diario Popular informó que Berni acusó a Kicillof de intentar fabricar una pelea con Cristina Kirchner, y Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["de0c10a55a49", "3a0c33e14554"], "otras": ["b2e4b5d12f71", "fbd21a873c64", "ec84a8caefca", "c109daa4b60e"]},
-    {"id": "andreotti-guerrera-formula", "titulo": "Massa impulsa la fórmula Andreotti-Guerrera para la provincia",
-     "resumen": "Según InfoPlatense e Identidad Correntina, Sergio Massa impulsa al intendente de San Fernando, Juan Andreotti, y al presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, como fórmula del Frente Renovador para la gobernación. Junín Digital y OesteBA destacaron que el nombre de Guerrera gana lugar en el tablero electoral bonaerense.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa", "Juan Andreotti", "Alexis Guerrera"],
-     "principales": ["804b23b6554e", "42f31c6aaf97"], "otras": []},
-    {"id": "paso-peronismo-2027", "titulo": "Suspensión de las PASO: el peronismo debate cómo definir candidaturas",
-     "resumen": "Clarín informó que el peronismo espera la sesión sobre la suspensión de las PASO casi con resignación. Según Identidad Correntina, el peronismo evalúa usar las PASO bonaerenses para elegir candidato presidencial. Perfil analizó el desafío del peronismo.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["3b2911ee5bf3", "df951619cd0b"], "otras": ["a26b35f3f2b1"]},
-    {"id": "reeleccion-indefinida-intendentes", "titulo": "Reelección de intendentes y Legislatura: el FR, factor en la discusión bonaerense",
-     "resumen": "El Cronista describió la encrucijada de los intendentes bonaerenses para 2027, sin PASO y con la reelección en debate. Agencia NOVA sostuvo que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["2dc38cb944aa", "20c88a1ee816"], "otras": []},
-    {"id": "sebastian-galmarini-newsdigitales", "titulo": "Sebastián Galmarini habló del rol de Massa y de las chances de Milei",
-     "resumen": "NewsDigitales publicó declaraciones de Sebastián Galmarini sobre el rol de Sergio Massa, en las que sostuvo que «es muy difícil que Milei llegue a los 40 puntos».",
-     "tono": "positivo", "dirigentes": ["Sebastián Galmarini", "Sergio Massa"],
-     "principales": ["49ed161dfe81"], "otras": []},
-    {"id": "malena-galmarini-2027", "titulo": "Malena Galmarini, entre 2027 y la construcción territorial",
-     "resumen": "La Noticia Web publicó una nota sobre Malena Galmarini, el desafío de 2027 y la construcción territorial, con su frase «Hay que darle a la gente seguridad».",
-     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
-     "principales": ["f85307d547b1"], "otras": []},
-    {"id": "san-isidro-tasas", "titulo": "San Isidro: el Frente Renovador rechazó el aumento de tasas de Lanús",
-     "resumen": "Según Zona Norte Diario, el Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús. Redacción Norte informó que se cuestionan los seis aumentos de tasas previstos para 2027 y se reclama una reducción del gasto político.",
-     "tono": "positivo", "dirigentes": [],
-     "principales": ["d429499cbbc9", "93f2579b4c1d"], "otras": []},
-    {"id": "encuesta-clarin-balotaje", "titulo": "Nuevas encuestas presidenciales: Massa, entre los medidos rumbo a 2027",
-     "resumen": "Perfil publicó cuánto miden Javier Milei, Axel Kicillof, Sergio Massa y Patricia Bullrich rumbo a la Presidencia. Según La Nueva Comuna y PalpaláInforma, Milei lidera en primera vuelta y Kicillof lo supera en un eventual balotaje; PalpaláInforma agregó que casi la mitad del país califica al Gobierno con un 1.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["68e681a805cc", "9b23609abf1c"], "otras": ["c320432c31f5"]},
-    {"id": "andreotti-parque-carbonilla", "titulo": "Juan Andreotti inauguró el renovado Parque La Carbonilla en San Fernando",
-     "resumen": "El intendente de San Fernando, Juan Andreotti, inauguró el renovado Parque La Carbonilla, un nuevo espacio público junto a las vías del tren Mitre, según El Conurbano y Que Pasa Web.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["529767860293", "132447851ed2"], "otras": []},
-    {"id": "malena-galmarini-compromiso-tigre", "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
-     "resumen": "La Noticia Web e Impacto Castex informaron que Compromiso con Tigre, la ONG fundada por Malena Galmarini, capacitó a más de 5.000 vecinos durante 2026.",
-     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
-     "principales": ["2549df07a987", "99d0a6ea1681"], "otras": []}
+    {
+      "id": "lula-asuncion-invitacion",
+      "titulo": "Lula invitó a Massa a su asunción y dejó afuera a Milei",
+      "resumen": "Lula da Silva invitó a su asunción a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y excluyó al gobierno de Javier Milei, según Infobae, Clarín y Ámbito. Clarín destacó que Kicillof, Massa y Máximo Kirchner coincidirán en la ceremonia, y ECO Medios informó que Massa confirmó su asistencia.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "d87bc637473e",
+        "4eb5fb6f9307",
+        "0f618d539ee7"
+      ],
+      "otras": [
+        "dab17eff26a4",
+        "c46ab8bff305",
+        "f5ceed143316",
+        "2945543e07fc",
+        "9e552e473657",
+        "b89d3cd13514",
+        "7d6fd6063808",
+        "0cbb91f44c0d",
+        "fa8fc647e7da",
+        "2a42a06b26a7",
+        "2415dabc51b8",
+        "5deb6f5d0f69",
+        "4591bce69d6d",
+        "31073999b269",
+        "04843c7ca607",
+        "713136e3cfe2",
+        "a5df628d1234",
+        "3a25b1938919",
+        "f8a917b7cf6f",
+        "360462fe92fc"
+      ]
+    },
+    {
+      "id": "massa-chacabuco-productores",
+      "titulo": "Chacabuco: Golía respondió a Galperin por la reunión de Massa con productores",
+      "resumen": "Sergio Massa se reunió en Chacabuco con productores agropecuarios y transportistas por la caída de la rentabilidad, según La Letra Chica y Diario Democracia. Tras las críticas de Milei y Galperin, Infocielo y Agrofy News informaron quiénes fueron los productores del encuentro, y el intendente Darío Golía respondió a Galperin: «Para hablar del campo, primero hay que conocer a quienes lo trabajan».",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa",
+        "Darío Golía"
+      ],
+      "principales": [
+        "a55849810ecd",
+        "34a757d072d5",
+        "c24c041e6027"
+      ],
+      "otras": [
+        "97fa3b101f50",
+        "a17654da6b3e",
+        "e4f6f8da8cb2",
+        "a7a43b0ab691",
+        "cc968056a973",
+        "3588aeb04893",
+        "e287dc5a2a85",
+        "c5811b2656c4"
+      ]
+    },
+    {
+      "id": "andreotti-guerrera-formula",
+      "titulo": "Andreotti-Guerrera, la fórmula del FR si hay interna en la Provincia",
+      "resumen": "Según Código Baires, en el Frente Renovador sostienen que la prioridad es la unidad, pero que si hay interna la fórmula para la gobernación sería Juan Andreotti y Alexis Guerrera. Bragado TV, Cadena Nueve y Junín Digital informaron que Sergio Massa apuesta por el presidente de la Cámara de Diputados bonaerense como candidato a vicegobernador.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa",
+        "Juan Andreotti",
+        "Alexis Guerrera"
+      ],
+      "principales": [
+        "84950370ae40",
+        "a9ef7b9bbb02",
+        "e81adefbcbc8"
+      ],
+      "otras": [
+        "804b23b6554e",
+        "42f31c6aaf97"
+      ]
+    },
+    {
+      "id": "andreotti-utoi-san-jorge",
+      "titulo": "Andreotti pidió una base permanente de la UTOI en San Jorge",
+      "resumen": "Según InfoBAN, el intendente de San Fernando, Juan Andreotti, pidió una base permanente de la UTOI en el barrio San Jorge tras el ataque a un niño baleado en el distrito.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "8e71fc6278dd"
+      ],
+      "otras": []
+    },
+    {
+      "id": "michel-quirno-mercosur",
+      "titulo": "Guillermo Michel cuestionó a Quirno por el Mercosur y el trigo canadiense",
+      "resumen": "Según El Intransigente, Guillermo Michel cuestionó al canciller Pablo Quirno por la política hacia el Mercosur y por el ingreso de trigo canadiense.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Guillermo Michel"
+      ],
+      "principales": [
+        "724e52770de8"
+      ],
+      "otras": []
+    },
+    {
+      "id": "galmarini-neuquen",
+      "titulo": "Sebastián Galmarini, tras la elección en Neuquén",
+      "resumen": "Según Diario Lo Nuestro, Sebastián Galmarini se refirió al resultado de La Libertad Avanza en Neuquén y afirmó que «el país se teñirá de celeste y blanco».",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sebastián Galmarini"
+      ],
+      "principales": [
+        "91fb654fadb8"
+      ],
+      "otras": []
+    },
+    {
+      "id": "san-isidro-tasas",
+      "titulo": "San Isidro: el Frente Renovador rechazó los aumentos de tasas de Lanús",
+      "resumen": "Según Zona Norte Diario e InfoBAN, el Frente Renovador de San Isidro rechazó los seis aumentos de tasas previstos para 2027 por el intendente Ramón Lanús. Redacción Norte informó que se reclama una reducción del gasto político.",
+      "tono": "positivo",
+      "dirigentes": [],
+      "principales": [
+        "595b0c104849",
+        "d429499cbbc9",
+        "93f2579b4c1d"
+      ],
+      "otras": []
+    },
+    {
+      "id": "berni-massa-2027",
+      "titulo": "Berni cuestionó a Kicillof y mencionó a Massa de cara a 2027",
+      "resumen": "Según Diputados Bonaerenses y La Noticia Web, Sergio Berni volvió a cuestionar al gobernador Axel Kicillof y puso a Sergio Massa en carrera para la presidencia. Cronos Noticias y 25 se Informa señalaron que calificó de «engendro» al MDF.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "de0c10a55a49",
+        "d11dd755aae3"
+      ],
+      "otras": [
+        "3a0c33e14554",
+        "b2e4b5d12f71",
+        "fbd21a873c64",
+        "ec84a8caefca",
+        "c109daa4b60e"
+      ]
+    }
   ],
   "redes": [
-    {"url": "https://x.com/FrenteRenovador/status/2132488493737628131", "autor": "@FrenteRenovador", "nota": "Sobre la reunión con productores en Chacabuco."},
-    {"url": "https://x.com/marinadorotea/status/2132490460409323657", "autor": "@marinadorotea", "nota": ""}
+    {
+      "tuit_id": "2132575655263084806",
+      "nota": "Michel, sobre el Mercosur y el trigo canadiense."
+    },
+    {
+      "tuit_id": "2132524965253550422",
+      "nota": "Golía responde a Galperin por la reunión de Massa con productores."
+    }
   ],
-  "entrevistas": [
-    {"video_id": "OvgRdwVNFrA"}
-  ]
+  "entrevistas": []
 }
