@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-15T08:59-03:00",
- "total": 68,
+ "generado": "2026-12-15T11:08-03:00",
+ "total": 69,
  "tuits": [
+  {
+   "id": "2132611516314619919",
+   "usuario": "JaviAlonsook",
+   "visto": "2026-12-15T11:08-03:00",
+   "url": "https://twitter.com/JaviAlonsook/status/2132611516314619919",
+   "citado_en": [
+    {
+     "medio": "La Nación",
+     "titulo": "Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por el letal tiroteo en el barrio San Jorge",
+     "nota_id": "559f84bf2a98"
+    }
+   ]
+  },
   {
    "id": "2129869853586497628",
    "usuario": "FacundoDelGaiso",
@@ -47,6 +60,11 @@
    "visto": "2026-12-14T19:37-03:00",
    "url": "https://twitter.com/Mariolugones_ar/status/2132573412250009681",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Mario Lugones advirtió que investigará posibles sabotajes al Hospital Garrahan",
+     "nota_id": "6c5f6f423097"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Mario Lugones advirtió que investigará posibles sabotajes al Hospital Garrahan",
