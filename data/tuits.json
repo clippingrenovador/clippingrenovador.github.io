@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:34-03:00",
+ "generado": "2026-12-15T20:42-03:00",
  "total": 73,
  "tuits": [
   {
@@ -21,6 +21,11 @@
    "visto": "2026-12-15T16:52-03:00",
    "url": "https://twitter.com/MichelGuilleOK/status/2132085669312798787",
    "citado_en": [
+    {
+     "medio": "AgroLatam",
+     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
+     "nota_id": "a9d4eecd6067"
+    },
     {
      "medio": "AgroLatam",
      "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
@@ -69,6 +74,11 @@
      "medio": "La Nación",
      "titulo": "Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por el letal tiroteo en el barrio San Jorge",
      "nota_id": "559f84bf2a98"
+    },
+    {
+     "medio": "Diagonales",
+     "titulo": "El ministro de Seguridad bonaerense y el intendente de San Fernando se cruzaron tras el crimen de Ramiro",
+     "nota_id": "bc4eecf00458"
     }
    ]
   },
@@ -234,6 +244,11 @@
      "medio": "Agrofy News",
      "titulo": "Quiénes son los productores que recibieron a Massa en el campo",
      "nota_id": "c24c041e6027"
+    },
+    {
+     "medio": "Todo Provincial",
+     "titulo": "\"Algún día es demasiado tiempo\", el mensaje que recogió Flexas tras caminar 400 km para llegar a la gobernación Bonaerense",
+     "nota_id": "6c78f14a9a73"
     }
    ]
   },
