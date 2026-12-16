@@ -1,35 +1,24 @@
 {
- "generado": "2026-12-16T03:03-03:00",
- "total": 1064,
- "nuevas_ultima_corrida": 0,
- "errores": [
-  "\"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "\"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "massismo: HTTP Error 503: Service Unavailable",
-  "\"Malena Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Sebastián Galmarini\": HTTP Error 503: Service Unavailable",
-  "\"Cecilia Moreau\": HTTP Error 503: Service Unavailable",
-  "\"Feli Romero\": HTTP Error 503: Service Unavailable",
-  "\"Jóvenes FR\": HTTP Error 503: Service Unavailable",
-  "\"Juventud del Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Sergio Massa\": HTTP Error 503: Service Unavailable",
-  "encuesta \"Frente Renovador\": HTTP Error 503: Service Unavailable",
-  "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Juan Malpeli\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Roberto Vázquez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Micaela Morán\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Germán Di Cesare\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable",
-  "\"Felipe Romero\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense): HTTP Error 503: Service Unavailable"
- ],
+ "generado": "2026-12-16T04:27-03:00",
+ "total": 1067,
+ "nuevas_ultima_corrida": 24,
+ "errores": [],
  "notas": [
+  {
+   "id": "c52bd01af38a",
+   "titulo": "Compromiso con Tigre cerró el año en la UTN General Pacheco",
+   "medio": "De norte a norte",
+   "medio_url": "https://denorteanorte.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONlFhQnZ2b1NsMDFlZk1va3ZCV0QzQVc0NTVybjFRVzl1V2pzUk5laUdxekpndTVUekpjUm41bllYa1hRYzBHWjA3TXNSeThreVE5UzJHbU5IUVk1R20wX2JHZ3hodVpJVXRLUUludXh4TFlTclRpbmhuNVB3cXNxZFdmUHMtS1dQZ2xVRW0tSQ?oc=5",
+   "fecha": "2026-12-16T04:09-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-16T04:25-03:00",
+   "url_original": "https://denorteanorte.com/compromiso-con-tigre-cerro-el-ano-en-la-utn-general-pacheco/",
+   "revisada": true
+  },
   {
    "id": "111088e57247",
    "titulo": "Malena Galmarini abrió la puerta a una nueva candidatura en Tigre: “Me dan muchas ganas de volver al municipio”",
@@ -652,6 +641,21 @@
    "revisada": true
   },
   {
+   "id": "fe3d6b3e6388",
+   "titulo": "Bahillo reúne respaldo del peronismo entrerriano para 2027",
+   "medio": "Identidad Correntina",
+   "medio_url": "https://www.identidadcorrentina.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTENHT3BXVzE0aDlEMXlpMG5ERlhIR0daWm5yeUFIclpJOFhpQ1RSQnZHTFhVeTR0cDdTTXBZWGwwV0FMTkpTcFh1ek1RVk9NWTA5ZlhwSmxrQVVGd3puTExNbG1WSzVLdGxuUE1QQkZPbDFjbXF6ckMzdUhVTmNqZE5KTXJicjVwbktlaWI4ZDUyYVlLcW1RRVJ3VW9ackwwTkVadVJuTDhWVW1xLXJJNjBLNnY?oc=5",
+   "fecha": "2026-12-15T15:07-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-16T04:25-03:00",
+   "url_original": "https://www.identidadcorrentina.com.ar/noticia/49161_bahillo-rene-respaldo-del-peronismo-entrerriano-para-2027.htm",
+   "revisada": true
+  },
+  {
    "id": "75a9dc252f41",
    "titulo": "De Federación Agraria a contratistas: quiénes son los productores de la reunión con Massa",
    "medio": "NewsDigitales",
@@ -722,6 +726,20 @@
    ],
    "visto": "2026-12-15T18:33-03:00",
    "url_original": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
+   "revisada": true
+  },
+  {
+   "id": "333bd9ee1d3a",
+   "titulo": "Tigre fortalece la formación laboral de mujeres a través de capacitaciones en oficios de la construcción",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNczloODRXc2JnclY1cFI3dGVGb0tLbERKLWF6UzltVU9fNkZSUEdtRW9DZFpIQjNBSTZuQjN6SnF0ajdUYVd4QVZiUVBMZjBHYUJ4TU5YbkY0cEFRRkdFaEdlUmFHdDd2RERERlM4MHFSRmhHT2cwMDhZWm1SZkVpd29qY2RrYlI5TXh3SUd5UUlEa3RibVRmTlAyRjJsTHpkU0g1OW96SUMtRzh4UGtEMWhNWHZhQ1VvcEsxVV8wV2N6QnFwN3VuTzFHSmdyRDc5VEN3clVaUHIwSVk?oc=5",
+   "fecha": "2026-12-15T14:19-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-16T04:25-03:00",
+   "url_original": "https://www.infoban.com.ar/15/12/2026/tigre-fortalece-la-formacion-laboral-de-mujeres-a-traves-de-capacitaciones-en-oficios-de-la-construccion/",
    "revisada": true
   },
   {
