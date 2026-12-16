@@ -1,0 +1,822 @@
+{
+ "id": "2026-12-15-22",
+ "generado": "2026-12-15T21:34-03:00",
+ "hora": "22",
+ "claves": [
+  {
+   "texto": "La muerte del niño Ramiro Sosa en San Fernando mantiene abierto el cruce entre el intendente Juan Andreotti y el ministro de Seguridad bonaerense, Javier Alonso. Infobae señaló que el caso abrió otro frente en la interna del peronismo bonaerense.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/15/la-muerte-del-nino-ramiro-en-san-fernando-abrio-otro-frente-en-la-interna-del-peronismo-bonaerense/"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/crimen-de-ramiro-en-san-fernando-andreotti-cruzo-al-ministro-de-seguridad-y-reclamo-mas-presencia-policial/"
+    }
+   ]
+  },
+  {
+   "texto": "Pedro Pesatti confirmó que será candidato a gobernador de Río Negro con la estructura del Frente Renovador. Según Diario Río Negro, afirmó que no conversó con el peronismo.",
+   "fuentes": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/pesatti-confirmo-que-sera-candidato-a-gobernador-de-rio-negro-con-el-frente-renovador/"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado Guillermo Michel cuestionó la política exterior del Gobierno nacional, advirtió sobre las consecuencias para el Mercosur del acuerdo comercial entre Brasil y Canadá y objetó el precio de venta de AySA.",
+   "fuentes": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/economia/campo/el-trigo-quedo-en-medio-de-un-fuerte-cruce-entre-pablo-quirno-y-un-exfuncionario-de-alberto-nid15122026/"
+    },
+    {
+     "medio": "0343 Noticias",
+     "url": "https://0343.com.ar/nacionales/michel-cuestiono-la-politica-exterior-de-milei-y-advirtio-sobre-las-consecuencias-economicas-del-acuerdo-brasil-canada_1797357420"
+    },
+    {
+     "medio": "Infobrisas",
+     "url": "https://www.infobrisas.com/noticias/2026/12/15/118201-guillermo-michel-cuestiono-la-venta-de-aysa-el-precio-no-resiste-ningun-analisis-tecnico"
+    }
+   ]
+  },
+  {
+   "texto": "Nueve de los doce bloques de la Cámara de Diputados bonaerense rechazan las reelecciones indefinidas de intendentes, según El Argentino Diario. El Día informó que se analiza una sesión para el 29 de diciembre.",
+   "fuentes": [
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/15/12/2026/nueve-de-los-doce-bloques-bonaerenses-rechazan-las-reelecciones-indefinidas/"
+    },
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/re-re-de-intendentes-sigue-la-rosca-y-se-habla-de-una-sesion-para-el-29-politica-y-economia_1797367798"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "andreotti-utoi-san-jorge",
+   "titulo": "San Fernando: sigue el cruce entre Andreotti y el ministro de Seguridad bonaerense por la muerte de Ramiro",
+   "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó a la Provincia mayor presencia policial tras la muerte del niño Ramiro Sosa, baleado en el barrio San Jorge, y el ministro de Seguridad bonaerense, Javier Alonso, le respondió. Infobae y El Norte señalaron que el caso abrió otro frente en la interna del peronismo bonaerense, y La Tecla informó duras críticas de dirigentes del Frente Renovador a Alonso.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por el letal tiroteo en el barrio San Jorge",
+     "url": "https://www.lanacion.com.ar/seguridad/fuerte-cruce-entre-el-intendente-de-san-fernando-y-el-ministro-de-seguridad-bonaerense-por-el-letal-nid15122026/",
+     "fecha": "2026-12-15T10:02-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La muerte del niño Ramiro en San Fernando abrió otro frente en la interna del peronismo bonaerense",
+     "url": "https://www.infobae.com/politica/2026/12/15/la-muerte-del-nino-ramiro-en-san-fernando-abrio-otro-frente-en-la-interna-del-peronismo-bonaerense/",
+     "fecha": "2026-12-15T15:29-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "La Tecla",
+     "titulo": "La tragedia en San Fernando trajo duras críticas del massismo a Javier Alonso",
+     "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
+     "fecha": "2026-12-15T14:26-03:00",
+     "dominio": "latecla.info"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/pelea-entre-un-ministro-de-kicillof-y-un-intendente-de-massa-por-el-nene-baleado-en-san-fernando-aImpi3M8cRIX",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/crimen-de-ramiro-en-san-fernando-andreotti-cruzo-al-ministro-de-seguridad-y-reclamo-mas-presencia-policial/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/crimen-ramiro-interna-peronismo-bonaerense/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-15/la-muerte-de-ramiro-sosa-abrio-un-cruce-entre-andreotti-y-alonso-252410/",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59367/el-caso-de-ramiro-sosa-desato-un-fuerte-reproche-del-intendente-de-san-fernando-al-gobierno-de-kicillof/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/352576-la-muerte-de-un-nene-en-san-fernando-desato-el-cruce-de-pba-con-un-intendente-de-massa/",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "Diagonales",
+     "url": "https://www.diagonales.com/provincia/el-ministro-de-seguridad-bonaerense-y-el-intendente-de-san-fernando-se-cruzaron-tras-el-crimen-de-ramiro_a6b213e71431223b0c6ad411c",
+     "dominio": "diagonales.com"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/san-fernando-andreotti-alonso-tiroteo-nene/",
+     "dominio": "diputadosbsas.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/duro-ida-y-vuelta-entre-un-ministro-de-kicillof-y-un-intendente-de-massa-por-el-caso-de-ramiro-josue-sosa-el-nene-baleado-en-san-fernando-aImpi3M8cRIX",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-14T21:34-03:00"
+  },
+  {
+   "id": "pesatti-rio-negro",
+   "titulo": "Pesatti será candidato a gobernador de Río Negro con el Frente Renovador",
+   "resumen": "Pedro Pesatti confirmó que competirá por la gobernación de Río Negro con la estructura del Frente Renovador, según Diario Río Negro y Diario Neuquino. Consultado por el peronismo, respondió: «Con el peronismo no hablé».",
+   "tono": "positivo",
+   "dirigentes": [
+    "Pedro Pesatti"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Pesatti será candidato a gobernador de Río Negro con la estructura del Frente Renovador: «Con el peronismo no hablé»",
+     "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/",
+     "fecha": "2026-12-15T13:39-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "Pesatti confirmó que será candidato a gobernador de Río Negro con el Frente Renovador",
+     "url": "https://diarioneuquino.com.ar/pesatti-confirmo-que-sera-candidato-a-gobernador-de-rio-negro-con-el-frente-renovador/",
+     "fecha": "2026-12-15T19:29-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Bache3000",
+     "url": "https://baribache3000.com.ar/nota/7336/pesatti-desembarca-en-bariloche-con-su-libro-y-su-candidatura-a-gobernador-bajo-el-brazo/",
+     "dominio": "baribache3000.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "michel-quirno-mercosur",
+   "titulo": "Michel cuestionó la política exterior, el acuerdo Brasil-Canadá y la venta de AySA",
+   "resumen": "La Nación informó un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel advirtió sobre las consecuencias para el Mercosur del acuerdo comercial entre Brasil y Canadá y cuestionó la política exterior de Milei; además, sostuvo que el precio de venta de AySA «no resiste ningún análisis técnico».",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
+     "url": "https://www.lanacion.com.ar/economia/campo/el-trigo-quedo-en-medio-de-un-fuerte-cruce-entre-pablo-quirno-y-un-exfuncionario-de-alberto-nid15122026/",
+     "fecha": "2026-12-15T13:34-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "0343 Noticias",
+     "titulo": "Michel cuestionó la política exterior de Milei y advirtió sobre las consecuencias económicas del acuerdo Brasil-Canadá",
+     "url": "https://0343.com.ar/nacionales/michel-cuestiono-la-politica-exterior-de-milei-y-advirtio-sobre-las-consecuencias-economicas-del-acuerdo-brasil-canada_1797357420",
+     "fecha": "2026-12-15T14:57-03:00",
+     "dominio": "0343.com.ar"
+    },
+    {
+     "medio": "Infobrisas",
+     "titulo": "Guillermo Michel cuestionó la venta de AySA: “El precio no resiste ningún análisis técnico”",
+     "url": "https://www.infobrisas.com/noticias/2026/12/15/118201-guillermo-michel-cuestiono-la-venta-de-aysa-el-precio-no-resiste-ningun-analisis-tecnico",
+     "fecha": "2026-12-15T12:31-03:00",
+     "dominio": "infobrisas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Análisis Digital",
+     "url": "https://www.analisisdigital.com.ar/economia/2026/12/15/michel-advirtio-algunas-consecuencias-con-el-mercosur-si-avanza-el-acuerdo-comercial-entre-brasil-y-canada",
+     "dominio": "analisisdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelección de intendentes: rechazo mayoritario de los bloques y una posible sesión el 29",
+   "resumen": "Según El Argentino Diario, nueve de los doce bloques de Diputados bonaerense rechazan las reelecciones indefinidas. Infocielo informó que el peronismo busca aprobarlas en diciembre, El Día mencionó una posible sesión el 29 y La Noticia Web indicó que La Cámpora dio el sí pero quiere negociar las reglas de 2027. Agencia NOVA había sostenido que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Argentino Diario",
+     "titulo": "Nueve de los doce bloques bonaerenses rechazan las reelecciones indefinidas",
+     "url": "https://elargentino.com.ar/politica/15/12/2026/nueve-de-los-doce-bloques-bonaerenses-rechazan-las-reelecciones-indefinidas/",
+     "fecha": "2026-12-15T20:31-03:00",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "Reelecciones eternas: el plan del peronismo para aprobarlas en diciembre",
+     "url": "https://www.infocielo.com/politica-y-economia/reelecciones-eternas-el-plan-del-peronismo-para-aprobarlas-en-diciembre",
+     "fecha": "2026-12-15T18:59-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Diario El Día de La Plata",
+     "titulo": "Re-re de intendentes: sigue la rosca y se habla de una sesión para el 29",
+     "url": "https://www.eldia.com/politica-y-economia/re-re-de-intendentes-sigue-la-rosca-y-se-habla-de-una-sesion-para-el-29-politica-y-economia_1797367798",
+     "fecha": "2026-12-15T17:49-03:00",
+     "dominio": "eldia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/re-re-en-la-provincia-la-campora-dio-el-si-pero-quiere-negociar-las-reglas-de-2027/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/conurbano/reelecciones-kicillof-pone-la-mira-las-ausencias-y-los-libertarios-blue-cambiar-la-ley-vidal-n5429017",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Corrientes Hoy",
+     "url": "https://www.corrienteshoy.com/nacionales/nueve-de-los-doce-bloques-de-diputados-bonaerense-rechazan-las-reelecciones-indefinidas.htm",
+     "dominio": "corrienteshoy.com"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_14&id=176570&id_tiponota=30",
+     "dominio": "agencianova.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "massa-chacabuco-productores",
+   "titulo": "Chacabuco: Golía defendió la reunión de Massa con productores",
+   "resumen": "El intendente de Chacabuco, Darío Golía, destacó la visita de Sergio Massa y afirmó que «vino a escuchar, a tomar nota y a conocer la realidad de los productores». En una entrevista con Grupo La Provincia, respondió a Milei y a Galperin por sus críticas a Massa y planteó que algunos sectores le tienen «miedo y recelo». NewsDigitales detalló quiénes fueron los productores del encuentro.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Entrevista GLP. Golía cruzó a Milei y Galperin por las críticas a Massa y planteó que algunos sectores le tienen “miedo y recelo”",
+     "url": "https://grupolaprovincia.com/contenido/604346/entrevista-glp-golia-cruzo-a-milei-y-galperin-por-las-criticas-a-massa-y-planteo",
+     "fecha": "2026-12-15T13:03-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Golía destacó la visita de Massa a Chacabuco: “Vino a escuchar, a tomar nota y a conocer la realidad de los productores”",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-15-15-29-0-golia-destaco-la-visita-de-massa-a-chacabuco-vino-a-escuchar-a-tomar-nota-y-a-conocer-la-realidad-de-los-productores",
+     "fecha": "2026-12-15T15:33-03:00",
+     "dominio": "cuartopolitico.com"
+    },
+    {
+     "medio": "NewsDigitales",
+     "titulo": "De Federación Agraria a contratistas: quiénes son los productores de la reunión con Massa",
+     "url": "https://www.newsdigitales.com/agro/352560-de-federacion-agraria-a-contratistas-quienes-son-los-productores-de-la-reunion-con-massa/",
+     "fecha": "2026-12-15T15:00-03:00",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "giuliano-santa-fe",
+   "titulo": "Giuliano recorrió Santa Fe y cuestionó el endeudamiento provincial",
+   "resumen": "En San Cristóbal, Diego Giuliano afirmó que la provincia aumenta la deuda pública mientras caen el empleo y la producción, según Sin Mordaza.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "Sin Mordaza",
+     "titulo": "Giuliano en San Cristóbal: \"La provincia aumenta la deuda pública mientas se caen el empleo y la producción\"",
+     "url": "https://sinmordaza.com/noticia/528818-giuliano-en-san-cristobal-la-provincia-aumenta-la-deuda-publica-mientas-se-caen-el-empleo-y-la-produccion.html",
+     "fecha": "2026-12-15T14:16-03:00",
+     "dominio": "sinmordaza.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "massa-armado-2027-lecturas",
+   "titulo": "Lecturas sobre el armado de Massa hacia 2027",
+   "resumen": "Elintra.com.ar sostuvo que Sergio Massa y Juan Manuel Urtubey buscan articular un frente mientras el peronismo se fractura. En Política del Sur, Bertolotto afirmó que «el que más suma es Massa».",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Elintra.com.ar",
+     "titulo": "Sergio Massa y Juan Manuel Urtubey buscan articular un frente mientras el peronismo se fractura",
+     "url": "https://elintra.com.ar/2026/12/15/sergio-massa-juan-manuel-urtubey-buscan-articular-frente-mientras-peronismo-fractura/",
+     "fecha": "2026-12-15T14:11-03:00",
+     "dominio": "elintra.com.ar"
+    },
+    {
+     "medio": "Política del Sur",
+     "titulo": "Para Bertolotto, “el que más suma es Massa”",
+     "url": "https://politicadelsur.com/nota/98374/para-bertolotto-el-que-mas-suma-es-massa/",
+     "fecha": "2026-12-15T18:58-03:00",
+     "dominio": "politicadelsur.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "lula-asuncion-invitacion",
+   "titulo": "Lula invitó a Massa a su asunción y dejó afuera a Milei",
+   "resumen": "Lula da Silva invitó a su asunción del 5 de enero de 2027 en Brasilia a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y excluyó al gobierno de Javier Milei, según Infobae, Clarín y Ámbito. ECO Medios informó que Massa confirmó su asistencia. El Cronista presentó el acto como una cumbre peronista, y El Destape y La Letra Chica lo leyeron como una posible foto de unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Cronista",
+     "titulo": "Cumbre peronista en la asunción de Lula: los asistentes y la reunión pendiente de Axel con Cristina",
+     "url": "https://www.cronista.com/economia-politica/cumbre-peronista-en-la-asuncion-de-lula-los-asistentes-y-la-reunion-pendiente-de-axel-con-cristina/",
+     "fecha": "2026-12-15T10:21-03:00",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Fuerte gesto de Lula: excluyó a Milei de su jura, pero invitó a Cristina Kirchner, Macri, Kicillof y Massa",
+     "url": "https://www.infobae.com/politica/2026/12/14/fuerte-gesto-de-lula-excluyo-a-milei-de-su-jura-pero-invito-a-cristina-kirchner-macri-kicillof-y-massa/",
+     "fecha": "2026-12-14T16:36-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Kicillof, Massa y Máximo Kirchner coincidirán en la asunción de Lula: también invitó a Cristina, en un gesto de apoyo",
+     "url": "https://www.clarin.com/politica/kicillof-massa-maximo-kirchner-coincidiran-asuncion-lula-invito-cristina-gesto-apoyo_0_HyxqSoBRPe.html",
+     "fecha": "2026-12-14T16:26-03:00",
+     "dominio": "clarin.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "elDiarioAR.com",
+     "url": "https://www.eldiarioar.com/politica/lula-invito-cristina-kirchner-macri-kicillof-massa-asuncion-brasil-medio-tension-milei_1_13737554.html",
+     "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27138/lula-da-silva-podria-mostrar-una-foto-de-unidad-del-peronismo/",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "INFO135",
+     "url": "https://info135.com.ar/2026/12/15/lula-invita-a-la-oposicion-argentina-y-deja-a-milei-pagando-el-costo-de-sus-agravios/",
+     "dominio": "info135.com.ar"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/lula-solo-no-invito-daniel-ortega-y-javier-milei-n638600",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "elconurbano.com.ar",
+     "url": "https://elconurbano.com.ar/lula-convoca-a-la-unidad-del-peronismo-y-deja-a-milei-fuera-de-su-asuncion/88952/",
+     "dominio": "elconurbano.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22272/lula-invita-a-kicillof-massa-y-maximo-kirchner-a-su-asuncion",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Diario EL SOL",
+     "url": "https://elsolnoticias.com.ar/lula-convoca-a-la-unidad-del-peronismo-y-deja-a-milei-fuera-de-su-asuncion/",
+     "dominio": "elsolnoticias.com.ar"
+    },
+    {
+     "medio": "Aries On Line",
+     "url": "https://ariesonline.com.ar/contenido/219254/lula-invito-a-cristina-kirchner-macri-kicillof-y-massa-a-su-asuncion-pero-dejo-a",
+     "dominio": "ariesonline.com.ar"
+    },
+    {
+     "medio": "El Ancasti",
+     "url": "https://www.elancasti.com.ar/politica-y-economia/lula-invito-massa-kicillof-y-cfk-su-asuncion-n628025",
+     "dominio": "elancasti.com.ar"
+    },
+    {
+     "medio": "ECO MEDIOS",
+     "url": "https://ecomedios.com/sergio-massa-confirmo-su-asistencia-a-la-asuncion-presidencial-de-lula-da-silva-en-brasil/",
+     "dominio": "ecomedios.com"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/sergio-massa-fue-invitado-por-lula-a-la-asuncion-presidencial-del-5-de-enero-de-2027-en-brasilia_a6b206cfa346687a0b6194d02",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/lula-apadrina-unidad-peronismo-asuncion-milei-no-fue-invitado-20261215000509",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Ambito",
+     "url": "https://www.ambito.com/mundo/lula-da-silva-excluyo-javier-milei-su-asuncion-pero-invito-cristina-kirchner-axel-kicillof-sergio-massa-y-mauricio-macri-n6355808",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/14/lula-invito-a-cristina-kirchner-kicillof-y-massa-a-su-asuncion-pero-dejo-afuera-a-javier-milei/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/lula-invito-a-cristina-maximo-kirchner-kicillof-y-massa-a-su-asuncion-y-dejo-afuera-a-milei-en-medio-de-la-tension-bilateral-a7aVa9V5wCed",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "A24.com",
+     "url": "https://www.a24.com/mundo/lula-invito-cristina-kirchner-massa-y-kicillof-su-asuncion-y-excluyo-milei-n1625761",
+     "dominio": "a24.com"
+    },
+    {
+     "medio": "DataClave",
+     "url": "https://www.dataclave.com.ar/poder/lula-dejo-afuera-a-milei-de-su-asuncion--pero-invito-a-cristina--maximo--massa--kicillof-y-macri_a6b2051e90ee52ef04ac02e19",
+     "dominio": "dataclave.com.ar"
+    },
+    {
+     "medio": "La Opinión Austral",
+     "url": "https://laopinionaustral.com.ar/argentina/lula-excluyo-a-milei-de-su-asuncion-e-invito-a-cristina-y-maximo-kirchner-macri-kicillof-y-massa-744047.html",
+     "dominio": "laopinionaustral.com.ar"
+    },
+    {
+     "medio": "Los Andes",
+     "url": "https://www.losandes.com.ar/politica/lula-invito-su-asuncion-cristina-y-maximo-kirchner-massa-y-kicillof-milei-afuera-la-lista-n6017878",
+     "dominio": "losandes.com.ar"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/mundo/lula-invito-cristina-kirchner-kicillof-massa-asuncion-excluyo-javier-milei_0_wXP7k59fId.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Canal26",
+     "url": "https://www.canal26.com/politica/2026/12/14/lula-da-silva-dejo-afuera-a-javier-milei-de-su-asuncion-presidencial-invito-a-cristina-kirchner-mauricio-macri-y-axel-kicillof/",
+     "dominio": "canal26.com"
+    },
+    {
+     "medio": "MercoPress",
+     "url": "https://es.mercopress.com/2026/12/15/lula-invita-a-su-investidura-a-cristina-kirchner-macri-kicillof-y-massa-pero-no-a-milei",
+     "dominio": "es.mercopress.com"
+    },
+    {
+     "medio": "Data Diario",
+     "url": "https://www.datadiario.com/internacional/fuerte-gesto-de-lula-dejo-afuera-a-milei-de-su-asuncion-e-invito-a-cristina-kircher-sergio-massa-y-a-mauricio-macri-2026121418340",
+     "dominio": "datadiario.com"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/lula-envio-una-senal-sin-milei-pero-con-cristina-massa-kicillof-y-macri",
+     "dominio": "noticiasurbanas.com.ar"
+    },
+    {
+     "medio": "Mendoza Post",
+     "url": "https://www.mendozapost.com/mundo/lula-invito-a-su-reasuncion-a-cfk-a-maximo-y-a-massa/",
+     "dominio": "mendozapost.com"
+    },
+    {
+     "medio": "Nuevo Diario Web",
+     "url": "https://nuevodiarioweb.com.ar/el-mundo/sin-funcionarios-de-milei-y-con-macri-kicillof-y-massa-invitados-la-lista-argentina-para-la-asuncion-de-lula.htm",
+     "dominio": "nuevodiarioweb.com.ar"
+    },
+    {
+     "medio": "La 100",
+     "url": "https://la100.cienradios.com/internacionales/lula-da-silva-invito-a-cristina-kirchner-axel-kicilloff-y-sergio-massa-a-su-asuncion-pero-excluyo-a-javier-milei/",
+     "dominio": "la100.cienradios.com"
+    },
+    {
+     "medio": "Deuda Prometida",
+     "url": "https://deudaprometida.com/en-plena-tension-con-milei-lula-invito-a-cristina-y-maximo-kirchner-a-su-asuncion-en-brasil/",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/massa-fue-invitado-a-la-asuncion-presidencial-de-lula-en-brasilia/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22223/lula-asumira-en-brasilia-con-kicillof-massa-y-maximo-kirchner",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/lula-da-silva-excluyo-a-javier-milei-de-su-asuncion-e-invito-a-cristina-kirchner-mauricio-macri-axel-kicillof-y-sergio-massa-4837076/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Página|12",
+     "url": "https://www.pagina12.com.ar/2026/12/14/lula-abraza-a-cristina-y-le-cierra-la-puerta-a-milei/",
+     "dominio": "pagina12.com.ar"
+    }
+   ],
+   "cantidad_notas": 36,
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T21:34-03:00"
+  },
+  {
+   "id": "plaini-massa-estadistas",
+   "titulo": "Omar Plaini: “Cristina Kirchner y Sergio Massa son estadistas”",
+   "resumen": "El dirigente sindical Omar Plaini se refirió a Cristina Kirchner y a Sergio Massa como estadistas, en declaraciones publicadas por Página/12.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Página|12",
+     "titulo": "Omar Plaini: “Cristina Kirchner y Sergio Massa son estadistas”",
+     "url": "https://www.pagina12.com.ar/2026/12/15/omar-plaini-cristina-kirchner-y-sergio-massa-son-estadistas/",
+     "fecha": "2026-12-15T11:06-03:00",
+     "dominio": "pagina12.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "id": "encuestas-2027-giacobbe",
+   "titulo": "Encuestas 2027: Massa, entre los dirigentes medidos",
+   "resumen": "El Destape publicó la última encuesta de Giacobbe de cara a 2027, que ubica a Patricia Bullrich, Javier Milei, Axel Kicillof, Cristina Kirchner y Sergio Massa. Radio Mitre difundió otra medición sobre la gestión de Milei y su desempeño electoral si las elecciones fueran hoy.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "Última encuesta de Giacobbe para 2027: cómo quedaron ubicados Bullrich, Milei, Kicillof y Cristina Kirchner y Massa",
+     "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-giacobbe-2027-quedaron-ubicados-bullrich-milei-kicillof-cristina-kirchner-massa-20261215122155",
+     "fecha": "2026-12-15T12:29-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Radio Mitre",
+     "titulo": "Nueva encuesta sobre la gestión de Javier Milei: cómo le iría si las elecciones fueran hoy",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-gestion-de-javier-milei-como-le-iria-si-las-elecciones-fueran-hoy/",
+     "fecha": "2026-12-15T07:58-03:00",
+     "dominio": "radiomitre.cienradios.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "id": "interna-paso-2027",
+   "titulo": "Interna y PASO: el debate en el peronismo de cara a 2027",
+   "resumen": "La Nación repasó las grandes incógnitas de cara a 2027. Candelaria de la Sota sostuvo en Radio del Plata que una interna es lo mejor para el peronismo, e Identidad Correntina señaló que las PASO abren la primera disputa por la presidencia.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "Las grandes incógnitas para 2027",
+     "url": "https://www.lanacion.com.ar/politica/las-grandes-incognitas-para-2027-nid15122026/",
+     "fecha": "2026-12-15T03:52-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Radio del Plata",
+     "titulo": "Candelaria de la Sota sobre el peronismo: “Una interna es lo mejor”",
+     "url": "https://amdelplata.com/candelaria-de-la-sota-sobre-el-peronismo-una-interna-es-lo-mejor/",
+     "fecha": "2026-12-14T17:34-03:00",
+     "dominio": "amdelplata.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "titulo": "Rumbo a 2027, las PASO abren la primera disputa por la presidencia",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49091_rumbo-a-2027-las-paso-abren-la-primera-disputa-por-la-presidencia.htm",
+     "fecha": "2026-12-15T08:12-03:00",
+     "dominio": "identidadcorrentina.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "id": "san-isidro-tasas",
+   "titulo": "San Isidro: el Frente Renovador rechazó los aumentos de tasas de Lanús",
+   "resumen": "Según SM Noticias e InfoBAN, el Frente Renovador de San Isidro rechazó los aumentos de tasas previstos para 2027 por el intendente Ramón Lanús. Diario Lo Nuestro recogió la crítica de que al intendente «se le fue la mano» con el aumento, y Redacción Norte informó que se reclama una reducción del gasto político.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "SM Noticias",
+     "titulo": "El Frente Renovador de San Isidro rechaza el aumento de tasas impulsado por el intendente Ramón Lanús",
+     "url": "https://www.smnoticias.com/noticias/293027",
+     "fecha": "2026-12-15T09:38-03:00",
+     "dominio": "smnoticias.com"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
+     "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
+     "fecha": "2026-12-14T15:46-03:00",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Diario Lo Nuestro",
+     "titulo": "San Isidro: \"al intendente Lanús se le fue la mano con el aumento de tasas\"",
+     "url": "https://www.diariolonuestro.com.ar/single-post/san-isidro-al-intendente-lan%C3%BAs-se-le-fue-la-mano-con-el-aumento-de-tasas",
+     "fecha": "2026-12-15T08:05-03:00",
+     "dominio": "diariolonuestro.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVN0aWRNeklWOVBEc1loOXNLTFRhc0VOQ3BPb1AxZzRwU2MtNWtaLXc5LVBocHdEdEozZ0Q1bzlCeWdScWhibC1hX2xkMTlMTzgzTUMxMGthWVZELXk4YkRtbFFJMHpkd0JXQ0tNM0ljUVpBemhFNU51ZnNUMnVfckFBSGctM2luMHlLY3I4dk8wSE00TW53SEJ1V2cwYVp6ZGhvV0hjblY4RFNUcTViT0ttMURuRmk4d0dhSXpINFRGS21kd0dRM3N4ZjdNUXc?oc=5",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "Redacción Norte",
+     "url": "https://www.redaccionnorte.com.ar/san-isidro-cuestionan-a-lanus-por-los-seis-aumentos-de-tasas-previstos-para-2027-y-reclaman-que-reduzca-el-gasto-politico/",
+     "dominio": "redaccionnorte.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T14:09-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/FrenteRenovador/status/2132960326991687911",
+   "autor": "@FrenteRenovador",
+   "nota": "El FR, sobre producir con más valor agregado para mejorar los ingresos.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2132943782823834059",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano advirtió sobre los riesgos de la hegemonía para la democracia.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132868847472374183",
+   "autor": "@MichelGuilleOK",
+   "nota": "Michel, sobre el inicio de negociaciones comerciales entre Brasil y Canadá.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132853724745724082",
+   "autor": "@MichelGuilleOK",
+   "nota": "Michel cuestionó la venta de acciones de AySA.",
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2132852092201271608",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano, en la presentación de La Santa Fe que viene en San Cristóbal.",
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2132836745976672711",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano, en General Obligado, sobre la construcción hacia 2027.",
+   "vigente_desde": "2026-12-15T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T14:08-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132620543094317136",
+   "autor": "@MichelGuilleOK",
+   "nota": "Michel, sobre la presión de Ingresos Brutos en Entre Ríos.",
+   "vigente_desde": "2026-12-15T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-15T05:34-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "9KESVvHKnnM",
+   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 30 min",
+   "duracion": "13:11",
+   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "youtube": "22WMbOuKKok",
+   "titulo": "Candelaria de la Sota: \"Sergio Massa tiene ganas y está listo\" | Poker de Damas",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 39 min",
+   "duracion": "32:23",
+   "url": "https://www.youtube.com/watch?v=22WMbOuKKok",
+   "vigente_desde": "2026-12-15T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-15T05:34-03:00"
+  },
+  {
+   "youtube": "U_lfMBx6sgI",
+   "titulo": "Reportaje a Diego Giuliano",
+   "canal": "Producciones Consultora Guemes ",
+   "fecha_txt": "hace 56 min",
+   "duracion": "12:54",
+   "url": "https://www.youtube.com/watch?v=U_lfMBx6sgI",
+   "vigente_desde": "2026-12-15T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-15T05:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 112,
+  "medios": 77,
+  "temas": 12
+ }
+}
