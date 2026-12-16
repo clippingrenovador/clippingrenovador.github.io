@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-16T14:53-03:00",
- "total": 76,
+ "generado": "2026-12-16T16:05-03:00",
+ "total": 79,
  "tuits": [
+  {
+   "id": "2133244542149157366",
+   "usuario": "EstebanPaulon",
+   "visto": "2026-12-16T16:05-03:00",
+   "url": "https://twitter.com/EstebanPaulon/status/2133244542149157366",
+   "citado_en": [
+    {
+     "medio": "Rosario3",
+     "titulo": "El oficialismo rechazó investigar las denuncias de corrupción en el Pami, contexto en el que murió un funci...",
+     "nota_id": "5c2917fce69b"
+    }
+   ]
+  },
+  {
+   "id": "2133249104385916984",
+   "usuario": "PabloJulianoLP",
+   "visto": "2026-12-16T16:05-03:00",
+   "url": "https://twitter.com/PabloJulianoLP/status/2133249104385916984",
+   "citado_en": [
+    {
+     "medio": "Rosario3",
+     "titulo": "El oficialismo rechazó investigar las denuncias de corrupción en el Pami, contexto en el que murió un funci...",
+     "nota_id": "5c2917fce69b"
+    }
+   ]
+  },
+  {
+   "id": "2133221894904230314",
+   "usuario": "merycaffe",
+   "visto": "2026-12-16T16:05-03:00",
+   "url": "https://twitter.com/merycaffe/status/2133221894904230314",
+   "citado_en": [
+    {
+     "medio": "Rosario3",
+     "titulo": "El oficialismo rechazó investigar las denuncias de corrupción en el Pami, contexto en el que murió un funci...",
+     "nota_id": "5c2917fce69b"
+    }
+   ]
+  },
   {
    "id": "2133192763977949209",
    "usuario": "ANDigitalOK",
