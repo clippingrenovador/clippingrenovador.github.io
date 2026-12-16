@@ -1,95 +1,37 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {
-      "texto": "La muerte del niño Ramiro Sosa en San Fernando mantiene abierto el cruce entre el intendente Juan Andreotti y el ministro de Seguridad bonaerense, Javier Alonso. Infobae señaló que el caso abrió otro frente en la interna del peronismo bonaerense.",
-      "fuentes": ["c64cc9be41a9", "cf6067c47628", "a38f3fb6ac90"]
-    },
-    {
-      "texto": "Pedro Pesatti confirmó que será candidato a gobernador de Río Negro con la estructura del Frente Renovador. Según Diario Río Negro, afirmó que no conversó con el peronismo.",
-      "fuentes": ["529b99172a3f", "a80b28e141a9"]
-    },
-    {
-      "texto": "El diputado Guillermo Michel cuestionó la política exterior del Gobierno nacional, advirtió sobre las consecuencias para el Mercosur del acuerdo comercial entre Brasil y Canadá y objetó el precio de venta de AySA.",
-      "fuentes": ["13bb3b81a7e4", "d03e07c2b46a", "5143e07fc13a"]
-    },
-    {
-      "texto": "Nueve de los doce bloques de la Cámara de Diputados bonaerense rechazan las reelecciones indefinidas de intendentes, según El Argentino Diario. El Día informó que se analiza una sesión para el 29 de diciembre.",
-      "fuentes": ["1ef0d3240e76", "8e7c4247f56d"]
-    }
+    {"texto": "Malena Galmarini abrió la puerta a una nueva candidatura en Tigre. Según Zona Norte Diario Online, afirmó: «Me dan muchas ganas de volver al municipio».", "fuentes": ["111088e57247"]},
+    {"texto": "Nueve de los doce bloques de la Cámara de Diputados bonaerense expresaron su rechazo al proyecto de reelecciones indefinidas de intendentes. Provincia Noticias informó que la UCR bonaerense también anticipó su rechazo.", "fuentes": ["ee4e59fcf4f2", "1ef0d3240e76", "6134af21b293"]},
+    {"texto": "Según El Intransigente, desde el entorno de Sergio Massa confirmaron que «tiene ganas» de ser candidato.", "fuentes": ["934705115354"]},
+    {"texto": "Lula da Silva invitó a Sergio Massa, Cristina Kirchner y Axel Kicillof a su asunción, sin incluir al gobierno de Javier Milei.", "fuentes": ["f275c51cd0f1", "5d860aa8709c"]}
   ],
-  "retirar": ["https://twitter.com/DiegoGiuliano/status/2130351040050405779"],
+  "retirar": [],
   "temas": [
-    {
-      "id": "andreotti-utoi-san-jorge",
-      "titulo": "San Fernando: sigue el cruce entre Andreotti y el ministro de Seguridad bonaerense por la muerte de Ramiro",
-      "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó a la Provincia mayor presencia policial tras la muerte del niño Ramiro Sosa, baleado en el barrio San Jorge, y el ministro de Seguridad bonaerense, Javier Alonso, le respondió. Infobae y El Norte señalaron que el caso abrió otro frente en la interna del peronismo bonaerense, y La Tecla informó duras críticas de dirigentes del Frente Renovador a Alonso.",
-      "tono": "mixto",
-      "dirigentes": ["Juan Andreotti"],
-      "principales": ["559f84bf2a98", "c64cc9be41a9", "cf6067c47628"],
-      "otras": ["e42b7f05749c", "a38f3fb6ac90", "925015187ce4", "e0c42f7f79c0", "f805ed7255d4", "480cafc92815", "bc4eecf00458", "7f98893ad7dd", "afe821119096"]
-    },
-    {
-      "id": "pesatti-rio-negro",
-      "titulo": "Pesatti será candidato a gobernador de Río Negro con el Frente Renovador",
-      "resumen": "Pedro Pesatti confirmó que competirá por la gobernación de Río Negro con la estructura del Frente Renovador, según Diario Río Negro y Diario Neuquino. Consultado por el peronismo, respondió: «Con el peronismo no hablé».",
-      "tono": "positivo",
-      "dirigentes": ["Pedro Pesatti"],
-      "principales": ["529b99172a3f", "a80b28e141a9"],
-      "otras": ["02458714c562", "e22ba7084bb2"]
-    },
-    {
-      "id": "michel-quirno-mercosur",
-      "titulo": "Michel cuestionó la política exterior, el acuerdo Brasil-Canadá y la venta de AySA",
-      "resumen": "La Nación informó un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel advirtió sobre las consecuencias para el Mercosur del acuerdo comercial entre Brasil y Canadá y cuestionó la política exterior de Milei; además, sostuvo que el precio de venta de AySA «no resiste ningún análisis técnico».",
-      "tono": "positivo",
-      "dirigentes": ["Guillermo Michel"],
-      "principales": ["13bb3b81a7e4", "d03e07c2b46a", "5143e07fc13a"],
-      "otras": ["20e63975a95a"]
-    },
-    {
-      "id": "reeleccion-indefinida-intendentes",
-      "titulo": "Reelección de intendentes: rechazo mayoritario de los bloques y una posible sesión el 29",
-      "resumen": "Según El Argentino Diario, nueve de los doce bloques de Diputados bonaerense rechazan las reelecciones indefinidas. Infocielo informó que el peronismo busca aprobarlas en diciembre, El Día mencionó una posible sesión el 29 y La Noticia Web indicó que La Cámpora dio el sí pero quiere negociar las reglas de 2027. Agencia NOVA había sostenido que Massa puede darle una derrota al gobernador Axel Kicillof en la Legislatura.",
-      "tono": "neutro",
-      "dirigentes": ["Sergio Massa"],
-      "principales": ["1ef0d3240e76", "b3d4ef0e2e83", "8e7c4247f56d"],
-      "otras": ["44ff2cc4fc10", "d389b93b4c2f", "cff1b5474cde", "20c88a1ee816"]
-    },
-    {
-      "id": "massa-chacabuco-productores",
-      "titulo": "Chacabuco: Golía defendió la reunión de Massa con productores",
-      "resumen": "El intendente de Chacabuco, Darío Golía, destacó la visita de Sergio Massa y afirmó que «vino a escuchar, a tomar nota y a conocer la realidad de los productores». En una entrevista con Grupo La Provincia, respondió a Milei y a Galperin por sus críticas a Massa y planteó que algunos sectores le tienen «miedo y recelo». NewsDigitales detalló quiénes fueron los productores del encuentro.",
-      "tono": "positivo",
-      "dirigentes": ["Sergio Massa", "Darío Golía"],
-      "principales": ["b9d81b17e80c", "44387832cb23", "75a9dc252f41"],
-      "otras": []
-    },
-    {
-      "id": "giuliano-santa-fe",
-      "titulo": "Giuliano recorrió Santa Fe y cuestionó el endeudamiento provincial",
-      "resumen": "En San Cristóbal, Diego Giuliano afirmó que la provincia aumenta la deuda pública mientras caen el empleo y la producción, según Sin Mordaza.",
-      "tono": "positivo",
-      "dirigentes": ["Diego Giuliano"],
-      "principales": ["1427f998266c"],
-      "otras": []
-    },
-    {
-      "id": "massa-armado-2027-lecturas",
-      "titulo": "Lecturas sobre el armado de Massa hacia 2027",
-      "resumen": "Elintra.com.ar sostuvo que Sergio Massa y Juan Manuel Urtubey buscan articular un frente mientras el peronismo se fractura. En Política del Sur, Bertolotto afirmó que «el que más suma es Massa».",
-      "tono": "positivo",
-      "dirigentes": ["Sergio Massa"],
-      "principales": ["7e97d7efb12f", "f787f5a5fd94"],
-      "otras": []
-    }
+    {"id": "galmarini-tigre-candidatura", "titulo": "Malena Galmarini abrió la puerta a volver a competir en Tigre",
+     "resumen": "Malena Galmarini abrió la puerta a una nueva candidatura en Tigre y afirmó: «Me dan muchas ganas de volver al municipio», según Zona Norte Diario Online, que publicó además una entrevista con la dirigente.",
+     "tono": "positivo", "dirigentes": ["Malena Galmarini"], "principales": ["111088e57247"], "otras": []},
+    {"id": "reeleccion-indefinida-intendentes", "titulo": "Reelección de intendentes: nueve bloques bonaerenses rechazan el proyecto",
+     "resumen": "Infobae, A24 y El Argentino Diario informaron que nueve de los doce bloques de Diputados bonaerense rechazan el proyecto de reelecciones indefinidas de intendentes. Provincia Noticias indicó que la UCR anticipó su rechazo y que eso complica los planes del peronismo; ANDigital planteó si la Legislatura las tratará antes de Año Nuevo y El Día había mencionado una posible sesión el 29.",
+     "tono": "neutro", "dirigentes": [], "principales": ["ee4e59fcf4f2", "1ef0d3240e76", "6134af21b293"],
+     "otras": ["0c047402d125", "a462694cedbd", "b16b6f1cc871", "a871f9a96889", "b3d4ef0e2e83", "8e7c4247f56d", "44ff2cc4fc10", "d389b93b4c2f", "cff1b5474cde", "20c88a1ee816"]},
+    {"id": "massa-armado-2027-lecturas", "titulo": "Massa hacia 2027: desde su entorno dicen que «tiene ganas»",
+     "resumen": "Según El Intransigente, desde el entorno de Sergio Massa confirmaron que «tiene ganas» de ser candidato. Elintra.com.ar sostuvo que Massa y Juan Manuel Urtubey buscan articular un frente mientras el peronismo se fractura, y en Política del Sur Bertolotto afirmó que «el que más suma es Massa».",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["934705115354", "7e97d7efb12f", "f787f5a5fd94"], "otras": []},
+    {"id": "lula-asuncion-invitacion", "titulo": "Lula invitó a Massa a su asunción y dejó afuera a Milei",
+     "resumen": "Lula da Silva invitó a su asunción del 5 de enero de 2027 en Brasilia a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y excluyó al gobierno de Javier Milei, según Infobae, Clarín y Ámbito. ECO Medios informó que Massa confirmó su asistencia. Identidad Correntina señaló que la convocatoria profundiza el distanciamiento de Lula con Milei.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["1e8a05cc3bbd", "d87bc637473e", "4eb5fb6f9307"],
+     "otras": ["f275c51cd0f1", "5d860aa8709c", "dbfe3c9a951f", "57a30ecc9225", "0f081083f093", "9ea067da40bf", "e4321fba0df6", "96b12d955ba3", "10dffaf5e11a", "a50408bc7cb9", "3fd7ddc602cd", "0f618d539ee7", "d8f9bce89929", "40688f57cdb7", "dab17eff26a4", "c46ab8bff305", "f5ceed143316", "c318105ec258", "2945543e07fc", "9e552e473657", "b89d3cd13514", "7d6fd6063808", "0cbb91f44c0d", "fa8fc647e7da", "a2409c582cd7", "2a42a06b26a7", "2415dabc51b8", "5deb6f5d0f69", "4591bce69d6d", "31073999b269", "c9e75adb3ee8", "bf8e58a200a1", "081657763390", "32a54f675462", "c816386c6617"]},
+    {"id": "andreotti-utoi-san-jorge", "titulo": "San Fernando: sigue el cruce entre Andreotti y el ministro de Seguridad bonaerense por la muerte de Ramiro",
+     "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó a la Provincia mayor presencia policial tras la muerte del niño Ramiro Sosa, baleado en el barrio San Jorge, y el ministro de Seguridad bonaerense, Javier Alonso, le respondió. Infobae, El Norte e Identidad Correntina señalaron que el caso reavivó la interna del peronismo bonaerense, y La Tecla informó duras críticas de dirigentes del Frente Renovador a Alonso.",
+     "tono": "mixto", "dirigentes": ["Juan Andreotti"], "principales": ["559f84bf2a98", "c64cc9be41a9", "cf6067c47628"],
+     "otras": ["0a10dc3e0e2b", "e42b7f05749c", "a38f3fb6ac90", "925015187ce4", "e0c42f7f79c0", "f805ed7255d4", "480cafc92815", "bc4eecf00458", "7f98893ad7dd", "afe821119096"]},
+    {"id": "michel-quirno-mercosur", "titulo": "Michel cuestionó la política exterior, el acuerdo Brasil-Canadá y la venta de AySA",
+     "resumen": "La Nación informó un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel advirtió sobre las consecuencias para el Mercosur del acuerdo comercial entre Brasil y Canadá, tema que también recogió Prensa Mercosur, y cuestionó la política exterior de Milei; además, sostuvo que el precio de venta de AySA «no resiste ningún análisis técnico».",
+     "tono": "positivo", "dirigentes": ["Guillermo Michel"], "principales": ["13bb3b81a7e4", "d03e07c2b46a", "5143e07fc13a"], "otras": ["58b83f89b102", "20e63975a95a"]}
   ],
   "redes": [
-    {"url": "https://x.com/FrenteRenovador/status/2132960326991687911", "autor": "@FrenteRenovador", "nota": "El FR, sobre producir con más valor agregado para mejorar los ingresos."},
-    {"url": "https://x.com/DiegoGiuliano/status/2132943782823834059", "autor": "@DiegoGiuliano", "nota": "Giuliano advirtió sobre los riesgos de la hegemonía para la democracia."},
-    {"url": "https://x.com/MichelGuilleOK/status/2132868847472374183", "autor": "@MichelGuilleOK", "nota": "Michel, sobre el inicio de negociaciones comerciales entre Brasil y Canadá."}
+    {"url": "https://x.com/DiegoGiuliano/status/2132906752773636125", "autor": "@DiegoGiuliano", "nota": "Giuliano, sobre el aumento de la deuda y la caída del empleo y la producción."}
   ],
-  "entrevistas": [
-    {"video_id": "9KESVvHKnnM"}
-  ]
+  "entrevistas": [{"video_id": "5AKpnbYSe1I"}]
 }
