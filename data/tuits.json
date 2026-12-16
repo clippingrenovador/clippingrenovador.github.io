@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-16T10:24-03:00",
- "total": 75,
+ "generado": "2026-12-16T11:17-03:00",
+ "total": 76,
  "tuits": [
+  {
+   "id": "2133192763977949209",
+   "usuario": "ANDigitalOK",
+   "visto": "2026-12-16T11:17-03:00",
+   "url": "https://twitter.com/ANDigitalOK/status/2133192763977949209",
+   "citado_en": [
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "Madura el knock out: nueve bloques se le paran de manos a Kicillof en Diputados por las reelecciones indefinidas",
+     "nota_id": "2d2d5c858a87"
+    }
+   ]
+  },
   {
    "id": "2132960951314104580",
    "usuario": "Letra_P",
