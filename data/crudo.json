@@ -1,9 +1,54 @@
 {
- "generado": "2026-12-16T19:55-03:00",
- "total": 1144,
- "nuevas_ultima_corrida": 54,
+ "generado": "2026-12-16T20:53-03:00",
+ "total": 1149,
+ "nuevas_ultima_corrida": 47,
  "errores": [],
  "notas": [
+  {
+   "id": "8a9ea2802d69",
+   "titulo": "La posibilidad de que voten las reelecciones de los intendentes es cada vez más lejana",
+   "medio": "NewsDigitales",
+   "medio_url": "https://www.newsdigitales.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcG4xbm9QWHpQNXFCYmMtYmNWZnU2eHpOd0NjZlc5UzBuczRWYkpaUmxRb0NTVHQ5RFppS285QXVNLVBQODJ5RS1nRU9jZDlnLXV5MFFEZGpMOEpGNDNZcmdrUExwV0lFWEpDS0NWWVcxQXU2VmE4XzdaZWZmOFNNVzFfUXpWcDVtM2N6SE13cXVRbHA5WnBETkE1Vi1Pa2lVMFdGSWtLSHdfbkJjcUEwM2YySEdxUENpUW5WX00ySk1OcE82MXR0RWtpQ1Q?oc=5",
+   "fecha": "2026-12-16T20:30-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://www.newsdigitales.com/opinion/352729-la-posibilidad-de-que-voten-las-reelecciones-de-los-intendentes-es-cada-vez-mas-lejana/",
+   "revisada": true
+  },
+  {
+   "id": "65326cb6016e",
+   "titulo": "Diputados aprobó la reforma electoral: las PASO quedarán suspendidas para 2027",
+   "medio": "diariolapluma.com.ar",
+   "medio_url": "https://diariolapluma.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3RMdWNDaGVkbEUzX3d1cjNpVHE3bXpjV21JY2I5QUZVUzhIRERpREpxMW85aURSUm0yYXN1blpjVXNYXzIzRldlTWhJM2JpNkJCQXJZa25KNlYybmxTZm9id181U09TY1hVaWxvZXdtUnM4bWJibUdnclJvZXF1dzlBdml3VXNwYlgxRkVDSFp3NnBrZ2RZUGVzdXAtaGFCcTJ3RFVleW5ERHM?oc=5",
+   "fecha": "2026-12-16T20:17-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://diariolapluma.com.ar/diputados-aprobo-la-reforma-electoral-las-paso-quedaran-suspendidas-para-2027/",
+   "revisada": true
+  },
+  {
+   "id": "c5f880670b52",
+   "titulo": "Cómo votaron los diputados tucumanos la Reforma Electoral y puntualmente la suspensión de las PASO",
+   "medio": "Los Primeros TV",
+   "medio_url": "https://www.losprimeros.tv",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRGZrNHkySHNCWF9QWWlucHM2alI4SFJmZXItcTYwQUZYVkdtNUZjeDVNZGw2eEVWLUpLRi1ONVhGdTlEMlg2cV9qbWhsUlJvaTVGMTZEZnlvLVA2cDJac3liRlVtVndybnhMMXB0T28xbXhwR0RNNjl0cDJpbUlBdUVKS0Y0alB4X09USGlmaWp2V1hhQlRhcWd6UlFtaDhmXzN2R3VHRElwcU1WMXZNNWw3a2pTOHJlcDF1bFpNZVlxb3ZQWDJGc2pNdWFFY1FTaERpQUw3U1Jady1malRHczJyLWY1QkZMck9mTml5X241Zw?oc=5",
+   "fecha": "2026-12-16T20:00-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\"",
+    "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://www.losprimeros.tv/politica/como-votaron-los-diputados-tucumanos-la-reforma-electoral-y-puntualmente-la-suspension-de-las-paso_a6b2315b0d642ae6fefe1ebf5",
+   "revisada": true
+  },
   {
    "id": "f2a931b8e950",
    "titulo": "La interna peronista, sobre el crimen de un nene de 10 años",
@@ -16,6 +61,20 @@
    ],
    "visto": "2026-12-16T19:53-03:00",
    "url_original": "https://www.clarin.com/opinion/interna-peronista-crimen-nene-10-anos_0_VWNV8a1mrm.html",
+   "revisada": true
+  },
+  {
+   "id": "df7a30d7b1ab",
+   "titulo": "Uno por uno: cómo votaron los diputados la Reforma Electoral que suspende las PASO",
+   "medio": "Diario El Día de La Plata",
+   "medio_url": "https://www.eldia.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFhPR0J3YXdOelR6ZVg4WHJGenMyWmVoMlNXeDl4RTU0YlVscGI5cUpXRVNiLUdZY3F5aEFhMmxUN3dMWXBQQlJON044ZmZZZHM5b1E4MjlfaWNjUzZZTTR6WFFTLVR0bFJCWHhldlpJRVBfWkt2d1drQUdMRHhxTkM3eGRIWHNSdGZKbXlONklMbVVsZDNHaks0N2tFcTd2djR1ZUhhSjJKbGNQMjZzckFfYmRyUThJU0xLUmQwYzl3S0EwMTVzSUhqalc2clZoQV9hMThXX0U2NDhGWDFPdWppUjVDTElGU2c?oc=5",
+   "fecha": "2026-12-16T19:47-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-diputados-la-reforma-electoral-que-suspende-las-paso-politica-y-economia_1797461246",
    "revisada": true
   },
   {
@@ -115,6 +174,20 @@
    ],
    "visto": "2026-12-16T18:57-03:00",
    "url_original": "https://www.parlamentario.com/2026/12/16/como-votaron-los-diputados-la-reforma-electoral-y-puntualmente-la-suspension-de-las-paso/",
+   "revisada": true
+  },
+  {
+   "id": "f124402ac170",
+   "titulo": "Todos al pie de las grandes petroleras: Milei, Kicillof y Massa apoyan la reelección en Figueroa en Neuquén",
+   "medio": "La Izquierda Diario",
+   "medio_url": "https://www.laizquierdadiario.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hYbTNZdWZsZDhSQWdpR3dMU3l6dU5pUERKdjJvY01ZblMxckgtQlhNTVc4b1BsSHpvN1hZai1ta3YtS1BnN1NDTUp2MVpMNGFWclRqMmdZS0p3MHNRYnVldU54LW1aSV9UaE1UQWp4cnRsYl94aUtEMGlwY2NBb1ZFN3FJeXdlelowaGpOa0o5YmVvcXFubFdwbVIwU2NMNEJNRFN0TmhjbmVJS2dZZTBxcS0yWU1rMTdwV09vdWN5RXJKWU4wYkR5TdIB0wFBVV95cUxQdXRuWnRhVHZ4SHZEZjBnMkNZUEFMMi1XZmpwbnJRRjU2M2pqcGNMaEhVbThVb0tWM3JleHBpV2szWlJxRnFGZHJrMGhQZDVMZEd0b3BsbUg2d3VnN3JKT3A3dTBodnFOQXlPU0VKMUVlMVNDdDdCQ084X2ktQXcwbzNKZHluTmRSaEN2WFMxVm0tRllRb3BhZkgxN0thTlN5VE9QRVgzQXVqa2haWlUxQS0ydDF6ekh2NUM0Y0dTZ3lFUTZ1TUctNkEzc3lwSlZRS1RJ?oc=5",
+   "fecha": "2026-12-16T18:40-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://www.laizquierdadiario.com/Todos-al-pie-de-las-grandes-petroleras-Milei-Kicillof-y-Massa-apoyan-la-reeleccion-en-Figueroa-en",
    "revisada": true
   },
   {
@@ -274,6 +347,20 @@
    "revisada": true
   },
   {
+   "id": "6ef4cdb03027",
+   "titulo": "Grabois quiere disputar la Gobernación: ¿se viene una fórmula con una intendenta?",
+   "medio": "Codigo Baires",
+   "medio_url": "https://www.codigobaires.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE5tbjRScnB3LXlfN2pEczBmVGdQWEo0M3lfUFBfTjFmZHJxc2ljOHM0UnMycWFtUWRENl92LW03aWZob2dqNVpnUzhpTFloZTgwNHE1U2xhako4bFlld0ZKMXg2Rjc4R3hwdmJFM1RiSlNTRllLRGdBaWNxV0VUcmxfQ2Q1c092WXdpSTY4NHFwNWd2RkhJTF9yc0NHM1lMUUxHN1hkVWNhQk9sQ19nTDRWd0xaalFXenZkV2ZyMFhiMlltXzFwdtIBzAFBVV95cUxPSDZfQjZMTk5SdzItX3V4VHZMeXpMQ3JkQnpha3ZIU2Npd1V0UnJYNUVjc3UtbUxuUmhMZjZWRU5lSDBXR19mdDBhYjJCVldReEoxZnQxT3FmSzZtSDNEanUxTndmUldybGNBX01PQ1ZZX2dia1NtYk5TT0xSUDlGbHBIMG9LdHpybmFjOWJ2eWNxLXpFRFY3WFRxTUVxS055WVEzbXpoaFR1UUU5Wkpyc0hlOVlYNmtVd2lnd1V4d0Fad1NHZE1lTExjYkY?oc=5",
+   "fecha": "2026-12-16T17:33-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2026-12-16T20:51-03:00",
+   "url_original": "https://www.codigobaires.com.ar/2026-12-16/grabois-quiere-disputar-la-gobernacion-se-viene-una-formula-con-una-intendenta-252437/",
+   "revisada": true
+  },
+  {
    "id": "484a3d894591",
    "titulo": "COMENZÓ EL DEBATE POR LA SUSPENSIÓN DE LAS PASO: DIPUTADA MERCEDINA LANZÓ DUROS CUESTIONAMIENTOS",
    "medio": "Dato Posta",
@@ -421,7 +508,8 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFdEUUtDSi1XZ3VMMFJHTlN6WkMyaDFLZmxVSW9OSnRxazZsb01iVVBmRUtlTm1xakw1QWFONnJuUzlUd2hMMXlsdGxoYmF3dlo1LXQteWhncndxSUx0MXlDVEhPdHJxalBRdEpQZkpmSkpiRERoVVNoUVh5WE1JWGpYTzJXM2lEZ1JacjNUT0pHQ0FOUHBob3lENk9LNDA4dnJtSWpYaW90M2JGSU1LWmwyTkJwZU5UX21Ja21yelF2cGt0RjVIaDUzdjB6djZGQnVj?oc=5",
    "fecha": "2026-12-16T15:06-03:00",
    "busquedas": [
-    "massismo"
+    "massismo",
+    "\"Frente Renovador\""
    ],
    "visto": "2026-12-16T16:04-03:00",
    "url_original": "https://andigital.com.ar/nota/145629/la-libertad-avanza-endurecio-su-postura-frente-al-intento-de-habilitar-las-reelecciones-indefinidas/",
@@ -16632,20 +16720,6 @@
    ],
    "visto": "2026-12-07T00:23-03:00",
    "url_original": "https://www.elpatagonico.com/sergio-massa-tendra-su-candidato-chubut-el-21-marzo-n6353172",
-   "revisada": true
-  },
-  {
-   "id": "6ab2b97430fe",
-   "titulo": "CELAG: mayoría de quienes no votarían a Milei quiere primarias y prefiere a Kicillof como candidato",
-   "medio": "La Posta Comodorense",
-   "medio_url": "https://lapostacomodorense.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkt1bUE4ajlURmhFdXBINjlaMlYzbWQybEMxNVNLTXlZYUpMVHBVTV9mRUV4ZTBJSWlGZGZMVW9OZXVwYXhySEVyZnZBM3FRNmtib2lVYmdIa1NGYmZpbV9PbXZoc2UwYzl1dG0yTFBYT0NzWWtzeHRMZTJSSzRTNVQ1Mk56UlRfa0dxSjZheWl1Y3lLT3RpYWl3RFk4dHlFcmMwbWI2UFhSa1h5WGpJNGw2bjdHNThQb0hBY0VkSk1zNjFwdWlrbk52ZEJGQzZRUGU4ZkpyWEQxQnRU?oc=5",
-   "fecha": "2026-12-06T20:12-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-07T03:42-03:00",
-   "url_original": "https://lapostacomodorense.com.ar/2026/12/06/celag-mayoria-de-quienes-no-votarian-a-milei-quiere-primarias-y-prefiere-a-kicillof-como-candidato/",
    "revisada": true
   }
  ]
