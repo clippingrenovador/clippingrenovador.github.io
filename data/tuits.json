@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-17T11:15-03:00",
- "total": 90,
+ "generado": "2026-12-17T12:04-03:00",
+ "total": 91,
  "tuits": [
+  {
+   "id": "2133246228683268494",
+   "usuario": "PJRioNegro",
+   "visto": "2026-12-17T12:04-03:00",
+   "url": "https://twitter.com/PJRioNegro/status/2133246228683268494",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Río Negro: el PJ busca candidato y crece el enojo con María Emilia Soria, que suma fotos con Weretilneck",
+     "nota_id": "27c5b51dfa21"
+    }
+   ]
+  },
   {
    "id": "2128886782045352070",
    "usuario": "Letra_P",
@@ -12,6 +25,11 @@
      "medio": "Letra P",
      "titulo": "Una comitiva del PJ de Entre Ríos visita a Kicillof para que la interna nacional no se meta en la provincia",
      "nota_id": "1642c52d5f6f"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Entre Ríos: una comitiva del PJ visita a Kicillof para pedir que la interna grande no se meta en la provincia",
+     "nota_id": "4e4d3046794f"
     }
    ]
   },
