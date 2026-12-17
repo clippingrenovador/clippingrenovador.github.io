@@ -1,0 +1,631 @@
+{
+ "id": "2026-12-16-22",
+ "generado": "2026-12-16T21:33-03:00",
+ "hora": "22",
+ "claves": [
+  {
+   "texto": "La Cámara de Diputados aprobó la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia para los candidatos.",
+   "fuentes": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/diputados-es-ley-la-suspension-de-las-paso-en-2027-y-milei-avanza-en-su-plan-reeleccionista-4839461/"
+    },
+    {
+     "medio": "Mercurio Noticias",
+     "url": "https://www.mercurionoticias.com.ar/noticias/62909_diputados-aprobo-la-reforma-que-suspende-las-paso-y-establece-la-ficha-limpia-para-los-candidatos-rumbo-a-2027.html"
+    }
+   ]
+  },
+  {
+   "texto": "El senador Diego Giuliano cuestionó la suspensión de las PASO y sostuvo que la medida devuelve el poder a quienes manejan la lapicera.",
+   "fuentes": [
+    {
+     "medio": "Cadena 3 Argentina",
+     "url": "https://www.cadena3.com/noticia/informados-al-regreso/giuliano-cuestiono-la-suspension-de-las-paso-le-devolvieron-el-poder-a-los-que-tienen-la-lapicera_622568"
+    }
+   ]
+  },
+  {
+   "texto": "La diputada Cecilia Moreau reclamó a La Libertad Avanza que no encubra las denuncias de corrupción en el PAMI, luego de que la Cámara rechazara crear una comisión investigadora.",
+   "fuentes": [
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/pido-al-bloque-de-la-libertad-avanza-que-no-encubra-moreau-recrimino-al-oficialismo-que-no-investiguen-las-denuncias-de-corrupcion-en-pami-santa-cruz"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/16/cecilia-moreau-apunto-contra-libertad-avanza-denuncias-corrupcion-pami-levanten-cabeza-expliquenlo/"
+    },
+    {
+     "medio": "Es Nota",
+     "url": "https://www.esnotadiario.com/politica/corrupcion-en-el-pami--en-diputados-rechazaron-crear-una-comision-investigadora_a6b22c13ed642ae6fefd8d91c"
+    }
+   ]
+  },
+  {
+   "texto": "Según Página/12, el congreso del peronismo define el frente electoral para 2027.",
+   "fuentes": [
+    {
+     "medio": "Página|12",
+     "url": "https://www.pagina12.com.ar/2026/12/16/el-congreso-del-peronismo-define-el-frente-electoral-2027/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "suspension-paso-diputados",
+   "titulo": "Diputados aprobó la suspensión de las PASO para 2027",
+   "resumen": "La Cámara de Diputados aprobó la reforma electoral que suspende las primarias de 2027 y establece Ficha Limpia para los candidatos. Diego Giuliano cuestionó la decisión, y La Tecla puso el foco en las divisiones del peronismo durante la votación. Diario Río Negro y El Universo la vincularon con el plan reeleccionista de Javier Milei.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Diego Giuliano",
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Cadena 3 Argentina",
+     "titulo": "Giuliano cuestionó la suspensión de las PASO: \"Le devolvieron el poder a los que tienen la lapicera\"",
+     "url": "https://www.cadena3.com/noticia/informados-al-regreso/giuliano-cuestiono-la-suspension-de-las-paso-le-devolvieron-el-poder-a-los-que-tienen-la-lapicera_622568",
+     "fecha": "2026-12-16T19:14-03:00",
+     "dominio": "cadena3.com"
+    },
+    {
+     "medio": "La Tecla",
+     "titulo": "Las PASO y las divisiones del peronismo en Diputados",
+     "url": "https://www.latecla.info/171921-las-paso-y-las-divisiones-del-peronismo-en-diputados",
+     "fecha": "2026-12-16T18:00-03:00",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Diputados: es ley la suspensión de las PASO en 2027 y Milei avanza en su plan reeleccionista",
+     "url": "https://www.rionegro.com.ar/politica/diputados-es-ley-la-suspension-de-las-paso-en-2027-y-milei-avanza-en-su-plan-reeleccionista-4839461/",
+     "fecha": "2026-12-16T18:25-03:00",
+     "dominio": "rionegro.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/uno-por-uno-como-votaron-los-diputados-la-reforma-electoral-que-suspende-las-paso-politica-y-economia_1797461246",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "Mercurio Noticias",
+     "url": "https://www.mercurionoticias.com.ar/noticias/62909_diputados-aprobo-la-reforma-que-suspende-las-paso-y-establece-la-ficha-limpia-para-los-candidatos-rumbo-a-2027.html",
+     "dominio": "mercurionoticias.com.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/la-libertad-avanza-consiguio-quorum-en-diputados-y-va-por-la-suspension-de-las-paso",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/la-libertad-avanza-consiguio-quorum-en-diputados-y-va-por-la-suspension-de-las-paso",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "El Universo",
+     "url": "https://www.eluniverso.com/internacional/latinoamerica/argentina-suspende-las-elecciones-primarias-de-2027-y-habilita-el-camino-de-milei-a-la-reeleccion-nota/",
+     "dominio": "eluniverso.com"
+    },
+    {
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/12/16/como-votaron-los-diputados-la-reforma-electoral-y-puntualmente-la-suspension-de-las-paso/",
+     "dominio": "parlamentario.com"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "id": "moreau-pami-guzman",
+   "titulo": "Moreau exigió explicaciones a La Libertad Avanza por el PAMI",
+   "resumen": "Diputados rechazó crear una comisión investigadora sobre las denuncias de corrupción en el PAMI. Cecilia Moreau pidió al bloque oficialista que no encubra y reclamó a Jairo Guzmán que explique lo ocurrido con Maximiliano Kruger.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "\"Pido al bloque de La Libertad Avanza que no encubra\": Moreau recriminó al oficialismo que no investiguen las denuncias de corrupción en PAMI Santa Cruz",
+     "url": "https://www.lanoticia1.com/noticia/pido-al-bloque-de-la-libertad-avanza-que-no-encubra-moreau-recrimino-al-oficialismo-que-no-investiguen-las-denuncias-de-corrupcion-en-pami-santa-cruz",
+     "fecha": "2026-12-16T14:55-03:00",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Diario Nuevo Día",
+     "titulo": "\"Que explique qué pasó con la sangre de Maximiliano\": Cecilia Moreau cruzó a Jairo Guzmán en Diputados",
+     "url": "https://www.eldiarionuevodia.com.ar/locales/que-explique-que-paso-con-la-sangre-de-maximiliano-cecilia-moreau-cruzo-a-jairo-guzman-en-diputados-627/",
+     "fecha": "2026-12-16T14:18-03:00",
+     "dominio": "eldiarionuevodia.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cecilia Moreau apuntó contra La Libertad Avanza por las denuncias de corrupción en el PAMI: \"Levanten la cabeza y expliquenlo\"",
+     "url": "https://elintransigente.com/2026/12/16/cecilia-moreau-apunto-contra-libertad-avanza-denuncias-corrupcion-pami-levanten-cabeza-expliquenlo/",
+     "fecha": "2026-12-16T19:09-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Es Nota",
+     "url": "https://www.esnotadiario.com/politica/corrupcion-en-el-pami--en-diputados-rechazaron-crear-una-comision-investigadora_a6b22c13ed642ae6fefd8d91c",
+     "dominio": "esnotadiario.com"
+    },
+    {
+     "medio": "Sin Mordaza",
+     "url": "https://sinmordaza.com/noticia/528954-diputados-rechazo-investigar-las-denuncias-de-corrupcion-en-el-pami.html",
+     "dominio": "sinmordaza.com"
+    },
+    {
+     "medio": "Rosario3",
+     "url": "https://www.rosario3.com/politica/el-oficialismo-rechazo-investigar-las-denuncias-de-corrupcion-en-el-pami-contexto-en-el-que-murio-un-funcionario-20261216-0037.html",
+     "dominio": "rosario3.com"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "id": "congreso-pj-frente-2027",
+   "titulo": "El congreso del peronismo define el frente electoral 2027",
+   "resumen": "Según Página/12, el congreso del peronismo define el frente electoral para 2027. Letra P señaló que, sin PASO, el acuerdo del PJ de Chubut perfila un camino de unidad para la interna del peronismo.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Página|12",
+     "titulo": "El congreso del peronismo define el frente electoral 2027",
+     "url": "https://www.pagina12.com.ar/2026/12/16/el-congreso-del-peronismo-define-el-frente-electoral-2027/",
+     "fecha": "2026-12-16T19:00-03:00",
+     "dominio": "pagina12.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Sin PASO, el acuerdo del PJ de Chubut dibuja un camino de unidad para la interna grande del peronismo",
+     "url": "https://www.letrap.com.ar/politica/sin-paso-el-acuerdo-del-pj-chubut-dibuja-un-camino-unidad-la-interna-grande-del-peronismo-n5429056",
+     "fecha": "2026-12-16T18:35-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "id": "reeleccion-indefinida-intendentes",
+   "titulo": "Reelecciones indefinidas: se aleja la posibilidad de votarlas",
+   "resumen": "NewsDigitales informó que la posibilidad de votar las reelecciones de los intendentes es cada vez más lejana, mientras La Libertad Avanza endureció su postura contra el proyecto. Nueve de los doce bloques de Diputados bonaerenses ya habían expresado su rechazo; un intendente peronista anticipó que volvería a presentarse si se habilita.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "La posibilidad de que voten las reelecciones de los intendentes es cada vez más lejana",
+     "url": "https://www.newsdigitales.com/opinion/352729-la-posibilidad-de-que-voten-las-reelecciones-de-los-intendentes-es-cada-vez-mas-lejana/",
+     "fecha": "2026-12-16T20:30-03:00",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "ANDigital",
+     "titulo": "La Libertad Avanza endureció su postura frente al intento de habilitar las reelecciones indefinidas",
+     "url": "https://andigital.com.ar/nota/145629/la-libertad-avanza-endurecio-su-postura-frente-al-intento-de-habilitar-las-reelecciones-indefinidas/",
+     "fecha": "2026-12-16T15:06-03:00",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "Madura el knock out: nueve bloques se le paran de manos a Kicillof en Diputados por las reelecciones indefinidas",
+     "url": "https://www.novabonaerense.com/nota.asp?t=Madura-el-knock-out-nueve-bloques-se-le-paran-de-manos-a-Kicillof-en-Diputados-por-las-reelecciones-indefinidas&id=92963&id_tiponota=4",
+     "fecha": "2026-12-16T11:13-03:00",
+     "dominio": "novabonaerense.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/un-intendente-del-peronismo-ya-se-anota-para-las-re-re-si-llega-a-haber-reeleccion-me-vuelvo-a-presentar",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/352680-para-robar-para-salvarse-la-libertad-avanza-en-llamas-por-las-re-re-en-pba/",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-09T21:34-03:00"
+  },
+  {
+   "id": "golia-chacabuco-adicciones",
+   "titulo": "Chacabuco: Golía, entre la seguridad y el convenio contra las adicciones",
+   "resumen": "El intendente Darío Golía firmó un convenio con el Obispado para el plan contra las adicciones, homenajeó a los efectivos policiales en su día y firmó un acta para la entrega de 30 terrenos. Además, informó que en Chacabuco se registran 22 delitos mensuales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Golía firmó un convenio con el Obispo Eduardo para fortalecer la lucha contra las adicciones",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-16-9-32-0-golia-firmo-un-convenio-con-el-obispo-eduardo-para-fortalecer-la-lucha-contra-las-adicciones",
+     "fecha": "2026-12-16T09:48-03:00",
+     "dominio": "cuartopolitico.com"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "titulo": "Golía homenajeó a efectivos policiales en su día y firmó acta para la entrega de 30 terrenos",
+     "url": "https://chacabuco.gob.ar/golia-homenajeo-a-efectivos-policiales-en-su-dia-y-firmo-acta-para-la-entrega-de-30-terrenos/",
+     "fecha": "2026-12-16T18:04-03:00",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Chacabuquero",
+     "titulo": "\"Tenemos 22 delitos mensuales en Chacabuco\", dijo Golía",
+     "url": "https://www.chacabuquero.com.ar/2026/12/tenemos-22-delitos-mensuales-en.html",
+     "fecha": "2026-12-16T14:51-03:00",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604375/dario-golia-acordo-con-la-iglesia-implementar-el-plan-contra-las-adicciones-en-c",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349494-se-inauguro-la-sede-oficial-del-hogar-de-cristo-sa/",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "id": "marziotta-ituzaingo",
+   "titulo": "Gisela Marziotta se suma al armado peronista de Ituzaingó",
+   "resumen": "La Noticia Web informó que Gisela Marziotta se involucra de lleno en el armado del peronismo en Ituzaingó.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Gisela Marziotta"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Gisela Marziotta se mete de lleno en el armado peronista de Ituzaingó",
+     "url": "https://www.lanoticiaweb.com.ar/gisela-marziotta-se-mete-de-lleno-en-el-armado-peronista-de-ituzaingo/",
+     "fecha": "2026-12-16T17:57-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "id": "figueroa-neuquen-critica",
+   "titulo": "La Izquierda Diario cuestionó el apoyo de Massa a la reelección de Figueroa",
+   "resumen": "La Izquierda Diario sostuvo que Javier Milei, Axel Kicillof y Sergio Massa apoyan la reelección de Rolando Figueroa en Neuquén y lo criticó por su vínculo con las petroleras.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Izquierda Diario",
+     "titulo": "Todos al pie de las grandes petroleras: Milei, Kicillof y Massa apoyan la reelección en Figueroa en Neuquén",
+     "url": "https://www.laizquierdadiario.com/Todos-al-pie-de-las-grandes-petroleras-Milei-Kicillof-y-Massa-apoyan-la-reeleccion-en-Figueroa-en",
+     "fecha": "2026-12-16T18:40-03:00",
+     "dominio": "laizquierdadiario.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "id": "encuesta-rechazo-2027",
+   "titulo": "Encuesta: Massa, Milei, Kicillof y Bullrich superan el 50% de rechazo",
+   "resumen": "Un relevamiento publicado por Clarín y replicado por medios del interior midió a cuatro posibles candidatos para 2027 y encontró que más de la mitad de los consultados afirma que nunca los votaría. Entre los medidos figuran Sergio Massa, Javier Milei, Axel Kicillof y Patricia Bullrich.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "\"Nunca los votaría\": midieron a los cuatro principales candidatos para 2027 y tuvieron un rechazo muy alto",
+     "url": "https://www.clarin.com/politica/votaria-midieron-principales-candidatos-2027-rechazo-alto_0_YrxcI5TxZY.html",
+     "fecha": "2026-12-16T06:01-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Que Pasa Jujuy",
+     "titulo": "\"Nunca lo votaría\": Milei, Bullrich, Kicillof y Massa superan el 50% de rechazo",
+     "url": "https://www.quepasajujuy.com.ar/politica/nunca-lo-votaria-milei-bullrich-kicillof-y-massa-superan-el-50-de-rechazo/",
+     "fecha": "2026-12-16T09:47-03:00",
+     "dominio": "quepasajujuy.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "ANR :: Agencia de Noticias Roca",
+     "url": "https://www.anroca.com.ar/noticias/2026/12/16/237379-nunca-los-votaria-midieron-a-cuatro-posibles-candidatos-para-2027-y-sorprendio-el-rechazo",
+     "dominio": "anroca.com.ar"
+    },
+    {
+     "medio": "Los Primeros TV",
+     "url": "https://www.losprimeros.tv/politica/milei--kicillof--bullrich-y-massa--el-rechazo-supera-el-50--de-cara-a-2027-_a6b22afe2d642ae6fefd6899a",
+     "dominio": "losprimeros.tv"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22385/encuesta-2027-mas-del-50-por-ciento-rechaza-a-cuatro-candidatos",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "id": "massa-armado-2027-lecturas",
+   "titulo": "Massa hacia 2027: «el que más suma es Sergio», según Bertolotto",
+   "resumen": "Bertolotto destacó a Sergio Massa como posible candidato del peronismo y afirmó que «el que más suma es Sergio», según Agencia El Vigía y Política del Sur. El Intransigente había publicado que desde su entorno confirmaron que «tiene ganas», y Elintra informó que Massa y Juan Manuel Urtubey buscan articular un frente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia El Vigía",
+     "titulo": "Bertolotto destacó a Massa como posible candidato del peronismo: “El que más suma es Sergio”",
+     "url": "https://www.agenciaelvigia.com.ar/nota/7457/bertolotto-destaco-a-massa-como-posible-candidato-del-peronismo-el-que-mas-suma-es-sergio/",
+     "fecha": "2026-12-16T10:38-03:00",
+     "dominio": "agenciaelvigia.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "¿Sergio Massa candidato?: desde su entorno confirmaron que «tiene ganas»",
+     "url": "https://elintransigente.com/2026/12/15/sergio-massa-candidato-entorno-confirmaron-tiene-ganas/",
+     "fecha": "2026-12-15T23:22-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Política del Sur",
+     "url": "https://politicadelsur.com/nota/98374/para-bertolotto-el-que-mas-suma-es-massa/",
+     "dominio": "politicadelsur.com"
+    },
+    {
+     "medio": "Elintra.com.ar",
+     "url": "https://elintra.com.ar/2026/12/15/sergio-massa-juan-manuel-urtubey-buscan-articular-frente-mientras-peronismo-fractura/",
+     "dominio": "elintra.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "id": "delasota-lavagna",
+   "titulo": "Natalia de la Sota se reunió con Roberto Lavagna y economistas del peronismo federal",
+   "resumen": "En pleno rearmado del PJ, la diputada Natalia de la Sota mantuvo un encuentro con Roberto Lavagna y economistas del peronismo federal, según Infobae.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Natalia de la Sota"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "En pleno rearmado del PJ, Natalia de la Sota se reunió con Roberto Lavagna y economistas del peronismo federal",
+     "url": "https://www.infobae.com/politica/2026/12/16/en-pleno-rearmado-del-pj-natalia-de-la-sota-se-reunio-con-roberto-lavagna-y-economistas-del-peronismo-federal/",
+     "fecha": "2026-12-16T08:51-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "id": "andreotti-utoi-san-jorge",
+   "titulo": "San Fernando: sigue el cruce entre Andreotti y el ministro Alonso por la muerte de Ramiro",
+   "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó más presencia policial en el barrio San Jorge tras la muerte de Ramiro, y el ministro de Seguridad bonaerense, Javier Alonso, le respondió, según 24con y Primera Página. Infobae y La Tecla leyeron el episodio como un nuevo frente en la interna del peronismo bonaerense.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "24con",
+     "titulo": "La muerte de Ramiro: Andreotti reclamó más presencia policial en el barrio San Jorge y el ministro Alonso le dijo que \"la seguridad no se resuelve con comunicados",
+     "url": "https://www.24con.com/politica/2026-12-15-12-28-0-muerte-ramiro-andreotti-reclamo-presencia-policial-barrio-san-jorge-ministro-alonso-le-dijo-seguridad-no-resuelve-comunicados",
+     "fecha": "2026-12-15T19:52-03:00",
+     "dominio": "24con.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La muerte del niño Ramiro en San Fernando abrió otro frente en la interna del peronismo bonaerense",
+     "url": "https://www.infobae.com/politica/2026/12/15/la-muerte-del-nino-ramiro-en-san-fernando-abrio-otro-frente-en-la-interna-del-peronismo-bonaerense/",
+     "fecha": "2026-12-15T15:29-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "Tras la muerte de Ramiro, Andreotti y Alonso chocan por la seguridad en San Fernando",
+     "url": "https://primerapagina.info/informacion-general/tras-la-muerte-de-ramiro--andreotti-y-alonso-chocan-por-la-seguridad-en-san-fernando_a6b214237431223b0c6adbdea",
+     "fecha": "2026-12-15T18:13-03:00",
+     "dominio": "primerapagina.info"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/crimen-de-ramiro-en-san-fernando-andreotti-cruzo-al-ministro-de-seguridad-y-reclamo-mas-presencia-policial/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-15/la-muerte-de-ramiro-sosa-abrio-un-cruce-entre-andreotti-y-alonso-252410/",
+     "dominio": "codigobaires.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-14T21:34-03:00"
+  },
+  {
+   "id": "eslaiman-libertad-inmobiliaria",
+   "titulo": "Eslaiman y Sacco impulsan un proyecto sobre el mercado inmobiliario bonaerense",
+   "resumen": "Rubén Eslaiman y Sacco presentaron una iniciativa en la Provincia de Buenos Aires que, según SEPRIN, busca prohibir la libertad inmobiliaria.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "SEPRIN",
+     "titulo": "Sacco y Eslaiman buscan prohibir la libertad inmobiliaria en la provincia de Buenos Aires",
+     "url": "https://www.seprin.info/2026/12/16/sacco-y-eslaiman-buscan-prohibir-la-libertad-inmobiliaria-en-la-provincia-de-buenos-aires/",
+     "fecha": "2026-12-16T12:18-03:00",
+     "dominio": "seprin.info"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2133188844518347128",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano cuestionó a Pullaro por defender las PASO en Santa Fe y acompañar su suspensión a nivel nacional.",
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2133163137813885038",
+   "autor": "@MichelGuilleOK",
+   "nota": "Michel, contra la eliminación de medidas antidumping.",
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2133161882668114087",
+   "autor": "@SebasGalmarini",
+   "nota": "Sebastián Galmarini, sobre la inflación interanual.",
+   "vigente_desde": "2026-12-16T13:38-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-16T13:38-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2132960326991687911",
+   "autor": "@FrenteRenovador",
+   "nota": "El FR, sobre producir con más valor agregado para mejorar los ingresos.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2132943782823834059",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano advirtió sobre los riesgos de la hegemonía para la democracia.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2132906752773636125",
+   "autor": "@DiegoGiuliano",
+   "nota": "Giuliano, sobre el aumento de la deuda y la caída del empleo y la producción.",
+   "vigente_desde": "2026-12-16T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-16T06:08-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2132868847472374183",
+   "autor": "@MichelGuilleOK",
+   "nota": "Michel, sobre el inicio de negociaciones comerciales entre Brasil y Canadá.",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "U_lfMBx6sgI",
+   "titulo": "Reportaje a Diego Giuliano",
+   "canal": "Producciones Consultora Guemes ",
+   "fecha_txt": "hace 56 min",
+   "duracion": "12:54",
+   "url": "https://www.youtube.com/watch?v=U_lfMBx6sgI",
+   "vigente_desde": "2026-12-16T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-16T21:33-03:00"
+  },
+  {
+   "youtube": "5AKpnbYSe1I",
+   "titulo": "ENTREVISTA A MALENA GALMARINI",
+   "canal": "Zona Norte Diario Online",
+   "fecha_txt": "hace 43 min",
+   "duracion": "23:15",
+   "url": "https://www.youtube.com/watch?v=5AKpnbYSe1I",
+   "vigente_desde": "2026-12-16T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-16T06:08-03:00"
+  },
+  {
+   "youtube": "9KESVvHKnnM",
+   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 30 min",
+   "duracion": "13:11",
+   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
+   "vigente_desde": "2026-12-15T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-15T21:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 104,
+  "medios": 81,
+  "temas": 12
+ }
+}
