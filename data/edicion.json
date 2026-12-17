@@ -1,8 +1,34 @@
 {
- "id": "2026-12-16-22",
- "generado": "2026-12-16T21:33-03:00",
- "hora": "22",
+ "id": "2026-12-17-06",
+ "generado": "2026-12-17T05:33-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "Sergio Massa recibió al senador nacional por Río Negro Martín Soria para conversar sobre el escenario económico y el debate del Presupuesto 2027. Según Diario Río Negro, el encuentro movió el tablero político rionegrino.",
+   "fuentes": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/sergio-massa-recibio-a-martin-soria-y-agitaron-el-tablero-politico-rionegrino-4839578/"
+    },
+    {
+     "medio": "elsello.info",
+     "url": "https://elsello.info/2026/12/16/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-el-vice-de-weretilneck/"
+    }
+   ]
+  },
+  {
+   "texto": "La diputada Cecilia Moreau afirmó, tras la suspensión de las PASO, que el peronismo competirá unido y organizado en 2027.",
+   "fuentes": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/moreau-anticipo-que-el-peronismo-competira-unido-y-organizado-en-2027_a6b231fb5ce9db62e4a06f60f"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/16/12/2026/moreau-tras-la-suspension-de-las-paso-el-peronismo-ira-unido-en-2027/"
+    }
+   ]
+  },
   {
    "texto": "La Cámara de Diputados aprobó la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia para los candidatos.",
    "fuentes": [
@@ -17,42 +43,190 @@
    ]
   },
   {
-   "texto": "El senador Diego Giuliano cuestionó la suspensión de las PASO y sostuvo que la medida devuelve el poder a quienes manejan la lapicera.",
+   "texto": "El ministro de Seguridad bonaerense, Javier Alonso, acusó al intendente de San Fernando, Juan Andreotti, de emitir comunicados para la tribuna, en el debate por la seguridad tras la muerte de Ramiro.",
    "fuentes": [
     {
-     "medio": "Cadena 3 Argentina",
-     "url": "https://www.cadena3.com/noticia/informados-al-regreso/giuliano-cuestiono-la-suspension-de-las-paso-le-devolvieron-el-poder-a-los-que-tienen-la-lapicera_622568"
-    }
-   ]
-  },
-  {
-   "texto": "La diputada Cecilia Moreau reclamó a La Libertad Avanza que no encubra las denuncias de corrupción en el PAMI, luego de que la Cámara rechazara crear una comisión investigadora.",
-   "fuentes": [
-    {
-     "medio": "La Noticia 1",
-     "url": "https://www.lanoticia1.com/noticia/pido-al-bloque-de-la-libertad-avanza-que-no-encubra-moreau-recrimino-al-oficialismo-que-no-investiguen-las-denuncias-de-corrupcion-en-pami-santa-cruz"
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/municipios/alonso-acuso-a-andreotti-de-hacer--comunicados-para-la-tribuna--por-la-seguridad_a6b229a34ce9db62e4afb66b2"
     },
     {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/16/cecilia-moreau-apunto-contra-libertad-avanza-denuncias-corrupcion-pami-levanten-cabeza-expliquenlo/"
-    },
-    {
-     "medio": "Es Nota",
-     "url": "https://www.esnotadiario.com/politica/corrupcion-en-el-pami--en-diputados-rechazaron-crear-una-comision-investigadora_a6b22c13ed642ae6fefd8d91c"
-    }
-   ]
-  },
-  {
-   "texto": "Según Página/12, el congreso del peronismo define el frente electoral para 2027.",
-   "fuentes": [
-    {
-     "medio": "Página|12",
-     "url": "https://www.pagina12.com.ar/2026/12/16/el-congreso-del-peronismo-define-el-frente-electoral-2027/"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/opinion/interna-peronista-crimen-nene-10-anos_0_VWNV8a1mrm.html"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "massa-soria-rio-negro",
+   "titulo": "Massa recibió a Martín Soria",
+   "resumen": "Sergio Massa se reunió con el senador nacional por Río Negro Martín Soria para conversar sobre el escenario económico y el debate por el Presupuesto 2027. Diario Río Negro señaló que el encuentro agitó el tablero político rionegrino, y El Sello informó que se habla de un frente con el vicegobernador de Alberto Weretilneck.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Sergio Massa recibió a Martín Soria y agitaron el tablero político rionegrino",
+     "url": "https://www.rionegro.com.ar/politica/sergio-massa-recibio-a-martin-soria-y-agitaron-el-tablero-politico-rionegrino-4839578/",
+     "fecha": "2026-12-16T21:18-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "elsello.info",
+     "titulo": "Massa se reunió con Soria y hablan de un frente con el vice de Weretilneck",
+     "url": "https://elsello.info/2026/12/16/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-el-vice-de-weretilneck/",
+     "fecha": "2026-12-16T21:56-03:00",
+     "dominio": "elsello.info"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Bache3000",
+     "url": "https://baribache3000.com.ar/nota/7391/no-soy-subordinado-de-nadie-menos-de-weretilneck/",
+     "dominio": "baribache3000.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "id": "moreau-peronismo-unido-2027",
+   "titulo": "Moreau: el peronismo irá unido en 2027",
+   "resumen": "Tras la aprobación de la suspensión de las PASO, la diputada Cecilia Moreau anticipó que el peronismo competirá unido y organizado en 2027, según Noticias Argentinas y El Argentino. HolaSalta informó que el peronismo busca definir su estrategia electoral tras la eliminación de las primarias.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Moreau anticipó que el peronismo competirá unido y organizado en 2027",
+     "url": "https://noticiasargentinas.com/politica/moreau-anticipo-que-el-peronismo-competira-unido-y-organizado-en-2027_a6b231fb5ce9db62e4a06f60f",
+     "fecha": "2026-12-16T20:43-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "titulo": "Moreau, tras la suspensión de las PASO: el peronismo irá unido en 2027",
+     "url": "https://elargentino.com.ar/politica/16/12/2026/moreau-tras-la-suspension-de-las-paso-el-peronismo-ira-unido-en-2027/",
+     "fecha": "2026-12-16T21:28-03:00",
+     "dominio": "elargentino.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/el-peronismo-busca-definir-su-estrategia-electoral-tras-la-eliminacion-de-las-paso/",
+     "dominio": "holasalta.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "id": "andreotti-utoi-san-jorge",
+   "titulo": "San Fernando: Alonso acusó a Andreotti de hacer «comunicados para la tribuna»",
+   "resumen": "El ministro de Seguridad bonaerense, Javier Alonso, acusó al intendente de San Fernando, Juan Andreotti, de hacer «comunicados para la tribuna», en el cruce por la seguridad tras la muerte de Ramiro, según Noticias Argentinas. Andreotti había reclamado más presencia policial en el barrio San Jorge. Clarín e Infobae leyeron el episodio como parte de la interna del peronismo bonaerense.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Alonso acusó a Andreotti de hacer “comunicados para la tribuna” por la seguridad",
+     "url": "https://noticiasargentinas.com/municipios/alonso-acuso-a-andreotti-de-hacer--comunicados-para-la-tribuna--por-la-seguridad_a6b229a34ce9db62e4afb66b2",
+     "fecha": "2026-12-17T02:30-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "La interna peronista, sobre el crimen de un nene de 10 años",
+     "url": "https://www.clarin.com/opinion/interna-peronista-crimen-nene-10-anos_0_VWNV8a1mrm.html",
+     "fecha": "2026-12-16T19:51-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La muerte del niño Ramiro en San Fernando abrió otro frente en la interna del peronismo bonaerense",
+     "url": "https://www.infobae.com/politica/2026/12/15/la-muerte-del-nino-ramiro-en-san-fernando-abrio-otro-frente-en-la-interna-del-peronismo-bonaerense/",
+     "fecha": "2026-12-15T15:29-03:00",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/cruce-por-seguridad-en-san-fernando-tras-la-muerte-de-un-nene/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "24con",
+     "url": "https://www.24con.com/politica/2026-12-15-12-28-0-muerte-ramiro-andreotti-reclamo-presencia-policial-barrio-san-jorge-ministro-alonso-le-dijo-seguridad-no-resuelve-comunicados",
+     "dominio": "24con.com"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/informacion-general/tras-la-muerte-de-ramiro--andreotti-y-alonso-chocan-por-la-seguridad-en-san-fernando_a6b214237431223b0c6adbdea",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/crimen-de-ramiro-en-san-fernando-andreotti-cruzo-al-ministro-de-seguridad-y-reclamo-mas-presencia-policial/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-15/la-muerte-de-ramiro-sosa-abrio-un-cruce-entre-andreotti-y-alonso-252410/",
+     "dominio": "codigobaires.com.ar"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-14T21:34-03:00"
+  },
+  {
+   "id": "massa-comparaciones-gestion",
+   "titulo": "Uñac comparó el crecimiento con Massa y con Milei",
+   "resumen": "Según Primera Página, el senador Sergio Uñac sostuvo que con Massa la economía crecía más, en un análisis del PBI bajo el gobierno de Javier Milei. Perfil publicó una entrevista con Marcelo Cavarozzi, director del doctorado de Patricia Bullrich, en la que planteó paralelismos entre Bullrich y Massa.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Primera Página",
+     "titulo": "Uñac dice que con Massa se crecía más: qué muestra el PBI bajo Milei",
+     "url": "https://primerapagina.info/politica/unac-dice-que-con-massa-se-crecia-mas--que-muestra-el-pbi-bajo-milei_a6b22d12bd642ae6fefdac7ad",
+     "fecha": "2026-12-16T19:20-03:00",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Paralelismos entre Patricia Bullrich y Massa: según el director del doctorado de Bullrich",
+     "url": "https://www.perfil.com/modo-fontevecchia/paralelismos-entre-patricia-bullrich-y-massa-segun-el-director-del-doctorado-de-bullrich-aD0QT4c20mSb",
+     "fecha": "2026-12-16T14:10-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
   {
    "id": "suspension-paso-diputados",
    "titulo": "Diputados aprobó la suspensión de las PASO para 2027",
@@ -388,149 +562,57 @@
    "vigente_desde": "2026-12-16T13:38-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-16T13:38-03:00"
-  },
-  {
-   "id": "massa-armado-2027-lecturas",
-   "titulo": "Massa hacia 2027: «el que más suma es Sergio», según Bertolotto",
-   "resumen": "Bertolotto destacó a Sergio Massa como posible candidato del peronismo y afirmó que «el que más suma es Sergio», según Agencia El Vigía y Política del Sur. El Intransigente había publicado que desde su entorno confirmaron que «tiene ganas», y Elintra informó que Massa y Juan Manuel Urtubey buscan articular un frente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Agencia El Vigía",
-     "titulo": "Bertolotto destacó a Massa como posible candidato del peronismo: “El que más suma es Sergio”",
-     "url": "https://www.agenciaelvigia.com.ar/nota/7457/bertolotto-destaco-a-massa-como-posible-candidato-del-peronismo-el-que-mas-suma-es-sergio/",
-     "fecha": "2026-12-16T10:38-03:00",
-     "dominio": "agenciaelvigia.com.ar"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Sergio Massa candidato?: desde su entorno confirmaron que «tiene ganas»",
-     "url": "https://elintransigente.com/2026/12/15/sergio-massa-candidato-entorno-confirmaron-tiene-ganas/",
-     "fecha": "2026-12-15T23:22-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Política del Sur",
-     "url": "https://politicadelsur.com/nota/98374/para-bertolotto-el-que-mas-suma-es-massa/",
-     "dominio": "politicadelsur.com"
-    },
-    {
-     "medio": "Elintra.com.ar",
-     "url": "https://elintra.com.ar/2026/12/15/sergio-massa-juan-manuel-urtubey-buscan-articular-frente-mientras-peronismo-fractura/",
-     "dominio": "elintra.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-16T13:38-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-15T21:34-03:00"
-  },
-  {
-   "id": "delasota-lavagna",
-   "titulo": "Natalia de la Sota se reunió con Roberto Lavagna y economistas del peronismo federal",
-   "resumen": "En pleno rearmado del PJ, la diputada Natalia de la Sota mantuvo un encuentro con Roberto Lavagna y economistas del peronismo federal, según Infobae.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Natalia de la Sota"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "En pleno rearmado del PJ, Natalia de la Sota se reunió con Roberto Lavagna y economistas del peronismo federal",
-     "url": "https://www.infobae.com/politica/2026/12/16/en-pleno-rearmado-del-pj-natalia-de-la-sota-se-reunio-con-roberto-lavagna-y-economistas-del-peronismo-federal/",
-     "fecha": "2026-12-16T08:51-03:00",
-     "dominio": "infobae.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-16T13:38-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-16T13:38-03:00"
-  },
-  {
-   "id": "andreotti-utoi-san-jorge",
-   "titulo": "San Fernando: sigue el cruce entre Andreotti y el ministro Alonso por la muerte de Ramiro",
-   "resumen": "El intendente de San Fernando, Juan Andreotti, reclamó más presencia policial en el barrio San Jorge tras la muerte de Ramiro, y el ministro de Seguridad bonaerense, Javier Alonso, le respondió, según 24con y Primera Página. Infobae y La Tecla leyeron el episodio como un nuevo frente en la interna del peronismo bonaerense.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "24con",
-     "titulo": "La muerte de Ramiro: Andreotti reclamó más presencia policial en el barrio San Jorge y el ministro Alonso le dijo que \"la seguridad no se resuelve con comunicados",
-     "url": "https://www.24con.com/politica/2026-12-15-12-28-0-muerte-ramiro-andreotti-reclamo-presencia-policial-barrio-san-jorge-ministro-alonso-le-dijo-seguridad-no-resuelve-comunicados",
-     "fecha": "2026-12-15T19:52-03:00",
-     "dominio": "24con.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "La muerte del niño Ramiro en San Fernando abrió otro frente en la interna del peronismo bonaerense",
-     "url": "https://www.infobae.com/politica/2026/12/15/la-muerte-del-nino-ramiro-en-san-fernando-abrio-otro-frente-en-la-interna-del-peronismo-bonaerense/",
-     "fecha": "2026-12-15T15:29-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Tras la muerte de Ramiro, Andreotti y Alonso chocan por la seguridad en San Fernando",
-     "url": "https://primerapagina.info/informacion-general/tras-la-muerte-de-ramiro--andreotti-y-alonso-chocan-por-la-seguridad-en-san-fernando_a6b214237431223b0c6adbdea",
-     "fecha": "2026-12-15T18:13-03:00",
-     "dominio": "primerapagina.info"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/crimen-de-ramiro-en-san-fernando-andreotti-cruzo-al-ministro-de-seguridad-y-reclamo-mas-presencia-policial/",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "Codigo Baires",
-     "url": "https://www.codigobaires.com.ar/2026-12-15/la-muerte-de-ramiro-sosa-abrio-un-cruce-entre-andreotti-y-alonso-252410/",
-     "dominio": "codigobaires.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-16T13:38-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-14T21:34-03:00"
-  },
-  {
-   "id": "eslaiman-libertad-inmobiliaria",
-   "titulo": "Eslaiman y Sacco impulsan un proyecto sobre el mercado inmobiliario bonaerense",
-   "resumen": "Rubén Eslaiman y Sacco presentaron una iniciativa en la Provincia de Buenos Aires que, según SEPRIN, busca prohibir la libertad inmobiliaria.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Rubén Eslaiman"
-   ],
-   "principales": [
-    {
-     "medio": "SEPRIN",
-     "titulo": "Sacco y Eslaiman buscan prohibir la libertad inmobiliaria en la provincia de Buenos Aires",
-     "url": "https://www.seprin.info/2026/12/16/sacco-y-eslaiman-buscan-prohibir-la-libertad-inmobiliaria-en-la-provincia-de-buenos-aires/",
-     "fecha": "2026-12-16T12:18-03:00",
-     "dominio": "seprin.info"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-16T13:38-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-16T13:38-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://x.com/marinadorotea/status/2133409927448195107",
+   "autor": "@marinadorotea",
+   "nota": "Sobre la suspensión de las PASO.",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2133399106294837584",
+   "autor": "@SebasGalmarini",
+   "nota": "",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2133345991726104693",
+   "autor": "@FrenteRenovador",
+   "nota": "",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/ceciliamoreauok/status/2133327578794766414",
+   "autor": "@ceciliamoreauok",
+   "nota": "Moreau, sobre la unidad del peronismo en 2027.",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/FrenteRenovador/status/2133324045223710985",
+   "autor": "@FrenteRenovador",
+   "nota": "Reunión de Massa con el senador Martín Soria.",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2133295140878086218",
+   "autor": "@MichelGuilleOK",
+   "nota": "",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
   {
    "url": "https://x.com/DiegoGiuliano/status/2133188844518347128",
    "autor": "@DiegoGiuliano",
@@ -556,39 +638,26 @@
    "sumado": "2026-12-16T13:38-03:00"
   },
   {
-   "url": "https://x.com/FrenteRenovador/status/2132960326991687911",
-   "autor": "@FrenteRenovador",
-   "nota": "El FR, sobre producir con más valor agregado para mejorar los ingresos.",
-   "vigente_desde": "2026-12-15T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-15T21:34-03:00"
-  },
-  {
-   "url": "https://x.com/DiegoGiuliano/status/2132943782823834059",
-   "autor": "@DiegoGiuliano",
-   "nota": "Giuliano advirtió sobre los riesgos de la hegemonía para la democracia.",
-   "vigente_desde": "2026-12-15T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-15T21:34-03:00"
-  },
-  {
    "url": "https://x.com/DiegoGiuliano/status/2132906752773636125",
    "autor": "@DiegoGiuliano",
    "nota": "Giuliano, sobre el aumento de la deuda y la caída del empleo y la producción.",
    "vigente_desde": "2026-12-16T06:08-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-16T06:08-03:00"
-  },
-  {
-   "url": "https://x.com/MichelGuilleOK/status/2132868847472374183",
-   "autor": "@MichelGuilleOK",
-   "nota": "Michel, sobre el inicio de negociaciones comerciales entre Brasil y Canadá.",
-   "vigente_desde": "2026-12-15T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-15T21:34-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "22WMbOuKKok",
+   "titulo": "Candelaria de la Sota: \"Sergio Massa tiene ganas y está listo\" | Poker de Damas",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 39 min",
+   "duracion": "32:23",
+   "url": "https://www.youtube.com/watch?v=22WMbOuKKok",
+   "vigente_desde": "2026-12-17T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
   {
    "youtube": "U_lfMBx6sgI",
    "titulo": "Reportaje a Diego Giuliano",
@@ -610,22 +679,11 @@
    "vigente_desde": "2026-12-16T06:08-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-16T06:08-03:00"
-  },
-  {
-   "youtube": "9KESVvHKnnM",
-   "titulo": "Diego Giuliano: \"La Argentina que va a dejar Milei va a requerir un piloto de tormentas\"",
-   "canal": "Del Plata AM 1030",
-   "fecha_txt": "hace 30 min",
-   "duracion": "13:11",
-   "url": "https://www.youtube.com/watch?v=9KESVvHKnnM",
-   "vigente_desde": "2026-12-15T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-15T21:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 104,
-  "medios": 81,
+  "notas_analizadas": 116,
+  "medios": 88,
   "temas": 12
  }
 }

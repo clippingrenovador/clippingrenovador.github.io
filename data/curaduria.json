@@ -1,28 +1,138 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "La Cámara de Diputados aprobó la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia para los candidatos.", "fuentes": ["d986985f5230", "93389a135468"]},
-    {"texto": "El senador Diego Giuliano cuestionó la suspensión de las PASO y sostuvo que la medida devuelve el poder a quienes manejan la lapicera.", "fuentes": ["87c02b8250d5"]},
-    {"texto": "La diputada Cecilia Moreau reclamó a La Libertad Avanza que no encubra las denuncias de corrupción en el PAMI, luego de que la Cámara rechazara crear una comisión investigadora.", "fuentes": ["f4637c77a0ca", "bf8eee4615e1", "1125b3a3836e"]},
-    {"texto": "Según Página/12, el congreso del peronismo define el frente electoral para 2027.", "fuentes": ["6fec6ea5ddfc"]}
+    {
+      "texto": "Sergio Massa recibió al senador nacional por Río Negro Martín Soria para conversar sobre el escenario económico y el debate del Presupuesto 2027. Según Diario Río Negro, el encuentro movió el tablero político rionegrino.",
+      "fuentes": [
+        "90eb3ed39fe9",
+        "74bf064170e9"
+      ]
+    },
+    {
+      "texto": "La diputada Cecilia Moreau afirmó, tras la suspensión de las PASO, que el peronismo competirá unido y organizado en 2027.",
+      "fuentes": [
+        "2f8cdd50b039",
+        "685ebb084916"
+      ]
+    },
+    {
+      "texto": "La Cámara de Diputados aprobó la reforma electoral que suspende las PASO para 2027 e incorpora Ficha Limpia para los candidatos.",
+      "fuentes": [
+        "d986985f5230",
+        "93389a135468"
+      ]
+    },
+    {
+      "texto": "El ministro de Seguridad bonaerense, Javier Alonso, acusó al intendente de San Fernando, Juan Andreotti, de emitir comunicados para la tribuna, en el debate por la seguridad tras la muerte de Ramiro.",
+      "fuentes": [
+        "943e8098c026",
+        "f2a931b8e950"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "suspension-paso-diputados", "titulo": "Diputados aprobó la suspensión de las PASO para 2027", "resumen": "La Cámara de Diputados aprobó la reforma electoral que suspende las primarias de 2027 y establece Ficha Limpia para los candidatos. Diego Giuliano cuestionó la decisión, y La Tecla puso el foco en las divisiones del peronismo durante la votación. Diario Río Negro y El Universo la vincularon con el plan reeleccionista de Javier Milei.", "tono": "negativo", "dirigentes": ["Diego Giuliano", "Sebastián Galmarini"],
-     "principales": ["87c02b8250d5", "a5137f2d498a", "d986985f5230"], "otras": ["df7a30d7b1ab", "93389a135468", "3b24d6ebc795", "18beb7bf22f6", "af6c1100aa85", "31846be7c4f6"]},
-    {"id": "moreau-pami-guzman", "titulo": "Moreau exigió explicaciones a La Libertad Avanza por el PAMI", "resumen": "Diputados rechazó crear una comisión investigadora sobre las denuncias de corrupción en el PAMI. Cecilia Moreau pidió al bloque oficialista que no encubra y reclamó a Jairo Guzmán que explique lo ocurrido con Maximiliano Kruger.", "tono": "positivo", "dirigentes": ["Cecilia Moreau"],
-     "principales": ["f4637c77a0ca", "8ac8f7629437", "bf8eee4615e1"], "otras": ["1125b3a3836e", "472f2d27b5b1", "5c2917fce69b"]},
-    {"id": "congreso-pj-frente-2027", "titulo": "El congreso del peronismo define el frente electoral 2027", "resumen": "Según Página/12, el congreso del peronismo define el frente electoral para 2027. Letra P señaló que, sin PASO, el acuerdo del PJ de Chubut perfila un camino de unidad para la interna del peronismo.", "tono": "neutro", "dirigentes": [],
-     "principales": ["6fec6ea5ddfc", "9cff5c675272"], "otras": []},
-    {"id": "reeleccion-indefinida-intendentes", "titulo": "Reelecciones indefinidas: se aleja la posibilidad de votarlas", "resumen": "NewsDigitales informó que la posibilidad de votar las reelecciones de los intendentes es cada vez más lejana, mientras La Libertad Avanza endureció su postura contra el proyecto. Nueve de los doce bloques de Diputados bonaerenses ya habían expresado su rechazo; un intendente peronista anticipó que volvería a presentarse si se habilita.", "tono": "neutro", "dirigentes": [],
-     "principales": ["8a9ea2802d69", "75e0b3b29aa6", "2d2d5c858a87"], "otras": ["8f41d4cf51d1", "b5aac96e1b4a"]},
-    {"id": "golia-chacabuco-adicciones", "titulo": "Chacabuco: Golía, entre la seguridad y el convenio contra las adicciones", "resumen": "El intendente Darío Golía firmó un convenio con el Obispado para el plan contra las adicciones, homenajeó a los efectivos policiales en su día y firmó un acta para la entrega de 30 terrenos. Además, informó que en Chacabuco se registran 22 delitos mensuales.", "tono": "positivo", "dirigentes": ["Darío Golía"],
-     "principales": ["53ea17ce52a6", "dcbd686b62c7", "711f06463ae3"], "otras": ["367f13b9eb3d", "e924ff1bcd0a"]},
-    {"id": "marziotta-ituzaingo", "titulo": "Gisela Marziotta se suma al armado peronista de Ituzaingó", "resumen": "La Noticia Web informó que Gisela Marziotta se involucra de lleno en el armado del peronismo en Ituzaingó.", "tono": "neutro", "dirigentes": ["Gisela Marziotta"],
-     "principales": ["af3b8f92dd1d"], "otras": []},
-    {"id": "figueroa-neuquen-critica", "titulo": "La Izquierda Diario cuestionó el apoyo de Massa a la reelección de Figueroa", "resumen": "La Izquierda Diario sostuvo que Javier Milei, Axel Kicillof y Sergio Massa apoyan la reelección de Rolando Figueroa en Neuquén y lo criticó por su vínculo con las petroleras.", "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["f124402ac170"], "otras": []}
+    {
+      "id": "massa-soria-rio-negro",
+      "titulo": "Massa recibió a Martín Soria",
+      "resumen": "Sergio Massa se reunió con el senador nacional por Río Negro Martín Soria para conversar sobre el escenario económico y el debate por el Presupuesto 2027. Diario Río Negro señaló que el encuentro agitó el tablero político rionegrino, y El Sello informó que se habla de un frente con el vicegobernador de Alberto Weretilneck.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "90eb3ed39fe9",
+        "74bf064170e9"
+      ],
+      "otras": [
+        "efefd6643151"
+      ]
+    },
+    {
+      "id": "moreau-peronismo-unido-2027",
+      "titulo": "Moreau: el peronismo irá unido en 2027",
+      "resumen": "Tras la aprobación de la suspensión de las PASO, la diputada Cecilia Moreau anticipó que el peronismo competirá unido y organizado en 2027, según Noticias Argentinas y El Argentino. HolaSalta informó que el peronismo busca definir su estrategia electoral tras la eliminación de las primarias.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Cecilia Moreau"
+      ],
+      "principales": [
+        "2f8cdd50b039",
+        "685ebb084916"
+      ],
+      "otras": [
+        "3080fe6e01b8"
+      ]
+    },
+    {
+      "id": "andreotti-utoi-san-jorge",
+      "titulo": "San Fernando: Alonso acusó a Andreotti de hacer «comunicados para la tribuna»",
+      "resumen": "El ministro de Seguridad bonaerense, Javier Alonso, acusó al intendente de San Fernando, Juan Andreotti, de hacer «comunicados para la tribuna», en el cruce por la seguridad tras la muerte de Ramiro, según Noticias Argentinas. Andreotti había reclamado más presencia policial en el barrio San Jorge. Clarín e Infobae leyeron el episodio como parte de la interna del peronismo bonaerense.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "943e8098c026",
+        "f2a931b8e950",
+        "c64cc9be41a9"
+      ],
+      "otras": [
+        "003d1539e9f0",
+        "154e0059ab0d",
+        "4154b1193254",
+        "a38f3fb6ac90",
+        "cf6067c47628",
+        "e0c42f7f79c0"
+      ]
+    },
+    {
+      "id": "massa-comparaciones-gestion",
+      "titulo": "Uñac comparó el crecimiento con Massa y con Milei",
+      "resumen": "Según Primera Página, el senador Sergio Uñac sostuvo que con Massa la economía crecía más, en un análisis del PBI bajo el gobierno de Javier Milei. Perfil publicó una entrevista con Marcelo Cavarozzi, director del doctorado de Patricia Bullrich, en la que planteó paralelismos entre Bullrich y Massa.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "d841ae693144",
+        "d93304fb6331"
+      ],
+      "otras": []
+    }
   ],
-  "redes": [],
-  "entrevistas": [{"video_id": "U_lfMBx6sgI"}]
+  "redes": [
+    {
+      "url": "https://x.com/FrenteRenovador/status/2133324045223710985",
+      "autor": "@FrenteRenovador",
+      "nota": "Reunión de Massa con el senador Martín Soria."
+    },
+    {
+      "url": "https://x.com/ceciliamoreauok/status/2133327578794766414",
+      "autor": "@ceciliamoreauok",
+      "nota": "Moreau, sobre la unidad del peronismo en 2027."
+    },
+    {
+      "url": "https://x.com/FrenteRenovador/status/2133345991726104693",
+      "autor": "@FrenteRenovador"
+    },
+    {
+      "url": "https://x.com/SebasGalmarini/status/2133399106294837584",
+      "autor": "@SebasGalmarini"
+    },
+    {
+      "url": "https://x.com/marinadorotea/status/2133409927448195107",
+      "autor": "@marinadorotea",
+      "nota": "Sobre la suspensión de las PASO."
+    },
+    {
+      "url": "https://x.com/MichelGuilleOK/status/2133295140878086218",
+      "autor": "@MichelGuilleOK"
+    }
+  ],
+  "entrevistas": [
+    {
+      "video_id": "22WMbOuKKok"
+    }
+  ]
 }
