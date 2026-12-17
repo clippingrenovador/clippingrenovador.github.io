@@ -1,13 +1,44 @@
 {
- "generado": "2026-12-17T19:52-03:00",
- "total": 97,
+ "generado": "2026-12-17T20:50-03:00",
+ "total": 99,
  "tuits": [
+  {
+   "id": "2133705380664603003",
+   "usuario": "mdzol",
+   "visto": "2026-12-17T20:50-03:00",
+   "url": "https://twitter.com/mdzol/status/2133705380664603003",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "José Mayans cargó contra Javier Milei durante el debate por el Presupuesto 2027: \"Le arruinó la vida a los argentinos\"",
+     "nota_id": "6cd596ce3dcb"
+    }
+   ]
+  },
+  {
+   "id": "2133686829966868700",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-12-17T20:50-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2133686829966868700",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastian Galmarini cuestionó la reforma electoral aprobada por el Gobierno",
+     "nota_id": "4454425248a8"
+    }
+   ]
+  },
   {
    "id": "2133389217317241177",
    "usuario": "Letra_P",
    "visto": "2026-12-17T18:57-03:00",
    "url": "https://twitter.com/Letra_P/status/2133389217317241177",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
+     "nota_id": "82725b0f0789"
+    },
     {
      "medio": "Letra P",
      "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
@@ -35,6 +66,11 @@
      "medio": "Letra P",
      "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
      "nota_id": "82725b0f0789"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
+     "nota_id": "82725b0f0789"
     }
    ]
   },
@@ -53,6 +89,11 @@
      "medio": "Letra P",
      "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
      "nota_id": "f1c597d1f953"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
+     "nota_id": "f1c597d1f953"
     }
    ]
   },
@@ -62,6 +103,11 @@
    "visto": "2026-12-17T18:57-03:00",
    "url": "https://twitter.com/Letra_P/status/2127764661827203321",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
+     "nota_id": "f1c597d1f953"
+    },
     {
      "medio": "Letra P",
      "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
