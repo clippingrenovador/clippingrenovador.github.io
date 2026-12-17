@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-17T12:59-03:00",
- "total": 91,
+ "generado": "2026-12-17T14:02-03:00",
+ "total": 93,
  "tuits": [
+  {
+   "id": "2133405150718881861",
+   "usuario": "DiputadosAR",
+   "visto": "2026-12-17T14:02-03:00",
+   "url": "https://twitter.com/DiputadosAR/status/2133405150718881861",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Diputados aprobó la Ley Malvinas y cambios en biocombustibles: ¿Cómo votaron los bonaerenses?",
+     "nota_id": "689d267a6437"
+    }
+   ]
+  },
+  {
+   "id": "2133445567992766917",
+   "usuario": "DiputadosAR",
+   "visto": "2026-12-17T14:02-03:00",
+   "url": "https://twitter.com/DiputadosAR/status/2133445567992766917",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Diputados aprobó la Ley Malvinas y cambios en biocombustibles: ¿Cómo votaron los bonaerenses?",
+     "nota_id": "689d267a6437"
+    }
+   ]
+  },
   {
    "id": "2133246228683268494",
    "usuario": "PJRioNegro",
