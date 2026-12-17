@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-16T20:52-03:00",
- "total": 86,
+ "generado": "2026-12-16T22:26-03:00",
+ "total": 89,
  "tuits": [
+  {
+   "id": "2133324045223710985",
+   "usuario": "FrenteRenovador",
+   "visto": "2026-12-16T22:26-03:00",
+   "url": "https://twitter.com/FrenteRenovador/status/2133324045223710985",
+   "citado_en": [
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Sergio Massa recibió a Martín Soria y agitaron el tablero político rionegrino",
+     "nota_id": "90eb3ed39fe9"
+    }
+   ]
+  },
+  {
+   "id": "2133201960329158807",
+   "usuario": "JMilei",
+   "visto": "2026-12-16T22:26-03:00",
+   "url": "https://twitter.com/JMilei/status/2133201960329158807",
+   "citado_en": [
+    {
+     "medio": "Noticias Urbanas",
+     "titulo": "La guerra de Milei contra la prensa suma un nuevo capítulo con IA",
+     "nota_id": "fcf2b7eb0ec0"
+    }
+   ]
+  },
+  {
+   "id": "2128585781006495927",
+   "usuario": "Adepargentina",
+   "visto": "2026-12-16T22:26-03:00",
+   "url": "https://twitter.com/Adepargentina/status/2128585781006495927",
+   "citado_en": [
+    {
+     "medio": "Noticias Urbanas",
+     "titulo": "La guerra de Milei contra la prensa suma un nuevo capítulo con IA",
+     "nota_id": "fcf2b7eb0ec0"
+    }
+   ]
+  },
   {
    "id": "2133300296700850440",
    "usuario": "KarinaMileiOk",
