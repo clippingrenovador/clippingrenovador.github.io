@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-17T08:58-03:00",
- "total": 89,
+ "generado": "2026-12-17T10:22-03:00",
+ "total": 90,
  "tuits": [
+  {
+   "id": "2128886782045352070",
+   "usuario": "Letra_P",
+   "visto": "2026-12-17T10:22-03:00",
+   "url": "https://twitter.com/Letra_P/status/2128886782045352070",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Una comitiva del PJ de Entre Ríos visita a Kicillof para que la interna nacional no se meta en la provincia",
+     "nota_id": "1642c52d5f6f"
+    }
+   ]
+  },
   {
    "id": "2133324045223710985",
    "usuario": "FrenteRenovador",
@@ -12,6 +25,11 @@
      "medio": "Diario Río Negro",
      "titulo": "Sergio Massa recibió a Martín Soria y agitaron el tablero político rionegrino",
      "nota_id": "90eb3ed39fe9"
+    },
+    {
+     "medio": "La Tecla Patagonia",
+     "titulo": "Massa recibió a Soria y sumó tensión a la interna peronista de Río Negro",
+     "nota_id": "d41121bfcf41"
     }
    ]
   },
@@ -47,6 +65,11 @@
    "visto": "2026-12-16T19:54-03:00",
    "url": "https://twitter.com/KarinaMileiOk/status/2133300296700850440",
    "citado_en": [
+    {
+     "medio": "El Universal",
+     "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
+     "nota_id": "ba792ba96001"
+    },
     {
      "medio": "El Universal",
      "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
