@@ -1,48 +1,19 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "Tras la suspensión de las PASO, el peronismo continúa analizando cómo definir su candidatura presidencial de 2027. Según Código Baires, el gobernador Axel Kicillof espera una cumbre con Sergio Massa y Máximo Kirchner.", "fuentes": ["b66e1835faf5", "08183ae92590", "ffc2509260ca"]},
-    {"texto": "Distintos medios informaron que Sergio Massa impulsa un frente peronista en Río Negro para enfrentar al gobernador Alberto Weretilneck. Según Económicas Bariloche, el armado tendría a Pedro Pesatti como candidato.", "fuentes": ["662d5b99087c", "f80b45ffaeb9", "f12e05e94e79"]},
-    {"texto": "Sebastián Galmarini cuestionó la reforma electoral aprobada por el Gobierno. Según El Día, acusó al oficialismo de «hacer trampa».", "fuentes": ["4454425248a8", "32fb3b601a0a"]},
-    {"texto": "Sergio Berni respaldó a Sergio Massa y cuestionó al gobernador Axel Kicillof, a quien comparó con Alberto Fernández.", "fuentes": ["a2503147d59c", "9101f9959548"]}
+    {"texto": "Tras la suspensión de las PASO, el peronismo continúa negociando cómo definir su candidatura presidencial de 2027. Según El Destape, la búsqueda de acuerdos se da mientras crece la tensión en torno al gobernador Axel Kicillof.", "fuentes": ["cfd3998a3cc6", "9eb40ef4b8a0", "b66e1835faf5"]},
+    {"texto": "El diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo, según Parlamentario.", "fuentes": ["7396d3fa9778"]},
+    {"texto": "Distintos medios informaron que Sergio Massa se reunió con el senador Martín Soria y que analizan un frente en Río Negro con el vicegobernador Pedro Pesatti.", "fuentes": ["662d5b99087c", "2a0c36f09650"]},
+    {"texto": "Letra P informó tensiones en el bloque de Unión por la Patria tras dos votaciones divididas. La diputada Cecilia Moreau cuestionó al diputado Agustín Tita, único integrante del bloque que votó con el oficialismo.", "fuentes": ["82725b0f0789", "eda651d61684"]}
   ],
-  "retirar": ["golia-chacabuco-adicciones"],
+  "retirar": [],
   "temas": [
-    {"id": "peronismo-sin-paso-candidato", "titulo": "Sin PASO, el peronismo evalúa cómo elegir a su candidato presidencial",
-     "resumen": "Tras la suspensión de las PASO, el peronismo analiza alternativas para definir su candidatura presidencial de 2027. La Nación informó que se tantea otra elección primaria, El Cronista analizó cómo se reordena la interna y Perfil señaló que se tensiona la interna bonaerense. Según Provincia Noticias, el Frente Renovador reclama diálogo y organización, y Código Baires informó que Kicillof espera una cumbre con Massa y Máximo Kirchner.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["e44fae324b02", "b66e1835faf5", "3edf9d376ff5"],
-     "otras": ["a1cd99655a22", "ffc2509260ca", "08183ae92590", "b2681b945403", "873244e46930", "36f62d919b9e", "fd2f82d08061", "f1069430b908", "89aaf8cb6b59", "214c151a1bda", "2030975fdb2d", "d855610e9c51", "2c5e0b5226ea", "c87e22ce72db"]},
-    {"id": "massa-soria-rio-negro", "titulo": "Massa impulsa un frente peronista en Río Negro",
-     "resumen": "Tras su reunión con el senador Martín Soria, distintos medios informaron que Sergio Massa busca reconstruir un frente peronista en Río Negro para enfrentar al gobernador Alberto Weretilneck. Según Económicas Bariloche, el armado tendría al vicegobernador Pedro Pesatti como candidato, y Diario Neuquino publicó que el PJ rionegrino no descarta incorporar a su sector.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"],
-     "principales": ["662d5b99087c", "f12e05e94e79", "3ce89472b851"],
-     "otras": ["f80b45ffaeb9", "8fdb0c60de25", "d41121bfcf41", "90eb3ed39fe9", "94d172c31fd1", "74bf064170e9", "27c5b51dfa21", "2ac18ac2fb17", "efefd6643151"]},
-    {"id": "galmarini-reforma-electoral", "titulo": "Galmarini cuestionó la reforma electoral del Gobierno",
-     "resumen": "El diputado Sebastián Galmarini cuestionó la reforma electoral aprobada por el Gobierno, según El Intransigente. El Día informó que acusó al oficialismo de «hacer trampa» con la suspensión de las PASO.",
-     "tono": "neutro", "dirigentes": ["Sebastián Galmarini"],
-     "principales": ["4454425248a8", "32fb3b601a0a"], "otras": []},
-    {"id": "berni-respaldo-massa", "titulo": "Berni respaldó a Massa y apuntó contra Kicillof",
-     "resumen": "Sergio Berni respaldó a Sergio Massa y acusó al gobernador Axel Kicillof de hacerse la víctima, según El Argentino. Diario El Norte y Noticias Argentinas informaron que lo comparó con Alberto Fernández.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"],
-     "principales": ["a2503147d59c", "c56de3f3f31e"], "otras": ["9101f9959548"]},
-    {"id": "fr-ruta5-beruti", "titulo": "Ruta 5: el FR insiste con el peaje gratuito para Beruti",
-     "resumen": "El Frente Renovador volvió a reclamar la gratuidad del peaje de la Ruta 5 para los vecinos de Beruti, según Diputados Bonaerenses.",
-     "tono": "positivo", "dirigentes": [],
-     "principales": ["52119f38ff70"], "otras": []},
-    {"id": "golia-chacabuco-gestion", "titulo": "Chacabuco: Golía sumó una ambulancia y trabaja en el Código Urbano",
-     "resumen": "El intendente Darío Golía firmó la compra de una nueva ambulancia para la localidad de Rawson y encabezó una reunión de trabajo sobre el Código Urbano y la zonificación según usos.",
-     "tono": "positivo", "dirigentes": ["Darío Golía"],
-     "principales": ["52daef8d40d0", "defcca547370"], "otras": ["323e5c5f00ac"]},
-    {"id": "katia-blanc-presupuesto", "titulo": "Diario Chaco analizó la postura de Katia Blanc",
-     "resumen": "Diario Chaco publicó una nota sobre la posición de la diputada Katia Blanc, bajo el título «¿A favor o en contra? El extraño caso de la diputada Katia Blanc».",
-     "tono": "mixto", "dirigentes": ["Katia Blanc"],
-     "principales": ["262c12284064"], "otras": []}
+    {"id": "peronismo-sin-paso-candidato", "titulo": "Sin PASO, el peronismo negocia cómo elegir a su candidato presidencial", "resumen": "Tras la suspensión de las PASO, el peronismo analiza alternativas para definir su candidatura presidencial de 2027. El Destape informó que se buscan acuerdos mientras crece la tensión en torno a Kicillof, y El Cronista analizó cómo se reordena la interna. Según Provincia Noticias, el Frente Renovador reclama diálogo y organización, y Código Baires informó que Kicillof espera una cumbre con Massa y Máximo Kirchner.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["e44fae324b02", "cfd3998a3cc6", "b66e1835faf5"], "otras": ["9eb40ef4b8a0", "3edf9d376ff5", "a1cd99655a22", "ffc2509260ca", "08183ae92590", "b2681b945403", "873244e46930", "163ac68d3e4b", "36f62d919b9e", "fd2f82d08061", "f1069430b908", "89aaf8cb6b59", "214c151a1bda", "2030975fdb2d", "d855610e9c51", "2c5e0b5226ea", "c87e22ce72db"]},
+    {"id": "german-martinez-massa-paso", "titulo": "Germán Martínez destacó el rol de Massa en la defensa de las PASO", "resumen": "Según Parlamentario, el diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo.", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["7396d3fa9778"], "otras": []},
+    {"id": "massa-soria-rio-negro", "titulo": "Massa impulsa un frente peronista en Río Negro", "resumen": "Tras su reunión con el senador Martín Soria, distintos medios informaron que Sergio Massa busca reconstruir un frente peronista en Río Negro para enfrentar al gobernador Alberto Weretilneck. Según Económicas Bariloche y Bariloche Digital, se habla de un frente con el vicegobernador Pedro Pesatti, y Diario Neuquino publicó que el PJ rionegrino no descarta incorporar a su sector.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["662d5b99087c", "f12e05e94e79", "2a0c36f09650"], "otras": ["3ce89472b851", "f80b45ffaeb9", "8fdb0c60de25", "84bd33509c60", "d41121bfcf41", "90eb3ed39fe9", "94d172c31fd1", "74bf064170e9", "27c5b51dfa21", "2ac18ac2fb17", "efefd6643151"]},
+    {"id": "moreau-tita-bloque", "titulo": "Moreau le pidió a Tita que deje el bloque", "resumen": "La diputada Cecilia Moreau le pidió al diputado Agustín Tita que se vaya del bloque, luego de que fuera el único diputado de Unión por la Patria que votó con el oficialismo. Letra P informó insultos, amenazas y denuncias de lobby en el bloque tras la fractura en dos votaciones.", "tono": "mixto", "dirigentes": ["Cecilia Moreau"], "principales": ["82725b0f0789", "84f7594e760e"], "otras": ["eda651d61684"]},
+    {"id": "galmarini-reforma-electoral", "titulo": "Galmarini cuestionó la reforma electoral del Gobierno", "resumen": "El diputado Sebastián Galmarini cuestionó la reforma electoral aprobada por el Gobierno, según El Intransigente. El Día informó que acusó al oficialismo de «hacer trampa» con la suspensión de las PASO.", "tono": "neutro", "dirigentes": ["Sebastián Galmarini"], "principales": ["4454425248a8", "600177a8a599"], "otras": ["32fb3b601a0a"]}
   ],
-  "redes": [
-    {"url": "https://x.com/SebasGalmarini/status/2133686829966868700", "autor": "@SebasGalmarini", "nota": "Sobre la reforma electoral: las PASO fueron suspendidas, no eliminadas."},
-    {"url": "https://x.com/SebasGalmarini/status/2133634551121375293", "autor": "@SebasGalmarini", "nota": "Sobre el costo de la Boleta Única."},
-    {"url": "https://x.com/MichelGuilleOK/status/2133637860037116038", "autor": "@MichelGuilleOK", "nota": "Reunión con el encargado de Negocios de la Embajada de Brasil."}
-  ],
-  "entrevistas": []
+  "redes": [],
+  "entrevistas": [{"video_id": "U_lfMBx6sgI"}]
 }

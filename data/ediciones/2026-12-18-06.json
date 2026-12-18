@@ -1,0 +1,641 @@
+{
+ "id": "2026-12-18-06",
+ "generado": "2026-12-18T05:33-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "Tras la suspensión de las PASO, el peronismo continúa negociando cómo definir su candidatura presidencial de 2027. Según El Destape, la búsqueda de acuerdos se da mientras crece la tensión en torno al gobernador Axel Kicillof.",
+   "fuentes": [
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22619/sin-paso-nacionales-el-peronismo-negocia-su-camino-hacia-2027"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/el-dia-despues-de-las-paso-como-se-reordena-la-interna-del-peronismo/"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo, según Parlamentario.",
+   "fuentes": [
+    {
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/12/18/german-martinez-destaco-el-papel-de-massa-en-la-defensa-de-las-paso-y-llamo-a-fortalecer-la-unidad-del-peronismo/"
+    }
+   ]
+  },
+  {
+   "texto": "Distintos medios informaron que Sergio Massa se reunió con el senador Martín Soria y que analizan un frente en Río Negro con el vicegobernador Pedro Pesatti.",
+   "fuentes": [
+    {
+     "medio": "Política Argentina",
+     "url": "https://www.politicargentina.com/notas/202612/77752-massa-mueve-las-piezas-en-rio-negro-y-busca-reconstruir-un-frente-peronista-para-enfrentar-a-weretilneck.html"
+    },
+    {
+     "medio": "Bariloche Digital",
+     "url": "https://barilochedigital.com/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-pedro-pesatti/"
+    }
+   ]
+  },
+  {
+   "texto": "Letra P informó tensiones en el bloque de Unión por la Patria tras dos votaciones divididas. La diputada Cecilia Moreau cuestionó al diputado Agustín Tita, único integrante del bloque que votó con el oficialismo.",
+   "fuentes": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/congreso/todo-roto-union-la-patria-insultos-amenazas-y-denuncias-lobby-la-fractura-dos-votaciones-n5429103"
+    },
+    {
+     "medio": "La Licuadora",
+     "url": "https://www.lalicuadoratdf.com.ar/2026/12/video-cecilia-moreau-estallo-contra-agustin-tita-fue-el-unico-diputado-de-union-por-la-patria-que-voto-a-favor-de-milei/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "peronismo-sin-paso-candidato",
+   "titulo": "Sin PASO, el peronismo negocia cómo elegir a su candidato presidencial",
+   "resumen": "Tras la suspensión de las PASO, el peronismo analiza alternativas para definir su candidatura presidencial de 2027. El Destape informó que se buscan acuerdos mientras crece la tensión en torno a Kicillof, y El Cronista analizó cómo se reordena la interna. Según Provincia Noticias, el Frente Renovador reclama diálogo y organización, y Código Baires informó que Kicillof espera una cumbre con Massa y Máximo Kirchner.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "Tras la suspensión de las PASO, el peronismo tantea otra elección primaria para dirimir su interna",
+     "url": "https://www.lanacion.com.ar/politica/tras-la-suspension-de-las-paso-el-peronismo-tantea-otra-eleccion-primaria-para-dirimir-su-interna-nid17122026/",
+     "fecha": "2026-12-17T06:00-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Sin PASO nacionales, el peronismo busca acuerdos hacia 2027 mientras crece la tensión en torno a Axel Kicillof",
+     "url": "https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059",
+     "fecha": "2026-12-18T00:02-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "El día después de las PASO: cómo se reordena la interna del peronismo",
+     "url": "https://www.cronista.com/economia-politica/el-dia-despues-de-las-paso-como-se-reordena-la-interna-del-peronismo/",
+     "fecha": "2026-12-17T18:04-03:00",
+     "dominio": "cronista.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22619/sin-paso-nacionales-el-peronismo-negocia-su-camino-hacia-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/sin-paso-nacionales-2027-tensiona-interna-peronismo-bonaerense-aJW9r8K3BEEK",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/nota/23186/sin-paso-el-frente-renovador-reclama-dialogo-y-organizacion-en-el-peronismo/",
+     "dominio": "provincianoticias.com.ar"
+    },
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-17/reelecciones-rosca-legislativa-y-2027-kicillof-reunio-al-mdf-mientras-espera-una-cumbre-con-massa-y-maximo-252458/",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "Rosario3",
+     "url": "https://www.rosario3.com/politica/sin-paso-las-variantes-que-analiza-el-peronismo-para-definir-su-candidato-a-presidente-y-llegar-unido-a-las-elecciones-20261217-0038.html",
+     "dominio": "rosario3.com"
+    },
+    {
+     "medio": "Sin Mordaza",
+     "url": "https://sinmordaza.com/noticia/529061-sin-paso-nacionales-el-peronismo-busca-definir-como-elegira-a-su-candidato-para-2027.html",
+     "dominio": "sinmordaza.com"
+    },
+    {
+     "medio": "TSN Necochea",
+     "url": "https://tsnnecochea.com.ar/nacion/sin-paso-el-peronismo-prepara-nueva-cumbre-y-se-encamina-a-una-lista-de-unidad-245249/",
+     "dominio": "tsnnecochea.com.ar"
+    },
+    {
+     "medio": "ElSello.Info",
+     "url": "https://elsello.info/2026/12/17/tras-la-suspension-de-las-paso-kicillof-propone-internas-abiertas-para-definir-el-candidato-a-presidente/",
+     "dominio": "elsello.info"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/17/se-complejizo-el-camino-electoral-del-pj-y-esta-obligado-a-saltear-la-interna-para-definir-un-candidato/",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/suspension-paso-peronismo-fracaso-ultimo-intento-frenarla-ahora-debe-afrontar-dilema-interna_0_AKUcW7McLn.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Diario Panorama",
+     "url": "https://www.diariopanorama.com/noticia/576558/idea-massa-para-oposicion-hacer-interna-pero-se-va-organizar-delegados-cada-provincia",
+     "dominio": "diariopanorama.com"
+    },
+    {
+     "medio": "Informe Digital",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNExEVkZmMWpzbjJldk5UTnhwQ2paNlJVb0hkcTYwUlhHZGNIazNEdi1mRjc4ZGJCbXZpMWFMWUdiTGNJUHN0YWFNS0NmLTM3RTZWSVZSU2ZEdEJJZVhxOVJjeFhza1lfTnRqamlvMU9wamlrV3lDczV6YndMQlZHX01RUXlfdjRnWHJqWmRqN09OdDY3cThCZXNB?oc=5",
+     "dominio": "informedigital.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/sin-paso-el-peronismo-prepara-una-nueva-cumbre-para-definir-como-elegira-a-su-candidato-presidencial/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/sin-paso-el-peronismo-negocia-entre-interna-y-la-primaria-bonaerense-para-las-elecciones-2027-4840137/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://pinamar24.com.ar/nota/1712202604272312/el-pj-deber-definir-su-candidato-presidencial-sin-las-paso-y-busca-un-acuerdo-para-evitar-una-interna",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "EL PAÍS Uruguay",
+     "url": "https://www.elpais.com.uy/mundo/argentina/suspension-de-las-paso-en-argentina-como-impacta-en-la-interna-peronista-que-no-haya-elecciones-primarias",
+     "dominio": "elpais.com.uy"
+    },
+    {
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25177/sin-paso-el-principio-de-acuerdo-del-pj-de-chubut-dibuja-un-camino-de-unidad-para-la-interna-grande-del-peronismo/",
+     "dominio": "politicaymedios.com.ar"
+    }
+   ],
+   "cantidad_notas": 20,
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "id": "german-martinez-massa-paso",
+   "titulo": "Germán Martínez destacó el rol de Massa en la defensa de las PASO",
+   "resumen": "Según Parlamentario, el diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "Germán Martínez destacó el papel de Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo",
+     "url": "https://www.parlamentario.com/2026/12/18/german-martinez-destaco-el-papel-de-massa-en-la-defensa-de-las-paso-y-llamo-a-fortalecer-la-unidad-del-peronismo/",
+     "fecha": "2026-12-18T00:19-03:00",
+     "dominio": "parlamentario.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-18T05:33-03:00"
+  },
+  {
+   "id": "massa-soria-rio-negro",
+   "titulo": "Massa impulsa un frente peronista en Río Negro",
+   "resumen": "Tras su reunión con el senador Martín Soria, distintos medios informaron que Sergio Massa busca reconstruir un frente peronista en Río Negro para enfrentar al gobernador Alberto Weretilneck. Según Económicas Bariloche y Bariloche Digital, se habla de un frente con el vicegobernador Pedro Pesatti, y Diario Neuquino publicó que el PJ rionegrino no descarta incorporar a su sector.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Política Argentina",
+     "titulo": "Massa mueve las piezas en Río Negro y busca reconstruir un frente peronista para enfrentar a Weretilneck",
+     "url": "https://www.politicargentina.com/notas/202612/77752-massa-mueve-las-piezas-en-rio-negro-y-busca-reconstruir-un-frente-peronista-para-enfrentar-a-weretilneck.html",
+     "fecha": "2026-12-17T17:18-03:00",
+     "dominio": "politicargentina.com"
+    },
+    {
+     "medio": "Económicas Bariloche",
+     "titulo": "Massa mueve piezas en Río Negro para un frente con Pesatti como candidato",
+     "url": "https://www.economicasbariloche.com.ar/noticias/2026/12/17/31924-massa-mueve-piezas-en-rio-negro-para-un-frente-con-pesatti-como-candidato",
+     "fecha": "2026-12-17T10:11-03:00",
+     "dominio": "economicasbariloche.com.ar"
+    },
+    {
+     "medio": "Bariloche Digital",
+     "titulo": "MASSA SE REUNIÓ CON SORIA Y HABLAN DE UN FRENTE CON PEDRO PESATTI",
+     "url": "https://barilochedigital.com/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-pedro-pesatti/",
+     "fecha": "2026-12-17T22:04-03:00",
+     "dominio": "barilochedigital.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22543/massa-y-soria-analizan-un-frente-con-pedro-pesatti-en-rio-negro",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49326_massa-impulsa-un-frente-peronista-en-ro-negro-para-frenar-a-weretilneck.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-pj-de-rio-negro-busca-reconstruir-su-armado-electoral-y-no-descarta-incorporar-al-sector-de-pedro-pesatti/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/massa-recibio-a-martin-soria-y-la-foto-agito-la-sucesion-en-rio-negro_a6b23e70dd642ae6fefef9e85",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "La Tecla Patagonia",
+     "url": "https://www.lateclapatagonia.com.ar/102910-massa-recibio-a-soria-y-sumo-tension-a-la-interna-peronista-de-rio-negro",
+     "dominio": "lateclapatagonia.com.ar"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/sergio-massa-recibio-a-martin-soria-y-agitaron-el-tablero-politico-rionegrino-4839578/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/massa-se-reunio-con-martin-soria-en-medio-de-las-negociaciones-por-la-candidatura-a-gobernador-de-rio-negro/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "elsello.info",
+     "url": "https://elsello.info/2026/12/16/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-el-vice-de-weretilneck/",
+     "dominio": "elsello.info"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/rio-negro-el-pj-busca-candidato-y-crece-el-enojo-maria-emilia-soria-que-suma-fotos-weretilneck-n5429087",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Bache3000",
+     "url": "https://baribache3000.com.ar/nota/7396/un-paso-al-frente/",
+     "dominio": "baribache3000.com.ar"
+    },
+    {
+     "medio": "Bache3000",
+     "url": "https://baribache3000.com.ar/nota/7391/no-soy-subordinado-de-nadie-menos-de-weretilneck/",
+     "dominio": "baribache3000.com.ar"
+    }
+   ],
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "id": "moreau-tita-bloque",
+   "titulo": "Moreau le pidió a Tita que deje el bloque",
+   "resumen": "La diputada Cecilia Moreau le pidió al diputado Agustín Tita que se vaya del bloque, luego de que fuera el único diputado de Unión por la Patria que votó con el oficialismo. Letra P informó insultos, amenazas y denuncias de lobby en el bloque tras la fractura en dos votaciones.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Todo roto en Unión por la Patria: insultos, amenazas y denuncias de lobby por la fractura en dos votaciones",
+     "url": "https://www.letrap.com.ar/congreso/todo-roto-union-la-patria-insultos-amenazas-y-denuncias-lobby-la-fractura-dos-votaciones-n5429103",
+     "fecha": "2026-12-17T20:54-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "www.lalicuadoratdf.com.ar",
+     "titulo": "Cecilia Moreau le pidió a Agustín Tita que se vaya del bloque después de votar a favor de la suspensión de las PASO",
+     "url": "https://www.lalicuadoratdf.com.ar/2026/12/cecilia-moreau-le-pidio-a-agustin-tita-que-se-vaya-del-bloque-despues-de-votar-a-favor-de-la-suspension-de-las-paso/",
+     "fecha": "2026-12-17T11:54-03:00",
+     "dominio": "lalicuadoratdf.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Licuadora",
+     "url": "https://www.lalicuadoratdf.com.ar/2026/12/video-cecilia-moreau-estallo-contra-agustin-tita-fue-el-unico-diputado-de-union-por-la-patria-que-voto-a-favor-de-milei/",
+     "dominio": "lalicuadoratdf.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "id": "galmarini-reforma-electoral",
+   "titulo": "Galmarini cuestionó la reforma electoral del Gobierno",
+   "resumen": "El diputado Sebastián Galmarini cuestionó la reforma electoral aprobada por el Gobierno, según El Intransigente. El Día informó que acusó al oficialismo de «hacer trampa» con la suspensión de las PASO.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastian Galmarini cuestionó la reforma electoral aprobada por el Gobierno",
+     "url": "https://elintransigente.com/2026/12/17/sebastian-galmarini-cuestiono-reforma-electoral-aprobada-gobierno/",
+     "fecha": "2026-12-17T20:34-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Diario El Día de La Plata",
+     "titulo": "Sin PASO: para Galmarini, el Gobierno “hace trampa”",
+     "url": "https://www.eldia.com/politica-y-economia/sin-paso-para-galmarini-el-gobierno-hace-trampa-politica-y-economia_1797569219",
+     "fecha": "2026-12-18T01:46-03:00",
+     "dominio": "eldia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Día de La Plata",
+     "url": "https://www.eldia.com/politica-y-economia/sin-paso-galmarini-acuso-al-gobierno-de-hacer-trampa-politica-y-economia_1797549272",
+     "dominio": "eldia.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "id": "berni-respaldo-massa",
+   "titulo": "Berni respaldó a Massa y apuntó contra Kicillof",
+   "resumen": "Sergio Berni respaldó a Sergio Massa y acusó al gobernador Axel Kicillof de hacerse la víctima, según El Argentino. Diario El Norte y Noticias Argentinas informaron que lo comparó con Alberto Fernández.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Argentino Diario",
+     "titulo": "Berni respaldó a Massa y acusó a Kicillof de hacerse la víctima",
+     "url": "https://elargentino.com.ar/politica/17/12/2026/berni-respaldo-a-massa-y-acuso-a-kicillof-de-hacerse-la-victima/",
+     "fecha": "2026-12-17T18:38-03:00",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Berni cruzó a Kicillof: “Se autopercibe Alberto Fernández”",
+     "url": "https://noticiasargentinas.com/politica/berni-cruzo-a-kicillof---se-autopercibe-alberto-fernandez-_a6b24318a3bb6b747b8468ffe",
+     "fecha": "2026-12-17T16:02-03:00",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/berni-apunto-contra-kicillof-y-lo-comparo-con-alberto/",
+     "dominio": "diarioelnorte.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "id": "fr-ruta5-beruti",
+   "titulo": "Ruta 5: el FR insiste con el peaje gratuito para Beruti",
+   "resumen": "El Frente Renovador volvió a reclamar la gratuidad del peaje de la Ruta 5 para los vecinos de Beruti, según Diputados Bonaerenses.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Diputados Bonaerenses",
+     "titulo": "Ruta 5: el FR insiste con la gratuidad del peaje para Beruti",
+     "url": "https://diputadosbsas.com.ar/ruta-5-frente-renovador-peaje-gratis-beruti/",
+     "fecha": "2026-12-17T13:27-03:00",
+     "dominio": "diputadosbsas.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "id": "golia-chacabuco-gestion",
+   "titulo": "Chacabuco: Golía sumó una ambulancia y trabaja en el Código Urbano",
+   "resumen": "El intendente Darío Golía firmó la compra de una nueva ambulancia para la localidad de Rawson y encabezó una reunión de trabajo sobre el Código Urbano y la zonificación según usos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "municipalidad de Chacabuco",
+     "titulo": "Golía firmó la compra de una nueva ambulancia que será destinada a la localidad de Rawson",
+     "url": "https://chacabuco.gob.ar/golia-firmo-la-compra-de-una-nueva-ambulancia-que-sera-destinada-a-la-localidad-de-rawson/",
+     "fecha": "2026-12-17T19:40-03:00",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Que Pensas Chacabuco",
+     "titulo": "Golía encabezó una reunión de trabajo sobre el Código Urbano y la Zonificación según usos",
+     "url": "https://www.quepensaschacabuco.com/entrada/golia-encabezo-una-reunion-de-trabajo-sobre-el-codigo-urbano-y-la-zonificacion-segun-usos-38187/",
+     "fecha": "2026-12-17T19:05-03:00",
+     "dominio": "quepensaschacabuco.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuquero",
+     "url": "https://www.chacabuquero.com.ar/2026/12/mix-compra-municipal-intimaron.html",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "id": "katia-blanc-presupuesto",
+   "titulo": "Diario Chaco analizó la postura de Katia Blanc",
+   "resumen": "Diario Chaco publicó una nota sobre la posición de la diputada Katia Blanc, bajo el título «¿A favor o en contra? El extraño caso de la diputada Katia Blanc».",
+   "tono": "mixto",
+   "dirigentes": [
+    "Katia Blanc"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Chaco",
+     "titulo": "¿A favor o en contra? El extraño caso de la diputada Katia Blanc",
+     "url": "https://www.diariochaco.com/701863-a-favor-o-en-contra-el-extrano-caso-de-la-diputada-katia-blanc",
+     "fecha": "2026-12-17T12:02-03:00",
+     "dominio": "diariochaco.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "id": "massa-chacabuco-productores",
+   "titulo": "Massa se reunió con productores en Chacabuco",
+   "resumen": "Sergio Massa visitó Chacabuco y se reunió con productores. Agencia NOVA presentó la visita como parte de los movimientos del peronismo rumbo a 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia NOVA",
+     "titulo": "Massa se reunió con productores en Chacabuco y empezó a mover el tablero del peronismo rumbo a 2027",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_17&id=176738&id_tiponota=4",
+     "fecha": "2026-12-17T10:31-03:00",
+     "dominio": "agencianova.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "id": "galmarini-milei-redes",
+   "titulo": "Galmarini y Milei, cruce en redes por la economía",
+   "resumen": "Sebastián Galmarini y el presidente Javier Milei protagonizaron un intercambio en redes sobre inflación, actividad, pobreza y el FMI, según Examedia.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "www.examedia.com.ar",
+     "titulo": "Cruce en redes entre Milei y Galmarini por inflación, actividad, pobreza y el FMI",
+     "url": "https://www.examedia.com.ar/portada/post/88442610",
+     "fecha": "2026-12-17T04:44-03:00",
+     "dominio": "examedia.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "id": "fr-san-isidro-tasas",
+   "titulo": "El FR de San Isidro rechazó el aumento de tasas",
+   "resumen": "El Frente Renovador de San Isidro rechazó el aumento de tasas impulsado por el intendente Ramón Lanús. InfoBAN informó que el Concejo Deliberante aprobó el Presupuesto 2027 con diferencias por las tasas.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "nuevonortedigital.com.ar",
+     "titulo": "El Frente Renovador San Isidro rechaza el excesivo aumento de tasas de Lanús: más gasto político, más deuda y menos respuestas para los vecinos",
+     "url": "https://nuevonortedigital.com.ar/municipios/san-isidro/el-frente-renovador-san-isidro-rechaza-el-excesivo-aumento-de-tasas-de-lanus-mas-gasto-politico-mas-deuda-y-menos-respuestas-para-los-vecinos/",
+     "fecha": "2026-12-17T06:00-03:00",
+     "dominio": "nuevonortedigital.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "San Isidro aprobó el Presupuesto 2027 con apoyo de libertarios y possistas, pero con diferencias por las tasas",
+     "url": "https://www.infoban.com.ar/17/12/2026/san-isidro-aprobo-el-presupuesto-2027-con-apoyo-de-libertarios-y-possistas-pero-con-diferencias-por-las-tasas/",
+     "fecha": "2026-12-17T01:09-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://x.com/SebasGalmarini/status/2133686829966868700",
+   "autor": "@SebasGalmarini",
+   "nota": "Sobre la reforma electoral: las PASO fueron suspendidas, no eliminadas.",
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "url": "https://x.com/MichelGuilleOK/status/2133637860037116038",
+   "autor": "@MichelGuilleOK",
+   "nota": "Reunión con el encargado de Negocios de la Embajada de Brasil.",
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "url": "https://x.com/SebasGalmarini/status/2133634551121375293",
+   "autor": "@SebasGalmarini",
+   "nota": "Sobre el costo de la Boleta Única.",
+   "vigente_desde": "2026-12-17T22:10-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T22:10-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2133580871345016892",
+   "autor": "@DiegoGiuliano",
+   "nota": "Pide identificar a los responsables del ataque a la sede del PJ en Rosario.",
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "url": "https://x.com/marinadorotea/status/2133546138137686220",
+   "autor": "@marinadorotea",
+   "nota": "Sobre la caída del empleo formal.",
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  },
+  {
+   "url": "https://x.com/DiegoGiuliano/status/2133313806617227353",
+   "autor": "@DiegoGiuliano",
+   "nota": "Sobre la posición de Pullaro frente a las PASO.",
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "U_lfMBx6sgI",
+   "titulo": "Reportaje a Diego Giuliano",
+   "canal": "Producciones Consultora Guemes ",
+   "fecha_txt": "hace 56 min",
+   "duracion": "12:54",
+   "url": "https://www.youtube.com/watch?v=U_lfMBx6sgI",
+   "vigente_desde": "2026-12-18T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-18T05:33-03:00"
+  },
+  {
+   "youtube": "UP4EufSWfKg",
+   "titulo": "\"El peronismo va a salir más unido y fortalecido\" Cecilia Moreau a Pablo Duggan",
+   "canal": "Radio10",
+   "fecha_txt": "hace 5 min",
+   "duracion": "8:16",
+   "url": "https://www.youtube.com/watch?v=UP4EufSWfKg",
+   "vigente_desde": "2026-12-17T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-17T13:34-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 110,
+  "medios": 88,
+  "temas": 12
+ }
+}
