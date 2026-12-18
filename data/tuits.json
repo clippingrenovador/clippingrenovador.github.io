@@ -1,13 +1,70 @@
 {
- "generado": "2026-12-18T16:12-03:00",
- "total": 102,
+ "generado": "2026-12-18T17:56-03:00",
+ "total": 105,
  "tuits": [
+  {
+   "id": "2133917197646836035",
+   "usuario": "belurob_",
+   "visto": "2026-12-18T17:56-03:00",
+   "url": "https://twitter.com/belurob_/status/2133917197646836035",
+   "citado_en": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Un diputado de LLA defendió a Andreotti durante el debate por el Presupuesto bonaerense y Eslaiman lo aplaudió",
+     "nota_id": "9a8d84a698af"
+    }
+   ]
+  },
+  {
+   "id": "2132256754717327410",
+   "usuario": "vtolosapaz",
+   "visto": "2026-12-18T17:56-03:00",
+   "url": "https://twitter.com/vtolosapaz/status/2132256754717327410",
+   "citado_en": [
+    {
+     "medio": "Noticias Urbanas",
+     "titulo": "Tolosa Paz se pone en modo campaña y recorrerá la PBA",
+     "nota_id": "5e0461e7ae34"
+    }
+   ]
+  },
+  {
+   "id": "2133973265064317011",
+   "usuario": "passalacquaok",
+   "visto": "2026-12-18T17:56-03:00",
+   "url": "https://twitter.com/passalacquaok/status/2133973265064317011",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
+     "nota_id": "e79ca6041fd2"
+    }
+   ]
+  },
+  {
+   "id": "2126258644987543825",
+   "usuario": "passalacquaok",
+   "visto": "2026-12-18T17:56-03:00",
+   "url": "https://twitter.com/passalacquaok/status/2126258644987543825",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
+     "nota_id": "e79ca6041fd2"
+    }
+   ]
+  },
   {
    "id": "2133782412450505054",
    "usuario": "AlexisGuerrera",
    "visto": "2026-12-18T10:18-03:00",
    "url": "https://twitter.com/AlexisGuerrera/status/2133782412450505054",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
+    },
     {
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
@@ -85,6 +142,11 @@
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
      "nota_id": "31ae0940c0da"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
     }
    ]
   },
@@ -94,6 +156,11 @@
    "visto": "2026-12-18T10:18-03:00",
    "url": "https://twitter.com/rominabraga/status/2133788797611413737",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
+    },
     {
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
@@ -2262,19 +2329,6 @@
      "medio": "NOVA Bonaerense",
      "titulo": "Berni disparó contra Kicillof por el desdoblamiento electoral: \"El peronismo no es una confederación vecinal\"",
      "nota_id": "a3b7491f0916"
-    }
-   ]
-  },
-  {
-   "id": "2130351040050405779",
-   "usuario": "DiegoGiuliano",
-   "visto": "2026-12-08T16:28-03:00",
-   "url": "https://twitter.com/DiegoGiuliano/status/2130351040050405779",
-   "citado_en": [
-    {
-     "medio": "Sin Mordaza",
-     "titulo": "Giuliano reclamó respuestas por el incendio en la sede del PJ de Rosario",
-     "nota_id": "029abd8fda7c"
     }
    ]
   }
