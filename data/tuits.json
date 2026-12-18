@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-17T22:26-03:00",
- "total": 99,
+ "generado": "2026-12-18T00:03-03:00",
+ "total": 100,
  "tuits": [
+  {
+   "id": "2133428534802534784",
+   "usuario": "AldoAdolfoLeiva",
+   "visto": "2026-12-18T00:03-03:00",
+   "url": "https://twitter.com/AldoAdolfoLeiva/status/2133428534802534784",
+   "citado_en": [
+    {
+     "medio": "Info del Estero",
+     "titulo": "Un diputado y excombatiente de Malvinas rompió una bandera británica durante una sesión en el Congreso",
+     "nota_id": "83e9373dec22"
+    }
+   ]
+  },
   {
    "id": "2133705380664603003",
    "usuario": "mdzol",
@@ -109,6 +122,11 @@
      "medio": "Letra P",
      "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
      "nota_id": "f1c597d1f953"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
+     "nota_id": "f1c597d1f953"
     }
    ]
   },
@@ -118,6 +136,11 @@
    "visto": "2026-12-17T18:57-03:00",
    "url": "https://twitter.com/Letra_P/status/2127764661827203321",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
+     "nota_id": "f1c597d1f953"
+    },
     {
      "medio": "Letra P",
      "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
