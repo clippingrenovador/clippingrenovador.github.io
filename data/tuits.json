@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T14:52-03:00",
- "total": 103,
+ "generado": "2026-12-18T16:12-03:00",
+ "total": 102,
  "tuits": [
   {
    "id": "2133782412450505054",
@@ -8,6 +8,11 @@
    "visto": "2026-12-18T10:18-03:00",
    "url": "https://twitter.com/AlexisGuerrera/status/2133782412450505054",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
+    },
     {
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
@@ -75,6 +80,11 @@
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
      "nota_id": "31ae0940c0da"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
     }
    ]
   },
@@ -84,6 +94,11 @@
    "visto": "2026-12-18T10:18-03:00",
    "url": "https://twitter.com/rominabraga/status/2133788797611413737",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
+     "nota_id": "31ae0940c0da"
+    },
     {
      "medio": "Letra P",
      "titulo": "La Legislatura aprobó el Presupuesto de Kicillof y 131 pliegos judiciales, pero pateó el endeudamiento",
@@ -428,6 +443,11 @@
      "medio": "El Universal",
      "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
      "nota_id": "ba792ba96001"
+    },
+    {
+     "medio": "El Mundo CR",
+     "titulo": "Argentina cambia las reglas electorales para las presidenciales de 2027",
+     "nota_id": "5045a8d218c6"
     }
    ]
   },
@@ -2255,54 +2275,6 @@
      "medio": "Sin Mordaza",
      "titulo": "Giuliano reclamó respuestas por el incendio en la sede del PJ de Rosario",
      "nota_id": "029abd8fda7c"
-    }
-   ]
-  },
-  {
-   "id": "2130318614951514522",
-   "usuario": "PJRosarioOk",
-   "visto": "2026-12-08T15:11-03:00",
-   "url": "https://twitter.com/PJRosarioOk/status/2130318614951514522",
-   "citado_en": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-     "nota_id": "60f52ccf38b3"
     }
    ]
   }
