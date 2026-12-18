@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-18T06:10-03:00",
- "total": 1221,
- "nuevas_ultima_corrida": 30,
+ "generado": "2026-12-18T07:05-03:00",
+ "total": 1220,
+ "nuevas_ultima_corrida": 24,
  "errores": [],
  "notas": [
   {
@@ -239,6 +239,20 @@
    ],
    "visto": "2026-12-18T00:02-03:00",
    "url_original": "https://www.elheraldo.com.ar/noticias/politica/aysa-pasa-a-manos-privadas-por-us3402-millones-y-michel-cuestiona-el-precio-de-la-venta",
+   "revisada": true
+  },
+  {
+   "id": "bdae311eb9c1",
+   "titulo": "PBA: quiénes presentaron más proyectos de ley en la Legislatura bonaerense en 2026",
+   "medio": "NorteOnline",
+   "medio_url": "https://norteonline.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BQlBTZ2E1U2ZxMzJVNXg1YUd1bk9iN29Eb1dvMkxld29UODVlUjVFUWVWX24zTm1HYklqWDBfQk11dldJLXlwSGx4RzB4ZkV1SWJCT2k0am4yLXpONjBoeTEzQjdEeVBaQi00QmJmdUhZYUNBWVFHSjZNcElsd9IBhgFBVV95cUxOWHcxWlJzVkw1dnU5b05hMWhyeUt5ZmR5SklZTk1FaTBBcFRfSS1WeWJSc1JQOWZ5djl4blNPOGVTNEs5cXlESVlPMThiUkpBd003SDFSbzlyN05USkdIY0hOa3lYUmlSRkNXUk9zbXloVnZXNkZOdEJMOFhxWVljTzFmN2Rwdw?oc=5",
+   "fecha": "2026-12-17T22:36-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-18T07:04-03:00",
+   "url_original": "https://norteonline.com.ar/ranking-proyectos-legislatura-bonaerense-2026/",
    "revisada": true
   },
   {
@@ -17716,37 +17730,6 @@
    ],
    "visto": "2026-12-08T09:25-03:00",
    "url_original": "https://www.elcivismo.com.ar/notas/59322/boto-defendio-la-re-reeleccion-y-dejo-en-suspenso-su-futuro.html",
-   "revisada": true
-  },
-  {
-   "id": "9a0402fd2bed",
-   "titulo": "El frente anti Milei y el frente anti K se presentan el 10 de Diciembre",
-   "medio": "MDZ Online",
-   "medio_url": "https://www.mdzol.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMk80Y3RNMGNZWmNhZWxRVndzRU1rOGJONnNkRktmYmhUZ3A4QjZUZjYyOHBSSVhjaER4WXlxTFBqdW9FcGRzS1RIeWpiVVhsZmViWnl4YVd5dWVvLWNNYUJSbm54dFZjdFAzMVBWR0tRYzhKTUxWVXBjb2ZaYVAtT05pbVRiWExMV1RqdUdkUXk1OGdrUUE5MlVRQWpyNEJuUm9xMkFkX2p3Zmp3N1JEam5iamFEV2dTTHctSGs3VDFQbVE?oc=5",
-   "fecha": "2026-12-08T07:03-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-08T08:21-03:00",
-   "url_original": "https://www.mdzol.com/politica/2026/12/8/el-frente-anti-milei-y-el-frente-anti-k-se-presentan-el-10-de-diciembre-2000596.html",
-   "revisada": true
-  },
-  {
-   "id": "d60779f7624c",
-   "titulo": "La Legislatura bonaerense acelera con dos leyes clave antes del cierre del año",
-   "medio": "Letra P",
-   "medio_url": "https://www.letrap.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnBFRE9pRTVfQ3RaWDZSTHZEZXlwaUM2QUZjeDNmXzZkbUF4Q25LeHR6bWhvbXJxbG1PQy14dWRpcm5oWl9PV3d0VDR1TXNCUFF3dEdlb1BHWTZ6TjlGVXBUdDVibHhsNm1fN3F4LW5ZMWdpYWRzUmYyTmVLR1lBRFZma1o0d1NKSTZUR0daZ2w0cVlLMzJXMkhVM1BPNm9oRGxmY2s4SWRIQ2w5VF9jMjRnLXhPUW44aTdPbzJhSUTSAcABQVVfeXFMTjJwRURPaUU1X0N0Wlg2Ukx2RGV5cGlDNkFGY3gzZl82ZG1BeENuS3h0em1ob21ycWxtT0MteHVkaXJuaFpfT1d3dFQ0dU1zQlBRd3RHZW9QR1k2ek45RlVwVHQ1Ymx4bDZtXzdxeC1uWTFnaWFkc1JmMk5lS0dZQURWZmtaNHdTSkk2VEdHWmdsNHFZSzMyVzJIVTNQTzZvaERsZmNrOElkSENsOVRfYzI0Zy14T1FuOGk3T28yYUlE?oc=5",
-   "fecha": "2026-12-08T07:00-03:00",
-   "busquedas": [
-    "massismo",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-08T08:21-03:00",
-   "url_original": "https://www.letrap.com.ar/conurbano/la-legislatura-bonaerense-acelera-dos-leyes-clave-antes-del-cierre-del-ano-n5428810/amp",
    "revisada": true
   }
  ]
