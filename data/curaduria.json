@@ -1,145 +1,52 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
-  {
-   "texto": "Infobae informó que, pese a la suspensión de las PASO nacionales, el gobernador Axel Kicillof por ahora sostiene las primarias bonaerenses. La Nación publicó que el gobernador piensa unificar el calendario electoral con la Nación.",
-   "fuentes": [
-    "6eaaabfd98d1",
-    "2e863e8c29a3"
-   ]
-  },
-  {
-   "texto": "Según El Diario de Tandil, López anunció que el 12 de junio Sergio Massa presentará el Frente Renovador Peronista.",
-   "fuentes": [
-    "2a09399770af"
-   ]
-  },
-  {
-   "texto": "En Río Negro, el senador Martín Soria criticó a dirigentes del PJ provincial y los acusó de buscar cargos antes que la unidad, según Diario Neuquino.",
-   "fuentes": [
-    "0071125b4064",
-    "f98253ea259b"
-   ]
-  },
-  {
-   "texto": "Tras el dato del INDEC que ubicó la desocupación en 8,3%, volvió a circular el cruce entre Javier Milei y Sergio Massa en el debate presidencial de 2023.",
-   "fuentes": [
-    "33b25cdf8b57",
-    "c9d193ef9ab3",
-    "17fcdb417cd3"
-   ]
-  }
+  {"texto": "TN y El Cronista analizaron el impacto de la suspensión de las PASO sobre el peronismo. Según LA17, la candidatura presidencial del PJ podría definirse en San José 1111.", "fuentes": ["9fd9f414e5da", "569efce65ff5", "3612dc9e69b4"]},
+  {"texto": "Agencia NOVA describió como una \"guerra fría\" la relación entre el gobernador Axel Kicillof y Sergio Massa. Perfil y El Destape publicaron relevamientos sobre la competitividad de los precandidatos peronistas.", "fuentes": ["588eed1f36d4", "a0986717c189", "87588805e95a"]},
+  {"texto": "Según Infocielo, el Peronismo Federal presentó a Victoria Tolosa Paz como candidata a la gobernación bonaerense.", "fuentes": ["81b6ebbfa4fc", "6202a5eaad58"]},
+  {"texto": "Guillermo Michel cuestionó al oficialismo en el debate sobre biocombustibles y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital.", "fuentes": ["95f27b4cde10"]}
  ],
  "retirar": [],
  "temas": [
-  {
-   "id": "peronismo-sin-paso-candidato",
-   "titulo": "Sin PASO nacionales, Kicillof sostiene por ahora las primarias bonaerenses",
-   "resumen": "Infobae informó que, pese a la suspensión de las PASO nacionales, el gobernador Axel Kicillof por ahora sostiene las PASO bonaerenses; según el medio, para ganar poder de negociación. La Nación publicó que piensa mantenerlas y unificar el calendario electoral con la Nación. CRprensa, Infocielo y Perfil analizaron cómo el peronismo definirá su candidatura presidencial de 2027.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "6eaaabfd98d1",
-    "2e863e8c29a3",
-    "b9de006c53ee"
-   ],
-   "otras": [
-    "3441e6e68d5c",
-    "78f0cc2a53dc",
-    "b722828b7738"
-   ]
-  },
-  {
-   "id": "fr-peronista-12-junio",
-   "titulo": "Anuncian que Massa presentará el Frente Renovador Peronista el 12 de junio",
-   "resumen": "Según El Diario de Tandil, López anunció que el 12 de junio Sergio Massa presentará el Frente Renovador Peronista.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "2a09399770af"
-   ],
-   "otras": []
-  },
-  {
-   "id": "massa-soria-rio-negro",
-   "titulo": "Río Negro: Soria profundizó la interna del PJ y Pesatti no descarta un armado con Massa",
-   "resumen": "El senador Martín Soria criticó a dirigentes del PJ rionegrino y los acusó de buscar cargos antes que la unidad, según Diario Neuquino y Diario Río Negro. El vicegobernador Pedro Pesatti habló de una posible candidatura y no descartó un armado con Sergio Massa y Soria, según Bariloche2000.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "0071125b4064",
-    "f98253ea259b",
-    "b902623077f1"
-   ],
-   "otras": [
-    "9fc3e4c4e063"
-   ]
-  },
-  {
-   "id": "debate-2023-viral",
-   "titulo": "Con la desocupación en 8,3%, volvió a circular el cruce entre Massa y Milei de 2023",
-   "resumen": "Tras el dato del INDEC que ubicó la desocupación en 8,3%, volvió a viralizarse el cruce entre Javier Milei y Sergio Massa en el debate presidencial de 2023, según Minutouno y Diario La Plum. C5N lo presentó como un archivo que condena al Presidente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "c9d193ef9ab3",
-    "17fcdb417cd3",
-    "c119967464e1"
-   ],
-   "otras": [
-    "b1fa65a55409",
-    "33b25cdf8b57"
-   ]
-  },
-  {
-   "id": "presupuesto-bonaerense",
-   "titulo": "Legislatura bonaerense: aprobado el Presupuesto, postergado el endeudamiento",
-   "resumen": "La Legislatura bonaerense aprobó el Presupuesto y la Ley Impositiva, pero postergó el pedido de endeudamiento del gobernador Axel Kicillof, según La Noticia 1 y Perfil. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Juan Andreotti",
-    "Rubén Eslaiman"
-   ],
-   "principales": [
-    "9a8d84a698af",
-    "2e8bf9f46566",
-    "743590a9c0a9"
-   ],
-   "otras": []
-  },
-  {
-   "id": "tolosa-paz-gobernacion",
-   "titulo": "Tolosa Paz lanzó su recorrida por la gobernación bonaerense",
-   "resumen": "Victoria Tolosa Paz se lanzó a la carrera por la gobernación bonaerense y comenzó a recorrer la Provincia desde Chascomús, según La Plata 1 y Bardeo. Letra P informó que camina la costa con las PASO bonaerenses en la mira.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "520d4a2a772b",
-    "41e7c7d129e6",
-    "6c50d510bd63"
-   ],
-   "otras": [
-    "5e0461e7ae34"
-   ]
-  }
+  {"id": "peronismo-sin-paso-candidato", "titulo": "Sin PASO, el peronismo discute cómo elegir a su candidato para 2027",
+   "resumen": "TN analizó por qué la eliminación de las PASO podría aumentar las chances del peronismo en 2027, y El Cronista escribió sobre el \"doble golpe libertario\" y el talón de Aquiles de Kicillof. Según LA17, la candidatura presidencial del PJ podría definirse en San José 1111; NewsDigitales repasó cuatro propuestas en pugna. Infobae había informado que el gobernador por ahora sostiene las PASO bonaerenses.",
+   "tono": "neutro", "dirigentes": [],
+   "principales": ["9fd9f414e5da", "569efce65ff5", "3612dc9e69b4"],
+   "otras": ["d4a6be5274da", "f8eed79131f3", "49ab1167e55a", "0c94803e6359", "6eaaabfd98d1", "2e863e8c29a3", "b9de006c53ee"]},
+  {"id": "massa-kicillof-interna", "titulo": "NOVA describe una \"guerra fría\" entre Kicillof y Massa",
+   "resumen": "Agencia NOVA describió la relación entre el gobernador Axel Kicillof y Sergio Massa como una \"guerra fría\" por la conducción del peronismo. Letra P publicó un panorama de la disputa en el peronismo bonaerense bajo el título \"peronismo a los codazos\".",
+   "tono": "mixto", "dirigentes": ["Sergio Massa"],
+   "principales": ["588eed1f36d4", "937dad81d490"], "otras": []},
+  {"id": "encuestas-candidato-peronista", "titulo": "Encuestas: quién es el precandidato peronista más competitivo",
+   "resumen": "Perfil publicó cuál es el precandidato peronista más competitivo según las últimas encuestas. El Destape repasó encuestas de balotaje 2027 entre Javier Milei, Axel Kicillof y Sergio Massa.",
+   "tono": "neutro", "dirigentes": ["Sergio Massa"],
+   "principales": ["a0986717c189", "87588805e95a"], "otras": []},
+  {"id": "russo-unidad-massa", "titulo": "Russo apuesta a la unidad y reivindica la candidatura de Massa",
+   "resumen": "Según Infomiba, Russo apostó a la unidad del peronismo y reivindicó la candidatura de Sergio Massa.",
+   "tono": "positivo", "dirigentes": ["Sergio Massa"],
+   "principales": ["71d52595c812"], "otras": []},
+  {"id": "tolosa-paz-gobernacion", "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a gobernadora",
+   "resumen": "Infocielo informó que el Peronismo Federal presentó a Victoria Tolosa Paz como candidata a la gobernación bonaerense. Según NewsDigitales, mueve sus fichas para 2027 y desafía el armado de Kicillof. Letra P informó que recorre la costa con las PASO bonaerenses en la mira.",
+   "tono": "neutro", "dirigentes": [],
+   "principales": ["81b6ebbfa4fc", "6202a5eaad58", "520d4a2a772b"], "otras": ["41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
+  {"id": "tribunal-fiscal-bonaerense", "titulo": "El FR ocupó una vacante en el Tribunal Fiscal de Apelación bonaerense",
+   "resumen": "Según La Tecla, el Frente Renovador completó un lugar vacante en el Tribunal Fiscal de Apelación de la provincia de Buenos Aires.",
+   "tono": "positivo", "dirigentes": [],
+   "principales": ["fd2947772eac"], "otras": []},
+  {"id": "michel-biocombustibles", "titulo": "Michel cuestionó al oficialismo por los biocombustibles",
+   "resumen": "Guillermo Michel cuestionó al oficialismo en el debate sobre biocombustibles y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital. El Día de Gualeguaychú informó que volvió al cuartel de bomberos que lo rescató tras el siniestro vial que sufrió hace dos años.",
+   "tono": "positivo", "dirigentes": ["Guillermo Michel"],
+   "principales": ["95f27b4cde10", "259969de3176"], "otras": []},
+  {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía compartió el almuerzo de fin de año con los municipales",
+   "resumen": "Darío Golía compartió el almuerzo de fin de año con empleados municipales de Chacabuco, según Diario Democracia. El mismo medio informó sobre la entrega de nuevos pares de anteojos en el distrito.",
+   "tono": "positivo", "dirigentes": ["Darío Golía"],
+   "principales": ["95338b1d7166", "3ed043821a9a"], "otras": ["0a5d4c870a2a"]}
  ],
  "redes": [
-  {
-   "tuit_id": "2133917197646836035",
-   "nota": "Citado por La Noticia Web en la nota sobre el debate del Presupuesto bonaerense."
-  },
-  {
-   "tuit_id": "2132256754717327410",
-   "nota": "Citado por Noticias Urbanas en la nota sobre la recorrida de Tolosa Paz por la Provincia."
-  }
+  {"tuit_id": "2134094402549158056", "nota": "Victoria Tolosa Paz, citada por Letra P en su panorama del peronismo bonaerense."},
+  {"tuit_id": "2133761988777906206", "nota": "El Senado bonaerense, sobre la aprobación del Presupuesto."},
+  {"tuit_id": "2133788797611413737", "nota": "Romina Braga, tras la sesión del Presupuesto bonaerense."},
+  {"tuit_id": "2133693378411765946", "nota": "Juan Grabois, citado por Letra P en su panorama del peronismo bonaerense."}
  ],
  "entrevistas": []
 }
