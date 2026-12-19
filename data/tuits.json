@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-19T10:12-03:00",
- "total": 105,
+ "generado": "2026-12-19T10:55-03:00",
+ "total": 108,
  "tuits": [
+  {
+   "id": "2133693378411765946",
+   "usuario": "JuanGrabois",
+   "visto": "2026-12-19T10:55-03:00",
+   "url": "https://twitter.com/JuanGrabois/status/2133693378411765946",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Buenos Aires: peronismo a los codazos",
+     "nota_id": "937dad81d490"
+    }
+   ]
+  },
+  {
+   "id": "2123869301689962698",
+   "usuario": "Letra_P",
+   "visto": "2026-12-19T10:55-03:00",
+   "url": "https://twitter.com/Letra_P/status/2123869301689962698",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Buenos Aires: peronismo a los codazos",
+     "nota_id": "937dad81d490"
+    }
+   ]
+  },
+  {
+   "id": "2134094402549158056",
+   "usuario": "vtolosapaz",
+   "visto": "2026-12-19T10:55-03:00",
+   "url": "https://twitter.com/vtolosapaz/status/2134094402549158056",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Buenos Aires: peronismo a los codazos",
+     "nota_id": "937dad81d490"
+    }
+   ]
+  },
   {
    "id": "2133299787021910329",
    "usuario": "JMilei",
