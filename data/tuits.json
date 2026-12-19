@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-19T18:51-03:00",
- "total": 103,
+ "generado": "2026-12-19T19:50-03:00",
+ "total": 104,
  "tuits": [
+  {
+   "id": "2134345829339070684",
+   "usuario": "juanabalmedina",
+   "visto": "2026-12-19T19:50-03:00",
+   "url": "https://twitter.com/juanabalmedina/status/2134345829339070684",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Abal Medina: «el Gobierno ‘embarra la cancha’ porque sabe que está jugando muy mal»",
+     "nota_id": "87c9e25843da"
+    }
+   ]
+  },
   {
    "id": "2133599673818513547",
    "usuario": "LuisCaputoAR",
@@ -77,6 +90,11 @@
      "medio": "Letra P",
      "titulo": "Buenos Aires: peronismo a los codazos",
      "nota_id": "937dad81d490"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
+     "nota_id": "537e03213d8d"
     },
     {
      "medio": "El Intransigente",
