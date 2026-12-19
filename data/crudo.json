@@ -1,9 +1,24 @@
 {
- "generado": "2026-12-19T01:01-03:00",
- "total": 1250,
- "nuevas_ultima_corrida": 39,
+ "generado": "2026-12-19T02:00-03:00",
+ "total": 1252,
+ "nuevas_ultima_corrida": 35,
  "errores": [],
  "notas": [
+  {
+   "id": "6eaaabfd98d1",
+   "titulo": "A pesar de la suspensión nacional, Kicillof por ahora sostiene las PASO bonaerenses para ganar poder de negociar",
+   "medio": "Infobae",
+   "medio_url": "https://www.infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNE9wdUtzQXZnaEVrZzJPQ3FNRkhfRzc5U2NFV1FrcUZ4V1M0WGtTVHNsRGY5X0t2NFRHQm14dk1NLUllWENYLW51OS1aV1JpSkZTVE8xS2dVUlc2TXJWSmdSSzZkeHJlU0RsSHh5ZEJkUzY1OUlEM2Y2YzVON1BiUVZzbWxqQzJBR0xzZWpxcUpEbUVxcEJwbkxHdEJ4UTE5SUJ5X05tSHZlRFYyTzhpaGJXYzZkaWJBQTZzSGJnc1dLc3RNRS1ndDVITmp1SDZPallIYWxiT09lbTZTa1UzUmtpbk1qdWRMMkstetIBhwJBVV95cUxOT1I1VTBJOTVmM29xc3RVSXFucG43N2dZci1sXzNueDd0OGFhcTcwd0NuTDBfWWNlRDFiUGdMc2gtU2JCSlRRTG4xMF9sVUpDZ2hNQTk0cHhqYW01cGFCajE1RTZsTFh6dF9YNXRoeU43VkdQSDNxQU5lOHdXMXp4eklpVThaT0F4cnhxSW9yZUVSU0Q2TndPVUVKUEg1eTNMX21Nc1A4WkR4aS13WTJLNWJuTkl5ZFFtSzNzSUNDVEplUlk3WHI3RlBXRmROdFJfcWU4ZTRfWnVPblpteGw4ZTNFbTgwN0NsQkFNaE5nZm9lVnBBQlhjVjZtWVdmN3BHNTJuNXl6TQ?oc=5",
+   "fecha": "2026-12-19T01:16-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-19T01:57-03:00",
+   "url_original": "https://www.infobae.com/politica/2026/12/19/a-pesar-de-la-suspension-nacional-kicillof-por-ahora-sostiene-las-paso-bonaerenses-para-ganar-poder-de-negociar/",
+   "revisada": true
+  },
   {
    "id": "3441e6e68d5c",
    "titulo": "PASO: La rosca de todas las tribus del peronismo y el desafío que se viene para un año clave",
@@ -197,7 +212,8 @@
    "busquedas": [
     "\"Sergio Massa\"",
     "massismo",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-18T20:49-03:00",
    "revisada": true
@@ -212,7 +228,8 @@
    "busquedas": [
     "\"Malena Galmarini\"",
     "\"Frente Renovador\"",
-    "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Ramiro Gutiérrez\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Sergio Massa\""
    ],
    "visto": "2026-12-18T23:59-03:00",
    "url_original": "https://www.eldiariodetandil.com/nota-lopez-primerea-con-anuncio-el-12-de-junio-massa-presentara-el-frente-renovador-peronista-529",
@@ -245,6 +262,20 @@
    ],
    "visto": "2026-12-18T22:24-03:00",
    "url_original": "https://www.minutouno.com/economia/el-desempleo-trepo-al-83-y-se-profundiza-la-caida-del-empleo-formal-todo-el-pais-segun-el-indec-n6357584",
+   "revisada": true
+  },
+  {
+   "id": "84f956062607",
+   "titulo": "La municipalidad de Magdalena fue distinguida a nivel nacional por su modelo de gestión eficiente",
+   "medio": "El Teclado",
+   "medio_url": "https://www.elteclado.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNl9zN1FaeUF0TXlHalA0Z09PNERvN2RIX3JOOHZ6X18yT0hzQlZXNl80VXdMR3AtYWRrR20tOVJWRnZzYkxlbkVteGpoT0haVlJ2QzVpX3VCQ2xZeXliWHZjVTRCUmw5SWN2eC05eU1oNDhXalNvbUJURTdLaXQ5UlIxM2sxZm42YndSYmx4d2szeVhZaGNQSGV0cDA4dk0tZjJCQ29RYWRtTXJBRDVVcTNiOXp2cnBpazkzbTlyeWNXdDBFZzJlSlRSbDZ1bEdNSjZfWC1JY00zQnEyNVpV0gHfAUFVX3lxTE02X3M3UVp5QXRNeUdqUDRnT080RG83ZEhfck44dnpfXzJPSHNCVlc2XzRVd0xHcC1hZGtHbS05UlZGdnNiTGVuRW14amhPSFpWUnZDNWlfdUJDbFl5eWJYdmNVNEJSbDlJY3Z4LTl5TWg0OFdqU29tQlRFN0tpdDlSUjEzazFmbjZid1JibHh3azN5WFloY1BIZXRwMDh2TS1mMkJDb1FhZG1NckFENVVxM2I5enZycGlrOTNtOXJ5Y1d0MEVnMmVKVFJsNnVsR01KNl9YLUljTTNCcTI1WlU?oc=5",
+   "fecha": "2026-12-18T18:20-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-19T01:57-03:00",
+   "url_original": "https://www.elteclado.com.ar/nota/32634/la-municipalidad-de-magdalena-fue-distinguida-a-nivel-nacional-por-su-modelo-de-gestion-eficiente.html/amp",
    "revisada": true
   },
   {
