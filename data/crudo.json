@@ -1,9 +1,26 @@
 {
- "generado": "2026-12-19T07:53-03:00",
+ "generado": "2026-12-19T08:52-03:00",
  "total": 1249,
- "nuevas_ultima_corrida": 32,
+ "nuevas_ultima_corrida": 27,
  "errores": [],
  "notas": [
+  {
+   "id": "a0986717c189",
+   "titulo": "Quién es el precandidato peronista más competitivo, según las últimas encuestas",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ2treWtSYjVhN1FJQ2dIaVkycFdVdUtlNGxjaFctZWZOOWZVdFpOLXg2aGpLNFRJb2dpb0NIWmJ6REJWbGhUYmZnVlNka1E3aFhjbHFJeU1YOFpVQVo0ODh6WExfYlhzRGtCbjBnd290dENUOThoY1FjVnBNemxsWmZZdzZvUHEzMHFLVDdlZVlJaXYyakk1ZElxNkFSLWU2QnBsQjJHd2lPdmxXS21kSFFhc285MXRQRDN1TTh6cw?oc=5",
+   "fecha": "2026-12-19T07:52-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "encuesta \"Sergio Massa\"",
+    "encuesta \"Frente Renovador\""
+   ],
+   "visto": "2026-12-19T08:51-03:00",
+   "url_original": "https://www.perfil.com/cordoba/quien-es-el-precandidato-peronista-mas-competitivo-segun-las-ultimas-encuestas-auYTh6X9BlNG",
+   "revisada": true
+  },
   {
    "id": "0c94803e6359",
    "titulo": "El PJ recalcula tras la suspensión de las PASO: acuerdo de unidad o una interna, esa es la cuestión",
@@ -18123,23 +18140,6 @@
    ],
    "visto": "2026-12-09T18:29-03:00",
    "url_original": "https://grupolaprovincia.com/contenido/604141/encuesta-elecciones-2027-peronismo-milei-libertad-avanza-haime",
-   "revisada": true
-  },
-  {
-   "id": "b2f59b15da1a",
-   "titulo": "El peronismo bonaerense empieza a ordenar la sucesión de Axel Kicillof hacia las elecciones de 2027",
-   "medio": "Cityenlinea",
-   "medio_url": "https://cityenlinea.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONW5KOW4xLU1MbWVWM1J4a3JHOHpZeWV6YzBjR0xQZVBtN0hmdm1ESFRpSUh5Zy1jTXp2U2daNTB0eXN2WFJsWTZNLWdXUDFWM0lJQkFZek8xZnUtSTBoVmFfNF9YMnYxM1ExMlVMY0pBRERUdElzend0OUJnMEtHZ3pzb0xOX3ZUTU42OWJibDRQQUg5aURXc1B0SFQwdGV3SEd0ZndfalNOLTBPc09mMUdpbjhoT3JUb0czdG5OblJ5RFE2OXRwVXNPUmJCOEI4V2cwYkVIUQ?oc=5",
-   "fecha": "2026-12-09T07:54-03:00",
-   "busquedas": [
-    "\"Sebastián Galmarini\"",
-    "\"Cecilia Moreau\"",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-09T08:58-03:00",
    "revisada": true
   }
  ]
