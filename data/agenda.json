@@ -1,19 +1,33 @@
 {
-  "actualizado": "2026-12-17T05:40-03:00",
-  "eventos": [
-    {
-      "fecha": "2027-01-05",
-      "hora": "",
-      "titulo": "Sergio Massa asiste a la asunción de Lula da Silva",
-      "detalle": "Según Agencia Noticias Argentinas, Sergio Massa fue invitado a la asunción presidencial de Lula da Silva del 5 de enero de 2027 en Brasilia; ECO Medios informó que confirmó su asistencia.",
-      "lugar": "Brasilia, Brasil",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "fuente": {
-        "medio": "Agencia Noticias Argentinas",
-        "url": "https://noticiasargentinas.com/politica/sergio-massa-fue-invitado-por-lula-a-la-asuncion-presidencial-del-5-de-enero-de-2027-en-brasilia_a6b206cfa346687a0b6194d02"
-      }
-    }
-  ]
+ "actualizado": "2026-12-19T05:40-03:00",
+ "eventos": [
+  {
+   "fecha": "2027-01-05",
+   "hora": "",
+   "titulo": "Sergio Massa asiste a la asunción de Lula da Silva",
+   "detalle": "Según Agencia Noticias Argentinas, Sergio Massa fue invitado a la asunción presidencial de Lula da Silva del 5 de enero de 2027 en Brasilia; ECO Medios informó que confirmó su asistencia.",
+   "lugar": "Brasilia, Brasil",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "fuente": {
+    "medio": "Agencia Noticias Argentinas",
+    "url": "https://noticiasargentinas.com/politica/sergio-massa-fue-invitado-por-lula-a-la-asuncion-presidencial-del-5-de-enero-de-2027-en-brasilia_a6b206cfa346687a0b6194d02"
+   }
+  },
+  {
+   "fecha": "2027-06-12",
+   "hora": "",
+   "titulo": "Sergio Massa presenta el Frente Renovador Peronista",
+   "detalle": "Según El Diario de Tandil, López anunció que el 12 de junio Sergio Massa presentará el Frente Renovador Peronista.",
+   "lugar": "",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "fuente": {
+    "medio": "El Diario de Tandil",
+    "url": "https://www.eldiariodetandil.com/nota-lopez-primerea-con-anuncio-el-12-de-junio-massa-presentara-el-frente-renovador-peronista-529"
+   }
+  }
+ ]
 }

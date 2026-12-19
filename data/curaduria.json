@@ -1,27 +1,145 @@
 {
-  "hora": "22",
-  "claves": [
-    {"texto": "Sin PASO nacionales, el peronismo debate cómo definir su candidatura presidencial para 2027. CRprensa publicó que el peronismo apunta a las PASO bonaerenses para resolver su interna presidencial.", "fuentes": ["b9de006c53ee", "78f0cc2a53dc", "0b6512ad13de"]},
-    {"texto": "En Río Negro, el vicegobernador Pedro Pesatti habló de una posible candidatura y no descartó un armado con Sergio Massa y el senador Martín Soria, según Bariloche2000.", "fuentes": ["b902623077f1", "0eb68f3d437d"]},
-    {"texto": "Según Diario Voces, el gobernador Axel Kicillof y Sergio Massa buscan prohibir las franquicias inmobiliarias en la Provincia. El medio sostuvo que la medida pone en riesgo 30.000 empleos.", "fuentes": ["6eda8597049c"]},
-    {"texto": "Diego Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios en Rosario.", "fuentes": ["ad45ea1549c9", "b15ec90e5e87"]}
-  ],
-  "retirar": [],
-  "temas": [
-    {"id": "peronismo-sin-paso-candidato", "titulo": "Sin PASO, el peronismo debate cómo elegir candidato y mira las primarias bonaerenses", "resumen": "Tras la suspensión de las PASO, el gobernador Axel Kicillof propone una interna abierta para definir la candidatura presidencial de 2027, y según Medios Rioja el plan enfrenta resistencias en el peronismo bonaerense. CRprensa publicó que el peronismo apunta a las PASO bonaerenses para definir su interna presidencial, e Infocielo analizó cómo elegirá candidatos. NorteOnline informó que Sergio Massa busca reunir a Kicillof y a Máximo Kirchner antes de fin de año.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["b9de006c53ee", "78f0cc2a53dc", "0b6512ad13de"], "otras": ["5a2728a4d08e", "3692f73f85e5", "20a97f23fa3f", "357853d79a1e", "b722828b7738", "fc9a90f3ec0c", "ce2e046ce7c8", "94f3bc9f6983", "e44fae324b02", "f40507e75fdb", "b66e1835faf5", "9eb40ef4b8a0", "ffc2509260ca", "163ac68d3e4b", "cfd3998a3cc6"]},
-    {"id": "massa-soria-rio-negro", "titulo": "Río Negro: Pesatti no descarta un armado con Massa y Soria", "resumen": "Según Bariloche2000, el vicegobernador Pedro Pesatti habló de una posible candidatura y no descartó un armado con Sergio Massa y el senador Martín Soria. La semana anterior Massa se había reunido con Soria, y según Diario Neuquino el presidente del PJ rionegrino, Hernández, acusó a Soria de abandonar el proyecto electoral y abrió la puerta al sector de Pesatti.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["b902623077f1", "0eb68f3d437d", "662d5b99087c"], "otras": ["7574612e222b", "9fc3e4c4e063", "2a0c36f09650", "84bd33509c60", "8fdb0c60de25"]},
-    {"id": "franquicias-inmobiliarias", "titulo": "Diario Voces: Kicillof y Massa buscan prohibir las franquicias inmobiliarias", "resumen": "Diario Voces publicó que el gobernador Axel Kicillof y Sergio Massa quieren prohibir las franquicias inmobiliarias en la provincia de Buenos Aires. Según el medio, la medida amenaza 30.000 empleos.", "tono": "negativo", "dirigentes": ["Sergio Massa"], "principales": ["6eda8597049c"], "otras": []},
-    {"id": "debate-2023-viral", "titulo": "Se viralizó otra vez el cruce entre Massa y Milei en el debate de 2023", "resumen": "Según Minutouno, el cruce entre Sergio Massa y Javier Milei en el debate presidencial de 2023 volvió a viralizarse tras la difusión del dato de desocupación. Venado 24 publicó una columna de opinión que contrapone el modelo libertario con lo que denomina el \"realismo Massa\".", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["c9d193ef9ab3", "b1fa65a55409"], "otras": []},
-    {"id": "giuliano-escuela-oficios-rosario", "titulo": "Giuliano entregó diplomas de la Escuela de Oficios en Rosario", "resumen": "Diego Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios en Rosario, según Sin Mordaza y El Litoral. El Mundo de Berisso también informó sobre la entrega de diplomas en la Escuela de Oficios del Frente Renovador.", "tono": "positivo", "dirigentes": ["Diego Giuliano"], "principales": ["b15ec90e5e87", "ad45ea1549c9", "5c5c8e97da3c"], "otras": []},
-    {"id": "fr-tandil-balance", "titulo": "El Frente Renovador de Tandil hizo su balance del año", "resumen": "El Frente Renovador de Tandil realizó un brindis y un balance del año, según El Eco. La Voz de Tandil informó que la despedida del año reunió a compañeros y amigos del espacio.", "tono": "positivo", "dirigentes": [], "principales": ["b0e71e44c035", "47f59c4e780c"], "otras": []}
-  ],
-  "redes": [
-    {"url": "https://x.com/MichelGuilleOK/status/2132575655263084806", "autor": "@MichelGuilleOK", "nota": "Respuesta al canciller sobre la relación con Brasil y sus consecuencias económicas."}
-  ],
-  "entrevistas": [
-    {"video_id": "UP4EufSWfKg"},
-    {"video_id": "5AKpnbYSe1I"},
-    {"video_id": "OvgRdwVNFrA"},
-    {"video_id": "ri_qen2VwrM"}
-  ]
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "Infobae informó que, pese a la suspensión de las PASO nacionales, el gobernador Axel Kicillof por ahora sostiene las primarias bonaerenses. La Nación publicó que el gobernador piensa unificar el calendario electoral con la Nación.",
+   "fuentes": [
+    "6eaaabfd98d1",
+    "2e863e8c29a3"
+   ]
+  },
+  {
+   "texto": "Según El Diario de Tandil, López anunció que el 12 de junio Sergio Massa presentará el Frente Renovador Peronista.",
+   "fuentes": [
+    "2a09399770af"
+   ]
+  },
+  {
+   "texto": "En Río Negro, el senador Martín Soria criticó a dirigentes del PJ provincial y los acusó de buscar cargos antes que la unidad, según Diario Neuquino.",
+   "fuentes": [
+    "0071125b4064",
+    "f98253ea259b"
+   ]
+  },
+  {
+   "texto": "Tras el dato del INDEC que ubicó la desocupación en 8,3%, volvió a circular el cruce entre Javier Milei y Sergio Massa en el debate presidencial de 2023.",
+   "fuentes": [
+    "33b25cdf8b57",
+    "c9d193ef9ab3",
+    "17fcdb417cd3"
+   ]
+  }
+ ],
+ "retirar": [],
+ "temas": [
+  {
+   "id": "peronismo-sin-paso-candidato",
+   "titulo": "Sin PASO nacionales, Kicillof sostiene por ahora las primarias bonaerenses",
+   "resumen": "Infobae informó que, pese a la suspensión de las PASO nacionales, el gobernador Axel Kicillof por ahora sostiene las PASO bonaerenses; según el medio, para ganar poder de negociación. La Nación publicó que piensa mantenerlas y unificar el calendario electoral con la Nación. CRprensa, Infocielo y Perfil analizaron cómo el peronismo definirá su candidatura presidencial de 2027.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "6eaaabfd98d1",
+    "2e863e8c29a3",
+    "b9de006c53ee"
+   ],
+   "otras": [
+    "3441e6e68d5c",
+    "78f0cc2a53dc",
+    "b722828b7738"
+   ]
+  },
+  {
+   "id": "fr-peronista-12-junio",
+   "titulo": "Anuncian que Massa presentará el Frente Renovador Peronista el 12 de junio",
+   "resumen": "Según El Diario de Tandil, López anunció que el 12 de junio Sergio Massa presentará el Frente Renovador Peronista.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "2a09399770af"
+   ],
+   "otras": []
+  },
+  {
+   "id": "massa-soria-rio-negro",
+   "titulo": "Río Negro: Soria profundizó la interna del PJ y Pesatti no descarta un armado con Massa",
+   "resumen": "El senador Martín Soria criticó a dirigentes del PJ rionegrino y los acusó de buscar cargos antes que la unidad, según Diario Neuquino y Diario Río Negro. El vicegobernador Pedro Pesatti habló de una posible candidatura y no descartó un armado con Sergio Massa y Soria, según Bariloche2000.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "0071125b4064",
+    "f98253ea259b",
+    "b902623077f1"
+   ],
+   "otras": [
+    "9fc3e4c4e063"
+   ]
+  },
+  {
+   "id": "debate-2023-viral",
+   "titulo": "Con la desocupación en 8,3%, volvió a circular el cruce entre Massa y Milei de 2023",
+   "resumen": "Tras el dato del INDEC que ubicó la desocupación en 8,3%, volvió a viralizarse el cruce entre Javier Milei y Sergio Massa en el debate presidencial de 2023, según Minutouno y Diario La Plum. C5N lo presentó como un archivo que condena al Presidente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "c9d193ef9ab3",
+    "17fcdb417cd3",
+    "c119967464e1"
+   ],
+   "otras": [
+    "b1fa65a55409",
+    "33b25cdf8b57"
+   ]
+  },
+  {
+   "id": "presupuesto-bonaerense",
+   "titulo": "Legislatura bonaerense: aprobado el Presupuesto, postergado el endeudamiento",
+   "resumen": "La Legislatura bonaerense aprobó el Presupuesto y la Ley Impositiva, pero postergó el pedido de endeudamiento del gobernador Axel Kicillof, según La Noticia 1 y Perfil. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Juan Andreotti",
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    "9a8d84a698af",
+    "2e8bf9f46566",
+    "743590a9c0a9"
+   ],
+   "otras": []
+  },
+  {
+   "id": "tolosa-paz-gobernacion",
+   "titulo": "Tolosa Paz lanzó su recorrida por la gobernación bonaerense",
+   "resumen": "Victoria Tolosa Paz se lanzó a la carrera por la gobernación bonaerense y comenzó a recorrer la Provincia desde Chascomús, según La Plata 1 y Bardeo. Letra P informó que camina la costa con las PASO bonaerenses en la mira.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "520d4a2a772b",
+    "41e7c7d129e6",
+    "6c50d510bd63"
+   ],
+   "otras": [
+    "5e0461e7ae34"
+   ]
+  }
+ ],
+ "redes": [
+  {
+   "tuit_id": "2133917197646836035",
+   "nota": "Citado por La Noticia Web en la nota sobre el debate del Presupuesto bonaerense."
+  },
+  {
+   "tuit_id": "2132256754717327410",
+   "nota": "Citado por Noticias Urbanas en la nota sobre la recorrida de Tolosa Paz por la Provincia."
+  }
+ ],
+ "entrevistas": []
 }
