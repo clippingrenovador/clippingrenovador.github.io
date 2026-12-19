@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-18T22:25-03:00",
+ "generado": "2026-12-19T00:00-03:00",
  "total": 105,
  "tuits": [
+  {
+   "id": "2133299787021910329",
+   "usuario": "JMilei",
+   "visto": "2026-12-19T00:00-03:00",
+   "url": "https://twitter.com/JMilei/status/2133299787021910329",
+   "citado_en": [
+    {
+     "medio": "La Nación",
+     "titulo": "El precio que paga Milei por su fin de año feliz",
+     "nota_id": "ed44a0c6c36c"
+    }
+   ]
+  },
   {
    "id": "2133917197646836035",
    "usuario": "belurob_",
@@ -2321,19 +2334,6 @@
      "medio": "La Política Online",
      "titulo": "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
      "nota_id": "2ab40a473165"
-    }
-   ]
-  },
-  {
-   "id": "2130292692944855042",
-   "usuario": "ANDigitalOK",
-   "visto": "2026-12-08T22:48-03:00",
-   "url": "https://twitter.com/ANDigitalOK/status/2130292692944855042",
-   "citado_en": [
-    {
-     "medio": "NOVA Bonaerense",
-     "titulo": "Berni disparó contra Kicillof por el desdoblamiento electoral: \"El peronismo no es una confederación vecinal\"",
-     "nota_id": "a3b7491f0916"
     }
    ]
   }

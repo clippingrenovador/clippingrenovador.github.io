@@ -1,9 +1,23 @@
 {
- "generado": "2026-12-18T22:26-03:00",
- "total": 1246,
- "nuevas_ultima_corrida": 41,
+ "generado": "2026-12-19T00:01-03:00",
+ "total": 1247,
+ "nuevas_ultima_corrida": 36,
  "errores": [],
  "notas": [
+  {
+   "id": "ed44a0c6c36c",
+   "titulo": "El precio que paga Milei por su fin de año feliz",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVl0MS0yV3h1WF9GUkpkN3FGMGhKbEdQc2tjS2pSelJPY00wTmEteDQ2Y0NyYnk2MXZfaG5zZVZXWXRhSnprZmRFYm9ENDc5M2p0Qk9lSGJ3MXRaNXMta3VXbElGdFFUVEJFUThpbWNHeFhOTG5mbUFBNVphMXE1ZEg4NTU1YlBRbnNNUVI2R2p3c25TYVB0Uk5BNA?oc=5",
+   "fecha": "2026-12-18T22:55-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-18T23:59-03:00",
+   "url_original": "https://www.lanacion.com.ar/ideas/el-precio-que-paga-milei-por-su-fin-de-ano-feliz-nid18122026/",
+   "revisada": true
+  },
   {
    "id": "0071125b4064",
    "titulo": "Martín Soria profundizó la interna del PJ rionegrino y acusó a dirigentes de buscar cargos antes que la unidad",
@@ -157,6 +171,20 @@
     "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-18T20:49-03:00",
+   "revisada": true
+  },
+  {
+   "id": "2a09399770af",
+   "titulo": "López primerea con anuncio: \"El 12 de junio Massa presentará el Frente Renovador Peronista\"",
+   "medio": "El diario de Tandil",
+   "medio_url": "https://www.eldiariodetandil.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFVHZ1VZZUpFREpTN25meVFXdFJOcmtCa2ZEYzc0bWdhQ01MUTBTaGhlMEc2cmk2cnphRXhENzdYLXJHcmxERGZWeUM3eEdxbWU5eHh3Nk5rTnNoWmJwSTl2Nm9OS1ZyMWNHZWhRUF9uWExiWHMySXFDVWVicTItRW1SRVg1RnNQSTZCNWlyaEQ3aDhnWGdXd0U4eUFzcmRYRnZsajR3em44SG5WekFxdzJtWGxhejZ1dHJEbGFMWU0wcFc2RkpBYjVB?oc=5",
+   "fecha": "2026-12-18T19:07-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-18T23:59-03:00",
+   "url_original": "https://www.eldiariodetandil.com/nota-lopez-primerea-con-anuncio-el-12-de-junio-massa-presentara-el-frente-renovador-peronista-529",
    "revisada": true
   },
   {
@@ -776,7 +804,8 @@
    "fecha": "2026-12-18T09:58-03:00",
    "busquedas": [
     "\"Sergio Massa\"",
-    "massismo"
+    "massismo",
+    "\"Frente Renovador\""
    ],
    "visto": "2026-12-18T19:52-03:00",
    "url_original": "https://grupolaprovincia.com/contenido/604469/sin-paso-nacionales-el-plan-de-kicillof-enfrenta-resistencias-dentro-del-peronis",
@@ -833,7 +862,8 @@
    "fecha": "2026-12-18T09:15-03:00",
    "busquedas": [
     "\"Frente Renovador\"",
-    "\"Sergio Massa\""
+    "\"Sergio Massa\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-18T10:16-03:00",
    "url_original": "https://lu17.com/contenido/162225/juan-grabois-lanza-su-candidatura-a-gobernador-bonaerense-con-un-spot-centrado-en-la-seguridad",
@@ -18074,20 +18104,6 @@
    ],
    "visto": "2026-12-09T00:44-03:00",
    "url_original": "https://elintransigente.com/2026/12/09/kirchnerismo-jony-viale-disparo-contra-emision-monetaria-planes-platita-economia-no-funciona-decreto/",
-   "revisada": true
-  },
-  {
-   "id": "38c02c44a1d2",
-   "titulo": "Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la tobillera electrónica",
-   "medio": "qpasó",
-   "medio_url": "https://qpaso.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdldBam1Gczl5LUEzUzAyaTE3ZXIxbkRaOG5SUkw2bzBQUlBvM2FaOEdkLS00RWJwbGppd280MWtGb0w5ckdIUGUxRE9aLS0zVTdYdVM3dFFISGhhLXAzMXk1WEJvbEV0ckJ5c2UyUVhLOWFleERjQ3dMYlFack5yV1RiNHYtSDFTQWc3d2VQeVV2YWxGak5ibzZuTTRPZXBWd2kzUk9LOUNMbnl1VXZQd3BWQXJSaUV6TUNLX2YyeEhNV0lGaXF5OGNkS0t6a21fMWpITlFTNWlhZ2c1VUptVlpR?oc=5",
-   "fecha": "2026-12-08T22:32-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-09T00:44-03:00",
-   "url_original": "https://qpaso.ar/noticias/la-nacion/politica/cristina-kirchner-salio-al-balcon-de-san-jose-1111-para-saludar-a-la-militancia-y-mostro-la-nid08122026",
    "revisada": true
   }
  ]
