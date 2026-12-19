@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-19T16:00-03:00",
- "total": 104,
+ "generado": "2026-12-19T16:52-03:00",
+ "total": 107,
  "tuits": [
+  {
+   "id": "2133599673818513547",
+   "usuario": "LuisCaputoAR",
+   "visto": "2026-12-19T16:52-03:00",
+   "url": "https://twitter.com/LuisCaputoAR/status/2133599673818513547",
+   "citado_en": [
+    {
+     "medio": "El Cronista",
+     "titulo": "La motosierra, en discusión: una encuesta revela qué piensan los argentinos del ajuste fiscal",
+     "nota_id": "91ca8de50d85"
+    }
+   ]
+  },
+  {
+   "id": "2133622599762723007",
+   "usuario": "NadinArganaraz",
+   "visto": "2026-12-19T16:52-03:00",
+   "url": "https://twitter.com/NadinArganaraz/status/2133622599762723007",
+   "citado_en": [
+    {
+     "medio": "El Cronista",
+     "titulo": "La motosierra, en discusión: una encuesta revela qué piensan los argentinos del ajuste fiscal",
+     "nota_id": "91ca8de50d85"
+    }
+   ]
+  },
+  {
+   "id": "2132990507118899496",
+   "usuario": "LuisCaputoAR",
+   "visto": "2026-12-19T16:52-03:00",
+   "url": "https://twitter.com/LuisCaputoAR/status/2132990507118899496",
+   "citado_en": [
+    {
+     "medio": "El Cronista",
+     "titulo": "Midieron a Milei rumbo a 2027: el inesperado distrito donde cosecha menos votos que en territorio bonaerense",
+     "nota_id": "4fd71017343c"
+    }
+   ]
+  },
   {
    "id": "2133693378411765946",
    "usuario": "JuanGrabois",
