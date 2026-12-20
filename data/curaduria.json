@@ -1,42 +1,19 @@
 {
- "hora": "22",
- "claves": [
-  {"texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según La Nueva Provincia, pidió unidad y advirtió que con el peronismo solo \"no alcanza\".", "fuentes": ["a5be2dae9b11", "ab6b1570c3b3"]},
-  {"texto": "Examedia y PalpaláInforma publicaron nuevas mediciones de un eventual balotaje 2027 entre Javier Milei, Axel Kicillof y Sergio Massa.", "fuentes": ["e87b2b572269", "859f91bb2c53"]},
-  {"texto": "Según TN, Cristina Kirchner mantiene las trabas a la candidatura del gobernador Axel Kicillof y negocia las reelecciones indefinidas de los intendentes.", "fuentes": ["1ea773bbaaa8", "01405a48aff7"]},
-  {"texto": "La Legislatura bonaerense convirtió en ley el Presupuesto y la Ley Impositiva 2027, según Deuda Prometida.", "fuentes": ["548d3b0e523d"]}
- ],
- "retirar": [],
- "temas": [
-  {"id": "guerrera-fr-135-municipios", "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
-   "resumen": "Según Cuarto Político, Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. La Nueva Provincia informó que pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Chaves Digital cubrió su visita a Gonzales Chaves, donde habló de obra pública, economía y unidad política.",
-   "tono": "positivo", "dirigentes": ["Alexis Guerrera"],
-   "principales": ["a5be2dae9b11", "ab6b1570c3b3", "9efa7ca75059"], "otras": []},
-  {"id": "encuestas-candidato-peronista", "titulo": "Encuestas: quién es el precandidato peronista más competitivo",
-   "resumen": "Perfil publicó cuál es el precandidato peronista más competitivo según las últimas encuestas, y El Destape repasó mediciones de balotaje entre Javier Milei, Axel Kicillof y Sergio Massa. Según Examedia, en el balotaje medido entre Kicillof, Massa y Milei el ganador no supera los 5 puntos de ventaja. PalpaláInforma publicó una encuesta nacional en la que Milei cae a su piso de aprobación y pierde un eventual balotaje contra Kicillof y Massa.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa"],
-   "principales": ["e87b2b572269", "859f91bb2c53", "a0986717c189"], "otras": ["87588805e95a", "678a130e3792"]},
-  {"id": "interna-pj-cristina-kicillof", "titulo": "Cristina Kirchner y Kicillof: reelecciones y candidatura, en discusión",
-   "resumen": "Según TN, Cristina Kirchner mantiene las trabas a la candidatura de Axel Kicillof y negocia las reelecciones indefinidas de los intendentes; otra nota de TN sostuvo que el fallo que la benefició reconfigura la interna peronista. HolaSalta informó que ambos postergan el debate por la reelección de intendentes.",
-   "tono": "neutro", "dirigentes": [],
-   "principales": ["1ea773bbaaa8", "01405a48aff7"], "otras": ["40697d69e3ec"]},
-  {"id": "tolosa-paz-gobernacion", "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a gobernadora",
-   "resumen": "Infocielo informó que el Peronismo Federal presentó a Victoria Tolosa Paz como candidata a la gobernación bonaerense, y La Letra Chica informó que inició su campaña en Chascomús. Según NewsDigitales, mueve sus fichas para 2027 y desafía el armado de Kicillof.",
-   "tono": "neutro", "dirigentes": [],
-   "principales": ["81b6ebbfa4fc", "84d19998f5c8", "6202a5eaad58"], "otras": ["520d4a2a772b", "41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
-  {"id": "massa-soria-rio-negro", "titulo": "Río Negro: Soria profundizó la interna del PJ y Pesatti no descarta un armado con Massa",
-   "resumen": "El senador Martín Soria criticó a dirigentes del PJ rionegrino y los acusó de buscar cargos antes que la unidad, según Diario Neuquino y Diario Río Negro; este último informó luego que el sector de Doñate le respondió. El vicegobernador Pedro Pesatti no descartó un armado con Sergio Massa y Soria, según Bariloche2000.",
-   "tono": "mixto", "dirigentes": ["Sergio Massa"],
-   "principales": ["8f7199b6ff6d", "0071125b4064", "b902623077f1"], "otras": ["f98253ea259b", "9fc3e4c4e063"]},
-  {"id": "presupuesto-bonaerense", "titulo": "Legislatura bonaerense: el Presupuesto 2027 ya es ley, postergado el endeudamiento",
-   "resumen": "Deuda Prometida informó que la Legislatura bonaerense convirtió en ley el Presupuesto y la Ley Impositiva 2027; según La Noticia 1, se postergó el pedido de endeudamiento del gobernador Axel Kicillof. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
-   "tono": "neutro", "dirigentes": ["Juan Andreotti", "Rubén Eslaiman"],
-   "principales": ["548d3b0e523d", "2e8bf9f46566", "9a8d84a698af"], "otras": ["743590a9c0a9"]},
-  {"id": "escuela-oficios-berisso", "titulo": "Berisso: certificados de la Escuela de Oficios del Frente Renovador",
-   "resumen": "El Mundo de Berisso informó sobre una nueva entrega de certificados de la Escuela de Oficios del Frente Renovador, tras la entrega de diplomas de días anteriores.",
-   "tono": "positivo", "dirigentes": [],
-   "principales": ["6554371ccbef"], "otras": ["5c5c8e97da3c"]}
- ],
- "redes": [],
- "entrevistas": [{"video_id": "U_lfMBx6sgI"}, {"video_id": "22WMbOuKKok"}]
+  "hora": "06",
+  "claves": [
+    {"texto": "Norte Misionero informó que Sergio Massa visitó Misiones y respaldó al gobernador Hugo Passalacqua, de quien destacó que \"quiere gobernar\". Passalacqua anunció que la provincia elegirá gobernador el 4 de abril.", "fuentes": ["1e479148867b", "e79ca6041fd2"]},
+    {"texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según La Nueva Provincia, pidió unidad y advirtió que con el peronismo solo \"no alcanza\".", "fuentes": ["a5be2dae9b11", "ab6b1570c3b3"]},
+    {"texto": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora bonaerense con el respaldo del Peronismo Federal.", "fuentes": ["ecb38a745fd3", "81b6ebbfa4fc"]},
+    {"texto": "Infobae analizó la situación de Cristina Kirchner y los dos candidatos que se mencionan para suceder al gobernador Axel Kicillof.", "fuentes": ["391fb0b9ffa0"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "massa-misiones-passalacqua", "titulo": "Misiones: Massa respaldó a Passalacqua, que llamó a elecciones para el 4 de abril", "resumen": "Norte Misionero informó que Sergio Massa visitó Misiones y marcó su respaldo al gobernador Hugo Passalacqua, de quien dijo que \"quiere gobernar\". Según Letra P, Passalacqua anunció que la provincia elegirá gobernador el 4 de abril; Noticias Urbanas señaló que así se despega del calendario nacional.", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["1e479148867b", "e79ca6041fd2"], "otras": ["fc0600039d6e"]},
+    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Fuerte Diario y La Letra Chica informaron que Victoria Tolosa Paz lanzó en Chascomús su candidatura a la gobernación bonaerense. Infocielo informó que la presentó el Peronismo Federal; según NewsDigitales, desafía el armado de Kicillof.", "tono": "neutro", "dirigentes": [], "principales": ["ecb38a745fd3", "84d19998f5c8", "81b6ebbfa4fc"], "otras": ["6202a5eaad58", "520d4a2a772b", "41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
+    {"id": "cfk-sucesion-kicillof", "titulo": "Cristina Kirchner y la sucesión de Kicillof, en las columnas del fin de semana", "resumen": "Infobae analizó la \"nueva normalidad\" de Cristina Kirchner, los dos candidatos que se mencionan para reemplazar a Axel Kicillof y las definiciones en el interior. Diario Río Negro y La Nación publicaron columnas sobre el tablero electoral rumbo a 2027 que mencionan a Sergio Massa.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["391fb0b9ffa0", "b353f409b239"], "otras": ["d78726f522c2", "1b578d6a7e0f"]}
+  ],
+  "redes": [
+    {"url": "https://twitter.com/passalacquaok/status/2133973265064317011", "autor": "@passalacquaok", "nota": "El gobernador de Misiones, citado por Letra P sobre la fecha de elecciones."}
+  ],
+  "entrevistas": [{"video_id": "UP4EufSWfKg"}]
 }

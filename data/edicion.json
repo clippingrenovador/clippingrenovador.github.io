@@ -1,8 +1,21 @@
 {
- "id": "2026-12-19-22",
- "generado": "2026-12-19T22:08-03:00",
- "hora": "22",
+ "id": "2026-12-20-06",
+ "generado": "2026-12-20T05:33-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "Norte Misionero informó que Sergio Massa visitó Misiones y respaldó al gobernador Hugo Passalacqua, de quien destacó que \"quiere gobernar\". Passalacqua anunció que la provincia elegirá gobernador el 4 de abril.",
+   "fuentes": [
+    {
+     "medio": "Norte Misionero",
+     "url": "https://nortemisionero.com.ar/actualidad/sergio-massa-visito-misiones-y-marco-un-fuerte-respaldo-a-passalacqua-lo-que-hay-es-un-gobernador-que-quiere-gobernar/"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/hugo-passalacqua-anuncio-que-misiones-elegira-gobernador-el-4-abril-n5429131"
+    }
+   ]
+  },
   {
    "texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según La Nueva Provincia, pidió unidad y advirtió que con el peronismo solo \"no alcanza\".",
    "fuentes": [
@@ -17,42 +30,167 @@
    ]
   },
   {
-   "texto": "Examedia y PalpaláInforma publicaron nuevas mediciones de un eventual balotaje 2027 entre Javier Milei, Axel Kicillof y Sergio Massa.",
+   "texto": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora bonaerense con el respaldo del Peronismo Federal.",
    "fuentes": [
     {
-     "medio": "www.examedia.com.ar",
-     "url": "https://www.examedia.com.ar/portada/post/88459573"
+     "medio": "EL FUERTE DIARIO",
+     "url": "https://elfuertediario.com.ar/victoria-tolosa-paz-lanzo-en-chascomus-su-candidatura-a-gobernadora/"
     },
     {
-     "medio": "PalpaláInforma",
-     "url": "https://palpalainforma.com/encuesta-nacional-2027-milei-cae-a-su-piso-historico-de-aprobacion-y-pierde-un-eventual-balotaje-contra-kicillof-y-massa/"
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/la-plata/politica-la-plata/el-peronismo-federal-presento-a-tolosa-paz-como-candidata-a-la-gobernacion"
     }
    ]
   },
   {
-   "texto": "Según TN, Cristina Kirchner mantiene las trabas a la candidatura del gobernador Axel Kicillof y negocia las reelecciones indefinidas de los intendentes.",
+   "texto": "Infobae analizó la situación de Cristina Kirchner y los dos candidatos que se mencionan para suceder al gobernador Axel Kicillof.",
    "fuentes": [
     {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/"
-    }
-   ]
-  },
-  {
-   "texto": "La Legislatura bonaerense convirtió en ley el Presupuesto y la Ley Impositiva 2027, según Deuda Prometida.",
-   "fuentes": [
-    {
-     "medio": "Deuda Prometida",
-     "url": "https://deudaprometida.com/la-legislatura-bonaerense-convirtio-en-ley-el-presupuesto-y-la-impositiva-2027/"
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/20/la-nueva-normalidad-de-cfk-los-dos-candidatos-para-reemplazar-a-kicillof-y-las-definiciones-en-el-interior/?outputType=amp-type"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "massa-misiones-passalacqua",
+   "titulo": "Misiones: Massa respaldó a Passalacqua, que llamó a elecciones para el 4 de abril",
+   "resumen": "Norte Misionero informó que Sergio Massa visitó Misiones y marcó su respaldo al gobernador Hugo Passalacqua, de quien dijo que \"quiere gobernar\". Según Letra P, Passalacqua anunció que la provincia elegirá gobernador el 4 de abril; Noticias Urbanas señaló que así se despega del calendario nacional.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Norte Misionero",
+     "titulo": "Sergio Massa visitó Misiones y marcó un fuerte respaldo a Passalacqua: \"lo que hay es un gobernador que quiere gobernar\"",
+     "url": "https://nortemisionero.com.ar/actualidad/sergio-massa-visito-misiones-y-marco-un-fuerte-respaldo-a-passalacqua-lo-que-hay-es-un-gobernador-que-quiere-gobernar/",
+     "fecha": "2026-12-19T20:54-03:00",
+     "dominio": "nortemisionero.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
+     "url": "https://www.letrap.com.ar/politica/hugo-passalacqua-anuncio-que-misiones-elegira-gobernador-el-4-abril-n5429131",
+     "fecha": "2026-12-18T16:21-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/misiones-mueve-el-tablero-electoral-votara-en-abril-y-se-despega-de-nacion",
+     "dominio": "noticiasurbanas.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
+   "id": "tolosa-paz-gobernacion",
+   "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora",
+   "resumen": "El Fuerte Diario y La Letra Chica informaron que Victoria Tolosa Paz lanzó en Chascomús su candidatura a la gobernación bonaerense. Infocielo informó que la presentó el Peronismo Federal; según NewsDigitales, desafía el armado de Kicillof.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "EL FUERTE DIARIO",
+     "titulo": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora",
+     "url": "https://elfuertediario.com.ar/victoria-tolosa-paz-lanzo-en-chascomus-su-candidatura-a-gobernadora/",
+     "fecha": "2026-12-20T01:50-03:00",
+     "dominio": "elfuertediario.com.ar"
+    },
+    {
+     "medio": "La Letra Chica",
+     "titulo": "Victoria Tolosa Paz inició en Chascomús su campaña a gobernadora bonaerense",
+     "url": "https://laletrachica.com.ar/nota/27183/victoria-tolosa-paz-inicio-en-chascomus-su-campana-a-gobernadora-bonaerense/",
+     "fecha": "2026-12-19T12:37-03:00",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a la Gobernación",
+     "url": "https://www.infocielo.com/la-plata/politica-la-plata/el-peronismo-federal-presento-a-tolosa-paz-como-candidata-a-la-gobernacion",
+     "fecha": "2026-12-19T10:56-03:00",
+     "dominio": "infocielo.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/352906-tolosa-paz-mueve-sus-fichas-para-2027-y-desafia-el-armado-de-kicillof-en-buenos-aires/",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlM4STU4Rm1fb3NqWmlaV3NvUWVnYnpfaExTR2hXdXFEXzdPcTVFQ21abWhiVUpaSl96ZFJsUmt4VkNJS1cwSzNySzBhLVNibDhoNWNjZERvZjM3Vnk1WVRwcTRabzhEWVJLdmFuLUx5Z2hSTDFtVFRGY2JXMFp3aDhGS3ZiT1Z6cEo5WW1oVmtYX1c5SS1ka2MwOVZvckdOTWs0MUsyUkVlNXlfSTV5MXp4WDdiNVdtaXh4V1JGUU00WE9TeGFfbzFFdlUyWF9OcXl3Z1ln0gHbAUFVX3lxTE9nOEZ3UWFud3VmNk0xeVhYb1pYem1STXlFZEtHZExyN1JCYk9zcmJzdkpXUGhvam0xeUNDT3lGMzhRM082dl8xRjM5NnVLek42WXUwWWx1TUJwUmVCRkxQTndCLUdiLUhETU9yY3VMeWt5bFBJbk44ODRyQWlLZy1SS1oyeTBZU0RCajVBZzZJRlVfQ2pGUW82QVhURS01S2NHazhIVlluOWlVLUNBanloSWtBOWdfZEVZeDYwQVduVEZ4UFl0RWc0QnVaeFBIZmVFak51U3hzZER4cw?oc=5",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-12-18/victoria-tolosa-paz-se-lanza-a-la-carrera-por-la-gobernacion-bonaerense-de-la-mano-del-peronismo-federal-127649/",
+     "dominio": "laplata1.com"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/victoria-tolosa-paz-va-por-la-gobernacion-bonaerense--arranca-en-chascomus_a6b254edf1aa56c5981efa5de",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/tolosa-paz-se-pone-en-modo-campana-y-recorrera-la-pba",
+     "dominio": "noticiasurbanas.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-19T05:34-03:00"
+  },
+  {
+   "id": "cfk-sucesion-kicillof",
+   "titulo": "Cristina Kirchner y la sucesión de Kicillof, en las columnas del fin de semana",
+   "resumen": "Infobae analizó la \"nueva normalidad\" de Cristina Kirchner, los dos candidatos que se mencionan para reemplazar a Axel Kicillof y las definiciones en el interior. Diario Río Negro y La Nación publicaron columnas sobre el tablero electoral rumbo a 2027 que mencionan a Sergio Massa.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "La nueva normalidad de CFK, los dos candidatos para reemplazar a Kicillof y las definiciones en el interior",
+     "url": "https://www.infobae.com/politica/2026/12/20/la-nueva-normalidad-de-cfk-los-dos-candidatos-para-reemplazar-a-kicillof-y-las-definiciones-en-el-interior/?outputType=amp-type",
+     "fecha": "2026-12-20T02:38-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Un tablero electoral en movimiento",
+     "url": "https://www.rionegro.com.ar/opinion/un-tablero-electoral-en-movimiento/",
+     "fecha": "2026-12-20T00:15-03:00",
+     "dominio": "rionegro.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/opinion/victorias-y-amenazas-de-milei-nid20122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/columnistas/para-vencer-a-milei-a6DpE1F5pgEM",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
   {
    "id": "guerrera-fr-135-municipios",
    "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
@@ -171,62 +309,6 @@
    "vigente_desde": "2026-12-19T22:08-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-19T22:08-03:00"
-  },
-  {
-   "id": "tolosa-paz-gobernacion",
-   "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a gobernadora",
-   "resumen": "Infocielo informó que el Peronismo Federal presentó a Victoria Tolosa Paz como candidata a la gobernación bonaerense, y La Letra Chica informó que inició su campaña en Chascomús. Según NewsDigitales, mueve sus fichas para 2027 y desafía el armado de Kicillof.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Infocielo",
-     "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a la Gobernación",
-     "url": "https://www.infocielo.com/la-plata/politica-la-plata/el-peronismo-federal-presento-a-tolosa-paz-como-candidata-a-la-gobernacion",
-     "fecha": "2026-12-19T10:56-03:00",
-     "dominio": "infocielo.com"
-    },
-    {
-     "medio": "La Letra Chica",
-     "titulo": "Victoria Tolosa Paz inició en Chascomús su campaña a gobernadora bonaerense",
-     "url": "https://laletrachica.com.ar/nota/27183/victoria-tolosa-paz-inicio-en-chascomus-su-campana-a-gobernadora-bonaerense/",
-     "fecha": "2026-12-19T12:37-03:00",
-     "dominio": "laletrachica.com.ar"
-    },
-    {
-     "medio": "NewsDigitales",
-     "titulo": "Tolosa Paz mueve sus fichas para 2027 y desafía el armado de Kicillof en Buenos Aires",
-     "url": "https://www.newsdigitales.com/politica/352906-tolosa-paz-mueve-sus-fichas-para-2027-y-desafia-el-armado-de-kicillof-en-buenos-aires/",
-     "fecha": "2026-12-19T11:30-03:00",
-     "dominio": "newsdigitales.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Letra P",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlM4STU4Rm1fb3NqWmlaV3NvUWVnYnpfaExTR2hXdXFEXzdPcTVFQ21abWhiVUpaSl96ZFJsUmt4VkNJS1cwSzNySzBhLVNibDhoNWNjZERvZjM3Vnk1WVRwcTRabzhEWVJLdmFuLUx5Z2hSTDFtVFRGY2JXMFp3aDhGS3ZiT1Z6cEo5WW1oVmtYX1c5SS1ka2MwOVZvckdOTWs0MUsyUkVlNXlfSTV5MXp4WDdiNVdtaXh4V1JGUU00WE9TeGFfbzFFdlUyWF9OcXl3Z1ln0gHbAUFVX3lxTE9nOEZ3UWFud3VmNk0xeVhYb1pYem1STXlFZEtHZExyN1JCYk9zcmJzdkpXUGhvam0xeUNDT3lGMzhRM082dl8xRjM5NnVLek42WXUwWWx1TUJwUmVCRkxQTndCLUdiLUhETU9yY3VMeWt5bFBJbk44ODRyQWlLZy1SS1oyeTBZU0RCajVBZzZJRlVfQ2pGUW82QVhURS01S2NHazhIVlluOWlVLUNBanloSWtBOWdfZEVZeDYwQVduVEZ4UFl0RWc0QnVaeFBIZmVFak51U3hzZER4cw?oc=5",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Plata 1",
-     "url": "https://www.laplata1.com/2026-12-18/victoria-tolosa-paz-se-lanza-a-la-carrera-por-la-gobernacion-bonaerense-de-la-mano-del-peronismo-federal-127649/",
-     "dominio": "laplata1.com"
-    },
-    {
-     "medio": "Bardeo.news",
-     "url": "https://bardeo.news/politica/victoria-tolosa-paz-va-por-la-gobernacion-bonaerense--arranca-en-chascomus_a6b254edf1aa56c5981efa5de",
-     "dominio": "bardeo.news"
-    },
-    {
-     "medio": "Noticias Urbanas",
-     "url": "https://www.noticiasurbanas.com.ar/tolosa-paz-se-pone-en-modo-campana-y-recorrera-la-pba",
-     "dominio": "noticiasurbanas.com.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-19T22:08-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-19T05:34-03:00"
   },
   {
    "id": "massa-soria-rio-negro",
@@ -470,57 +552,6 @@
    "vigente_desde": "2026-12-19T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-19T14:08-03:00"
-  },
-  {
-   "id": "tribunal-fiscal-bonaerense",
-   "titulo": "El FR ocupó una vacante en el Tribunal Fiscal de Apelación bonaerense",
-   "resumen": "Según La Tecla, el Frente Renovador completó un lugar vacante en el Tribunal Fiscal de Apelación de la provincia de Buenos Aires.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "La Tecla",
-     "titulo": "El massismo completó un casillero vacío en el Tribunal Fiscal de Apelación bonaerense",
-     "url": "https://www.latecla.info/172007-el-massismo-completo-un-casillero-vacio-en-el-tribunal-fiscal-de-apelacion-bonaerense",
-     "fecha": "2026-12-19T08:46-03:00",
-     "dominio": "latecla.info"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-19T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-19T14:08-03:00"
-  },
-  {
-   "id": "michel-biocombustibles",
-   "titulo": "Michel cuestionó al oficialismo por los biocombustibles",
-   "resumen": "Guillermo Michel cuestionó al oficialismo en el debate sobre biocombustibles y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital. El Día de Gualeguaychú informó que volvió al cuartel de bomberos que lo rescató tras el siniestro vial que sufrió hace dos años.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "Análisis Digital",
-     "titulo": "Biocombustibles: Michel cuestionó al oficialismo y advirtió sobre el futuro de las pymes entrerrianas",
-     "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/19/biocombustibles-michel-cuestiono-al-oficialismo-y-advirtio-sobre-el-futuro-de-las-pymes-entrerrianas",
-     "fecha": "2026-12-19T12:21-03:00",
-     "dominio": "analisisdigital.com.ar"
-    },
-    {
-     "medio": "El Día de Gualeguaychú",
-     "titulo": "Guillermo Michel volvió al Cuartel de Bomberos que lo rescató tras el siniestro vial que tuvo hace dos años",
-     "url": "https://www.eldiaonline.com/guillermo-michel-volvio-al-cuartel-de-bomberos-que-lo-rescato-tras-el-siniestro-vial-que-tuvo-hace-dos-anos",
-     "fecha": "2026-12-19T11:58-03:00",
-     "dominio": "eldiaonline.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-19T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-19T14:08-03:00"
   }
  ],
  "redes": [
@@ -531,6 +562,14 @@
    "vigente_desde": "2026-12-19T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-19T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/passalacquaok/status/2133973265064317011",
+   "autor": "@passalacquaok",
+   "nota": "El gobernador de Misiones, citado por Letra P sobre la fecha de elecciones.",
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
   },
   {
    "url": "https://twitter.com/belurob_/status/2133917197646836035",
@@ -575,6 +614,17 @@
  ],
  "entrevistas": [
   {
+   "youtube": "UP4EufSWfKg",
+   "titulo": "\"El peronismo va a salir más unido y fortalecido\" Cecilia Moreau a Pablo Duggan",
+   "canal": "Radio10",
+   "fecha_txt": "hace 5 min",
+   "duracion": "8:16",
+   "url": "https://www.youtube.com/watch?v=UP4EufSWfKg",
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
    "youtube": "U_lfMBx6sgI",
    "titulo": "Reportaje a Diego Giuliano",
    "canal": "Producciones Consultora Guemes ",
@@ -598,8 +648,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 52,
-  "medios": 42,
+  "notas_analizadas": 57,
+  "medios": 46,
   "temas": 12
  }
 }
