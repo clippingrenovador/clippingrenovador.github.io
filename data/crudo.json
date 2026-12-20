@@ -1,9 +1,38 @@
 {
- "generado": "2026-12-20T01:00-03:00",
+ "generado": "2026-12-20T02:00-03:00",
  "total": 1193,
- "nuevas_ultima_corrida": 19,
+ "nuevas_ultima_corrida": 17,
  "errores": [],
  "notas": [
+  {
+   "id": "ecb38a745fd3",
+   "titulo": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora",
+   "medio": "EL FUERTE DIARIO",
+   "medio_url": "https://elfuertediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEFlQllvay1ZNHZUb3p1U1RwU0YyMVZ3REJrYUx2TWN4TGFWemw1MnNqMVdYa3cxd2x4dTd2d3c5UDE4Zjg2aEJfdm5xbTg5ejJrTHFpMTVGbmdTZ1Z6YkNMYjRGT1pFNWpnRXRGR3lZYWZ2TE9QM3dhWEZWSHBkWmpiN0NOMEJTU25TbHNmU0hLaGl4ZWVTbUxBSEQ3ZEE?oc=5",
+   "fecha": "2026-12-20T01:50-03:00",
+   "busquedas": [
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-20T01:58-03:00",
+   "url_original": "https://elfuertediario.com.ar/victoria-tolosa-paz-lanzo-en-chascomus-su-candidatura-a-gobernadora/",
+   "revisada": true
+  },
+  {
+   "id": "1b578d6a7e0f",
+   "titulo": "Para vencer a Milei",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uWjFuQXNzOVJZWjkwTWFMMGFnamgtNlNIeDczRWlMaXNqRUNJRXBSdE0xcFZuWk8zbExOa1JTSUJJenY3NzRwQ3lHa212aG1lM055MU5XOWpsbjJ4eXhLQW1xU3AtNmRvTnFlOXVPMXcweU1jVFE?oc=5",
+   "fecha": "2026-12-20T01:21-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-20T01:57-03:00",
+   "url_original": "https://www.perfil.com/columnistas/para-vencer-a-milei-a6DpE1F5pgEM",
+   "revisada": true
+  },
   {
    "id": "b353f409b239",
    "titulo": "Un tablero electoral en movimiento",
@@ -265,7 +294,8 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oOWt0Tm0yZGYzZWZoaXBZV05HQVFIUHl3MjhzWldKSjZ2RHUtYzU5ZXRvRkxWMTlwZTdIeHI2MkRkRGhBMDRFS1Y2Y3NPRU5ZczI5Zkgtd1RHdkFjMkE?oc=5",
    "fecha": "2026-12-19T15:54-03:00",
    "busquedas": [
-    "\"Frente Renovador\""
+    "\"Frente Renovador\"",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-19T23:59-03:00",
    "url_original": "https://www.examedia.com.ar/portada/post/88459854",
@@ -17313,39 +17343,6 @@
    ],
    "visto": "2026-12-10T03:06-03:00",
    "url_original": "https://palpalainforma.com/consejo-de-la-magistratura-martin-menem-brugge-de-sensi-pacto-pro-provincias-unidas-biocombustibles-impugnacion/",
-   "revisada": true
-  },
-  {
-   "id": "203b6ddcc76b",
-   "titulo": "Sergio Massa asistirá a la entrega de las llaves de la Casa de Raúl Alfonsín",
-   "medio": "EL FUERTE DIARIO",
-   "medio_url": "https://elfuertediario.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDVRZ1o0UXZnVkp1SmRFbFdMbVR0N21ab3RJZkk2bk1MWXNLc3c2N2dER1VZZHVDeFJPOTNqNlZieUZRNHBwTUhrLUZmcjlkT1UtbnRWaVd5WUhqU0hiR2ZIa3NMRU56bktGbERTa3JIYklxdW9vNVg5NkdndGZhNjdjRXF5NkMxeEJ2Z2pEOE5NUDN5RGYxU2xnS0lHX2xmcHNwNmp6UXFkdUU?oc=5",
-   "fecha": "2026-12-10T01:13-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Sebastián Galmarini\"",
-    "\"Cecilia Moreau\"",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-10T03:05-03:00",
-   "url_original": "https://elfuertediario.com.ar/sergio-massa-asistira-a-la-entrega-de-las-llaves-de-la-casa-de-raul-alfonsin/",
-   "revisada": true
-  },
-  {
-   "id": "f89c667afb04",
-   "titulo": "A un mes de la visita de León XIV, convocan a «caminar juntos hacia una patria donde nadie sobre",
-   "medio": "Deuda Prometida",
-   "medio_url": "https://deudaprometida.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXAzTGxvMG44T2NTSXN3QXVucXdVY1Q0eHd0WW1sVUdtNllZS1RGdjVMZGxVRUMzUGxfS09ma21DblJVR0lBVUo2ZnNNTmF1cW84UWlxOFdTUU9JdGVLd0thU1pESmpCQURocEpSUk5HeDhyT0FINWpLc18zOUZlTVpNWEs1dG1vSmdlZXY4LXRpMGljRU5Qci1LWlQ3RmdGWVVITUYteU9Sejc4U3RST05CNUFBYXNFMnkwVlA5aw?oc=5",
-   "fecha": "2026-12-10T01:04-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-10T03:06-03:00",
-   "url_original": "https://deudaprometida.com/a-un-mes-de-la-visita-de-leon-xiv-convocan-a-caminar-juntos-hacia-una-patria-donde-nadie-sobre/",
    "revisada": true
   }
  ]
