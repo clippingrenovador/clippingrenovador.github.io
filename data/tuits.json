@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T22:58-03:00",
- "total": 105,
+ "generado": "2026-12-20T00:00-03:00",
+ "total": 104,
  "tuits": [
   {
    "id": "2134301992482935229",
@@ -8,6 +8,11 @@
    "visto": "2026-12-19T22:20-03:00",
    "url": "https://twitter.com/PaoltroniF/status/2134301992482935229",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
+     "nota_id": "b6c4dabfc95b"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
@@ -26,6 +31,11 @@
    "visto": "2026-12-19T19:50-03:00",
    "url": "https://twitter.com/juanabalmedina/status/2134345829339070684",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Abal Medina: «el Gobierno ‘embarra la cancha’ porque sabe que está jugando muy mal»",
+     "nota_id": "87c9e25843da"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Abal Medina: «el Gobierno ‘embarra la cancha’ porque sabe que está jugando muy mal»",
@@ -123,6 +133,11 @@
      "medio": "Letra P",
      "titulo": "Buenos Aires: peronismo a los codazos",
      "nota_id": "937dad81d490"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
+     "nota_id": "537e03213d8d"
     },
     {
      "medio": "El Intransigente",
@@ -2351,34 +2366,6 @@
      "medio": "NOVA Bonaerense",
      "titulo": "Se re picó: Kicillof acelera por la reelección de los intendentes y el kirchnerismo le pone frenos",
      "nota_id": "6f404e16e19c"
-    }
-   ]
-  },
-  {
-   "id": "2130798133089112358",
-   "usuario": "RubenEslaiman",
-   "visto": "2026-12-09T23:12-03:00",
-   "url": "https://twitter.com/RubenEslaiman/status/2130798133089112358",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Reelecciones indefinidas: el Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como \"prioridad\"",
-     "nota_id": "58c41c082b47"
-    },
-    {
-     "medio": "La Nota San Juan",
-     "titulo": "El Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como prioridad",
-     "nota_id": "03914beea096"
-    },
-    {
-     "medio": "La Nota San Juan",
-     "titulo": "El Senado bonaerense puso en estudio el proyecto y Axel Kicillof lo define como prioridad",
-     "nota_id": "03914beea096"
-    },
-    {
-     "medio": "NoticiaBAIRES",
-     "titulo": "Kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
-     "nota_id": "bd774c32d34b"
     }
    ]
   }
