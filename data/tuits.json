@@ -1,7 +1,111 @@
 {
- "generado": "2026-12-20T05:03-03:00",
- "total": 104,
+ "generado": "2026-12-20T11:41-03:00",
+ "total": 112,
  "tuits": [
+  {
+   "id": "2134635504134185042",
+   "usuario": "Zuban_Cordoba",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635504134185042",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
+     "nota_id": "80cb327589cd"
+    }
+   ]
+  },
+  {
+   "id": "2134635509297373493",
+   "usuario": "Zuban_Cordoba",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635509297373493",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
+     "nota_id": "80cb327589cd"
+    }
+   ]
+  },
+  {
+   "id": "2134635521431277779",
+   "usuario": "Zuban_Cordoba",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635521431277779",
+   "citado_en": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
+     "nota_id": "80cb327589cd"
+    }
+   ]
+  },
+  {
+   "id": "2128931457980940784",
+   "usuario": "MyFconsultora",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/MyFconsultora/status/2128931457980940784",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+     "nota_id": "18a957e6cf71"
+    }
+   ]
+  },
+  {
+   "id": "2133197563545493983",
+   "usuario": "tomastagle_",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/tomastagle_/status/2133197563545493983",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+     "nota_id": "18a957e6cf71"
+    }
+   ]
+  },
+  {
+   "id": "2133192171545104767",
+   "usuario": "cbuteler",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/cbuteler/status/2133192171545104767",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+     "nota_id": "18a957e6cf71"
+    }
+   ]
+  },
+  {
+   "id": "2132817596831375712",
+   "usuario": "actis_esteban",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/actis_esteban/status/2132817596831375712",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+     "nota_id": "18a957e6cf71"
+    }
+   ]
+  },
+  {
+   "id": "2133488992658022877",
+   "usuario": "clashreport",
+   "visto": "2026-12-20T11:41-03:00",
+   "url": "https://twitter.com/clashreport/status/2133488992658022877",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
+     "nota_id": "18a957e6cf71"
+    }
+   ]
+  },
   {
    "id": "2134301992482935229",
    "usuario": "PaoltroniF",
@@ -36,6 +140,11 @@
    "visto": "2026-12-19T19:50-03:00",
    "url": "https://twitter.com/juanabalmedina/status/2134345829339070684",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Abal Medina: «el Gobierno ‘embarra la cancha’ porque sabe que está jugando muy mal»",
+     "nota_id": "87c9e25843da"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Abal Medina: «el Gobierno ‘embarra la cancha’ porque sabe que está jugando muy mal»",
