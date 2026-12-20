@@ -1,0 +1,647 @@
+{
+ "id": "2026-12-20-14",
+ "generado": "2026-12-20T14:08-03:00",
+ "hora": "14",
+ "claves": [
+  {
+   "texto": "Según La Plata 1, Máximo Kirchner y Sergio Massa impulsan una reforma judicial que incomoda al gobernador Axel Kicillof.",
+   "fuentes": [
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-12-20/maximo-kirchner-y-massa-impulsan-una-reforma-judicial-que-incomoda-a-kicillof-127661/"
+    }
+   ]
+  },
+  {
+   "texto": "TN informó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva, en el marco de la discusión por la sucesión del gobernador. Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof.",
+   "fuentes": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/20/el-sucesor-con-el-que-suena-karina-milei-la-formula-que-busca-instalar-massa-y-el-dilema-de-kicillof-con-cfk-sin-tobillera/"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof"
+    }
+   ]
+  },
+  {
+   "texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según Junín Digital, el llamado apunta a construir listas propias.",
+   "fuentes": [
+    {
+     "medio": "Cuarto Político",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia"
+    },
+    {
+     "medio": "Junín Digital",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses"
+    }
+   ]
+  },
+  {
+   "texto": "Según InfoPlatense, en un eventual balotaje Axel Kicillof aventaja a Javier Milei por casi cinco puntos y mide mejor que Sergio Massa. Clarín informó sobre una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027.",
+   "fuentes": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/encuesta-balotaje-2027-kicillof-massa-milei-haime/"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "massa-maximo-reforma-judicial",
+   "titulo": "Máximo Kirchner y Massa, detrás de una reforma judicial, según La Plata 1",
+   "resumen": "La Plata 1 informó que Máximo Kirchner y Sergio Massa impulsan una reforma judicial que, según el medio, incomoda al gobernador Axel Kicillof.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Plata 1",
+     "titulo": "Máximo Kirchner y Massa impulsan una reforma judicial que incomoda a Kicillof",
+     "url": "https://www.laplata1.com/2026-12-20/maximo-kirchner-y-massa-impulsan-una-reforma-judicial-que-incomoda-a-kicillof-127661/",
+     "fecha": "2026-12-20T08:56-03:00",
+     "dominio": "laplata1.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "id": "cfk-sucesion-kicillof",
+   "titulo": "La sucesión de Kicillof y la fórmula que, según TN, busca instalar Massa",
+   "resumen": "TN publicó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva. Infobae analizó la \"nueva normalidad\" de Cristina Kirchner y los dos candidatos que se mencionan para reemplazar a Axel Kicillof; Impacto Castex informó que la carrera por sucederlo suma nuevos candidatos.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "El sucesor con el que sueña Karina Milei, la fórmula sorpresa que busca instalar Massa y el dilema de Kicillof con CFK sin tobillera",
+     "url": "https://tn.com.ar/politica/2026/12/20/el-sucesor-con-el-que-suena-karina-milei-la-formula-que-busca-instalar-massa-y-el-dilema-de-kicillof-con-cfk-sin-tobillera/",
+     "fecha": "2026-12-20T05:55-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "La nueva normalidad de CFK, los dos candidatos para reemplazar a Kicillof y las definiciones en el interior",
+     "url": "https://www.infobae.com/politica/2026/12/20/la-nueva-normalidad-de-cfk-los-dos-candidatos-para-reemplazar-a-kicillof-y-las-definiciones-en-el-interior/?outputType=amp-type",
+     "fecha": "2026-12-20T02:38-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "titulo": "La carrera por suceder a Kicillof suma nuevos candidatos",
+     "url": "https://impactocastex.com.ar/politica/22883/la-carrera-por-suceder-a-kicillof-suma-nuevos-candidatos",
+     "fecha": "2026-12-20T07:30-03:00",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-acelera-su-armado-electoral-para-2027-cristina-recupera-protagonismo-y-se-redefinen-las-candidaturas-en-las-provincias/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/opinion/un-tablero-electoral-en-movimiento/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/opinion/victorias-y-amenazas-de-milei-nid20122026/",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/columnistas/para-vencer-a-milei-a6DpE1F5pgEM",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
+   "id": "guerrera-fr-135-municipios",
+   "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
+   "resumen": "Según Cuarto Político, Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia; Junín Digital informó que el llamado es a construir listas propias. La Nueva Provincia informó que pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Chaves Digital cubrió su visita a Gonzales Chaves.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "Junín Digital",
+     "titulo": "Guerrera llamó al massismo a construir listas propias en los 135 municipios bonaerenses",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
+     "fecha": "2026-12-20T10:20-03:00",
+     "dominio": "junindigital.com"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
+     "fecha": "2026-12-19T15:34-03:00",
+     "dominio": "cuartopolitico.com"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "titulo": "Alexis Guerrera pidió \"unidad\" pero a la vez advirtió que con el peronismo solo \"no alcanza\"",
+     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
+     "fecha": "2026-12-19T16:46-03:00",
+     "dominio": "lanueva.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "encuestas-candidato-peronista",
+   "titulo": "Encuestas 2027: balotajes con Kicillof y Massa, y mediciones favorables al Gobierno",
+   "resumen": "InfoPlatense informó que, en un eventual balotaje, Axel Kicillof le saca casi cinco puntos a Javier Milei y mide mejor que Sergio Massa. Clarín publicó una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027; según Contexto Tucumán, otra medición proyecta que Milei podría ser reelecto sin balotaje. El Cronista publicó cuál es, según una encuesta, el principal rival de Milei.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Balotaje 2027: Kicillof le saca casi 5 puntos a Milei y mide mejor que Massa",
+     "url": "https://www.infoplatense.com.ar/encuesta-balotaje-2027-kicillof-massa-milei-haime/",
+     "fecha": "2026-12-20T06:51-03:00",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "La nueva encuesta que llegó al Gobierno: mejores números para Karina y pronóstico muy optimista para 2027",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
+     "fecha": "2026-12-20T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "El Cronista",
+     "titulo": "Ni Kicillof, ni CFK: cuál es el principal rival de Milei para las elecciones",
+     "url": "https://www.cronista.com/economia-politica/ni-kicillof-ni-cfk-cual-es-el-principal-rival-de-milei-para-las-elecciones/",
+     "fecha": "2026-12-20T08:54-03:00",
+     "dominio": "cronista.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/431894/una-encuesta-proyecta-que-milei-podria-lograr-la-reeleccion-sin-necesidad-de-un-balotaje-y-genera-entusiasmo-en-el-gobierno.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22882/encuesta-karina-milei-mejora-y-javier-milei-lidera-para-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88459573",
+     "dominio": "examedia.com.ar"
+    },
+    {
+     "medio": "PalpaláInforma",
+     "url": "https://palpalainforma.com/encuesta-nacional-2027-milei-cae-a-su-piso-historico-de-aprobacion-y-pierde-un-eventual-balotaje-contra-kicillof-y-massa/",
+     "dominio": "palpalainforma.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/22831/milei-kicillof-y-massa-que-muestra-la-encuesta-para-2027",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T14:08-03:00"
+  },
+  {
+   "id": "interna-pj-cristina-kicillof",
+   "titulo": "Sin PASO, se acelera la negociación entre Cristina Kirchner y Kicillof",
+   "resumen": "Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof. TN informó que Cristina Kirchner mantiene las trabas a la candidatura de Kicillof y negocia las reelecciones indefinidas de los intendentes; HolaSalta informó que ambos postergan el debate por la reelección de intendentes.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "iProfesional",
+     "titulo": "El fin de las PASO acelera negociación entre Cristina y Axel Kicillof",
+     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof",
+     "fecha": "2026-12-20T07:48-03:00",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "Ya sin tobillera, Cristina Kirchner mantiene las trabas a la candidatura de Kicillof y negocia las reelecciones indefinidas de los intendentes",
+     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/",
+     "fecha": "2026-12-19T15:35-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "TN",
+     "titulo": "El fallo que benefició a Cristina Kirchner reconfigura la interna peronista: el kirchnerismo busca recuperar centralidad y Kicillof evita confrontar",
+     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
+     "fecha": "2026-12-19T17:35-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/interna-peronista-cristina-kirchner-y-kicillof-postergan-el-debate-por-la-reeleccion-de-intendentes/",
+     "dominio": "holasalta.com"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "encuestas-provincia-ba",
+   "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza",
+   "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense, el peronismo le saca 13 puntos a La Libertad Avanza, aunque Diego Santilli gana en todos los escenarios con nombres.",
+   "tono": "mixto",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
+     "url": "https://www.latecla.info/172019-kicillof-cierra-2026-con-50-de-aprobacion-y-el-peronismo-lidera-en-la-provincia",
+     "fecha": "2026-12-20T11:14-03:00",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "El peronismo le saca 13 puntos a La Libertad Avanza en la Provincia, pero Santilli gana en todos los escenarios con nombres",
+     "url": "https://www.infoplatense.com.ar/el-peronismo-le-saca-13-puntos-a-la-libertad-avanza-en-la-provincia-pero-santilli-gana-en-todos-los-escenarios-con-nombres/",
+     "fecha": "2026-12-20T11:37-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "id": "presupuesto-bonaerense",
+   "titulo": "Legislatura bonaerense: el Presupuesto 2027 ya es ley",
+   "resumen": "La Tecla repasó la semana política bonaerense: Kicillof consiguió el Presupuesto, pero deberá cumplir promesas con los intendentes. Deuda Prometida informó que la Legislatura convirtió en ley el Presupuesto y la Ley Impositiva 2027; según La Noticia 1, se postergó el pedido de endeudamiento. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Juan Andreotti",
+    "Rubén Eslaiman"
+   ],
+   "principales": [
+    {
+     "medio": "La Tecla",
+     "titulo": "Semana política bonaerense: Kicillof consiguió el Presupuesto, pero deberá cumplir promesas con los intendentes",
+     "url": "https://www.latecla.info/172013-semana-politica-bonaerense-kicillof-consiguio-el-presupuesto-pero-debera-cumplir-promesas-con-los-intendentes",
+     "fecha": "2026-12-20T09:42-03:00",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "Deuda Prometida",
+     "titulo": "La legislatura bonaerense convirtió en ley el Presupuesto y la Impositiva 2027",
+     "url": "https://deudaprometida.com/la-legislatura-bonaerense-convirtio-en-ley-el-presupuesto-y-la-impositiva-2027/",
+     "fecha": "2026-12-19T18:45-03:00",
+     "dominio": "deudaprometida.com"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Legislatura: Pese a la aprobación del Presupuesto y la Impositiva, se postergó el pedido de endeudamiento de Kicillof",
+     "url": "https://www.lanoticia1.com/noticia/legislatura-pese-a-la-aprobacion-del-presupuesto-y-la-impositiva-se-postergo-el-pedido-de-endeudamiento",
+     "fecha": "2026-12-18T14:45-03:00",
+     "dominio": "lanoticia1.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia Web",
+     "url": "https://www.lanoticiaweb.com.ar/un-diputado-de-lla-defendio-a-andreotti-durante-el-debate-por-el-presupuesto-bonaerense-y-eslaiman-lo-aplaudio/",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/modo-fontevecchia/presidente-de-diputados-bonaerense-explica-por-que-a-kicillof-le-aprobaron-el-presupuesto-pero-no-el-endeudamiento-aNrRR7s0yxlT",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T05:34-03:00"
+  },
+  {
+   "id": "mercedesya-gestion-massa",
+   "titulo": "Cobertura crítica: MercedesYA recordó el final de la gestión económica de Massa",
+   "resumen": "MercedesYA publicó una nota que, a tres años de los últimos días de Sergio Massa al frente del Ministerio de Economía, sostiene que entonces hasta el pan dulce se vendía en rodajas.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "MercedesYA",
+     "titulo": "Hace tres años, en los últimos días de Massa, hasta el pan dulce se vendía en rodajas",
+     "url": "https://mercedesya.com/noticias/hace-tres-anos-en-los-ultimos-dias-de-massa-hasta-el-pan-dulce-se-vendia-en-rodajas-uxtcnrn",
+     "fecha": "2026-12-20T09:59-03:00",
+     "dominio": "mercedesya.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "id": "massa-misiones-passalacqua",
+   "titulo": "Misiones: Massa respaldó a Passalacqua, que llamó a elecciones para el 4 de abril",
+   "resumen": "Norte Misionero informó que Sergio Massa visitó Misiones y marcó su respaldo al gobernador Hugo Passalacqua, de quien dijo que \"quiere gobernar\". Según Letra P, Passalacqua anunció que la provincia elegirá gobernador el 4 de abril; Noticias Urbanas señaló que así se despega del calendario nacional.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Norte Misionero",
+     "titulo": "Sergio Massa visitó Misiones y marcó un fuerte respaldo a Passalacqua: \"lo que hay es un gobernador que quiere gobernar\"",
+     "url": "https://nortemisionero.com.ar/actualidad/sergio-massa-visito-misiones-y-marco-un-fuerte-respaldo-a-passalacqua-lo-que-hay-es-un-gobernador-que-quiere-gobernar/",
+     "fecha": "2026-12-19T20:54-03:00",
+     "dominio": "nortemisionero.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
+     "url": "https://www.letrap.com.ar/politica/hugo-passalacqua-anuncio-que-misiones-elegira-gobernador-el-4-abril-n5429131",
+     "fecha": "2026-12-18T16:21-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/misiones-mueve-el-tablero-electoral-votara-en-abril-y-se-despega-de-nacion",
+     "dominio": "noticiasurbanas.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
+   "id": "tolosa-paz-gobernacion",
+   "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora",
+   "resumen": "El Fuerte Diario y La Letra Chica informaron que Victoria Tolosa Paz lanzó en Chascomús su candidatura a la gobernación bonaerense. Infocielo informó que la presentó el Peronismo Federal; según NewsDigitales, desafía el armado de Kicillof.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "EL FUERTE DIARIO",
+     "titulo": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora",
+     "url": "https://elfuertediario.com.ar/victoria-tolosa-paz-lanzo-en-chascomus-su-candidatura-a-gobernadora/",
+     "fecha": "2026-12-20T01:50-03:00",
+     "dominio": "elfuertediario.com.ar"
+    },
+    {
+     "medio": "La Letra Chica",
+     "titulo": "Victoria Tolosa Paz inició en Chascomús su campaña a gobernadora bonaerense",
+     "url": "https://laletrachica.com.ar/nota/27183/victoria-tolosa-paz-inicio-en-chascomus-su-campana-a-gobernadora-bonaerense/",
+     "fecha": "2026-12-19T12:37-03:00",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "El Peronismo Federal presentó a Tolosa Paz como candidata a la Gobernación",
+     "url": "https://www.infocielo.com/la-plata/politica-la-plata/el-peronismo-federal-presento-a-tolosa-paz-como-candidata-a-la-gobernacion",
+     "fecha": "2026-12-19T10:56-03:00",
+     "dominio": "infocielo.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/352906-tolosa-paz-mueve-sus-fichas-para-2027-y-desafia-el-armado-de-kicillof-en-buenos-aires/",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlM4STU4Rm1fb3NqWmlaV3NvUWVnYnpfaExTR2hXdXFEXzdPcTVFQ21abWhiVUpaSl96ZFJsUmt4VkNJS1cwSzNySzBhLVNibDhoNWNjZERvZjM3Vnk1WVRwcTRabzhEWVJLdmFuLUx5Z2hSTDFtVFRGY2JXMFp3aDhGS3ZiT1Z6cEo5WW1oVmtYX1c5SS1ka2MwOVZvckdOTWs0MUsyUkVlNXlfSTV5MXp4WDdiNVdtaXh4V1JGUU00WE9TeGFfbzFFdlUyWF9OcXl3Z1ln0gHbAUFVX3lxTE9nOEZ3UWFud3VmNk0xeVhYb1pYem1STXlFZEtHZExyN1JCYk9zcmJzdkpXUGhvam0xeUNDT3lGMzhRM082dl8xRjM5NnVLek42WXUwWWx1TUJwUmVCRkxQTndCLUdiLUhETU9yY3VMeWt5bFBJbk44ODRyQWlLZy1SS1oyeTBZU0RCajVBZzZJRlVfQ2pGUW82QVhURS01S2NHazhIVlluOWlVLUNBanloSWtBOWdfZEVZeDYwQVduVEZ4UFl0RWc0QnVaeFBIZmVFak51U3hzZER4cw?oc=5",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Plata 1",
+     "url": "https://www.laplata1.com/2026-12-18/victoria-tolosa-paz-se-lanza-a-la-carrera-por-la-gobernacion-bonaerense-de-la-mano-del-peronismo-federal-127649/",
+     "dominio": "laplata1.com"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/victoria-tolosa-paz-va-por-la-gobernacion-bonaerense--arranca-en-chascomus_a6b254edf1aa56c5981efa5de",
+     "dominio": "bardeo.news"
+    },
+    {
+     "medio": "Noticias Urbanas",
+     "url": "https://www.noticiasurbanas.com.ar/tolosa-paz-se-pone-en-modo-campana-y-recorrera-la-pba",
+     "dominio": "noticiasurbanas.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-19T05:34-03:00"
+  },
+  {
+   "id": "massa-soria-rio-negro",
+   "titulo": "Río Negro: Soria profundizó la interna del PJ y Pesatti no descarta un armado con Massa",
+   "resumen": "El senador Martín Soria criticó a dirigentes del PJ rionegrino y los acusó de buscar cargos antes que la unidad, según Diario Neuquino y Diario Río Negro; este último informó luego que el sector de Doñate le respondió. El vicegobernador Pedro Pesatti no descartó un armado con Sergio Massa y Soria, según Bariloche2000.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Crisis en el peronismo de Río Negro, el sector de Doñate respondió al senador Soria",
+     "url": "https://www.rionegro.com.ar/politica/crisis-en-el-peronismo-de-rio-negro-el-sector-de-donate-respondio-al-senador-soria-4842486/",
+     "fecha": "2026-12-19T18:13-03:00",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "Martín Soria profundizó la interna del PJ rionegrino y acusó a dirigentes de buscar cargos antes que la unidad",
+     "url": "https://diarioneuquino.com.ar/martin-soria-profundizo-la-interna-del-pj-rionegrino-y-acuso-a-dirigentes-de-buscar-cargos-antes-que-la-unidad/",
+     "fecha": "2026-12-18T21:35-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Bariloche2000",
+     "titulo": "Pesatti habló de una posible candidatura y no descartó un armado con Massa y Martín Soria",
+     "url": "https://www.bariloche2000.com/politica/pesatti-hablo-de-una-posible-candidatura-y-no-descarto-un-armado-con-massa-y-martin-soria-20261218-0014.html",
+     "fecha": "2026-12-18T15:44-03:00",
+     "dominio": "bariloche2000.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/crisis-en-el-peronismo-rionegrino-hablo-martin-soria-critico-a-los-dirigentes-del-pj-que-no-saben-que-inventar-para-rascar-un-cargo-4841909/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Bache3000",
+     "url": "https://baribache3000.com.ar/nota/7412/con-apuntes-para-reconstruir-el-camino-pesatti-hace-escala-en-bariloche-rumbo-a-2027/",
+     "dominio": "baribache3000.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-19T22:08-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-17T05:33-03:00"
+  },
+  {
+   "id": "escuela-oficios-berisso",
+   "titulo": "Berisso: certificados de la Escuela de Oficios del Frente Renovador",
+   "resumen": "El Mundo de Berisso informó sobre una nueva entrega de certificados de la Escuela de Oficios del Frente Renovador, tras la entrega de diplomas de días anteriores.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "elmundodeberisso",
+     "titulo": "Entrega de certificados de la Escuela de Oficios del Frente Renovador",
+     "url": "https://elmundodeberisso.com.ar/2026/12/19/entrega-de-certificados-de-la-escuela-de-oficios-del-frente-renovador/",
+     "fecha": "2026-12-19T13:47-03:00",
+     "dominio": "elmundodeberisso.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "elmundodeberisso",
+     "url": "https://elmundodeberisso.com.ar/2026/12/18/entrega-de-diplomas-en-escuela-de-oficios-del-frente-renovador/",
+     "dominio": "elmundodeberisso.com.ar"
+    }
+   ],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-19T22:08-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-19T22:08-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635521431277779",
+   "autor": "@Zuban_Cordoba",
+   "nota": "Zuban Córdoba, tercera publicación citada por La Tecla sobre la medición bonaerense.",
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635509297373493",
+   "autor": "@Zuban_Cordoba",
+   "nota": "Zuban Córdoba, también citada por La Tecla en la misma nota.",
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/Zuban_Cordoba/status/2134635504134185042",
+   "autor": "@Zuban_Cordoba",
+   "nota": "Zuban Córdoba, citada por La Tecla en su nota sobre la aprobación de Kicillof.",
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/juanabalmedina/status/2134345829339070684",
+   "autor": "@juanabalmedina",
+   "nota": "Juan Manuel Abal Medina, citado por El Intransigente.",
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/passalacquaok/status/2133973265064317011",
+   "autor": "@passalacquaok",
+   "nota": "El gobernador de Misiones, citado por Letra P sobre la fecha de elecciones.",
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/Letra_P/status/2133593059183284230",
+   "autor": "@Letra_P",
+   "nota": "Letra P, sobre la fractura de Unión por la Patria en dos votaciones.",
+   "vigente_desde": "2026-12-20T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "UP4EufSWfKg",
+   "titulo": "\"El peronismo va a salir más unido y fortalecido\" Cecilia Moreau a Pablo Duggan",
+   "canal": "Radio10",
+   "fecha_txt": "hace 5 min",
+   "duracion": "8:16",
+   "url": "https://www.youtube.com/watch?v=UP4EufSWfKg",
+   "vigente_desde": "2026-12-20T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-20T05:33-03:00"
+  },
+  {
+   "youtube": "U_lfMBx6sgI",
+   "titulo": "Reportaje a Diego Giuliano",
+   "canal": "Producciones Consultora Guemes ",
+   "fecha_txt": "hace 56 min",
+   "duracion": "12:54",
+   "url": "https://www.youtube.com/watch?v=U_lfMBx6sgI",
+   "vigente_desde": "2026-12-19T22:08-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "youtube": "22WMbOuKKok",
+   "titulo": "Candelaria de la Sota: \"Sergio Massa tiene ganas y está listo\" | Poker de Damas",
+   "canal": "Del Plata AM 1030",
+   "fecha_txt": "hace 39 min",
+   "duracion": "32:23",
+   "url": "https://www.youtube.com/watch?v=22WMbOuKKok",
+   "vigente_desde": "2026-12-19T22:08-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-19T22:08-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 46,
+  "medios": 34,
+  "temas": 12
+ }
+}

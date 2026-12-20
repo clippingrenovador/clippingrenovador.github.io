@@ -1,19 +1,44 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {"texto": "Norte Misionero informó que Sergio Massa visitó Misiones y respaldó al gobernador Hugo Passalacqua, de quien destacó que \"quiere gobernar\". Passalacqua anunció que la provincia elegirá gobernador el 4 de abril.", "fuentes": ["1e479148867b", "e79ca6041fd2"]},
-    {"texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según La Nueva Provincia, pidió unidad y advirtió que con el peronismo solo \"no alcanza\".", "fuentes": ["a5be2dae9b11", "ab6b1570c3b3"]},
-    {"texto": "Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora bonaerense con el respaldo del Peronismo Federal.", "fuentes": ["ecb38a745fd3", "81b6ebbfa4fc"]},
-    {"texto": "Infobae analizó la situación de Cristina Kirchner y los dos candidatos que se mencionan para suceder al gobernador Axel Kicillof.", "fuentes": ["391fb0b9ffa0"]}
+    {"texto": "Según La Plata 1, Máximo Kirchner y Sergio Massa impulsan una reforma judicial que incomoda al gobernador Axel Kicillof.", "fuentes": ["48921eb21507"]},
+    {"texto": "TN informó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva, en el marco de la discusión por la sucesión del gobernador. Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof.", "fuentes": ["32712efa59ea", "148d887874e3"]},
+    {"texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según Junín Digital, el llamado apunta a construir listas propias.", "fuentes": ["a5be2dae9b11", "f6561a80700b"]},
+    {"texto": "Según InfoPlatense, en un eventual balotaje Axel Kicillof aventaja a Javier Milei por casi cinco puntos y mide mejor que Sergio Massa. Clarín informó sobre una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027.", "fuentes": ["ae9efc4516f8", "b4ed5fabbb1b"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-misiones-passalacqua", "titulo": "Misiones: Massa respaldó a Passalacqua, que llamó a elecciones para el 4 de abril", "resumen": "Norte Misionero informó que Sergio Massa visitó Misiones y marcó su respaldo al gobernador Hugo Passalacqua, de quien dijo que \"quiere gobernar\". Según Letra P, Passalacqua anunció que la provincia elegirá gobernador el 4 de abril; Noticias Urbanas señaló que así se despega del calendario nacional.", "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["1e479148867b", "e79ca6041fd2"], "otras": ["fc0600039d6e"]},
-    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Fuerte Diario y La Letra Chica informaron que Victoria Tolosa Paz lanzó en Chascomús su candidatura a la gobernación bonaerense. Infocielo informó que la presentó el Peronismo Federal; según NewsDigitales, desafía el armado de Kicillof.", "tono": "neutro", "dirigentes": [], "principales": ["ecb38a745fd3", "84d19998f5c8", "81b6ebbfa4fc"], "otras": ["6202a5eaad58", "520d4a2a772b", "41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
-    {"id": "cfk-sucesion-kicillof", "titulo": "Cristina Kirchner y la sucesión de Kicillof, en las columnas del fin de semana", "resumen": "Infobae analizó la \"nueva normalidad\" de Cristina Kirchner, los dos candidatos que se mencionan para reemplazar a Axel Kicillof y las definiciones en el interior. Diario Río Negro y La Nación publicaron columnas sobre el tablero electoral rumbo a 2027 que mencionan a Sergio Massa.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["391fb0b9ffa0", "b353f409b239"], "otras": ["d78726f522c2", "1b578d6a7e0f"]}
+    {"id": "massa-maximo-reforma-judicial", "titulo": "Máximo Kirchner y Massa, detrás de una reforma judicial, según La Plata 1",
+     "resumen": "La Plata 1 informó que Máximo Kirchner y Sergio Massa impulsan una reforma judicial que, según el medio, incomoda al gobernador Axel Kicillof.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["48921eb21507"], "otras": []},
+    {"id": "cfk-sucesion-kicillof", "titulo": "La sucesión de Kicillof y la fórmula que, según TN, busca instalar Massa",
+     "resumen": "TN publicó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva. Infobae analizó la \"nueva normalidad\" de Cristina Kirchner y los dos candidatos que se mencionan para reemplazar a Axel Kicillof; Impacto Castex informó que la carrera por sucederlo suma nuevos candidatos.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["32712efa59ea", "391fb0b9ffa0", "251434310039"], "otras": ["a81a3e5f9cb8", "b353f409b239", "d78726f522c2", "1b578d6a7e0f"]},
+    {"id": "guerrera-fr-135-municipios", "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
+     "resumen": "Según Cuarto Político, Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia; Junín Digital informó que el llamado es a construir listas propias. La Nueva Provincia informó que pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Chaves Digital cubrió su visita a Gonzales Chaves.",
+     "tono": "positivo", "dirigentes": ["Alexis Guerrera"], "principales": ["f6561a80700b", "a5be2dae9b11", "ab6b1570c3b3"], "otras": ["9efa7ca75059"]},
+    {"id": "encuestas-candidato-peronista", "titulo": "Encuestas 2027: balotajes con Kicillof y Massa, y mediciones favorables al Gobierno",
+     "resumen": "InfoPlatense informó que, en un eventual balotaje, Axel Kicillof le saca casi cinco puntos a Javier Milei y mide mejor que Sergio Massa. Clarín publicó una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027; según Contexto Tucumán, otra medición proyecta que Milei podría ser reelecto sin balotaje. El Cronista publicó cuál es, según una encuesta, el principal rival de Milei.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["ae9efc4516f8", "b4ed5fabbb1b", "6dcc4e4a11de"], "otras": ["cccf857fc108", "2334454c543c", "e87b2b572269", "859f91bb2c53", "678a130e3792"]},
+    {"id": "interna-pj-cristina-kicillof", "titulo": "Sin PASO, se acelera la negociación entre Cristina Kirchner y Kicillof",
+     "resumen": "Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof. TN informó que Cristina Kirchner mantiene las trabas a la candidatura de Kicillof y negocia las reelecciones indefinidas de los intendentes; HolaSalta informó que ambos postergan el debate por la reelección de intendentes.",
+     "tono": "neutro", "dirigentes": [], "principales": ["148d887874e3", "1ea773bbaaa8", "01405a48aff7"], "otras": ["40697d69e3ec"]},
+    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza",
+     "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense, el peronismo le saca 13 puntos a La Libertad Avanza, aunque Diego Santilli gana en todos los escenarios con nombres.",
+     "tono": "mixto", "dirigentes": [], "principales": ["80cb327589cd", "b240b68dde68"], "otras": []},
+    {"id": "presupuesto-bonaerense", "titulo": "Legislatura bonaerense: el Presupuesto 2027 ya es ley",
+     "resumen": "La Tecla repasó la semana política bonaerense: Kicillof consiguió el Presupuesto, pero deberá cumplir promesas con los intendentes. Deuda Prometida informó que la Legislatura convirtió en ley el Presupuesto y la Ley Impositiva 2027; según La Noticia 1, se postergó el pedido de endeudamiento. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
+     "tono": "neutro", "dirigentes": ["Juan Andreotti", "Rubén Eslaiman"], "principales": ["681d8588a66c", "548d3b0e523d", "2e8bf9f46566"], "otras": ["9a8d84a698af", "743590a9c0a9"]},
+    {"id": "mercedesya-gestion-massa", "titulo": "Cobertura crítica: MercedesYA recordó el final de la gestión económica de Massa",
+     "resumen": "MercedesYA publicó una nota que, a tres años de los últimos días de Sergio Massa al frente del Ministerio de Economía, sostiene que entonces hasta el pan dulce se vendía en rodajas.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"], "principales": ["963f4c0722b5"], "otras": []}
   ],
   "redes": [
-    {"url": "https://twitter.com/passalacquaok/status/2133973265064317011", "autor": "@passalacquaok", "nota": "El gobernador de Misiones, citado por Letra P sobre la fecha de elecciones."}
+    {"tuit_id": "2134635504134185042", "nota": "Zuban Córdoba, citada por La Tecla en su nota sobre la aprobación de Kicillof."},
+    {"tuit_id": "2134635509297373493", "nota": "Zuban Córdoba, también citada por La Tecla en la misma nota."},
+    {"tuit_id": "2134635521431277779", "nota": "Zuban Córdoba, tercera publicación citada por La Tecla sobre la medición bonaerense."},
+    {"tuit_id": "2134345829339070684", "nota": "Juan Manuel Abal Medina, citado por El Intransigente."},
+    {"tuit_id": "2133593059183284230", "nota": "Letra P, sobre la fractura de Unión por la Patria en dos votaciones."}
   ],
-  "entrevistas": [{"video_id": "UP4EufSWfKg"}]
+  "entrevistas": []
 }
