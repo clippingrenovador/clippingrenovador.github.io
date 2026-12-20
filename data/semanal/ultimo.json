@@ -1,6 +1,6 @@
 {
  "id": "2026-12-20",
- "generado": "2026-12-20T15:38-03:00",
+ "generado": "2026-12-20T20:39-03:00",
  "titulo_semana": "Semana del 13 al 20 de diciembre",
  "rango_dias": "13–20",
  "rango_mes": "dic",
@@ -91,7 +91,7 @@
   {
    "id": "semanal-paso-diputados",
    "titulo": "Diputados aprobó la suspensión de las PASO: la posición de los legisladores del FR",
-   "resumen": "La Cámara de Diputados aprobó la reforma electoral que suspende las primarias de 2027 y establece Ficha Limpia para los candidatos. Cecilia Moreau anticipó que el peronismo competirá unido y organizado; Diego Giuliano sostuvo que se les devolvió el poder «a los que tienen la lapicera», y Sebastián Galmarini acusó al Gobierno de «hacer trampa». Moreau le pidió a Agustín Tita que deje el bloque luego de que votara a favor de la suspensión; según La Licuadora, fue el único diputado de Unión por la Patria que lo hizo. Además, según Parlamentario, el diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO.",
+   "resumen": "La Cámara de Diputados aprobó la reforma electoral que suspende las primarias de 2027 y establece Ficha Limpia para los candidatos. Cecilia Moreau anticipó que el peronismo competirá unido y organizado; Diego Giuliano sostuvo que se les devolvió el poder «a los que tienen la lapicera», y Sebastián Galmarini acusó al Gobierno de «hacer trampa». En Radio Brisas, Moreau cuestionó a los legisladores peronistas que votaron la suspensión y sostuvo que «van a terminar siendo las víctimas de la lapicera de Karina Milei», según Infobrisas. También le pidió a Agustín Tita que deje el bloque luego de que votara a favor de la suspensión; según La Licuadora, fue el único diputado de Unión por la Patria que lo hizo. Además, según Parlamentario, el diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO.",
    "tono": "mixto",
    "dirigentes": [
     "Cecilia Moreau",
@@ -123,6 +123,11 @@
     }
    ],
    "otras": [
+    {
+     "medio": "Infobrisas",
+     "url": "https://www.infobrisas.com/noticias/2026/12/20/118807-moreau-los-que-votaron-la-suspension-de-las-paso-van-a-ser-las-victimas-de-la-lapicera-de-karina-milei",
+     "dominio": "infobrisas.com"
+    },
     {
      "medio": "Diario El Día de La Plata",
      "url": "https://www.eldia.com/politica-y-economia/sin-paso-galmarini-acuso-al-gobierno-de-hacer-trampa-politica-y-economia_1797549272",
@@ -169,7 +174,7 @@
      "dominio": "elargentino.com.ar"
     }
    ],
-   "cantidad_notas": 12
+   "cantidad_notas": 13
   },
   {
    "id": "semanal-lula-asuncion",
@@ -757,7 +762,7 @@
   {
    "id": "semanal-michel",
    "titulo": "Guillermo Michel: trigo, Mercosur, AySA y biocombustibles",
-   "resumen": "La Nación informó un intercambio entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel cuestionó la política exterior de Javier Milei y advirtió sobre las consecuencias del acuerdo comercial entre Brasil y Canadá para el Mercosur; además, sostuvo que el precio de la venta de AySA «no resiste ningún análisis técnico». En el debate sobre biocombustibles, cuestionó al oficialismo y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital.",
+   "resumen": "La Nación informó un intercambio entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel cuestionó la política exterior de Javier Milei y advirtió sobre las consecuencias del acuerdo comercial entre Brasil y Canadá para el Mercosur; además, sostuvo que el precio de la venta de AySA «no resiste ningún análisis técnico». En el debate sobre biocombustibles, cuestionó al oficialismo y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital. Tras la sanción de la ley, cuestionó la reducción del cupo reservado a las pymes de biodiésel y difundió una nota de la Bolsa de Cereales de Entre Ríos sobre las plantas de Nogoyá y Aldea María Luisa, según Entremedios.",
    "tono": "positivo",
    "dirigentes": [
     "Guillermo Michel"
@@ -787,6 +792,11 @@
    ],
    "otras": [
     {
+     "medio": "entremediosweb.com",
+     "url": "https://entremediosweb.com/michel-cuestiono-la-reduccion-del-cupo-para-pymes-de-biodiesel-tras-la-sancion-de-la-ley/",
+     "dominio": "entremediosweb.com"
+    },
+    {
      "medio": "El Intransigente",
      "url": "https://elintransigente.com/2026/12/14/guillermo-michel-cuestiono-pablo-quirno-mercosur-trigo-canadiense/",
      "dominio": "elintransigente.com"
@@ -812,7 +822,7 @@
      "dominio": "prensamercosur.org"
     }
    ],
-   "cantidad_notas": 8
+   "cantidad_notas": 9
   }
  ],
  "redes": [
@@ -916,8 +926,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 814,
-  "medios": 306,
+  "notas_analizadas": 831,
+  "medios": 309,
   "temas": 10
  }
 }
