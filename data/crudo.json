@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T02:00-03:00",
- "total": 1193,
+ "generado": "2026-12-20T02:54-03:00",
+ "total": 1192,
  "nuevas_ultima_corrida": 17,
  "errores": [],
  "notas": [
@@ -31,6 +31,20 @@
    ],
    "visto": "2026-12-20T01:57-03:00",
    "url_original": "https://www.perfil.com/columnistas/para-vencer-a-milei-a6DpE1F5pgEM",
+   "revisada": true
+  },
+  {
+   "id": "3e1ecc7de7bb",
+   "titulo": "Pablo Touzon: “La economía es el contrincante político de Milei en 2027”",
+   "medio": "La Gaceta",
+   "medio_url": "https://www.lagaceta.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUJwWE5zc3VGeWk4SE9EU3Z6NWhtRGk3T3hlYWx6dmtPVzRJaUZsSFJhLUxYcjJMTlo3YkhjaUwzNkstRXpXdEM3U0g1bGRseTJOOVRlMkJibk1DdmdhY0RSM25rVk95VHhnaGcyVkFCUjIwOHEtSFpteVdOU3JrdEJGc1Y5TjUxcDI0aEZ3M2hGeHRGQ0ZhcEM2a2UtTEJhVkQ5ZEZhdm5uVmtONUE?oc=5",
+   "fecha": "2026-12-20T00:43-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-20T02:53-03:00",
+   "url_original": "https://www.lagaceta.com.ar/nota/1167774/economia/pablo-touzon-economia-contrincante-politico-milei-2027.html",
    "revisada": true
   },
   {
@@ -129,6 +143,20 @@
    ],
    "visto": "2026-12-19T18:50-03:00",
    "url_original": "https://deudaprometida.com/la-legislatura-bonaerense-convirtio-en-ley-el-presupuesto-y-la-impositiva-2027/",
+   "revisada": true
+  },
+  {
+   "id": "ef18382eb328",
+   "titulo": "Rotary Club Chascomús cerró el año con reconocimientos a instituciones educativas y referentes de la cultura local",
+   "medio": "El Cronista | Chascomús",
+   "medio_url": "https://www.elcronista.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFFVXzZLUHl0bTN5R3Jzckk2S1NSWkc4NXA2OFdNRGxFUjJOMHZOWGV6VUd4cmhuMm1Xb0k3enBvMmdTMDBiVXA4Y3dEblo1bjRjR2FtcE5uWFRGU2JvLXFNSW5RUUF1M050VUMzLTQ4UWFSUTVRTEd4VERJckdQa1c5TVRUVWRpYlVaYXd4NHhwZ2RBem96UW1Ib0dNVUxxZ2tncVVEXzVuUzFXc0lXaXRIOFFIQk1DSVF3ZW03b1JuSENFY1BjVnhwYWNnVzVjay00VGh2aw?oc=5",
+   "fecha": "2026-12-19T18:33-03:00",
+   "busquedas": [
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-20T02:53-03:00",
+   "url_original": "https://www.elcronista.ar/rotary-club-chascomus-cerro-el-ano-con-reconocimientos-a-instituciones-educativas-y-referentes-de-la-cultura-local",
    "revisada": true
   },
   {
@@ -295,7 +323,8 @@
    "fecha": "2026-12-19T15:54-03:00",
    "busquedas": [
     "\"Frente Renovador\"",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
    ],
    "visto": "2026-12-19T23:59-03:00",
    "url_original": "https://www.examedia.com.ar/portada/post/88459854",
@@ -17302,47 +17331,6 @@
    ],
    "visto": "2026-12-10T17:45-03:00",
    "url_original": "https://lanotasj.com.ar/el-senado-bonaerense-puso-en-estudio-el-proyecto-y-axel-kicillof-lo-define-como-prioridad/",
-   "revisada": true
-  },
-  {
-   "id": "bdec3a5da358",
-   "titulo": "Es el acto en la Casa de Raúl Alfonsín - Infobae: “Un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo”",
-   "medio": "EL FUERTE DIARIO",
-   "medio_url": "https://elfuertediario.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMmxlQXUxMzdiVHVRMkRud0trV3VrLTRzU1dxU2xheDA4ZHJadFZLYkVYXzd4eWpKbTVKV1dqZllocnh2SkdLUjdaRHNJSXlLV05vRzBsVml4MUM1Z3NnVXJERTh6WUVZaE9MU3pHMkUyMXhnai1Odlo4ZXExUkxoYUVRYUl6RXdTZllBZkZ2Y2NkRUloWUozRWJrRlEycUktaGlkcDRZSFk1M3NzSVFsQy1Ia3F0RldhaGRHQU5DMjBtejRmNUNLMXlULVBpM3pXMy11UktDMmdmb2ZqWlduTzhvZ1diLTJ4TUZQRG1qTWZiTk9VLVlEUjZsNVNIQ1ptMlRvRTBnUngwZ1Fm?oc=5",
-   "fecha": "2026-12-10T02:21-03:00",
-   "busquedas": [
-    "\"Sebastián Galmarini\""
-   ],
-   "visto": "2026-12-11T02:00-03:00",
-   "revisada": true
-  },
-  {
-   "id": "afc9f22fe028",
-   "titulo": "Mariel Fernández: “Quiero ser candidata a gobernadora porque hacen falta caras nuevas y sé cómo hacerlo”",
-   "medio": "Infobae",
-   "medio_url": "https://www.infobae.com",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcDVYdmg5UVBKNHJISk4tWHRaS0lEZGFyQ1dXbU1kTDlGUFRqYWNlYVA5WG11TWpXMW1mWEhEZThXZG9PTEtIOU05RkFybGdXcHJCcVVWVGxpWTlrVkxkWUlkMHdiUnIxLWtYU1JXdEZlcE9makJLZkFnU3lZQzA0ZG9TRWlkU1lxMU8zeTRUbkF4NFF5bWFDeGE3SGJYYWFjaDBHb3dIZDdDVncyNkctbFpsOFB3eHJGaExYUWRNV005dnlKaUNaMzBWNENFbFlxbVB5UG1QRnJwSncwQzZB0gH6AUFVX3lxTE9wV0dTUXRORlJJcnA2YmxjWVZQckJsZHRqVkxzSTVyYi1VZWNvajlEYzhKMEd0SngtY3ljWHlMTDdDRThoaXUtMXlCZWpxV2lIbE1VTGJDRTQ2TWI2aVJ4Tl9HWlVCVU9GZFN2NVVXMmtmLWpIbjl3cU1wN3FtN1EwZnBFYUVDdE1xY296VXBRZ3d0LS1peVpITko1bk5XR3RUanBXcnJERll6eTdIX3hyM2ViTWpsejNwYms1ZDZWdXpvMmhOX1RoSXZVWmFZU2NkZ2FJS0JqYmx1Rll5cGNtV2U1ekpaTGU1eFhtM2loWW50VDlPWGVOWnc?oc=5",
-   "fecha": "2026-12-10T02:07-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-10T03:05-03:00",
-   "url_original": "https://www.infobae.com/politica/2026/12/10/mariel-fernandez-quiero-ser-candidata-a-gobernadora-porque-hacen-falta-caras-nuevas-y-se-como-hacerlo/",
-   "revisada": true
-  },
-  {
-   "id": "a1d0c6ffaf4d",
-   "titulo": "Una silla en el Consejo de la Magistratura a cambio de biocombustibles: denuncian que Menem violó la ley",
-   "medio": "PalpaláInforma",
-   "medio_url": "https://palpalainforma.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWJLTURnR2NRaGNOZm03dWxaYTRrUm9HVURleFN2NnczbEVSMXBYdC1nWEdCSEluRGVQQjN5OUEyWXRuNGVuS19Pd2phVTdldXV2dXg5M3hZd0t4S20xRjFiQVRxRlQyQk93MmtqSlE5eHFUaGYxZllESFNVaHhOS3B0WTU5M3Y4ZkgtZXRkcnVwSG1JTGt3QjN0d0JTN2FxcGdLc3J4V2RfamJfdlZFNUNxaEhRYl9GRFZNaFZwS3EwMGM3V2xMcnduUC1qZWo2Q3ZFZHJR?oc=5",
-   "fecha": "2026-12-10T02:01-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-10T03:06-03:00",
-   "url_original": "https://palpalainforma.com/consejo-de-la-magistratura-martin-menem-brugge-de-sensi-pacto-pro-provincias-unidas-biocombustibles-impugnacion/",
    "revisada": true
   }
  ]
