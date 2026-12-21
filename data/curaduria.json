@@ -1,44 +1,36 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Según La Plata 1, Máximo Kirchner y Sergio Massa impulsan una reforma judicial que incomoda al gobernador Axel Kicillof.", "fuentes": ["48921eb21507"]},
-    {"texto": "TN informó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva, en el marco de la discusión por la sucesión del gobernador. Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof.", "fuentes": ["32712efa59ea", "148d887874e3"]},
-    {"texto": "El presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, llamó al Frente Renovador a organizarse en los 135 municipios de la provincia. Según Junín Digital, el llamado apunta a construir listas propias.", "fuentes": ["a5be2dae9b11", "f6561a80700b"]},
-    {"texto": "Según InfoPlatense, en un eventual balotaje Axel Kicillof aventaja a Javier Milei por casi cinco puntos y mide mejor que Sergio Massa. Clarín informó sobre una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027.", "fuentes": ["ae9efc4516f8", "b4ed5fabbb1b"]}
+    {"texto": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría en una negociación cerrada. Diario Voces planteó como interrogante una eventual candidatura de Sergio Massa en la provincia de Buenos Aires.", "fuentes": ["87c8ef411284", "addbdf0773f5"]},
+    {"texto": "La diputada nacional Cecilia Moreau sostuvo que quienes votaron la suspensión de las PASO serán víctimas de la lapicera de Karina Milei.", "fuentes": ["082aa574f7d3"]},
+    {"texto": "Victoria Tolosa Paz inició su carrera por la gobernación bonaerense con un acto en Chascomús, como candidata del Peronismo Federal.", "fuentes": ["5e236c5ddd0b", "17628fb13d38"]},
+    {"texto": "El diputado nacional Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel tras la sanción de la ley.", "fuentes": ["0de58c21dd4e"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-maximo-reforma-judicial", "titulo": "Máximo Kirchner y Massa, detrás de una reforma judicial, según La Plata 1",
-     "resumen": "La Plata 1 informó que Máximo Kirchner y Sergio Massa impulsan una reforma judicial que, según el medio, incomoda al gobernador Axel Kicillof.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["48921eb21507"], "otras": []},
-    {"id": "cfk-sucesion-kicillof", "titulo": "La sucesión de Kicillof y la fórmula que, según TN, busca instalar Massa",
-     "resumen": "TN publicó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva. Infobae analizó la \"nueva normalidad\" de Cristina Kirchner y los dos candidatos que se mencionan para reemplazar a Axel Kicillof; Impacto Castex informó que la carrera por sucederlo suma nuevos candidatos.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["32712efa59ea", "391fb0b9ffa0", "251434310039"], "otras": ["a81a3e5f9cb8", "b353f409b239", "d78726f522c2", "1b578d6a7e0f"]},
-    {"id": "guerrera-fr-135-municipios", "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
-     "resumen": "Según Cuarto Político, Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia; Junín Digital informó que el llamado es a construir listas propias. La Nueva Provincia informó que pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Chaves Digital cubrió su visita a Gonzales Chaves.",
-     "tono": "positivo", "dirigentes": ["Alexis Guerrera"], "principales": ["f6561a80700b", "a5be2dae9b11", "ab6b1570c3b3"], "otras": ["9efa7ca75059"]},
-    {"id": "encuestas-candidato-peronista", "titulo": "Encuestas 2027: balotajes con Kicillof y Massa, y mediciones favorables al Gobierno",
-     "resumen": "InfoPlatense informó que, en un eventual balotaje, Axel Kicillof le saca casi cinco puntos a Javier Milei y mide mejor que Sergio Massa. Clarín publicó una encuesta que llegó al Gobierno con mejores números para Karina Milei y un pronóstico optimista para 2027; según Contexto Tucumán, otra medición proyecta que Milei podría ser reelecto sin balotaje. El Cronista publicó cuál es, según una encuesta, el principal rival de Milei.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["ae9efc4516f8", "b4ed5fabbb1b", "6dcc4e4a11de"], "otras": ["cccf857fc108", "2334454c543c", "e87b2b572269", "859f91bb2c53", "678a130e3792"]},
-    {"id": "interna-pj-cristina-kicillof", "titulo": "Sin PASO, se acelera la negociación entre Cristina Kirchner y Kicillof",
-     "resumen": "Según iProfesional, el fin de las PASO acelera la negociación entre Cristina Kirchner y Axel Kicillof. TN informó que Cristina Kirchner mantiene las trabas a la candidatura de Kicillof y negocia las reelecciones indefinidas de los intendentes; HolaSalta informó que ambos postergan el debate por la reelección de intendentes.",
-     "tono": "neutro", "dirigentes": [], "principales": ["148d887874e3", "1ea773bbaaa8", "01405a48aff7"], "otras": ["40697d69e3ec"]},
-    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza",
-     "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense, el peronismo le saca 13 puntos a La Libertad Avanza, aunque Diego Santilli gana en todos los escenarios con nombres.",
-     "tono": "mixto", "dirigentes": [], "principales": ["80cb327589cd", "b240b68dde68"], "otras": []},
-    {"id": "presupuesto-bonaerense", "titulo": "Legislatura bonaerense: el Presupuesto 2027 ya es ley",
-     "resumen": "La Tecla repasó la semana política bonaerense: Kicillof consiguió el Presupuesto, pero deberá cumplir promesas con los intendentes. Deuda Prometida informó que la Legislatura convirtió en ley el Presupuesto y la Ley Impositiva 2027; según La Noticia 1, se postergó el pedido de endeudamiento. La Noticia Web informó que un diputado de La Libertad Avanza defendió a Juan Andreotti durante el debate y que Rubén Eslaiman lo aplaudió.",
-     "tono": "neutro", "dirigentes": ["Juan Andreotti", "Rubén Eslaiman"], "principales": ["681d8588a66c", "548d3b0e523d", "2e8bf9f46566"], "otras": ["9a8d84a698af", "743590a9c0a9"]},
-    {"id": "mercedesya-gestion-massa", "titulo": "Cobertura crítica: MercedesYA recordó el final de la gestión económica de Massa",
-     "resumen": "MercedesYA publicó una nota que, a tres años de los últimos días de Sergio Massa al frente del Ministerio de Economía, sostiene que entonces hasta el pan dulce se vendía en rodajas.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"], "principales": ["963f4c0722b5"], "otras": []}
+    {"id": "cfk-sucesion-kicillof", "titulo": "La sucesión de Kicillof: la fórmula que, según TN, busca instalar Massa", "resumen": "TN publicó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva. Diario Voces presentó a Zamora como el nuevo elegido de Cristina Kirchner y planteó como interrogante una candidatura de Massa en la provincia. Infobae analizó los candidatos que se mencionan para reemplazar a Axel Kicillof.", "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["32712efa59ea", "addbdf0773f5", "391fb0b9ffa0"], "otras": ["251434310039", "a81a3e5f9cb8", "b353f409b239", "d78726f522c2", "1b578d6a7e0f"]},
+    {"id": "interna-pj-cristina-kicillof", "titulo": "Sin PASO, el peronismo recalcula y Cristina Kirchner gana centralidad", "resumen": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría entre cuatro paredes; iProfesional informó que el fin de las primarias acelera la negociación entre Cristina Kirchner y Axel Kicillof. Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado electoral.", "tono": "neutro", "dirigentes": [],
+     "principales": ["87c8ef411284", "148d887874e3", "a463b239daaa"], "otras": ["f0c590837c34", "7421c282e179", "4dbcc17b8f09", "1ea773bbaaa8", "01405a48aff7", "40697d69e3ec"]},
+    {"id": "moreau-paso-lapicera", "titulo": "Moreau: quienes votaron la suspensión de las PASO quedarán sujetos a la lapicera de Karina Milei", "resumen": "En declaraciones recogidas por Infobrisas, Cecilia Moreau afirmó que quienes votaron la suspensión de las PASO van a ser las víctimas de la lapicera de Karina Milei.", "tono": "positivo", "dirigentes": ["Cecilia Moreau"],
+     "principales": ["082aa574f7d3"], "otras": []},
+    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Día informó que Victoria Tolosa Paz inició su carrera bonaerense por el Peronismo Federal con un acto en Chascomús. La Mañana y Diario Hoy también informaron sobre su lanzamiento; según NewsDigitales, la candidatura desafía el armado de Kicillof.", "tono": "neutro", "dirigentes": [],
+     "principales": ["5e236c5ddd0b", "17628fb13d38", "ecb38a745fd3"], "otras": ["975a5349fe75", "84d19998f5c8", "81b6ebbfa4fc", "6202a5eaad58", "520d4a2a772b", "41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
+    {"id": "michel-biodiesel", "titulo": "Michel cuestionó la reducción del cupo para pymes de biodiésel", "resumen": "Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel tras la sanción de la ley. Según Análisis Digital, el diputado advirtió sobre el futuro de las pymes entrerrianas del sector.", "tono": "positivo", "dirigentes": ["Guillermo Michel"],
+     "principales": ["0de58c21dd4e", "95f27b4cde10"], "otras": []},
+    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza", "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense y Noticiasdel6, Kicillof supera a Javier Milei, aunque Diego Santilli lidera la carrera por la gobernación.", "tono": "mixto", "dirigentes": [],
+     "principales": ["80cb327589cd", "b240b68dde68", "edd1e0d95e42"], "otras": []},
+    {"id": "fr-balcarce-mujeres", "titulo": "Balcarce: Mujeres del Frente Renovador participaron de un encuentro nacional", "resumen": "La Vanguardia informó que integrantes de Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional. Días antes, el mismo medio informó que Marinucci reunió al Frente Renovador local para analizar una agenda de trabajo.", "tono": "positivo", "dirigentes": [],
+     "principales": ["bb4a64f4501c"], "otras": ["c4776bc0b4e9"]},
+    {"id": "bardeo-massa-libertarios", "titulo": "Cobertura crítica: Bardeo presentó a Massa como el dirigente más rechazado por los libertarios", "resumen": "Bardeo.news publicó una nota que presenta a Sergio Massa como el dirigente más odiado por los libertarios.", "tono": "negativo", "dirigentes": ["Sergio Massa"],
+     "principales": ["7fe1ec88d724"], "otras": []}
   ],
   "redes": [
-    {"tuit_id": "2134635504134185042", "nota": "Zuban Córdoba, citada por La Tecla en su nota sobre la aprobación de Kicillof."},
-    {"tuit_id": "2134635509297373493", "nota": "Zuban Córdoba, también citada por La Tecla en la misma nota."},
-    {"tuit_id": "2134635521431277779", "nota": "Zuban Córdoba, tercera publicación citada por La Tecla sobre la medición bonaerense."},
-    {"tuit_id": "2134345829339070684", "nota": "Juan Manuel Abal Medina, citado por El Intransigente."},
-    {"tuit_id": "2133593059183284230", "nota": "Letra P, sobre la fractura de Unión por la Patria en dos votaciones."}
+    {"tuit_id": "2134094402549158056", "nota": "Victoria Tolosa Paz, citada por Letra P en la cobertura de la interna bonaerense."}
   ],
-  "entrevistas": []
+  "entrevistas": [
+    {"video_id": "eIDYgTH8z74"},
+    {"video_id": "5AKpnbYSe1I"},
+    {"video_id": "RcG49-4_uXE"}
+  ]
 }
