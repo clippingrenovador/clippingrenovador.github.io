@@ -1,36 +1,20 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
     {"texto": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría en una negociación cerrada. Diario Voces planteó como interrogante una eventual candidatura de Sergio Massa en la provincia de Buenos Aires.", "fuentes": ["87c8ef411284", "addbdf0773f5"]},
-    {"texto": "La diputada nacional Cecilia Moreau sostuvo que quienes votaron la suspensión de las PASO serán víctimas de la lapicera de Karina Milei.", "fuentes": ["082aa574f7d3"]},
-    {"texto": "Victoria Tolosa Paz inició su carrera por la gobernación bonaerense con un acto en Chascomús, como candidata del Peronismo Federal.", "fuentes": ["5e236c5ddd0b", "17628fb13d38"]},
-    {"texto": "El diputado nacional Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel tras la sanción de la ley.", "fuentes": ["0de58c21dd4e"]}
+    {"texto": "Según InfoPlatense, la reelección indefinida de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo.", "fuentes": ["37d61bad9860", "3d4d2382e765"]},
+    {"texto": "Victoria Tolosa Paz se lanzó como candidata a gobernadora bonaerense por el Peronismo Federal, con un acto en Chascomús.", "fuentes": ["5e236c5ddd0b", "4fb6a41ff2cc"]},
+    {"texto": "El diputado bonaerense Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio.", "fuentes": ["b7f49dcf6721"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "cfk-sucesion-kicillof", "titulo": "La sucesión de Kicillof: la fórmula que, según TN, busca instalar Massa", "resumen": "TN publicó que Sergio Massa busca instalar una fórmula que el medio presentó como sorpresiva. Diario Voces presentó a Zamora como el nuevo elegido de Cristina Kirchner y planteó como interrogante una candidatura de Massa en la provincia. Infobae analizó los candidatos que se mencionan para reemplazar a Axel Kicillof.", "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["32712efa59ea", "addbdf0773f5", "391fb0b9ffa0"], "otras": ["251434310039", "a81a3e5f9cb8", "b353f409b239", "d78726f522c2", "1b578d6a7e0f"]},
-    {"id": "interna-pj-cristina-kicillof", "titulo": "Sin PASO, el peronismo recalcula y Cristina Kirchner gana centralidad", "resumen": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría entre cuatro paredes; iProfesional informó que el fin de las primarias acelera la negociación entre Cristina Kirchner y Axel Kicillof. Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado electoral.", "tono": "neutro", "dirigentes": [],
-     "principales": ["87c8ef411284", "148d887874e3", "a463b239daaa"], "otras": ["f0c590837c34", "7421c282e179", "4dbcc17b8f09", "1ea773bbaaa8", "01405a48aff7", "40697d69e3ec"]},
-    {"id": "moreau-paso-lapicera", "titulo": "Moreau: quienes votaron la suspensión de las PASO quedarán sujetos a la lapicera de Karina Milei", "resumen": "En declaraciones recogidas por Infobrisas, Cecilia Moreau afirmó que quienes votaron la suspensión de las PASO van a ser las víctimas de la lapicera de Karina Milei.", "tono": "positivo", "dirigentes": ["Cecilia Moreau"],
-     "principales": ["082aa574f7d3"], "otras": []},
-    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Día informó que Victoria Tolosa Paz inició su carrera bonaerense por el Peronismo Federal con un acto en Chascomús. La Mañana y Diario Hoy también informaron sobre su lanzamiento; según NewsDigitales, la candidatura desafía el armado de Kicillof.", "tono": "neutro", "dirigentes": [],
-     "principales": ["5e236c5ddd0b", "17628fb13d38", "ecb38a745fd3"], "otras": ["975a5349fe75", "84d19998f5c8", "81b6ebbfa4fc", "6202a5eaad58", "520d4a2a772b", "41e7c7d129e6", "6c50d510bd63", "5e0461e7ae34"]},
-    {"id": "michel-biodiesel", "titulo": "Michel cuestionó la reducción del cupo para pymes de biodiésel", "resumen": "Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel tras la sanción de la ley. Según Análisis Digital, el diputado advirtió sobre el futuro de las pymes entrerrianas del sector.", "tono": "positivo", "dirigentes": ["Guillermo Michel"],
-     "principales": ["0de58c21dd4e", "95f27b4cde10"], "otras": []},
-    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza", "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense y Noticiasdel6, Kicillof supera a Javier Milei, aunque Diego Santilli lidera la carrera por la gobernación.", "tono": "mixto", "dirigentes": [],
-     "principales": ["80cb327589cd", "b240b68dde68", "edd1e0d95e42"], "otras": []},
-    {"id": "fr-balcarce-mujeres", "titulo": "Balcarce: Mujeres del Frente Renovador participaron de un encuentro nacional", "resumen": "La Vanguardia informó que integrantes de Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional. Días antes, el mismo medio informó que Marinucci reunió al Frente Renovador local para analizar una agenda de trabajo.", "tono": "positivo", "dirigentes": [],
-     "principales": ["bb4a64f4501c"], "otras": ["c4776bc0b4e9"]},
-    {"id": "bardeo-massa-libertarios", "titulo": "Cobertura crítica: Bardeo presentó a Massa como el dirigente más rechazado por los libertarios", "resumen": "Bardeo.news publicó una nota que presenta a Sergio Massa como el dirigente más odiado por los libertarios.", "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["7fe1ec88d724"], "otras": []}
+    {"id": "reeleccion-intendentes", "titulo": "La reelección de los intendentes se trabó en el Senado bonaerense", "resumen": "InfoPlatense informó que la reelección de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo. Confirmado Necochea la describió como el último round del año en la discusión, y HolaSalta informó que Cristina Kirchner y Axel Kicillof postergan ese debate.", "tono": "neutro", "dirigentes": [],
+     "principales": ["37d61bad9860", "3d4d2382e765"], "otras": ["40697d69e3ec"]},
+    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Día informó que Victoria Tolosa Paz inició su carrera bonaerense por el Peronismo Federal con un acto en Chascomús. La Razón de Chivilcoy, La Mañana y Diario Hoy también informaron sobre su lanzamiento como candidata a gobernadora.", "tono": "neutro", "dirigentes": [],
+     "principales": ["5e236c5ddd0b", "4fb6a41ff2cc", "17628fb13d38"], "otras": ["975a5349fe75", "ecb38a745fd3"]},
+    {"id": "malpeli-clubes-barrio", "titulo": "Malpeli busca tarifas diferenciadas para los clubes de barrio", "resumen": "Según Diputados Bonaerenses, el diputado provincial Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio.", "tono": "positivo", "dirigentes": ["Juan Malpeli"],
+     "principales": ["b7f49dcf6721"], "otras": []}
   ],
-  "redes": [
-    {"tuit_id": "2134094402549158056", "nota": "Victoria Tolosa Paz, citada por Letra P en la cobertura de la interna bonaerense."}
-  ],
-  "entrevistas": [
-    {"video_id": "eIDYgTH8z74"},
-    {"video_id": "5AKpnbYSe1I"},
-    {"video_id": "RcG49-4_uXE"}
-  ]
+  "redes": [],
+  "entrevistas": [{"video_id": "FzqCUS35ayY"}]
 }
