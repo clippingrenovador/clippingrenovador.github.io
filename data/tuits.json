@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-21T02:55-03:00",
- "total": 108,
+ "generado": "2026-12-21T12:49-03:00",
+ "total": 104,
  "tuits": [
+  {
+   "id": "2134635440057524675",
+   "usuario": "grupolatecla",
+   "visto": "2026-12-21T12:49-03:00",
+   "url": "https://twitter.com/grupolatecla/status/2134635440057524675",
+   "citado_en": [
+    {
+     "medio": "NOVA Bonaerense",
+     "titulo": "¿Se le encajó el Clío? Kicillof pierde terreno y se empantana la discusión por los fondos municipales",
+     "nota_id": "471f22f68e7f"
+    }
+   ]
+  },
+  {
+   "id": "2134999450456142100",
+   "usuario": "juan_poletti",
+   "visto": "2026-12-21T12:49-03:00",
+   "url": "https://twitter.com/juan_poletti/status/2134999450456142100",
+   "citado_en": [
+    {
+     "medio": "LT10",
+     "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
+     "nota_id": "ab164a7bad39"
+    }
+   ]
+  },
   {
    "id": "2134635504134185042",
    "usuario": "Zuban_Cordoba",
@@ -2350,89 +2376,6 @@
      "medio": "Letra P",
      "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
      "nota_id": "f3d198b978d9"
-    }
-   ]
-  },
-  {
-   "id": "2131152729191964801",
-   "usuario": "DeudaStream",
-   "visto": "2026-12-11T12:03-03:00",
-   "url": "https://twitter.com/DeudaStream/status/2131152729191964801",
-   "citado_en": [
-    {
-     "medio": "Deuda Prometida",
-     "titulo": "Múltiples sectores homenajearon a Alfonsín en el Día de la Democracia",
-     "nota_id": "11668995a2de"
-    }
-   ]
-  },
-  {
-   "id": "2131178786150384119",
-   "usuario": "DeudaStream",
-   "visto": "2026-12-11T12:03-03:00",
-   "url": "https://twitter.com/DeudaStream/status/2131178786150384119",
-   "citado_en": [
-    {
-     "medio": "Deuda Prometida",
-     "titulo": "Múltiples sectores homenajearon a Alfonsín en el Día de la Democracia",
-     "nota_id": "11668995a2de"
-    }
-   ]
-  },
-  {
-   "id": "2127485067253444613",
-   "usuario": "RubenEslaiman",
-   "visto": "2026-12-11T09:48-03:00",
-   "url": "https://twitter.com/RubenEslaiman/status/2127485067253444613",
-   "citado_en": [
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "Rubén Eslaiman recibió el Premio Parlamentario 2026",
-     "nota_id": "65f1b7e36af5"
-    },
-    {
-     "medio": "Primer Plano Online",
-     "titulo": "Ruben Eslaiman fue distinguido con el Premio Parlamentario 2026 por su labor legislativa",
-     "nota_id": "9fe02c1b506f"
-    }
-   ]
-  },
-  {
-   "id": "2131132283763786063",
-   "usuario": "belurob_",
-   "visto": "2026-12-11T09:48-03:00",
-   "url": "https://twitter.com/belurob_/status/2131132283763786063",
-   "citado_en": [
-    {
-     "medio": "Data eNe",
-     "titulo": "Massa reunió a peronistas y radicales en un homenaje a Alfonsín",
-     "nota_id": "bb5baf025b11"
-    }
-   ]
-  },
-  {
-   "id": "2131137744403324975",
-   "usuario": "mdzol",
-   "visto": "2026-12-11T09:48-03:00",
-   "url": "https://twitter.com/mdzol/status/2131137744403324975",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Dirigentes de distintos espacios lo homenajearon a Raúl Alfonsín a 43 años del retorno de la democracia",
-     "nota_id": "e08d6319c79e"
-    }
-   ]
-  },
-  {
-   "id": "2131046301525856294",
-   "usuario": "porquetendencia",
-   "visto": "2026-12-11T06:17-03:00",
-   "url": "https://twitter.com/porquetendencia/status/2131046301525856294",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Peter Lamelas respaldó a Javier Milei: «Trump lo apoya a él y no a otro gobierno»",
-     "nota_id": "b3827b363605"
     }
    ]
   }
