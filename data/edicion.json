@@ -1,65 +1,383 @@
 {
- "id": "2026-12-21-06",
- "generado": "2026-12-21T05:33-03:00",
- "hora": "06",
+ "id": "2026-12-21-14",
+ "generado": "2026-12-21T14:08-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría en una negociación cerrada. Diario Voces planteó como interrogante una eventual candidatura de Sergio Massa en la provincia de Buenos Aires.",
+   "texto": "Según Clarín, sin PASO el peronismo busca acordar cuatro puntos centrales en medio de la interna. Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad y una interna.",
    "fuentes": [
     {
-     "medio": "La Gaceta",
-     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/dilema-peronismo-paso-puntos-centrales-propone-acordar-medio-interna_0_mBDWZRNzvd.html"
     },
     {
-     "medio": "diariovoces.com.ar",
-     "url": "https://www.diariovoces.com.ar/politica/zamora-el-nuevo-elegido-de-cristina-para-hacer-perder-a-kicillof-massa-a-pba/"
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/"
     }
    ]
   },
   {
-   "texto": "Según InfoPlatense, la reelección indefinida de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo.",
+   "texto": "Sabrina Selva respaldó a Axel Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad, según HoyMercedes.",
    "fuentes": [
     {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/la-reeleccion-de-intendentes-se-trabo-en-el-senado-bonaerense-y-podria-quedar-para-el-ano-que-viene/"
-    },
-    {
-     "medio": "CONFIRMADO NECOCHEA",
-     "url": "https://www.confirmadonecochea.com/ultimo-round-del-ano-por-las-reelecciones-de-los-intendentes"
+     "medio": "HoyMercedes",
+     "url": "https://www.hoymercedes.com.ar/principal/2026/12/21/sabrina-selva-respaldo-a-kicillof-como-candidato-y-destaco-el-trabajo-de-massa-por-la-unidad/"
     }
    ]
   },
   {
-   "texto": "Victoria Tolosa Paz se lanzó como candidata a gobernadora bonaerense por el Peronismo Federal, con un acto en Chascomús.",
+   "texto": "Diego Giuliano perfiló su candidatura a gobernador de Santa Fe, según LT10.",
    "fuentes": [
     {
-     "medio": "Diario El Día de La Plata",
-     "url": "https://www.eldia.com/politica-y-economia/tolosa-paz-inicio-su-carrera-bonaerense-por-el-peronismo-federal-con-un-acto-en-chascomus-politica-y-economia_1797791548"
-    },
-    {
-     "medio": "La Razon de Chivilcoy",
-     "url": "https://www.larazondechivilcoy.com.ar/argentina/2026/12/20/victoria-tolosa-paz-se-lanza-como-candidata-a-gobernadora-bonaerense-186190.html"
+     "medio": "LT10",
+     "url": "https://www.lt10.com.ar/noticia/517008--diego-giuliano-perfilo-su-candidatura-para-ser-gobernador-de-santa-fe"
     }
    ]
   },
   {
-   "texto": "El diputado bonaerense Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio.",
+   "texto": "Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses.",
    "fuentes": [
     {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/malpeli-tarifas-diferenciadas-clubes-de-barri/"
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/"
+    },
+    {
+     "medio": "Junín Digital",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses"
     }
    ]
   }
  ],
  "temas": [
   {
-   "id": "reeleccion-intendentes",
-   "titulo": "La reelección de los intendentes se trabó en el Senado bonaerense",
-   "resumen": "InfoPlatense informó que la reelección de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo. Confirmado Necochea la describió como el último round del año en la discusión, y HolaSalta informó que Cristina Kirchner y Axel Kicillof postergan ese debate.",
+   "id": "interna-pj-cristina-kicillof",
+   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
+   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "El dilema del peronismo sin PASO: los cuatro puntos centrales que se propone acordar en medio de la interna",
+     "url": "https://www.clarin.com/politica/dilema-peronismo-paso-puntos-centrales-propone-acordar-medio-interna_0_mBDWZRNzvd.html",
+     "fecha": "2026-12-21T10:49-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "La Gaceta",
+     "titulo": "Sin PASO, el peronismo recalcula: la candidatura presidencial se definiría entre cuatro paredes",
+     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
+     "fecha": "2026-12-20T12:41-03:00",
+     "dominio": "lagaceta.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Acuerdo de unidad o una interna, ese es el debate en el peronismo",
+     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
+     "fecha": "2026-12-20T14:49-03:00",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Núcleo",
+     "url": "https://diarionucleo.com/nacionales/293423-acuerdo-unidad-o-interna-debate-peronismo/",
+     "dominio": "diarionucleo.com"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "Vive Click",
+     "url": "https://vive.click/giro-en-el-peronismo-cristina-kirchner-gana-centralidad-en-el-armado-electoral-y-dudas-por-la-paso-bonaerense/",
+     "dominio": "vive.click"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/cristina-kirchner-recupera-centralidad-politica-tras-el-fallo-que-levanto-sus-restricciones/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49626_el-peronismo-se-reordena-y-cristina-kirchner-recupera-centralidad.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/21/12/2026/sin-paso-nacionales-en-2027-un-concejal-del-mdf-pide-interna-o-frente-amplio/",
+     "dominio": "elargentino.com.ar"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "selva-respaldo-kicillof-massa",
+   "titulo": "Sabrina Selva respaldó a Kicillof y destacó el trabajo de Massa por la unidad",
+   "resumen": "Según HoyMercedes, Sabrina Selva respaldó a Axel Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sabrina Selva",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "HoyMercedes",
+     "titulo": "Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Massa por la unidad",
+     "url": "https://www.hoymercedes.com.ar/principal/2026/12/21/sabrina-selva-respaldo-a-kicillof-como-candidato-y-destaco-el-trabajo-de-massa-por-la-unidad/",
+     "fecha": "2026-12-21T11:05-03:00",
+     "dominio": "hoymercedes.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "id": "guerrera-fr-135-municipios",
+   "titulo": "Guerrera convocó al Frente Renovador a armar listas propias en los 135 municipios",
+   "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses. Según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "La Letra Chica",
+     "titulo": "Alexis Guerrera convocó al FR a organizar listas propias en los 135 municipios",
+     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/",
+     "fecha": "2026-12-21T09:42-03:00",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
+     "fecha": "2026-12-19T15:34-03:00",
+     "dominio": "cuartopolitico.com"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "titulo": "Alexis Guerrera pidió \"unidad\" pero a la vez advirtió que con el peronismo solo \"no alcanza\"",
+     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
+     "fecha": "2026-12-19T16:46-03:00",
+     "dominio": "lanueva.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Junín Digital",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
+     "dominio": "junindigital.com"
+    },
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "encuestas-provincia-ba",
+   "titulo": "Encuestas bonaerenses: Kicillof supera a Milei en la Provincia",
+   "resumen": "Según una encuesta de Zuban Córdoba difundida por NoticiaBAIRES, Agencia Noticias Argentinas y Hoy Rojas, Axel Kicillof supera a Javier Milei en los escenarios presidenciales medidos en la provincia de Buenos Aires. El Ágora Digital informó que Kicillof encabeza el ranking de dirigentes nacionales con 50% de aprobación, y Noticiasdel6 que Diego Santilli lidera la carrera por la gobernación.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "NoticiaBAIRES",
+     "titulo": "Kicillof supera a Milei en los escenarios presidenciales medidos en la Provincia, según una encuesta",
+     "url": "https://noticiabaires.com.ar/kicillof-supera-a-milei-en-los-escenarios-presidenciales-medidos-en-la-provincia-segun-una-encuesta/",
+     "fecha": "2026-12-21T12:29-03:00",
+     "dominio": "noticiabaires.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Milei frente a Kicillof: qué dice la última encuesta del año en el principal distrito electoral del país",
+     "url": "https://noticiasargentinas.com/politica/milei-frente-a-kicillof--que-dice-la-ultima-encuesta-del-ano-en-el-principal-distrito-electoral-del-pais_a6b290cadf79f1f4c01be2fcd",
+     "fecha": "2026-12-21T08:52-03:00",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "El Ágora Digital",
+     "titulo": "Kicillof encabeza el ranking de dirigentes nacionales con una aprobación del 50%",
+     "url": "https://elagora.digital/buenos-aires/zuban-cordoba-diciembre-2026-axel-kicillof-aprobacion/",
+     "fecha": "2026-12-21T09:32-03:00",
+     "dominio": "elagora.digital"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52713",
+     "dominio": "hoyrojas.com.ar"
+    },
+    {
+     "medio": "Neuquen Post",
+     "url": "https://neuquenpost.com/una-encuesta-midio-a-milei-y-kicillof-para-2027-quien-lidera-en-la-provincia-de-buenos-aires/",
+     "dominio": "neuquenpost.com"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/encuesta-en-buenos-aires-kicillof-supera-a-milei/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172019-kicillof-cierra-2026-con-50-de-aprobacion-y-el-peronismo-lidera-en-la-provincia",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/el-peronismo-le-saca-13-puntos-a-la-libertad-avanza-en-la-provincia-pero-santilli-gana-en-todos-los-escenarios-con-nombres/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Noticiasdel6.com",
+     "url": "https://noticiasdel6.com/encuesta-en-buenos-aires-kicillof-supera-a-milei-pero-santilli-lidera-la-carrera-por-la-gobernacion/",
+     "dominio": "noticiasdel6.com"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-20T14:08-03:00"
+  },
+  {
+   "id": "massa-imagen-encuestas",
+   "titulo": "Encuestas de fin de año: cómo mide Massa frente a Milei y Kicillof",
+   "resumen": "Perfil publicó una encuesta sobre quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Sergio Massa. Qué Pasa Salta analizó cómo miden Milei, Kicillof y Massa de cara a la interna peronista.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Encuesta: quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Massa",
+     "url": "https://www.perfil.com/politica/encuesta-quien-gano-y-quien-perdio-imagen-en-el-ano-entre-javier-milei-karina-milei-cristina-kirchner-y-massa-a2YUO3e64HuD",
+     "fecha": "2026-12-21T05:37-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Qué Pasa Salta",
+     "titulo": "La interna que puede cambiar la elección: cómo miden Milei, Kicillof y Massa",
+     "url": "https://www.quepasasalta.com.ar/politica/2026/12/21/la-interna-que-puede-cambiar-la-eleccion-como-miden-milei-kicillof-y-massa-396872.html",
+     "fecha": "2026-12-21T10:20-03:00",
+     "dominio": "quepasasalta.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "id": "giuliano-santa-fe",
+   "titulo": "Giuliano perfiló su candidatura a gobernador de Santa Fe",
+   "resumen": "LT10 informó que Diego Giuliano perfiló su candidatura para ser gobernador de Santa Fe. Aire de Santa Fe informó que se sumó a la campaña solidaria del medio con la donación de cajas navideñas.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "LT10",
+     "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+     "url": "https://www.lt10.com.ar/noticia/517008--diego-giuliano-perfilo-su-candidatura-para-ser-gobernador-de-santa-fe",
+     "fecha": "2026-12-21T09:05-03:00",
+     "dominio": "lt10.com.ar"
+    },
+    {
+     "medio": "Aire de Santa Fe",
+     "titulo": "Diego Giuliano se sumó a la campaña solidaria de AIRE: donó cajas navideñas y destacó el compromiso de los santafesinos",
+     "url": "https://www.airedesantafe.com.ar/santa-fe/diego-giuliano-se-sumo-la-campana-solidaria-aire-dono-cajas-navidenas-y-destaco-el-compromiso-los-santafesinos-n680853",
+     "fecha": "2026-12-21T10:45-03:00",
+     "dominio": "airedesantafe.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía anunció terrenos para policías y superó los mil anteojos entregados",
+   "resumen": "Diario Democracia informó que el intendente Darío Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense. Según Infonoroeste, encabezó una nueva entrega de anteojos y ya superan los mil pares durante su gestión.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349754-golia-anuncio-la-entrega-de-30-terrenos-para-efect/",
+     "fecha": "2026-12-21T12:01-03:00",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Chacabuco: Golía encabezó una nueva entrega de anteojos y ya superan los mil pares durante su gestión",
+     "url": "https://infonoroeste.com.ar/nota/55962/chacabuco-golia-encabezo-una-nueva-entrega-de-anteojos-y-ya-superan-los-mil-pares-durante-su-gestion/",
+     "fecha": "2026-12-21T08:22-03:00",
+     "dominio": "infonoroeste.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-almorzo-junto-a-los-trabajadores-y-trabajadoras-de-obras-y-servicios-publicos-en-la-tradicional-despedida-de-ano/",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "id": "reeleccion-intendentes",
+   "titulo": "La reelección de los intendentes, en comisiones del Senado bonaerense",
+   "resumen": "Hoy Rojas informó que el Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas. Según InfoPlatense, el tema se trabó y podría quedar para el año próximo; Confirmado Necochea lo describió como el último round del año.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "HOY ROJAS",
+     "titulo": "El Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
+     "fecha": "2026-12-21T03:32-03:00",
+     "dominio": "hoyrojas.com.ar"
+    },
     {
      "medio": "InfoPlatense",
      "titulo": "La reelección de intendentes se trabó en el Senado bonaerense y podría quedar para el año que viene",
@@ -82,9 +400,9 @@
      "dominio": "holasalta.com"
     }
    ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-21T05:33-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-21T05:33-03:00"
   },
   {
@@ -220,72 +538,6 @@
    "sumado": "2026-12-20T05:33-03:00"
   },
   {
-   "id": "interna-pj-cristina-kicillof",
-   "titulo": "Sin PASO, el peronismo recalcula y Cristina Kirchner gana centralidad",
-   "resumen": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría entre cuatro paredes; iProfesional informó que el fin de las primarias acelera la negociación entre Cristina Kirchner y Axel Kicillof. Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado electoral.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "La Gaceta",
-     "titulo": "Sin PASO, el peronismo recalcula: la candidatura presidencial se definiría entre cuatro paredes",
-     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
-     "fecha": "2026-12-20T12:41-03:00",
-     "dominio": "lagaceta.com.ar"
-    },
-    {
-     "medio": "iProfesional",
-     "titulo": "El fin de las PASO acelera negociación entre Cristina y Axel Kicillof",
-     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof",
-     "fecha": "2026-12-20T07:48-03:00",
-     "dominio": "iprofesional.com"
-    },
-    {
-     "medio": "Vive Click",
-     "titulo": "Giro en el peronismo: Cristina Kirchner gana centralidad en el armado electoral y dudas por la PASO bonaerense",
-     "url": "https://vive.click/giro-en-el-peronismo-cristina-kirchner-gana-centralidad-en-el-armado-electoral-y-dudas-por-la-paso-bonaerense/",
-     "fecha": "2026-12-20T12:02-03:00",
-     "dominio": "vive.click"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/",
-     "dominio": "rionegro.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/cristina-kirchner-recupera-centralidad-politica-tras-el-fallo-que-levanto-sus-restricciones/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Identidad Correntina",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/49626_el-peronismo-se-reordena-y-cristina-kirchner-recupera-centralidad.htm",
-     "dominio": "identidadcorrentina.com.ar"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/interna-peronista-cristina-kirchner-y-kicillof-postergan-el-debate-por-la-reeleccion-de-intendentes/",
-     "dominio": "holasalta.com"
-    }
-   ],
-   "cantidad_notas": 9,
-   "vigente_desde": "2026-12-20T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-19T22:08-03:00"
-  },
-  {
    "id": "moreau-paso-lapicera",
    "titulo": "Moreau: quienes votaron la suspensión de las PASO quedarán sujetos a la lapicera de Karina Milei",
    "resumen": "En declaraciones recogidas por Infobrisas, Cecilia Moreau afirmó que quienes votaron la suspensión de las PASO van a ser las víctimas de la lapicera de Karina Milei.",
@@ -307,221 +559,16 @@
    "vigente_desde": "2026-12-20T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-20T21:34-03:00"
-  },
-  {
-   "id": "michel-biodiesel",
-   "titulo": "Michel cuestionó la reducción del cupo para pymes de biodiésel",
-   "resumen": "Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel tras la sanción de la ley. Según Análisis Digital, el diputado advirtió sobre el futuro de las pymes entrerrianas del sector.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "entremediosweb.com",
-     "titulo": "Michel cuestionó la reducción del cupo para pymes de biodiésel tras la sanción de la ley",
-     "url": "https://entremediosweb.com/michel-cuestiono-la-reduccion-del-cupo-para-pymes-de-biodiesel-tras-la-sancion-de-la-ley/",
-     "fecha": "2026-12-20T15:40-03:00",
-     "dominio": "entremediosweb.com"
-    },
-    {
-     "medio": "Análisis Digital",
-     "titulo": "Biocombustibles: Michel cuestionó al oficialismo y advirtió sobre el futuro de las pymes entrerrianas",
-     "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/19/biocombustibles-michel-cuestiono-al-oficialismo-y-advirtio-sobre-el-futuro-de-las-pymes-entrerrianas",
-     "fecha": "2026-12-19T12:21-03:00",
-     "dominio": "analisisdigital.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-20T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-20T21:34-03:00"
-  },
-  {
-   "id": "encuestas-provincia-ba",
-   "titulo": "Encuestas bonaerenses: el peronismo aventaja a La Libertad Avanza",
-   "resumen": "La Tecla informó que Axel Kicillof cierra 2026 con 50% de aprobación y que el peronismo lidera en la provincia. Según InfoPlatense y Noticiasdel6, Kicillof supera a Javier Milei, aunque Diego Santilli lidera la carrera por la gobernación.",
-   "tono": "mixto",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "La Tecla",
-     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
-     "url": "https://www.latecla.info/172019-kicillof-cierra-2026-con-50-de-aprobacion-y-el-peronismo-lidera-en-la-provincia",
-     "fecha": "2026-12-20T11:14-03:00",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "El peronismo le saca 13 puntos a La Libertad Avanza en la Provincia, pero Santilli gana en todos los escenarios con nombres",
-     "url": "https://www.infoplatense.com.ar/el-peronismo-le-saca-13-puntos-a-la-libertad-avanza-en-la-provincia-pero-santilli-gana-en-todos-los-escenarios-con-nombres/",
-     "fecha": "2026-12-20T11:37-03:00",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Noticiasdel6.com",
-     "titulo": "Encuesta en Buenos Aires: Kicillof supera a Milei, pero Santilli lidera la carrera por la Gobernación",
-     "url": "https://noticiasdel6.com/encuesta-en-buenos-aires-kicillof-supera-a-milei-pero-santilli-lidera-la-carrera-por-la-gobernacion/",
-     "fecha": "2026-12-20T15:22-03:00",
-     "dominio": "noticiasdel6.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-20T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "id": "fr-balcarce-mujeres",
-   "titulo": "Balcarce: Mujeres del Frente Renovador participaron de un encuentro nacional",
-   "resumen": "La Vanguardia informó que integrantes de Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional. Días antes, el mismo medio informó que Marinucci reunió al Frente Renovador local para analizar una agenda de trabajo.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "diariolavanguardia.com",
-     "titulo": "Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional",
-     "url": "https://www.diariolavanguardia.com/noticias/44444-mujeres-del-frente-re",
-     "fecha": "2026-12-20T06:41-03:00",
-     "dominio": "diariolavanguardia.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "diariolavanguardia.com",
-     "url": "https://www.diariolavanguardia.com/noticias/44699-marinucci-reu",
-     "dominio": "diariolavanguardia.com"
-    }
-   ],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-20T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-20T21:34-03:00"
-  },
-  {
-   "id": "bardeo-massa-libertarios",
-   "titulo": "Cobertura crítica: Bardeo presentó a Massa como el dirigente más rechazado por los libertarios",
-   "resumen": "Bardeo.news publicó una nota que presenta a Sergio Massa como el dirigente más odiado por los libertarios.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Bardeo.news",
-     "titulo": "Sergio Massa, el dirigente más odiado por los libertarios",
-     "url": "https://bardeo.news/politica/sergio-massa--el-dirigente-mas-odiado-por-los-libertarios_a6b27f4d51aa56c5981142ee0",
-     "fecha": "2026-12-20T12:40-03:00",
-     "dominio": "bardeo.news"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-20T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-20T21:34-03:00"
-  },
-  {
-   "id": "massa-maximo-reforma-judicial",
-   "titulo": "Máximo Kirchner y Massa, detrás de una reforma judicial, según La Plata 1",
-   "resumen": "La Plata 1 informó que Máximo Kirchner y Sergio Massa impulsan una reforma judicial que, según el medio, incomoda al gobernador Axel Kicillof.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Plata 1",
-     "titulo": "Máximo Kirchner y Massa impulsan una reforma judicial que incomoda a Kicillof",
-     "url": "https://www.laplata1.com/2026-12-20/maximo-kirchner-y-massa-impulsan-una-reforma-judicial-que-incomoda-a-kicillof-127661/",
-     "fecha": "2026-12-20T08:56-03:00",
-     "dominio": "laplata1.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "id": "guerrera-fr-135-municipios",
-   "titulo": "Guerrera llamó a organizar el Frente Renovador en los 135 municipios",
-   "resumen": "Según Cuarto Político, Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia; Junín Digital informó que el llamado es a construir listas propias. La Nueva Provincia informó que pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Chaves Digital cubrió su visita a Gonzales Chaves.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    {
-     "medio": "Junín Digital",
-     "titulo": "Guerrera llamó al massismo a construir listas propias en los 135 municipios bonaerenses",
-     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
-     "fecha": "2026-12-20T10:20-03:00",
-     "dominio": "junindigital.com"
-    },
-    {
-     "medio": "Cuarto Político",
-     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
-     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
-     "fecha": "2026-12-19T15:34-03:00",
-     "dominio": "cuartopolitico.com"
-    },
-    {
-     "medio": "La Nueva Provincia",
-     "titulo": "Alexis Guerrera pidió \"unidad\" pero a la vez advirtió que con el peronismo solo \"no alcanza\"",
-     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
-     "fecha": "2026-12-19T16:46-03:00",
-     "dominio": "lanueva.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Chaves Digital",
-     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
-     "dominio": "chavesdigital.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-19T22:08-03:00"
   }
  ],
  "redes": [
   {
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635521431277779",
-   "autor": "@Zuban_Cordoba",
-   "nota": "Zuban Córdoba, tercera publicación citada por La Tecla sobre la medición bonaerense.",
-   "vigente_desde": "2026-12-20T14:08-03:00",
+   "url": "https://twitter.com/grupolatecla/status/2134635440057524675",
+   "autor": "@grupolatecla",
+   "nota": "La Tecla, citada por NOVA Bonaerense sobre la situación de Kicillof y los fondos municipales.",
+   "vigente_desde": "2026-12-21T14:08-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635509297373493",
-   "autor": "@Zuban_Cordoba",
-   "nota": "Zuban Córdoba, también citada por La Tecla en la misma nota.",
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635504134185042",
-   "autor": "@Zuban_Cordoba",
-   "nota": "Zuban Córdoba, citada por La Tecla en su nota sobre la aprobación de Kicillof.",
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/juanabalmedina/status/2134345829339070684",
-   "autor": "@juanabalmedina",
-   "nota": "Juan Manuel Abal Medina, citado por El Intransigente.",
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
+   "sumado": "2026-12-21T14:08-03:00"
   },
   {
    "url": "https://twitter.com/vtolosapaz/status/2134094402549158056",
@@ -530,17 +577,53 @@
    "vigente_desde": "2026-12-20T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-20T21:34-03:00"
-  },
-  {
-   "url": "https://twitter.com/Letra_P/status/2133593059183284230",
-   "autor": "@Letra_P",
-   "nota": "Letra P, sobre la fractura de Unión por la Patria en dos votaciones.",
-   "vigente_desde": "2026-12-20T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-20T14:08-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "ZLMDLJjaHKU",
+   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+   "canal": "Radio LT10",
+   "fecha_txt": "hace 3 h",
+   "duracion": "16:33",
+   "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "xr8iVgcinRM",
+   "titulo": "Natalia de la Sota: “No descarto competir por la gobernación en Córdoba”",
+   "canal": "NewsDigitales",
+   "fecha_txt": "hace 30 min",
+   "duracion": "34:39",
+   "url": "https://www.youtube.com/watch?v=xr8iVgcinRM",
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "xWipjZjAMk4",
+   "titulo": "Gustavo Zandonadi sobre Massa: “A nadie le tocó una pandemia, una guerra y una sequía, todo junto”",
+   "canal": "RADIO REALPOLITIK FM",
+   "fecha_txt": "Transmitido hace 44 min",
+   "duracion": "23:39",
+   "url": "https://www.youtube.com/watch?v=xWipjZjAMk4",
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "WGY5rpMTzyo",
+   "titulo": "\"Hoy arranca un piso de 42\": Daniel Ivoskus sobre Massa, Milei y el 2027",
+   "canal": "SendraNews",
+   "fecha_txt": "hace 14 min",
+   "duracion": "31:24",
+   "url": "https://www.youtube.com/watch?v=WGY5rpMTzyo",
+   "vigente_desde": "2026-12-21T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
   {
    "youtube": "FzqCUS35ayY",
    "titulo": "\"ENCUENTRO PARALELISMOS ENTRE MASSA Y BULLRICH\" | Marcelo Cavarozzi en Modo Fontevecchia ⚖️",
@@ -587,8 +670,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 45,
-  "medios": 38,
+  "notas_analizadas": 41,
+  "medios": 37,
   "temas": 12
  }
 }

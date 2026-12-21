@@ -1,20 +1,37 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {"texto": "Según La Gaceta, sin PASO la candidatura presidencial del peronismo se definiría en una negociación cerrada. Diario Voces planteó como interrogante una eventual candidatura de Sergio Massa en la provincia de Buenos Aires.", "fuentes": ["87c8ef411284", "addbdf0773f5"]},
-    {"texto": "Según InfoPlatense, la reelección indefinida de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo.", "fuentes": ["37d61bad9860", "3d4d2382e765"]},
-    {"texto": "Victoria Tolosa Paz se lanzó como candidata a gobernadora bonaerense por el Peronismo Federal, con un acto en Chascomús.", "fuentes": ["5e236c5ddd0b", "4fb6a41ff2cc"]},
-    {"texto": "El diputado bonaerense Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio.", "fuentes": ["b7f49dcf6721"]}
+    {"texto": "Según Clarín, sin PASO el peronismo busca acordar cuatro puntos centrales en medio de la interna. Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad y una interna.", "fuentes": ["0a261ada98bc", "74cfd373decb"]},
+    {"texto": "Sabrina Selva respaldó a Axel Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad, según HoyMercedes.", "fuentes": ["1b38abd0ea1a"]},
+    {"texto": "Diego Giuliano perfiló su candidatura a gobernador de Santa Fe, según LT10.", "fuentes": ["5a61fb4f7005"]},
+    {"texto": "Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses.", "fuentes": ["0dd82da10b99", "f6561a80700b"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "reeleccion-intendentes", "titulo": "La reelección de los intendentes se trabó en el Senado bonaerense", "resumen": "InfoPlatense informó que la reelección de los intendentes se trabó en el Senado bonaerense y podría quedar para el año próximo. Confirmado Necochea la describió como el último round del año en la discusión, y HolaSalta informó que Cristina Kirchner y Axel Kicillof postergan ese debate.", "tono": "neutro", "dirigentes": [],
-     "principales": ["37d61bad9860", "3d4d2382e765"], "otras": ["40697d69e3ec"]},
-    {"id": "tolosa-paz-gobernacion", "titulo": "Tolosa Paz lanzó en Chascomús su candidatura a gobernadora", "resumen": "El Día informó que Victoria Tolosa Paz inició su carrera bonaerense por el Peronismo Federal con un acto en Chascomús. La Razón de Chivilcoy, La Mañana y Diario Hoy también informaron sobre su lanzamiento como candidata a gobernadora.", "tono": "neutro", "dirigentes": [],
-     "principales": ["5e236c5ddd0b", "4fb6a41ff2cc", "17628fb13d38"], "otras": ["975a5349fe75", "ecb38a745fd3"]},
-    {"id": "malpeli-clubes-barrio", "titulo": "Malpeli busca tarifas diferenciadas para los clubes de barrio", "resumen": "Según Diputados Bonaerenses, el diputado provincial Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio.", "tono": "positivo", "dirigentes": ["Juan Malpeli"],
-     "principales": ["b7f49dcf6721"], "otras": []}
+    {"id": "interna-pj-cristina-kicillof", "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna", "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado.", "tono": "neutro", "dirigentes": [],
+     "principales": ["0a261ada98bc", "87c8ef411284", "74cfd373decb"], "otras": ["d83d1772869a", "148d887874e3", "a463b239daaa", "f0c590837c34", "7421c282e179", "4dbcc17b8f09", "1ea773bbaaa8", "01405a48aff7", "52e944a4ff83"]},
+    {"id": "selva-respaldo-kicillof-massa", "titulo": "Sabrina Selva respaldó a Kicillof y destacó el trabajo de Massa por la unidad", "resumen": "Según HoyMercedes, Sabrina Selva respaldó a Axel Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad del peronismo.", "tono": "positivo", "dirigentes": ["Sabrina Selva", "Sergio Massa"],
+     "principales": ["1b38abd0ea1a"], "otras": []},
+    {"id": "guerrera-fr-135-municipios", "titulo": "Guerrera convocó al Frente Renovador a armar listas propias en los 135 municipios", "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses. Según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\".", "tono": "positivo", "dirigentes": ["Alexis Guerrera"],
+     "principales": ["0dd82da10b99", "a5be2dae9b11", "ab6b1570c3b3"], "otras": ["f6561a80700b", "9efa7ca75059"]},
+    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: Kicillof supera a Milei en la Provincia", "resumen": "Según una encuesta de Zuban Córdoba difundida por NoticiaBAIRES, Agencia Noticias Argentinas y Hoy Rojas, Axel Kicillof supera a Javier Milei en los escenarios presidenciales medidos en la provincia de Buenos Aires. El Ágora Digital informó que Kicillof encabeza el ranking de dirigentes nacionales con 50% de aprobación, y Noticiasdel6 que Diego Santilli lidera la carrera por la gobernación.", "tono": "neutro", "dirigentes": [],
+     "principales": ["34689d53c797", "42510ce053d2", "e963ca9e4f7a"], "otras": ["3349c9333d6e", "e927403d427f", "ebb6f5414378", "80cb327589cd", "b240b68dde68", "edd1e0d95e42"]},
+    {"id": "massa-imagen-encuestas", "titulo": "Encuestas de fin de año: cómo mide Massa frente a Milei y Kicillof", "resumen": "Perfil publicó una encuesta sobre quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Sergio Massa. Qué Pasa Salta analizó cómo miden Milei, Kicillof y Massa de cara a la interna peronista.", "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["7b1d4c556f13", "798db396584a"], "otras": []},
+    {"id": "giuliano-santa-fe", "titulo": "Giuliano perfiló su candidatura a gobernador de Santa Fe", "resumen": "LT10 informó que Diego Giuliano perfiló su candidatura para ser gobernador de Santa Fe. Aire de Santa Fe informó que se sumó a la campaña solidaria del medio con la donación de cajas navideñas.", "tono": "positivo", "dirigentes": ["Diego Giuliano"],
+     "principales": ["5a61fb4f7005", "1e19eb0fa726"], "otras": []},
+    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía anunció terrenos para policías y superó los mil anteojos entregados", "resumen": "Diario Democracia informó que el intendente Darío Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense. Según Infonoroeste, encabezó una nueva entrega de anteojos y ya superan los mil pares durante su gestión.", "tono": "positivo", "dirigentes": ["Darío Golía"],
+     "principales": ["9c15af77adbc", "45d169801dcf"], "otras": ["1f5e01d7a2f4"]},
+    {"id": "reeleccion-intendentes", "titulo": "La reelección de los intendentes, en comisiones del Senado bonaerense", "resumen": "Hoy Rojas informó que el Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas. Según InfoPlatense, el tema se trabó y podría quedar para el año próximo; Confirmado Necochea lo describió como el último round del año.", "tono": "neutro", "dirigentes": [],
+     "principales": ["5e17bd098c84", "37d61bad9860", "3d4d2382e765"], "otras": ["40697d69e3ec"]}
   ],
-  "redes": [],
-  "entrevistas": [{"video_id": "FzqCUS35ayY"}]
+  "redes": [
+    {"tuit_id": "2134635440057524675", "nota": "La Tecla, citada por NOVA Bonaerense sobre la situación de Kicillof y los fondos municipales."}
+  ],
+  "entrevistas": [
+    {"video_id": "ZLMDLJjaHKU"},
+    {"video_id": "xr8iVgcinRM"},
+    {"video_id": "xWipjZjAMk4"},
+    {"video_id": "WGY5rpMTzyo"}
+  ]
 }
