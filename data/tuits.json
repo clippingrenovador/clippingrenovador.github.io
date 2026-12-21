@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T20:43-03:00",
- "total": 110,
+ "generado": "2026-12-21T02:55-03:00",
+ "total": 108,
  "tuits": [
   {
    "id": "2134635504134185042",
@@ -2433,42 +2433,6 @@
      "medio": "El Intransigente",
      "titulo": "Peter Lamelas respaldó a Javier Milei: «Trump lo apoya a él y no a otro gobierno»",
      "nota_id": "b3827b363605"
-    }
-   ]
-  },
-  {
-   "id": "2131140720358551771",
-   "usuario": "LLAenPBA",
-   "visto": "2026-12-11T00:05-03:00",
-   "url": "https://twitter.com/LLAenPBA/status/2131140720358551771",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Javier Milei participó del congreso de La Libertad Avanza en Pilar y apuntó a 2027",
-     "nota_id": "26b9ed4dfa4b"
-    }
-   ]
-  },
-  {
-   "id": "2131134837503177119",
-   "usuario": "belurob_",
-   "visto": "2026-12-10T21:29-03:00",
-   "url": "https://twitter.com/belurob_/status/2131134837503177119",
-   "citado_en": [
-    {
-     "medio": "El Cronista | Chascomús",
-     "titulo": "Acto en Chascomús: la casa de Raúl Alfonsín ya es parte del patrimonio de todos y se convertirá en un museo de la democracia",
-     "nota_id": "5f5513a45e31"
-    },
-    {
-     "medio": "Página|12",
-     "titulo": "Un acto en homenaje a Alfonsín en Chascomús dejó una postal política con Massa y Zamora en primera fila",
-     "nota_id": "362a0a7f9895"
-    },
-    {
-     "medio": "Multimedio Digital",
-     "titulo": "CHASCOMÚS: La casa de Raúl Alfonsín ya es parte del patrimonio público, y se convertirá en un …",
-     "nota_id": "6e559d4ddcac"
     }
    ]
   }
