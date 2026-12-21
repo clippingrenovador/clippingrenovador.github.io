@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-21T12:49-03:00",
- "total": 104,
+ "generado": "2026-12-21T20:08-03:00",
+ "total": 101,
  "tuits": [
+  {
+   "id": "2020927759548059820",
+   "usuario": "francaporiccio",
+   "visto": "2026-12-21T20:08-03:00",
+   "url": "https://twitter.com/francaporiccio/status/2020927759548059820",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quiénes asoman en el semillero del Frente Renovador para la pelea en la Ciudad de Buenos Aires",
+     "nota_id": "6a7b0a40c254"
+    }
+   ]
+  },
+  {
+   "id": "2118088035967316239",
+   "usuario": "juanjotufaro",
+   "visto": "2026-12-21T20:08-03:00",
+   "url": "https://twitter.com/juanjotufaro/status/2118088035967316239",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Quiénes asoman en el semillero del Frente Renovador para la pelea en la Ciudad de Buenos Aires",
+     "nota_id": "6a7b0a40c254"
+    }
+   ]
+  },
   {
    "id": "2134635440057524675",
    "usuario": "grupolatecla",
@@ -21,6 +47,11 @@
    "visto": "2026-12-21T12:49-03:00",
    "url": "https://twitter.com/juan_poletti/status/2134999450456142100",
    "citado_en": [
+    {
+     "medio": "LT10",
+     "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
+     "nota_id": "ab164a7bad39"
+    },
     {
      "medio": "LT10",
      "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
@@ -2311,71 +2342,6 @@
      "medio": "La Postal de Mar del Plata",
      "titulo": "\"La provincia que viene\": Nardini y Garate juntaron a dirigentes de 22 municipios en el Congreso",
      "nota_id": "e2c6ce6436a2"
-    }
-   ]
-  },
-  {
-   "id": "2131473892849918159",
-   "usuario": "AlexisGuerrera",
-   "visto": "2026-12-11T19:32-03:00",
-   "url": "https://twitter.com/AlexisGuerrera/status/2131473892849918159",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "El massista Alexis Guerrera vuelve a presidir la Cámara de Diputados bonaerense",
-     "nota_id": "85ddb24dfa0e"
-    }
-   ]
-  },
-  {
-   "id": "2131487276160979416",
-   "usuario": "AlexisGuerrera",
-   "visto": "2026-12-11T19:32-03:00",
-   "url": "https://twitter.com/AlexisGuerrera/status/2131487276160979416",
-   "citado_en": [
-    {
-     "medio": "La Tecla",
-     "titulo": "Cambio de mando: Guerrera asumió como presidente de la Cámara de Diputados",
-     "nota_id": "8c34cb792c0a"
-    }
-   ]
-  },
-  {
-   "id": "2131120625171497097",
-   "usuario": "Letra_P",
-   "visto": "2026-12-11T13:55-03:00",
-   "url": "https://twitter.com/Letra_P/status/2131120625171497097",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
-     "nota_id": "f3d198b978d9"
-    }
-   ]
-  },
-  {
-   "id": "2131177149214425582",
-   "usuario": "Letra_P",
-   "visto": "2026-12-11T13:55-03:00",
-   "url": "https://twitter.com/Letra_P/status/2131177149214425582",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
-     "nota_id": "f3d198b978d9"
-    }
-   ]
-  },
-  {
-   "id": "2131101682599919828",
-   "usuario": "KarenReichardt1",
-   "visto": "2026-12-11T13:55-03:00",
-   "url": "https://twitter.com/KarenReichardt1/status/2131101682599919828",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Javier Milei, en el congreso de LLA: ¿Santilli-Pareja 2027?, protestas vecinales y funcionarios a destiempo",
-     "nota_id": "f3d198b978d9"
     }
    ]
   }
