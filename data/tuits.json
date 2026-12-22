@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-22T01:00-03:00",
- "total": 105,
+ "generado": "2026-12-22T08:48-03:00",
+ "total": 106,
  "tuits": [
+  {
+   "id": "2134815507710644644",
+   "usuario": "Independiente",
+   "visto": "2026-12-22T08:48-03:00",
+   "url": "https://twitter.com/Independiente/status/2134815507710644644",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    }
+   ]
+  },
+  {
+   "id": "2133608545568588029",
+   "usuario": "JMilei",
+   "visto": "2026-12-22T08:48-03:00",
+   "url": "https://twitter.com/JMilei/status/2133608545568588029",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    }
+   ]
+  },
   {
    "id": "2134991389314220124",
    "usuario": "vtolosapaz",
@@ -25,6 +51,11 @@
      "medio": "Filo News",
      "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
      "nota_id": "da3dcd83415d"
+    },
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
     }
    ]
   },
@@ -38,6 +69,11 @@
      "medio": "Filo News",
      "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
      "nota_id": "da3dcd83415d"
+    },
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
     }
    ]
   },
@@ -47,6 +83,11 @@
    "visto": "2026-12-22T01:00-03:00",
    "url": "https://twitter.com/filonewsOK/status/2134994106275234013",
    "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    },
     {
      "medio": "Filo News",
      "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
@@ -99,6 +140,11 @@
    "visto": "2026-12-21T12:49-03:00",
    "url": "https://twitter.com/juan_poletti/status/2134999450456142100",
    "citado_en": [
+    {
+     "medio": "LT10",
+     "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
+     "nota_id": "ab164a7bad39"
+    },
     {
      "medio": "LT10",
      "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
@@ -2386,19 +2432,6 @@
      "medio": "Letra P",
      "titulo": "La tropa de Karina Milei vs. Las Fuerzas del Cielo: las cinco diferencias entre las juventudes de Javier Milei",
      "nota_id": "1ec1dbe2a0fc"
-    }
-   ]
-  },
-  {
-   "id": "2130996729025593498",
-   "usuario": "Nardini_Leo",
-   "visto": "2026-12-12T05:03-03:00",
-   "url": "https://twitter.com/Nardini_Leo/status/2130996729025593498",
-   "citado_en": [
-    {
-     "medio": "La Postal de Mar del Plata",
-     "titulo": "\"La provincia que viene\": Nardini y Garate juntaron a dirigentes de 22 municipios en el Congreso",
-     "nota_id": "e2c6ce6436a2"
     }
    ]
   }
