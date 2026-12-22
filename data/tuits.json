@@ -1,7 +1,189 @@
 {
- "generado": "2026-12-22T08:48-03:00",
- "total": 106,
+ "generado": "2026-12-22T16:29-03:00",
+ "total": 116,
  "tuits": [
+  {
+   "id": "2135412264186335574",
+   "usuario": "gabiestevezok",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/gabiestevezok/status/2135412264186335574",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
+     "nota_id": "0decf72b6e52"
+    }
+   ]
+  },
+  {
+   "id": "2135402799378596215",
+   "usuario": "JorgeTaiana",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/JorgeTaiana/status/2135402799378596215",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
+     "nota_id": "0decf72b6e52"
+    }
+   ]
+  },
+  {
+   "id": "2135405707671294127",
+   "usuario": "GiordanoGringo",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/GiordanoGringo/status/2135405707671294127",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
+     "nota_id": "0decf72b6e52"
+    }
+   ]
+  },
+  {
+   "id": "2135417457602961534",
+   "usuario": "AnaMarksLC",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/AnaMarksLC/status/2135417457602961534",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
+     "nota_id": "0decf72b6e52"
+    }
+   ]
+  },
+  {
+   "id": "2135314973966336056",
+   "usuario": "Rivadavia630",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/Rivadavia630/status/2135314973966336056",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Lula da Silva invitó a Mauricio Macri y Victoria Villarruel a su asunción: Milei aún no recibió una convocatoria",
+     "nota_id": "ca25e6d5ba43"
+    }
+   ]
+  },
+  {
+   "id": "2135144678886445343",
+   "usuario": "ceciliamoreauok",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/ceciliamoreauok/status/2135144678886445343",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Combo navideño en Diputados",
+     "nota_id": "4a80c0a2a053"
+    }
+   ]
+  },
+  {
+   "id": "2135132317697896895",
+   "usuario": "PabloJulianoLP",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/PabloJulianoLP/status/2135132317697896895",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Combo navideño en Diputados",
+     "nota_id": "4a80c0a2a053"
+    }
+   ]
+  },
+  {
+   "id": "2135100641643307147",
+   "usuario": "JorgeTaiana",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/JorgeTaiana/status/2135100641643307147",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Combo navideño en Diputados",
+     "nota_id": "4a80c0a2a053"
+    }
+   ]
+  },
+  {
+   "id": "2135153523994005986",
+   "usuario": "SabriSelva",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/SabriSelva/status/2135153523994005986",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Combo navideño en Diputados",
+     "nota_id": "4a80c0a2a053"
+    }
+   ]
+  },
+  {
+   "id": "2135222655338861000",
+   "usuario": "Marcelampagano",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/Marcelampagano/status/2135222655338861000",
+   "citado_en": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Combo navideño en Diputados",
+     "nota_id": "4a80c0a2a053"
+    }
+   ]
+  },
+  {
+   "id": "2134991488421376476",
+   "usuario": "somoscorta",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/somoscorta/status/2134991488421376476",
+   "citado_en": [
+    {
+     "medio": "Cenital",
+     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
+     "nota_id": "c46f2b589806"
+    }
+   ]
+  },
+  {
+   "id": "2134995740669657375",
+   "usuario": "FedericoFuriase",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/FedericoFuriase/status/2134995740669657375",
+   "citado_en": [
+    {
+     "medio": "Cenital",
+     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
+     "nota_id": "c46f2b589806"
+    }
+   ]
+  },
+  {
+   "id": "2135046386135531964",
+   "usuario": "elcancillercom",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/elcancillercom/status/2135046386135531964",
+   "citado_en": [
+    {
+     "medio": "Cenital",
+     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
+     "nota_id": "c46f2b589806"
+    }
+   ]
+  },
+  {
+   "id": "2135069035188645916",
+   "usuario": "elcancillercom",
+   "visto": "2026-12-22T16:29-03:00",
+   "url": "https://twitter.com/elcancillercom/status/2135069035188645916",
+   "citado_en": [
+    {
+     "medio": "Cenital",
+     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
+     "nota_id": "c46f2b589806"
+    }
+   ]
+  },
   {
    "id": "2134815507710644644",
    "usuario": "Independiente",
@@ -38,6 +220,11 @@
      "medio": "Pilar de Todos",
      "titulo": "Victoria Tolosa Paz confirmó su intención de competir por la Gobernación de la Provincia de Buenos Aires",
      "nota_id": "a71ca746a216"
+    },
+    {
+     "medio": "DataClave",
+     "titulo": "Tolosa Paz lanzó su candidatura a gobernadora bonaerense y pidió una PASO para ordenar al peronismo",
+     "nota_id": "f3d13c6cbdcd"
     }
    ]
   },
@@ -2370,68 +2557,6 @@
      "medio": "elDiarioAR.com",
      "titulo": "Sin PASO, el peronismo organiza una interna que nadie quiere",
      "nota_id": "baf1e3d4ae26"
-    }
-   ]
-  },
-  {
-   "id": "2131607029785788566",
-   "usuario": "slcaputo",
-   "visto": "2026-12-12T14:29-03:00",
-   "url": "https://twitter.com/slcaputo/status/2131607029785788566",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Santiago Caputo reapareció en medio de la interna libertaria: «Es irrelevante»",
-     "nota_id": "803e11fcebda"
-    },
-    {
-     "medio": "Vive Click",
-     "titulo": "Javier Milei, EN VIVO: Karina Milei desembarca en Córdoba para respaldar a Bornoroni, que busca la gobernación en 2027",
-     "nota_id": "709a166c6a16"
-    }
-   ]
-  },
-  {
-   "id": "2131555664606470240",
-   "usuario": "ResistenciaNac_",
-   "visto": "2026-12-12T14:29-03:00",
-   "url": "https://twitter.com/ResistenciaNac_/status/2131555664606470240",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Santiago Caputo reapareció en medio de la interna libertaria: «Es irrelevante»",
-     "nota_id": "803e11fcebda"
-    }
-   ]
-  },
-  {
-   "id": "2131739129310552299",
-   "usuario": "SebasGalmarini",
-   "visto": "2026-12-12T14:29-03:00",
-   "url": "https://twitter.com/SebasGalmarini/status/2131739129310552299",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastián Galmarini apuntó contra Karina Milei por el crecimiento de Neuquén: «Todo falso»",
-     "nota_id": "e679c05f03a1"
-    },
-    {
-     "medio": "Vive Click",
-     "titulo": "Javier Milei, EN VIVO: Karina Milei desembarca en Córdoba para respaldar a Bornoroni, que busca la gobernación en 2027",
-     "nota_id": "709a166c6a16"
-    }
-   ]
-  },
-  {
-   "id": "1931143375576519083",
-   "usuario": "sharifmenem",
-   "visto": "2026-12-12T10:48-03:00",
-   "url": "https://twitter.com/sharifmenem/status/1931143375576519083",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "La tropa de Karina Milei vs. Las Fuerzas del Cielo: las cinco diferencias entre las juventudes de Javier Milei",
-     "nota_id": "1ec1dbe2a0fc"
     }
    ]
   }
