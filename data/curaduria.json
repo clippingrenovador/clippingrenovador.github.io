@@ -1,47 +1,81 @@
 {
-  "hora": "22",
-  "claves": [
-    {"texto": "Según Letra P, Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron una nueva disputa por el control de la Justicia bonaerense. Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.", "fuentes": ["8826d3471d5b", "64baa926ac58"]},
-    {"texto": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura, según La Noticia Web.", "fuentes": ["7bd88fbd2fac"]},
-    {"texto": "Grupo La Provincia detalló el plan del Frente Renovador para competir en los 135 municipios bonaerenses en 2027, tras la convocatoria de Alexis Guerrera.", "fuentes": ["ccbfe18e9b0a", "0dd82da10b99"]},
-    {"texto": "Una encuesta difundida por Urgente24 midió a Patricia Bullrich y a Javier Milei en un eventual balotaje frente a Axel Kicillof o Sergio Massa.", "fuentes": ["5c32aa219146"]}
-  ],
-  "retirar": [],
-  "temas": [
-    {"id": "justicia-bonaerense-tribunal-fiscal", "titulo": "Justicia bonaerense: nueva disputa entre Kicillof, Máximo Kirchner y Massa",
-     "resumen": "Letra P informó que Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense. Border Periodismo señaló que la pelea por el mapa judicial enfrenta a Kicillof con La Cámpora y reordena las alianzas en la Legislatura. Según Grupo La Provincia, el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.",
-     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["8826d3471d5b", "64baa926ac58", "52b42d8b4483"], "otras": []},
-    {"id": "galmarini-ley-negacionismo", "titulo": "La Legislatura aprobó el proyecto de Malena Galmarini contra el negacionismo",
-     "resumen": "La Noticia Web informó que la Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura.",
-     "tono": "positivo", "dirigentes": ["Malena Galmarini"], "principales": ["7bd88fbd2fac"], "otras": []},
-    {"id": "guerrera-fr-135-municipios", "titulo": "Guerrera convocó al Frente Renovador a armar listas propias en los 135 municipios",
-     "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses; según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Grupo La Provincia detalló el plan del FR para competir en todos los distritos en 2027.",
-     "tono": "positivo", "dirigentes": ["Alexis Guerrera"], "principales": ["ccbfe18e9b0a", "0dd82da10b99", "a5be2dae9b11"], "otras": ["ab6b1570c3b3", "f6561a80700b", "9efa7ca75059"]},
-    {"id": "fr-semillero-caba", "titulo": "Letra P repasó el semillero del Frente Renovador en la Ciudad",
-     "resumen": "Letra P publicó quiénes asoman en el semillero del Frente Renovador para la competencia electoral en la Ciudad de Buenos Aires.",
-     "tono": "positivo", "dirigentes": [], "principales": ["6a7b0a40c254"], "otras": []},
-    {"id": "massa-imagen-encuestas", "titulo": "Encuestas de fin de año: cómo mide Massa frente a Milei, Bullrich y Kicillof",
-     "resumen": "Perfil publicó una encuesta sobre quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Sergio Massa, y Qué Pasa Salta analizó cómo miden Milei, Kicillof y Massa. Según una encuesta difundida por Urgente24, Patricia Bullrich obtendría mejor resultado que Milei en un balotaje frente a Kicillof o Massa.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["5c32aa219146", "7b1d4c556f13", "798db396584a"], "otras": []},
-    {"id": "encuestas-provincia-ba", "titulo": "Encuestas bonaerenses: Kicillof supera a Milei en la Provincia",
-     "resumen": "Según una encuesta de Zuban Córdoba difundida por NoticiaBAIRES, Agencia Noticias Argentinas y Hoy Rojas, Axel Kicillof supera a Javier Milei en los escenarios presidenciales medidos en la provincia de Buenos Aires. 0221 y Grupo La Provincia también publicaron la última encuesta del año en el distrito, y El Ágora Digital informó que Kicillof encabeza el ranking de dirigentes nacionales con 50% de aprobación.",
-     "tono": "neutro", "dirigentes": [], "principales": ["34689d53c797", "b738d13ee552", "42510ce053d2"], "otras": ["1b2a1d328c02", "e963ca9e4f7a", "3349c9333d6e", "e927403d427f", "ebb6f5414378", "80cb327589cd", "b240b68dde68", "edd1e0d95e42"]},
-    {"id": "massa-milei-desempleo-viral", "titulo": "Vuelve a circular un cruce entre Milei y Massa tras la suba del desempleo",
-     "resumen": "Política Argentina informó que un cruce entre Javier Milei y Sergio Massa volvió a viralizarse tras el salto del desempleo.",
-     "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["3f48cb149ca6"], "otras": []},
-    {"id": "reeleccion-intendentes", "titulo": "La reelección de los intendentes quedó en suspenso en el Senado bonaerense",
-     "resumen": "Hoy Rojas informó que el Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas. Según Primera Página, Kicillof chocó con su propio bloque y la reelección de intendentes quedó en el aire; InfoPlatense indicó que el tema podría quedar para el año próximo.",
-     "tono": "neutro", "dirigentes": [], "principales": ["c8e83cda4699", "5e17bd098c84", "37d61bad9860"], "otras": ["3d4d2382e765", "40697d69e3ec", "471f22f68e7f"]},
-    {"id": "san-fernando-megaproyecto", "titulo": "San Isidro llevó a la Corte un megaproyecto en San Fernando",
-     "resumen": "Infobonaerenses informó que San Isidro recurrió a la Suprema Corte bonaerense para frenar un megaemprendimiento en San Fernando. La Noticia Web lo presentó como un conflicto entre ambos municipios.",
-     "tono": "negativo", "dirigentes": [], "principales": ["d7c02f771f59", "32f05d150122"], "otras": []},
-    {"id": "malpeli-clubes-barrio", "titulo": "Clubes de barrio: Diputados debate descuentos de luz y agua",
-     "resumen": "Según Diputados Bonaerenses, el diputado provincial Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio. Grupo La Provincia informó que, en plena revisión tarifaria, la Cámara pone en juego esos descuentos de luz y agua.",
-     "tono": "positivo", "dirigentes": ["Juan Malpeli"], "principales": ["b7f49dcf6721", "978e8f677e44"], "otras": []},
-    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía anunció terrenos para policías y reconoció a una docente",
-     "resumen": "Diario Democracia informó que el intendente Darío Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense. Según Infonoroeste, ya superan los mil los anteojos entregados durante su gestión, y el Municipio informó un reconocimiento a la trayectoria de la docente Fabiana Gioia.",
-     "tono": "positivo", "dirigentes": ["Darío Golía"], "principales": ["9c15af77adbc", "45d169801dcf", "4402bfab0776"], "otras": ["1f5e01d7a2f4"]}
-  ],
-  "redes": [],
-  "entrevistas": []
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas, entre ellas el Frente Renovador, según Diario Jornada y El Patagónico.",
+   "fuentes": [
+    "7ee4c9d2384a",
+    "31758c47fbd9"
+   ]
+  },
+  {
+   "texto": "Según Letra P, Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron una nueva disputa por el control de la Justicia bonaerense. Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.",
+   "fuentes": [
+    "8826d3471d5b",
+    "64baa926ac58"
+   ]
+  },
+  {
+   "texto": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura, según La Noticia Web.",
+   "fuentes": [
+    "7bd88fbd2fac"
+   ]
+  },
+  {
+   "texto": "Grupo La Provincia detalló el plan del Frente Renovador para competir en los 135 municipios bonaerenses en 2027, tras la convocatoria de Alexis Guerrera.",
+   "fuentes": [
+    "ccbfe18e9b0a",
+    "0dd82da10b99"
+   ]
+  }
+ ],
+ "retirar": [],
+ "temas": [
+  {
+   "id": "chubut-unidos-por-chubut",
+   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
+   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    "7ee4c9d2384a",
+    "31758c47fbd9"
+   ],
+   "otras": [
+    "1c19e0447442",
+    "74eeab5af81e",
+    "6e973dc7af30",
+    "f23895ee4889"
+   ]
+  },
+  {
+   "id": "interna-pj-cristina-kicillof",
+   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
+   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad; según Cityenlinea, Kicillof dilata un encuentro con Cristina Kirchner tras la flexibilización de su régimen de visitas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "0a261ada98bc",
+    "87c8ef411284",
+    "74cfd373decb"
+   ],
+   "otras": [
+    "d83d1772869a",
+    "148d887874e3",
+    "a463b239daaa",
+    "f0c590837c34",
+    "7421c282e179",
+    "4dbcc17b8f09",
+    "1ea773bbaaa8",
+    "01405a48aff7",
+    "52e944a4ff83",
+    "1b38abd0ea1a",
+    "c7f17107cb77"
+   ]
+  }
+ ],
+ "redes": [],
+ "entrevistas": []
 }

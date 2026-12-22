@@ -1,8 +1,21 @@
 {
- "id": "2026-12-21-22",
- "generado": "2026-12-21T21:38-03:00",
- "hora": "22",
+ "id": "2026-12-22-06",
+ "generado": "2026-12-22T05:33-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas, entre ellas el Frente Renovador, según Diario Jornada y El Patagónico.",
+   "fuentes": [
+    {
+     "medio": "Diario Jornada",
+     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros"
+    },
+    {
+     "medio": "El Patagónico",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5"
+    }
+   ]
+  },
   {
    "texto": "Según Letra P, Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron una nueva disputa por el control de la Justicia bonaerense. Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.",
    "fuentes": [
@@ -37,18 +50,151 @@
      "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/"
     }
    ]
-  },
-  {
-   "texto": "Una encuesta difundida por Urgente24 midió a Patricia Bullrich y a Javier Milei en un eventual balotaje frente a Axel Kicillof o Sergio Massa.",
-   "fuentes": [
-    {
-     "medio": "Urgente24",
-     "url": "https://urgente24.com/actualidad/encuesta-bullrich-mejor-que-milei-ganarle-el-balotaje-kicillof-o-massa-n639014"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "chubut-unidos-por-chubut",
+   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
+   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Diario Jornada",
+     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
+     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
+     "fecha": "2026-12-21T19:55-03:00",
+     "dominio": "diariojornada.com.ar"
+    },
+    {
+     "medio": "El Patagónico",
+     "titulo": "El PJ de Chubut conformó un frente junto a otras cinco fuerzas",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
+     "fecha": "2026-12-21T20:01-03:00",
+     "dominio": "elpatagonico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Comodorense",
+     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
+     "dominio": "elcomodorense.net"
+    },
+    {
+     "medio": "La Posta Comodorense",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
+     "dominio": "lapostacomodorense.com.ar"
+    },
+    {
+     "medio": "abcdiario.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
+     "dominio": "abcdiario.com.ar"
+    },
+    {
+     "medio": "El Chubut",
+     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
+     "dominio": "elchubut.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-22T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-22T05:33-03:00"
+  },
+  {
+   "id": "interna-pj-cristina-kicillof",
+   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
+   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad; según Cityenlinea, Kicillof dilata un encuentro con Cristina Kirchner tras la flexibilización de su régimen de visitas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "El dilema del peronismo sin PASO: los cuatro puntos centrales que se propone acordar en medio de la interna",
+     "url": "https://www.clarin.com/politica/dilema-peronismo-paso-puntos-centrales-propone-acordar-medio-interna_0_mBDWZRNzvd.html",
+     "fecha": "2026-12-21T10:49-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "La Gaceta",
+     "titulo": "Sin PASO, el peronismo recalcula: la candidatura presidencial se definiría entre cuatro paredes",
+     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
+     "fecha": "2026-12-20T12:41-03:00",
+     "dominio": "lagaceta.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Acuerdo de unidad o una interna, ese es el debate en el peronismo",
+     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
+     "fecha": "2026-12-20T14:49-03:00",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Núcleo",
+     "url": "https://diarionucleo.com/nacionales/293423-acuerdo-unidad-o-interna-debate-peronismo/",
+     "dominio": "diarionucleo.com"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "Vive Click",
+     "url": "https://vive.click/giro-en-el-peronismo-cristina-kirchner-gana-centralidad-en-el-armado-electoral-y-dudas-por-la-paso-bonaerense/",
+     "dominio": "vive.click"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/cristina-kirchner-recupera-centralidad-politica-tras-el-fallo-que-levanto-sus-restricciones/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/49626_el-peronismo-se-reordena-y-cristina-kirchner-recupera-centralidad.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/21/12/2026/sin-paso-nacionales-en-2027-un-concejal-del-mdf-pide-interna-o-frente-amplio/",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "HoyMercedes",
+     "url": "https://www.hoymercedes.com.ar/principal/2026/12/21/sabrina-selva-respaldo-a-kicillof-como-candidato-y-destaco-el-trabajo-de-massa-por-la-unidad/",
+     "dominio": "hoymercedes.com.ar"
+    },
+    {
+     "medio": "Cityenlinea",
+     "url": "https://cityenlinea.com.ar/a-nota/237512/kicillof-dilata-un-encuentro-con-cfk-tras-la-flexibilizacion-del-regimen-de-visitas-de-la-ex-presidenta",
+     "dominio": "cityenlinea.com.ar"
+    }
+   ],
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-12-22T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
   {
    "id": "justicia-bonaerense-tribunal-fiscal",
    "titulo": "Justicia bonaerense: nueva disputa entre Kicillof, Máximo Kirchner y Massa",
@@ -427,130 +573,6 @@
    "vigente_desde": "2026-12-21T21:38-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-21T05:33-03:00"
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Chacabuco: Golía anunció terrenos para policías y reconoció a una docente",
-   "resumen": "Diario Democracia informó que el intendente Darío Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense. Según Infonoroeste, ya superan los mil los anteojos entregados durante su gestión, y el Municipio informó un reconocimiento a la trayectoria de la docente Fabiana Gioia.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Golía anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349754-golia-anuncio-la-entrega-de-30-terrenos-para-efect/",
-     "fecha": "2026-12-21T12:01-03:00",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Infonoroeste",
-     "titulo": "Chacabuco: Golía encabezó una nueva entrega de anteojos y ya superan los mil pares durante su gestión",
-     "url": "https://infonoroeste.com.ar/nota/55962/chacabuco-golia-encabezo-una-nueva-entrega-de-anteojos-y-ya-superan-los-mil-pares-durante-su-gestion/",
-     "fecha": "2026-12-21T08:22-03:00",
-     "dominio": "infonoroeste.com.ar"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "titulo": "Golía hizo un reconocimiento a la trayectoria de la docente Fabiana Gioia",
-     "url": "https://chacabuco.gob.ar/golia-hizo-un-reconocimiento-a-la-trayectoria-de-la-docente-fabiana-gioia/",
-     "fecha": "2026-12-21T19:44-03:00",
-     "dominio": "chacabuco.gob.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Chacabuco en Red",
-     "url": "https://chacabucoenred.com/golia-almorzo-junto-a-los-trabajadores-y-trabajadoras-de-obras-y-servicios-publicos-en-la-tradicional-despedida-de-ano/",
-     "dominio": "chacabucoenred.com"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T14:08-03:00"
-  },
-  {
-   "id": "interna-pj-cristina-kicillof",
-   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
-   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "El dilema del peronismo sin PASO: los cuatro puntos centrales que se propone acordar en medio de la interna",
-     "url": "https://www.clarin.com/politica/dilema-peronismo-paso-puntos-centrales-propone-acordar-medio-interna_0_mBDWZRNzvd.html",
-     "fecha": "2026-12-21T10:49-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "La Gaceta",
-     "titulo": "Sin PASO, el peronismo recalcula: la candidatura presidencial se definiría entre cuatro paredes",
-     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
-     "fecha": "2026-12-20T12:41-03:00",
-     "dominio": "lagaceta.com.ar"
-    },
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Acuerdo de unidad o una interna, ese es el debate en el peronismo",
-     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
-     "fecha": "2026-12-20T14:49-03:00",
-     "dominio": "diariodemocracia.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Núcleo",
-     "url": "https://diarionucleo.com/nacionales/293423-acuerdo-unidad-o-interna-debate-peronismo/",
-     "dominio": "diarionucleo.com"
-    },
-    {
-     "medio": "iProfesional",
-     "url": "https://www.iprofesional.com/politica/472707-el-fin-de-las-paso-acelera-negociacion-entre-cristina-y-axel-kicillof",
-     "dominio": "iprofesional.com"
-    },
-    {
-     "medio": "Vive Click",
-     "url": "https://vive.click/giro-en-el-peronismo-cristina-kirchner-gana-centralidad-en-el-armado-electoral-y-dudas-por-la-paso-bonaerense/",
-     "dominio": "vive.click"
-    },
-    {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-sin-paso-fechas-y-por-que-patricia-bullrich-y-axel-kicillof-dependen-de-sus-cupulas-4843150/",
-     "dominio": "rionegro.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/cristina-kirchner-recupera-centralidad-politica-tras-el-fallo-que-levanto-sus-restricciones/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Identidad Correntina",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/49626_el-peronismo-se-reordena-y-cristina-kirchner-recupera-centralidad.htm",
-     "dominio": "identidadcorrentina.com.ar"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/ya-sin-tobillera-cristina-kirchner-mantiene-trabas-a-la-candidatura-de-kicillof-y-negocia-reelecciones-indefinidas-de-intendentes/",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentino.com.ar/politica/21/12/2026/sin-paso-nacionales-en-2027-un-concejal-del-mdf-pide-interna-o-frente-amplio/",
-     "dominio": "elargentino.com.ar"
-    }
-   ],
-   "cantidad_notas": 12,
-   "vigente_desde": "2026-12-21T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-19T22:08-03:00"
   }
  ],
  "redes": [
@@ -607,22 +629,11 @@
    "vigente_desde": "2026-12-21T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-21T14:08-03:00"
-  },
-  {
-   "youtube": "FzqCUS35ayY",
-   "titulo": "\"ENCUENTRO PARALELISMOS ENTRE MASSA Y BULLRICH\" | Marcelo Cavarozzi en Modo Fontevecchia ⚖️",
-   "canal": "Perfil",
-   "fecha_txt": "hace 51 min",
-   "duracion": "30:13",
-   "url": "https://www.youtube.com/watch?v=FzqCUS35ayY",
-   "vigente_desde": "2026-12-21T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-21T05:33-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 56,
-  "medios": 44,
+  "notas_analizadas": 70,
+  "medios": 56,
   "temas": 12
  }
 }
