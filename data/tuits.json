@@ -1,7 +1,59 @@
 {
- "generado": "2026-12-21T20:08-03:00",
- "total": 101,
+ "generado": "2026-12-22T01:00-03:00",
+ "total": 105,
  "tuits": [
+  {
+   "id": "2134991389314220124",
+   "usuario": "vtolosapaz",
+   "visto": "2026-12-22T01:00-03:00",
+   "url": "https://twitter.com/vtolosapaz/status/2134991389314220124",
+   "citado_en": [
+    {
+     "medio": "Pilar de Todos",
+     "titulo": "Victoria Tolosa Paz confirmó su intención de competir por la Gobernación de la Provincia de Buenos Aires",
+     "nota_id": "a71ca746a216"
+    }
+   ]
+  },
+  {
+   "id": "2135089505895870941",
+   "usuario": "filonewsOK",
+   "visto": "2026-12-22T01:00-03:00",
+   "url": "https://twitter.com/filonewsOK/status/2135089505895870941",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    }
+   ]
+  },
+  {
+   "id": "2135108805042065425",
+   "usuario": "filonewsOK",
+   "visto": "2026-12-22T01:00-03:00",
+   "url": "https://twitter.com/filonewsOK/status/2135108805042065425",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    }
+   ]
+  },
+  {
+   "id": "2134994106275234013",
+   "usuario": "filonewsOK",
+   "visto": "2026-12-22T01:00-03:00",
+   "url": "https://twitter.com/filonewsOK/status/2134994106275234013",
+   "citado_en": [
+    {
+     "medio": "Filo News",
+     "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora por la Provincia de Buenos Aires",
+     "nota_id": "da3dcd83415d"
+    }
+   ]
+  },
   {
    "id": "2020927759548059820",
    "usuario": "francaporiccio",
@@ -47,6 +99,11 @@
    "visto": "2026-12-21T12:49-03:00",
    "url": "https://twitter.com/juan_poletti/status/2134999450456142100",
    "citado_en": [
+    {
+     "medio": "LT10",
+     "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
+     "nota_id": "ab164a7bad39"
+    },
     {
      "medio": "LT10",
      "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
