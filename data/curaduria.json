@@ -1,5 +1,5 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
   {
    "texto": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas, entre ellas el Frente Renovador, según Diario Jornada y El Patagónico.",
@@ -16,52 +16,40 @@
    ]
   },
   {
-   "texto": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura, según La Noticia Web.",
+   "texto": "El Correo Gráfico informó que la demora en el tratamiento de la reelección de intendentes deja a 80 jefes comunales sin certezas para 2027. Según Primera Página, el tema generó diferencias entre el gobernador Axel Kicillof y su propio bloque.",
    "fuentes": [
-    "7bd88fbd2fac"
+    "a4b5801c37a5",
+    "c8e83cda4699"
    ]
   },
   {
-   "texto": "Grupo La Provincia detalló el plan del Frente Renovador para competir en los 135 municipios bonaerenses en 2027, tras la convocatoria de Alexis Guerrera.",
+   "texto": "Redacción Norte planteó la posibilidad de una candidatura de Malena Galmarini a la intendencia de Tigre en 2027. En una entrevista con Zona Norte Diario, Galmarini había dicho que tiene ganas de volver al municipio.",
    "fuentes": [
-    "ccbfe18e9b0a",
-    "0dd82da10b99"
+    "9fba4a22267c",
+    "111088e57247"
    ]
   }
  ],
- "retirar": [],
+ "retirar": [
+  "encuestas-provincia-ba",
+  "massa-milei-desempleo-viral"
+ ],
  "temas": [
-  {
-   "id": "chubut-unidos-por-chubut",
-   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
-   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    "7ee4c9d2384a",
-    "31758c47fbd9"
-   ],
-   "otras": [
-    "1c19e0447442",
-    "74eeab5af81e",
-    "6e973dc7af30",
-    "f23895ee4889"
-   ]
-  },
   {
    "id": "interna-pj-cristina-kicillof",
    "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
-   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad; según Cityenlinea, Kicillof dilata un encuentro con Cristina Kirchner tras la flexibilización de su régimen de visitas.",
+   "resumen": "Según Cityenlinea, el PJ bonaerense suma candidatos para suceder a Axel Kicillof, lo que aumenta la necesidad de una PASO para contener la interna. Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales, y La Gaceta señaló que la candidatura presidencial se definiría entre cuatro paredes. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    "101bc9aeb838",
     "0a261ada98bc",
-    "87c8ef411284",
-    "74cfd373decb"
+    "87c8ef411284"
    ],
    "otras": [
+    "74cfd373decb",
     "d83d1772869a",
     "148d887874e3",
     "a463b239daaa",
@@ -74,8 +62,88 @@
     "1b38abd0ea1a",
     "c7f17107cb77"
    ]
+  },
+  {
+   "id": "reeleccion-intendentes",
+   "titulo": "La reelección de los intendentes sigue en suspenso en la Legislatura bonaerense",
+   "resumen": "El Correo Gráfico informó que el freno a la reelección de intendentes deja a 80 jefes comunales sin certezas para 2027. Según Primera Página, Kicillof tuvo diferencias con su propio bloque y la reelección quedó en el aire; InfoPlatense indicó que el tema podría quedar para el año próximo.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "a4b5801c37a5",
+    "c8e83cda4699",
+    "37d61bad9860"
+   ],
+   "otras": [
+    "5e17bd098c84",
+    "3d4d2382e765",
+    "40697d69e3ec",
+    "471f22f68e7f"
+   ]
+  },
+  {
+   "id": "galmarini-tigre-2027",
+   "titulo": "Tigre: se plantea una candidatura de Malena Galmarini a intendenta en 2027",
+   "resumen": "Redacción Norte se preguntó si Malena Galmarini será candidata a intendenta de Tigre en 2027. En una entrevista con Zona Norte Diario, Galmarini había abierto la puerta a una nueva candidatura en el distrito y dijo que tiene muchas ganas de volver al municipio.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    "9fba4a22267c",
+    "111088e57247"
+   ],
+   "otras": []
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía garantizó el aguinaldo y cuestionó el recorte de fondos nacionales",
+   "resumen": "El intendente de Chacabuco, Darío Golía, cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo, según Grupo La Provincia. Cuarto Político informó que destacó el trabajo de los trabajadores municipales. Además anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense y reconoció la trayectoria de la docente Fabiana Gioia.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    "d48bc3e3225a",
+    "43ea7202b268"
+   ],
+   "otras": [
+    "9c15af77adbc",
+    "4402bfab0776",
+    "45d169801dcf"
+   ]
   }
  ],
- "redes": [],
- "entrevistas": []
+ "redes": [
+  {
+   "tuit_id": "2134991389314220124",
+   "nota": "Victoria Tolosa Paz, sobre su candidatura a la gobernación bonaerense (citado por Pilar de Todos)."
+  },
+  {
+   "tuit_id": "2132577419382923300",
+   "nota": "Radio Mitre sobre la invitación de Lula a Cristina Kirchner, Massa, Kicillof y Macri."
+  }
+ ],
+ "entrevistas": [
+  {
+   "video_id": "ZLMDLJjaHKU",
+   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+   "canal": "Radio LT10"
+  },
+  {
+   "video_id": "xr8iVgcinRM",
+   "titulo": "Natalia de la Sota: “No descarto competir por la gobernación en Córdoba”",
+   "canal": "NewsDigitales"
+  },
+  {
+   "video_id": "xWipjZjAMk4",
+   "titulo": "Gustavo Zandonadi sobre Massa: “A nadie le tocó una pandemia, una guerra y una sequía, todo junto”",
+   "canal": "RADIO REALPOLITIK FM"
+  },
+  {
+   "video_id": "WGY5rpMTzyo",
+   "titulo": "\"Hoy arranca un piso de 42\": Daniel Ivoskus sobre Massa, Milei y el 2027",
+   "canal": "SendraNews"
+  }
+ ]
 }

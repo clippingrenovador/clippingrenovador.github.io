@@ -1,7 +1,7 @@
 {
- "id": "2026-12-22-06",
- "generado": "2026-12-22T05:33-03:00",
- "hora": "06",
+ "id": "2026-12-22-14",
+ "generado": "2026-12-22T14:08-03:00",
+ "hora": "14",
  "claves": [
   {
    "texto": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas, entre ellas el Frente Renovador, según Diario Jornada y El Patagónico.",
@@ -30,87 +30,49 @@
    ]
   },
   {
-   "texto": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura, según La Noticia Web.",
+   "texto": "El Correo Gráfico informó que la demora en el tratamiento de la reelección de intendentes deja a 80 jefes comunales sin certezas para 2027. Según Primera Página, el tema generó diferencias entre el gobernador Axel Kicillof y su propio bloque.",
    "fuentes": [
     {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/la-legislatura-bonaerense-aprobo-el-proyecto-de-malena-galmarini-para-sancionar-el-negacionismo-de-la-ultima-dictadura/"
+     "medio": "El Correo Gráfico",
+     "url": "https://elcorreografico.com.ar/tag/reeleccion-de-intendentes/"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/kicillof-choco-con-su-propio-bloque-y-la-reeleccion-de-intendentes-quedo-en-el-aire_a6b2931ff1aa56c59812c53fb"
     }
    ]
   },
   {
-   "texto": "Grupo La Provincia detalló el plan del Frente Renovador para competir en los 135 municipios bonaerenses en 2027, tras la convocatoria de Alexis Guerrera.",
+   "texto": "Redacción Norte planteó la posibilidad de una candidatura de Malena Galmarini a la intendencia de Tigre en 2027. En una entrevista con Zona Norte Diario, Galmarini había dicho que tiene ganas de volver al municipio.",
    "fuentes": [
     {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604523/nos-esta-pidiendo-que-salgamos-a-competir-el-plan-del-massismo-para-jugar-en-los"
+     "medio": "Redacción Norte",
+     "url": "https://www.redaccionnorte.com.ar/malena-galmarini-candidata-a-intendenta-de-tigre-en-2027/"
     },
     {
-     "medio": "La Letra Chica",
-     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/"
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/malena-galmarini-abrio-la-puerta-a-una-nueva-candidatura-en-tigre-me-dan-muchas-ganas-de-volver-al-municipio/"
     }
    ]
   }
  ],
  "temas": [
   {
-   "id": "chubut-unidos-por-chubut",
-   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
-   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Diario Jornada",
-     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
-     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
-     "fecha": "2026-12-21T19:55-03:00",
-     "dominio": "diariojornada.com.ar"
-    },
-    {
-     "medio": "El Patagónico",
-     "titulo": "El PJ de Chubut conformó un frente junto a otras cinco fuerzas",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
-     "fecha": "2026-12-21T20:01-03:00",
-     "dominio": "elpatagonico.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Comodorense",
-     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
-     "dominio": "elcomodorense.net"
-    },
-    {
-     "medio": "La Posta Comodorense",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
-     "dominio": "lapostacomodorense.com.ar"
-    },
-    {
-     "medio": "abcdiario.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
-     "dominio": "abcdiario.com.ar"
-    },
-    {
-     "medio": "El Chubut",
-     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
-     "dominio": "elchubut.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-22T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-22T05:33-03:00"
-  },
-  {
    "id": "interna-pj-cristina-kicillof",
    "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
-   "resumen": "Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales en medio de la interna; Diario Democracia y Diario Núcleo plantearon el debate entre un acuerdo de unidad o una interna. Según La Gaceta, la candidatura presidencial se definiría entre cuatro paredes, y Vive Click y HolaSalta informaron que Cristina Kirchner recupera centralidad en el armado. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad; según Cityenlinea, Kicillof dilata un encuentro con Cristina Kirchner tras la flexibilización de su régimen de visitas.",
+   "resumen": "Según Cityenlinea, el PJ bonaerense suma candidatos para suceder a Axel Kicillof, lo que aumenta la necesidad de una PASO para contener la interna. Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales, y La Gaceta señaló que la candidatura presidencial se definiría entre cuatro paredes. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Cityenlinea",
+     "titulo": "El PJ suma candidatos para suceder a Kicillof y aumenta la necesidad de una PASO para contener la interna",
+     "url": "https://cityenlinea.com.ar/a-nota/237562/el-pj-suma-candidatos-para-suceder-a-kicillof-y-aumenta-la-necesidad-de-una-paso-para-contener-la-interna",
+     "fecha": "2026-12-22T07:51-03:00",
+     "dominio": "cityenlinea.com.ar"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "El dilema del peronismo sin PASO: los cuatro puntos centrales que se propone acordar en medio de la interna",
@@ -124,16 +86,14 @@
      "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
      "fecha": "2026-12-20T12:41-03:00",
      "dominio": "lagaceta.com.ar"
-    },
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Acuerdo de unidad o una interna, ese es el debate en el peronismo",
-     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
-     "fecha": "2026-12-20T14:49-03:00",
-     "dominio": "diariodemocracia.com"
     }
    ],
    "otras": [
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
+     "dominio": "diariodemocracia.com"
+    },
     {
      "medio": "Diario Núcleo",
      "url": "https://diarionucleo.com/nacionales/293423-acuerdo-unidad-o-interna-debate-peronismo/",
@@ -190,10 +150,191 @@
      "dominio": "cityenlinea.com.ar"
     }
    ],
-   "cantidad_notas": 14,
+   "cantidad_notas": 15,
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "reeleccion-intendentes",
+   "titulo": "La reelección de los intendentes sigue en suspenso en la Legislatura bonaerense",
+   "resumen": "El Correo Gráfico informó que el freno a la reelección de intendentes deja a 80 jefes comunales sin certezas para 2027. Según Primera Página, Kicillof tuvo diferencias con su propio bloque y la reelección quedó en el aire; InfoPlatense indicó que el tema podría quedar para el año próximo.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "El Correo Gráfico",
+     "titulo": "Reelección de intendentes: increíble freno deja a 80 sin certezas para 2027",
+     "url": "https://elcorreografico.com.ar/tag/reeleccion-de-intendentes/",
+     "fecha": "2026-12-22T05:02-03:00",
+     "dominio": "elcorreografico.com.ar"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "Kicillof chocó con su propio bloque y la reelección de intendentes quedó en el aire",
+     "url": "https://primerapagina.info/politica/kicillof-choco-con-su-propio-bloque-y-la-reeleccion-de-intendentes-quedo-en-el-aire_a6b2931ff1aa56c59812c53fb",
+     "fecha": "2026-12-21T14:12-03:00",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "La reelección de intendentes se trabó en el Senado bonaerense y podría quedar para el año que viene",
+     "url": "https://www.infoplatense.com.ar/la-reeleccion-de-intendentes-se-trabo-en-el-senado-bonaerense-y-podria-quedar-para-el-ano-que-viene/",
+     "fecha": "2026-12-20T12:21-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
+     "dominio": "hoyrojas.com.ar"
+    },
+    {
+     "medio": "CONFIRMADO NECOCHEA",
+     "url": "https://www.confirmadonecochea.com/ultimo-round-del-ano-por-las-reelecciones-de-los-intendentes",
+     "dominio": "confirmadonecochea.com"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/interna-peronista-cristina-kirchner-y-kicillof-postergan-el-debate-por-la-reeleccion-de-intendentes/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "NOVA Bonaerense",
+     "url": "https://www.novabonaerense.com/nota.asp?n=2026_12_21&id=92996&id_tiponota=4",
+     "dominio": "novabonaerense.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T05:33-03:00"
+  },
+  {
+   "id": "galmarini-tigre-2027",
+   "titulo": "Tigre: se plantea una candidatura de Malena Galmarini a intendenta en 2027",
+   "resumen": "Redacción Norte se preguntó si Malena Galmarini será candidata a intendenta de Tigre en 2027. En una entrevista con Zona Norte Diario, Galmarini había abierto la puerta a una nueva candidatura en el distrito y dijo que tiene muchas ganas de volver al municipio.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Redacción Norte",
+     "titulo": "Malena Galmarini, ¿candidata a intendenta de Tigre en 2027?",
+     "url": "https://www.redaccionnorte.com.ar/malena-galmarini-candidata-a-intendenta-de-tigre-en-2027/",
+     "fecha": "2026-12-22T05:00-03:00",
+     "dominio": "redaccionnorte.com.ar"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Malena Galmarini abrió la puerta a una nueva candidatura en Tigre: “Me dan muchas ganas de volver al municipio”",
+     "url": "https://www.zonanortediario.com.ar/16/12/2026/malena-galmarini-abrio-la-puerta-a-una-nueva-candidatura-en-tigre-me-dan-muchas-ganas-de-volver-al-municipio/",
+     "fecha": "2026-12-16T01:23-03:00",
+     "dominio": "zonanortediario.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía garantizó el aguinaldo y cuestionó el recorte de fondos nacionales",
+   "resumen": "El intendente de Chacabuco, Darío Golía, cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo, según Grupo La Provincia. Cuarto Político informó que destacó el trabajo de los trabajadores municipales. Además anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense y reconoció la trayectoria de la docente Fabiana Gioia.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Golía cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUp4eXRULU4xeFc1UzFadXg0cmZwWHU2VVpHR2RhMXNVeHZaZlR1dFhGSGRrbUN2Z3pCd2E4ajJISzcya3pEaHdybExBQkJzOFVId1ViZG05d0poRWtSYjdFdHZsblp6YnNNa1d1MFp5OVJWVjZralVoaURtMjFIaFdzUm5jQnJ0MW83Q2Jxdi14enVEaENLUXhGMDJpOGxLaDZmamRsT2ZuY3pQTEV0cTBFTlZaRDRyTjlwbG4tdmZ3MFU40gG8AUFVX3lxTFBrbVZpMkVUTWVhdlBrdHlqbHdaeTlZZUhBaXJISWVmZk90bTdVajQ5MTVLbnJ6dGVWbDlxM2I0Y1RlMDFOcVdEM05CRzhROFdyMkVMYjZ1MFFvYnNBeXY4X05wbU5obEJZX05kaFNYTTRmV2dzVUg0Ukd6UjRyNzBZbkNmNDFYRU56ZmowZk9KY2ZOUEttWDVyVG84OUUxc1A0N0FuUUs3bEY5YWZINEpISGc2dVFnOVNvYTlz?oc=5",
+     "fecha": "2026-12-21T14:00-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Golía destacó el trabajo de los municipales: “La prioridad es que estén cada día mejor”",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-22-7-27-0-golia-destaco-el-trabajo-de-los-municipales-la-prioridad-es-que-esten-cada-dia-mejor",
+     "fecha": "2026-12-22T07:30-03:00",
+     "dominio": "cuartopolitico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349754-golia-anuncio-la-entrega-de-30-terrenos-para-efect/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/golia-hizo-un-reconocimiento-a-la-trayectoria-de-la-docente-fabiana-gioia/",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "url": "https://infonoroeste.com.ar/nota/55962/chacabuco-golia-encabezo-una-nueva-entrega-de-anteojos-y-ya-superan-los-mil-pares-durante-su-gestion/",
+     "dominio": "infonoroeste.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "id": "chubut-unidos-por-chubut",
+   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
+   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Diario Jornada",
+     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
+     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
+     "fecha": "2026-12-21T19:55-03:00",
+     "dominio": "diariojornada.com.ar"
+    },
+    {
+     "medio": "El Patagónico",
+     "titulo": "El PJ de Chubut conformó un frente junto a otras cinco fuerzas",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
+     "fecha": "2026-12-21T20:01-03:00",
+     "dominio": "elpatagonico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Comodorense",
+     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
+     "dominio": "elcomodorense.net"
+    },
+    {
+     "medio": "La Posta Comodorense",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
+     "dominio": "lapostacomodorense.com.ar"
+    },
+    {
+     "medio": "abcdiario.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
+     "dominio": "abcdiario.com.ar"
+    },
+    {
+     "medio": "El Chubut",
+     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
+     "dominio": "elchubut.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
    "vigente_desde": "2026-12-22T05:33-03:00",
    "desde_hora": "06",
-   "sumado": "2026-12-19T22:08-03:00"
+   "sumado": "2026-12-22T05:33-03:00"
   },
   {
    "id": "justicia-bonaerense-tribunal-fiscal",
@@ -367,156 +508,6 @@
    "sumado": "2026-12-21T14:08-03:00"
   },
   {
-   "id": "encuestas-provincia-ba",
-   "titulo": "Encuestas bonaerenses: Kicillof supera a Milei en la Provincia",
-   "resumen": "Según una encuesta de Zuban Córdoba difundida por NoticiaBAIRES, Agencia Noticias Argentinas y Hoy Rojas, Axel Kicillof supera a Javier Milei en los escenarios presidenciales medidos en la provincia de Buenos Aires. 0221 y Grupo La Provincia también publicaron la última encuesta del año en el distrito, y El Ágora Digital informó que Kicillof encabeza el ranking de dirigentes nacionales con 50% de aprobación.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "NoticiaBAIRES",
-     "titulo": "Kicillof supera a Milei en los escenarios presidenciales medidos en la Provincia, según una encuesta",
-     "url": "https://noticiabaires.com.ar/kicillof-supera-a-milei-en-los-escenarios-presidenciales-medidos-en-la-provincia-segun-una-encuesta/",
-     "fecha": "2026-12-21T12:29-03:00",
-     "dominio": "noticiabaires.com.ar"
-    },
-    {
-     "medio": "0221",
-     "titulo": "Javier Milei vs. Axel Kicillof: la última encuesta del año anticipa quién ganaría en la provincia",
-     "url": "https://www.0221.com.ar/nacional/javier-milei-vs-axel-kicillof-la-ultima-encuesta-del-ano-anticipa-quien-ganaria-la-provincia-n139300",
-     "fecha": "2026-12-21T12:59-03:00",
-     "dominio": "0221.com.ar"
-    },
-    {
-     "medio": "Agencia Noticias Argentinas",
-     "titulo": "Milei frente a Kicillof: qué dice la última encuesta del año en el principal distrito electoral del país",
-     "url": "https://noticiasargentinas.com/politica/milei-frente-a-kicillof--que-dice-la-ultima-encuesta-del-ano-en-el-principal-distrito-electoral-del-pais_a6b290cadf79f1f4c01be2fcd",
-     "fecha": "2026-12-21T08:52-03:00",
-     "dominio": "noticiasargentinas.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604525/encuesta-bonaerense-kicillof-milei-peronismo-elecciones-2027",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "El Ágora Digital",
-     "url": "https://elagora.digital/buenos-aires/zuban-cordoba-diciembre-2026-axel-kicillof-aprobacion/",
-     "dominio": "elagora.digital"
-    },
-    {
-     "medio": "HOY ROJAS",
-     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52713",
-     "dominio": "hoyrojas.com.ar"
-    },
-    {
-     "medio": "Neuquen Post",
-     "url": "https://neuquenpost.com/una-encuesta-midio-a-milei-y-kicillof-para-2027-quien-lidera-en-la-provincia-de-buenos-aires/",
-     "dominio": "neuquenpost.com"
-    },
-    {
-     "medio": "Diario El Norte - San Nicolás",
-     "url": "https://diarioelnorte.com.ar/encuesta-en-buenos-aires-kicillof-supera-a-milei/",
-     "dominio": "diarioelnorte.com.ar"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/172019-kicillof-cierra-2026-con-50-de-aprobacion-y-el-peronismo-lidera-en-la-provincia",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/el-peronismo-le-saca-13-puntos-a-la-libertad-avanza-en-la-provincia-pero-santilli-gana-en-todos-los-escenarios-con-nombres/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Noticiasdel6.com",
-     "url": "https://noticiasdel6.com/encuesta-en-buenos-aires-kicillof-supera-a-milei-pero-santilli-lidera-la-carrera-por-la-gobernacion/",
-     "dominio": "noticiasdel6.com"
-    }
-   ],
-   "cantidad_notas": 11,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-20T14:08-03:00"
-  },
-  {
-   "id": "massa-milei-desempleo-viral",
-   "titulo": "Vuelve a circular un cruce entre Milei y Massa tras la suba del desempleo",
-   "resumen": "Política Argentina informó que un cruce entre Javier Milei y Sergio Massa volvió a viralizarse tras el salto del desempleo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Política Argentina",
-     "titulo": "Milei no resiste archivo: el cruce con Massa que volvió a ser viral tras el salto del desempleo",
-     "url": "https://www.politicargentina.com/notas/202612/77804-milei-no-resiste-archivo-el-cruce-con-massa-que-volvio-a-ser-viral-tras-el-salto-del-desempleo.html",
-     "fecha": "2026-12-21T12:51-03:00",
-     "dominio": "politicargentina.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T21:38-03:00"
-  },
-  {
-   "id": "reeleccion-intendentes",
-   "titulo": "La reelección de los intendentes quedó en suspenso en el Senado bonaerense",
-   "resumen": "Hoy Rojas informó que el Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas. Según Primera Página, Kicillof chocó con su propio bloque y la reelección de intendentes quedó en el aire; InfoPlatense indicó que el tema podría quedar para el año próximo.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Kicillof chocó con su propio bloque y la reelección de intendentes quedó en el aire",
-     "url": "https://primerapagina.info/politica/kicillof-choco-con-su-propio-bloque-y-la-reeleccion-de-intendentes-quedo-en-el-aire_a6b2931ff1aa56c59812c53fb",
-     "fecha": "2026-12-21T14:12-03:00",
-     "dominio": "primerapagina.info"
-    },
-    {
-     "medio": "HOY ROJAS",
-     "titulo": "El Senado bonaerense comenzó a tratar en comisiones la ley de reelecciones indefinidas",
-     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52503",
-     "fecha": "2026-12-21T03:32-03:00",
-     "dominio": "hoyrojas.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "La reelección de intendentes se trabó en el Senado bonaerense y podría quedar para el año que viene",
-     "url": "https://www.infoplatense.com.ar/la-reeleccion-de-intendentes-se-trabo-en-el-senado-bonaerense-y-podria-quedar-para-el-ano-que-viene/",
-     "fecha": "2026-12-20T12:21-03:00",
-     "dominio": "infoplatense.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "CONFIRMADO NECOCHEA",
-     "url": "https://www.confirmadonecochea.com/ultimo-round-del-ano-por-las-reelecciones-de-los-intendentes",
-     "dominio": "confirmadonecochea.com"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/interna-peronista-cristina-kirchner-y-kicillof-postergan-el-debate-por-la-reeleccion-de-intendentes/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "NOVA Bonaerense",
-     "url": "https://www.novabonaerense.com/nota.asp?n=2026_12_21&id=92996&id_tiponota=4",
-     "dominio": "novabonaerense.com"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T05:33-03:00"
-  },
-  {
    "id": "san-fernando-megaproyecto",
    "titulo": "San Isidro llevó a la Corte un megaproyecto en San Fernando",
    "resumen": "Infobonaerenses informó que San Isidro recurrió a la Suprema Corte bonaerense para frenar un megaemprendimiento en San Fernando. La Noticia Web lo presentó como un conflicto entre ambos municipios.",
@@ -577,12 +568,20 @@
  ],
  "redes": [
   {
-   "url": "https://twitter.com/grupolatecla/status/2134635440057524675",
-   "autor": "@grupolatecla",
-   "nota": "La Tecla, citada por NOVA Bonaerense sobre la situación de Kicillof y los fondos municipales.",
-   "vigente_desde": "2026-12-21T14:08-03:00",
+   "url": "https://twitter.com/vtolosapaz/status/2134991389314220124",
+   "autor": "@vtolosapaz",
+   "nota": "Victoria Tolosa Paz, sobre su candidatura a la gobernación bonaerense (citado por Pilar de Todos).",
+   "vigente_desde": "2026-12-22T14:08-03:00",
    "desde_hora": "14",
-   "sumado": "2026-12-21T14:08-03:00"
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/radiomitre/status/2132577419382923300",
+   "autor": "@radiomitre",
+   "nota": "Radio Mitre sobre la invitación de Lula a Cristina Kirchner, Massa, Kicillof y Macri.",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-22T14:08-03:00"
   }
  ],
  "entrevistas": [
@@ -593,7 +592,7 @@
    "fecha_txt": "hace 3 h",
    "duracion": "16:33",
    "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
-   "vigente_desde": "2026-12-21T14:08-03:00",
+   "vigente_desde": "2026-12-22T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-21T14:08-03:00"
   },
@@ -604,7 +603,7 @@
    "fecha_txt": "hace 30 min",
    "duracion": "34:39",
    "url": "https://www.youtube.com/watch?v=xr8iVgcinRM",
-   "vigente_desde": "2026-12-21T14:08-03:00",
+   "vigente_desde": "2026-12-22T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-21T14:08-03:00"
   },
@@ -615,7 +614,7 @@
    "fecha_txt": "Transmitido hace 44 min",
    "duracion": "23:39",
    "url": "https://www.youtube.com/watch?v=xWipjZjAMk4",
-   "vigente_desde": "2026-12-21T14:08-03:00",
+   "vigente_desde": "2026-12-22T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-21T14:08-03:00"
   },
@@ -626,14 +625,14 @@
    "fecha_txt": "hace 14 min",
    "duracion": "31:24",
    "url": "https://www.youtube.com/watch?v=WGY5rpMTzyo",
-   "vigente_desde": "2026-12-21T14:08-03:00",
+   "vigente_desde": "2026-12-22T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-21T14:08-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 70,
-  "medios": 56,
+  "notas_analizadas": 50,
+  "medios": 41,
   "temas": 12
  }
 }
