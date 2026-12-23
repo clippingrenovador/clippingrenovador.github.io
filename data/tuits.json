@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-23T12:03-03:00",
- "total": 135,
+ "generado": "2026-12-23T17:47-03:00",
+ "total": 137,
  "tuits": [
+  {
+   "id": "2135472907052568976",
+   "usuario": "gkatopodis",
+   "visto": "2026-12-23T17:47-03:00",
+   "url": "https://twitter.com/gkatopodis/status/2135472907052568976",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La sucesión de Axel Kicillof: en el peronismo nadie se baja de la PASO superpoblada",
+     "nota_id": "f370347e7f75"
+    }
+   ]
+  },
+  {
+   "id": "2135762083417575557",
+   "usuario": "fotermin",
+   "visto": "2026-12-23T17:47-03:00",
+   "url": "https://twitter.com/fotermin/status/2135762083417575557",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "La sucesión de Axel Kicillof: en el peronismo nadie se baja de la PASO superpoblada",
+     "nota_id": "f370347e7f75"
+    }
+   ]
+  },
+  {
+   "id": "2134019977678135400",
+   "usuario": "martinvars",
+   "visto": "2026-12-23T17:47-03:00",
+   "url": "https://twitter.com/martinvars/status/2134019977678135400",
+   "citado_en": [
+    {
+     "medio": "La Nación",
+     "titulo": "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para transformar una provincia",
+     "nota_id": "059e85f5592f"
+    }
+   ]
+  },
   {
    "id": "2135598150496711035",
    "usuario": "MenemMartin",
@@ -227,6 +266,11 @@
      "medio": "Pilar a Diario",
      "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
      "nota_id": "4e2d5bb9cf5b"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
+     "nota_id": "4e2d5bb9cf5b"
     }
    ]
   },
@@ -236,6 +280,11 @@
    "visto": "2026-12-23T04:24-03:00",
    "url": "https://twitter.com/FedericoAchaval/status/2135508630225162483",
    "citado_en": [
+    {
+     "medio": "Pilar a Diario",
+     "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
+     "nota_id": "4e2d5bb9cf5b"
+    },
     {
      "medio": "Pilar a Diario",
      "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
@@ -343,6 +392,11 @@
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
      "nota_id": "8bd132e8cadc"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
     }
    ]
   },
@@ -352,6 +406,11 @@
    "visto": "2026-12-22T21:36-03:00",
    "url": "https://twitter.com/Letra_P/status/2135418438638088615",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    },
     {
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
@@ -389,6 +448,11 @@
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
      "nota_id": "8bd132e8cadc"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
     }
    ]
   },
@@ -398,6 +462,11 @@
    "visto": "2026-12-22T21:36-03:00",
    "url": "https://twitter.com/DiegoGiuliano/status/2135497623960224127",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    },
     {
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
@@ -2786,19 +2855,6 @@
      "medio": "Primera Página",
      "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
      "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132150460958052538",
-   "usuario": "ProgresaLatam",
-   "visto": "2026-12-13T16:39-03:00",
-   "url": "https://twitter.com/ProgresaLatam/status/2132150460958052538",
-   "citado_en": [
-    {
-     "medio": "Ambito",
-     "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
-     "nota_id": "6ce688f7aa8b"
     }
    ]
   }
