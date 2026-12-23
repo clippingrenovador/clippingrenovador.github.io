@@ -1,7 +1,142 @@
 {
- "generado": "2026-12-22T16:29-03:00",
- "total": 116,
+ "generado": "2026-12-22T21:36-03:00",
+ "total": 120,
  "tuits": [
+  {
+   "id": "2135495350135951741",
+   "usuario": "ceciliamoreauok",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/ceciliamoreauok/status/2135495350135951741",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
+     "nota_id": "5f5c0f8d8c04"
+    },
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Javier Milei visitó el Congreso de sorpresa",
+     "nota_id": "4cb454c02a3d"
+    }
+   ]
+  },
+  {
+   "id": "2135494618611401112",
+   "usuario": "somoscorta",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/somoscorta/status/2135494618611401112",
+   "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Javier Milei visitó el Congreso de sorpresa",
+     "nota_id": "4cb454c02a3d"
+    }
+   ]
+  },
+  {
+   "id": "2135497246749721021",
+   "usuario": "RominaDelPla",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/RominaDelPla/status/2135497246749721021",
+   "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Javier Milei visitó el Congreso de sorpresa",
+     "nota_id": "4cb454c02a3d"
+    }
+   ]
+  },
+  {
+   "id": "2135522728698630345",
+   "usuario": "OOCprogresismo2",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/OOCprogresismo2/status/2135522728698630345",
+   "citado_en": [
+    {
+     "medio": "Cuestión Entrerriana",
+     "titulo": "Javier Milei visitó el Congreso de sorpresa",
+     "nota_id": "4cb454c02a3d"
+    }
+   ]
+  },
+  {
+   "id": "2135498244767596867",
+   "usuario": "Letra_P",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/Letra_P/status/2135498244767596867",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    }
+   ]
+  },
+  {
+   "id": "2135418438638088615",
+   "usuario": "Letra_P",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/Letra_P/status/2135418438638088615",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    }
+   ]
+  },
+  {
+   "id": "2135446266515746913",
+   "usuario": "DiputadosLLA",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/DiputadosLLA/status/2135446266515746913",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    }
+   ]
+  },
+  {
+   "id": "2135497623960224127",
+   "usuario": "DiegoGiuliano",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/DiegoGiuliano/status/2135497623960224127",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    }
+   ]
+  },
+  {
+   "id": "2135474004429525043",
+   "usuario": "DiegoGiuliano",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/DiegoGiuliano/status/2135474004429525043",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino",
+     "nota_id": "f3b0f4769b4f"
+    }
+   ]
+  },
+  {
+   "id": "2135094532605608342",
+   "usuario": "lasastreria_ok",
+   "visto": "2026-12-22T21:36-03:00",
+   "url": "https://twitter.com/lasastreria_ok/status/2135094532605608342",
+   "citado_en": [
+    {
+     "medio": "El Ciudadano",
+     "titulo": "De cara a 2027, una encuesta refleja paridad entre La Libertad Avanza y el peronismo y un fuerte desencanto con la política",
+     "nota_id": "a228b9c8f4fd"
+    }
+   ]
+  },
   {
    "id": "2135412264186335574",
    "usuario": "gabiestevezok",
@@ -12,6 +147,11 @@
      "medio": "Parlamentario",
      "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
      "nota_id": "0decf72b6e52"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "ARTI archivos",
+     "nota_id": "a1c7f8dbab00"
     }
    ]
   },
@@ -25,6 +165,11 @@
      "medio": "Parlamentario",
      "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
      "nota_id": "0decf72b6e52"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "ARTI archivos",
+     "nota_id": "a1c7f8dbab00"
     }
    ]
   },
@@ -38,6 +183,11 @@
      "medio": "Parlamentario",
      "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
      "nota_id": "0decf72b6e52"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "ARTI archivos",
+     "nota_id": "a1c7f8dbab00"
     }
    ]
   },
@@ -51,6 +201,11 @@
      "medio": "Parlamentario",
      "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
      "nota_id": "0decf72b6e52"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "ARTI archivos",
+     "nota_id": "a1c7f8dbab00"
     }
    ]
   },
@@ -2434,129 +2589,6 @@
      "medio": "El Observador España",
      "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
      "nota_id": "8116e67c7a4d"
-    }
-   ]
-  },
-  {
-   "id": "2131574360238358686",
-   "usuario": "LHDA16",
-   "visto": "2026-12-12T20:23-03:00",
-   "url": "https://twitter.com/LHDA16/status/2131574360238358686",
-   "citado_en": [
-    {
-     "medio": "El Destape",
-     "titulo": "ELECCIONES 2027 Milei cae sin fondos, la encuesta que mete miedo y la deriva fatal de la interna en PAMI-Santa Cruz",
-     "nota_id": "1a58e699bab5"
-    }
-   ]
-  },
-  {
-   "id": "2131799041952350231",
-   "usuario": "fedesturze",
-   "visto": "2026-12-12T18:32-03:00",
-   "url": "https://twitter.com/fedesturze/status/2131799041952350231",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Federico Sturzenegger destacó la llegada de Regional Air al sector aerocomercial",
-     "nota_id": "041f0b19bfa6"
-    }
-   ]
-  },
-  {
-   "id": "2131777180115829101",
-   "usuario": "ProgresaLatam",
-   "visto": "2026-12-12T18:32-03:00",
-   "url": "https://twitter.com/ProgresaLatam/status/2131777180115829101",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
-     "nota_id": "4688f782a050"
-    },
-    {
-     "medio": "Ambito",
-     "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
-     "nota_id": "6ce688f7aa8b"
-    }
-   ]
-  },
-  {
-   "id": "2131817093649600729",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-12-12T18:32-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2131817093649600729",
-   "citado_en": [
-    {
-     "medio": "Elentrerios",
-     "titulo": "CEO de “Pedidos Ya” habló de una “reforma laboral de facto” y Michel lo trató de “salame”",
-     "nota_id": "d943e911e0f6"
-    }
-   ]
-  },
-  {
-   "id": "2131181131672224149",
-   "usuario": "GZamoraSDE",
-   "visto": "2026-12-12T18:32-03:00",
-   "url": "https://twitter.com/GZamoraSDE/status/2131181131672224149",
-   "citado_en": [
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    },
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    },
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    },
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "El Tribuno Web",
-     "titulo": "Zamora dio sus primeros pasos en Buenos Aires desde el kilómetro cero de la democracia",
-     "nota_id": "bd56f79eb682"
-    }
-   ]
-  },
-  {
-   "id": "2131401461846151250",
-   "usuario": "MOVIMIENTODAF",
-   "visto": "2026-12-12T18:32-03:00",
-   "url": "https://twitter.com/MOVIMIENTODAF/status/2131401461846151250",
-   "citado_en": [
-    {
-     "medio": "La Tecla Mar del Plata",
-     "titulo": "Kicillof, en modo candidato: el MDF acelera su armado para 2027",
-     "nota_id": "0aeb7721fbf2"
-    },
-    {
-     "medio": "elDiarioAR.com",
-     "titulo": "Sin PASO, el peronismo organiza una interna que nadie quiere",
-     "nota_id": "baf1e3d4ae26"
     }
    ]
   }
