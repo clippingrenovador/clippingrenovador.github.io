@@ -1,69 +1,332 @@
 {
- "id": "2026-12-22-14",
- "generado": "2026-12-22T14:08-03:00",
- "hora": "14",
+ "id": "2026-12-22-22",
+ "generado": "2026-12-22T21:33-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas, entre ellas el Frente Renovador, según Diario Jornada y El Patagónico.",
+   "texto": "Según La Política Online, Sergio Massa le aconsejó al gobernador de Córdoba, Martín Llaryora, unir al peronismo provincial y le planteó que en octubre puede convertirse en un actor central. El Zonda y Del Sur Diario lo leyeron como un intento de sumarlo al armado nacional.",
    "fuentes": [
     {
-     "medio": "Diario Jornada",
-     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros"
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/"
     },
     {
-     "medio": "El Patagónico",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5"
+     "medio": "El Zonda",
+     "url": "https://www.diarioelzondasj.com.ar/politica/massa-busca-sumar-a-llaryora-al-armado-nacional-contra-milei"
+    },
+    {
+     "medio": "Del Sur Diario",
+     "url": "https://delsurdiario.com/politica/massa-le-pide-a-llaryora-que-junte-al-peronismo-cordobes-y-le-abre-la-puerta-para-octubre"
     }
    ]
   },
   {
-   "texto": "Según Letra P, Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron una nueva disputa por el control de la Justicia bonaerense. Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.",
+   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según Chaves Digital. Cronos Noticias informó que el Frente Renovador buscará llegar a 2027 con listas propias en los 135 municipios bonaerenses.",
    "fuentes": [
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59495/el-massismo-envia-senales-buscara-llegar-a-2027-con-listas-propias-en-los-135-municipios-bonaerenses/"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado nacional Guillermo Michel solicitó al Gobierno que informe sobre una iniciativa europea que dejaría afuera a un biocombustible argentino, según La Nación.",
+   "fuentes": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/economia/campo/el-diputado-guillermo-michel-le-solicito-al-gobierno-que-informe-sobre-una-iniciativa-europea-que-nid22122026/"
+    }
+   ]
+  },
+  {
+   "texto": "El peronismo formalizó en Chubut la alianza Unidos por Chubut, que integra el Frente Renovador, de cara a las elecciones provinciales. Letra P detalló las alianzas que competirán en esos comicios.",
+   "fuentes": [
+    {
+     "medio": "Crónica, Comodoro Rivadavia",
+     "url": "https://www.diariocronica.com.ar/politica/el-peronismo-formalizo-la-alianza-unidos-por-chubut-de-cara-a-las-elecciones-de-2027/"
+    },
     {
      "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/judiciales/axel-kicillof-maximo-kirchner-y-sergio-massa-abrieron-otra-disputa-el-control-la-justicia-bonaerense-n5429168"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu"
-    }
-   ]
-  },
-  {
-   "texto": "El Correo Gráfico informó que la demora en el tratamiento de la reelección de intendentes deja a 80 jefes comunales sin certezas para 2027. Según Primera Página, el tema generó diferencias entre el gobernador Axel Kicillof y su propio bloque.",
-   "fuentes": [
-    {
-     "medio": "El Correo Gráfico",
-     "url": "https://elcorreografico.com.ar/tag/reeleccion-de-intendentes/"
-    },
-    {
-     "medio": "Primera Página",
-     "url": "https://primerapagina.info/politica/kicillof-choco-con-su-propio-bloque-y-la-reeleccion-de-intendentes-quedo-en-el-aire_a6b2931ff1aa56c59812c53fb"
-    }
-   ]
-  },
-  {
-   "texto": "Redacción Norte planteó la posibilidad de una candidatura de Malena Galmarini a la intendencia de Tigre en 2027. En una entrevista con Zona Norte Diario, Galmarini había dicho que tiene ganas de volver al municipio.",
-   "fuentes": [
-    {
-     "medio": "Redacción Norte",
-     "url": "https://www.redaccionnorte.com.ar/malena-galmarini-candidata-a-intendenta-de-tigre-en-2027/"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/16/12/2026/malena-galmarini-abrio-la-puerta-a-una-nueva-candidatura-en-tigre-me-dan-muchas-ganas-de-volver-al-municipio/"
+     "url": "https://www.letrap.com.ar/chubut-una-una-las-alianzas-que-competiran-las-elecciones-del-21-marzo-n5429199"
     }
    ]
   }
  ],
  "temas": [
   {
-   "id": "interna-pj-cristina-kicillof",
-   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
-   "resumen": "Según Cityenlinea, el PJ bonaerense suma candidatos para suceder a Axel Kicillof, lo que aumenta la necesidad de una PASO para contener la interna. Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales, y La Gaceta señaló que la candidatura presidencial se definiría entre cuatro paredes. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad.",
-   "tono": "neutro",
+   "id": "massa-llaryora-cordoba",
+   "titulo": "Massa le aconsejó a Llaryora unir al peronismo cordobés",
+   "resumen": "Según La Política Online, Sergio Massa le aconsejó al gobernador Martín Llaryora unir al peronismo de Córdoba frente a Javier Milei y le dijo que en octubre puede convertirse en un actor central. El Zonda informó que Massa busca sumarlo al armado nacional, y TeleSol Diario lo presentó como una presión para unificar al peronismo provincial.",
+   "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Massa le aconseja a Llaryora unir al peronismo contra Milei: \"En octubre te convertis en un actor central\"",
+     "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/",
+     "fecha": "2026-12-22T14:43-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "El Zonda",
+     "titulo": "Massa busca sumar a Llaryora al armado nacional contra Milei",
+     "url": "https://www.diarioelzondasj.com.ar/politica/massa-busca-sumar-a-llaryora-al-armado-nacional-contra-milei",
+     "fecha": "2026-12-22T15:02-03:00",
+     "dominio": "diarioelzondasj.com.ar"
+    },
+    {
+     "medio": "Del Sur Diario",
+     "titulo": "Massa le pide a Llaryora que junte al peronismo cordobés y le abre la puerta para octubre",
+     "url": "https://delsurdiario.com/politica/massa-le-pide-a-llaryora-que-junte-al-peronismo-cordobes-y-le-abre-la-puerta-para-octubre",
+     "fecha": "2026-12-22T15:02-03:00",
+     "dominio": "delsurdiario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "TeleSol Diario",
+     "url": "https://www.telesoldiario.com/politica/massa-presiona-a-llaryora-para-unir-al-peronismo-cordobes",
+     "dominio": "telesoldiario.com"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "fr-sexta-seccion-garibotti",
+   "titulo": "Cumbre del Frente Renovador de la sexta sección en Gonzales Chaves",
+   "resumen": "Chaves Digital informó que Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral bonaerense.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Chaves Digital",
+     "titulo": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección",
+     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/",
+     "fecha": "2026-12-22T16:22-03:00",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "guerrera-fr-135-municipios",
+   "titulo": "El Frente Renovador apunta a listas propias en los 135 municipios",
+   "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses; según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Cronos Noticias también informó que el Frente Renovador buscará llegar a 2027 con listas propias en todos los distritos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "“Nos está pidiendo que salgamos a competir”: el plan del massismo para jugar en los 135 municipios en 2027",
+     "url": "https://grupolaprovincia.com/contenido/604523/nos-esta-pidiendo-que-salgamos-a-competir-el-plan-del-massismo-para-jugar-en-los",
+     "fecha": "2026-12-21T11:22-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "titulo": "El massismo envía señales: buscará llegar a 2027 con listas propias en los 135 municipios bonaerenses",
+     "url": "https://infocronos.com.ar/nota/59495/el-massismo-envia-senales-buscara-llegar-a-2027-con-listas-propias-en-los-135-municipios-bonaerenses/",
+     "fecha": "2026-12-22T15:56-03:00",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
+     "fecha": "2026-12-19T15:34-03:00",
+     "dominio": "cuartopolitico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
+     "dominio": "lanueva.com"
+    },
+    {
+     "medio": "Junín Digital",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
+     "dominio": "junindigital.com"
+    },
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "michel-biocombustible-ue",
+   "titulo": "Michel pidió informes sobre una iniciativa europea que afectaría a un biocombustible argentino",
+   "resumen": "Según La Nación, el diputado Guillermo Michel le solicitó al Gobierno nacional que informe sobre una iniciativa de la Unión Europea que dejaría afuera a un biocombustible argentino.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europea que dejaría afuera a un biocombustible argentino",
+     "url": "https://www.lanacion.com.ar/economia/campo/el-diputado-guillermo-michel-le-solicito-al-gobierno-que-informe-sobre-una-iniciativa-europea-que-nid22122026/",
+     "fecha": "2026-12-22T14:40-03:00",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "chubut-unidos-por-chubut",
+   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
+   "resumen": "El Partido Justicialista de Chubut formalizó el frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones provinciales. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros. Letra P repasó una por una las alianzas que competirán en esos comicios.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Crónica, Comodoro Rivadavia",
+     "titulo": "El peronismo formalizó la alianza Unidos por Chubut de cara a las elecciones de 2027",
+     "url": "https://www.diariocronica.com.ar/politica/el-peronismo-formalizo-la-alianza-unidos-por-chubut-de-cara-a-las-elecciones-de-2027/",
+     "fecha": "2026-12-22T15:57-03:00",
+     "dominio": "diariocronica.com.ar"
+    },
+    {
+     "medio": "Diario Jornada",
+     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
+     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
+     "fecha": "2026-12-21T19:55-03:00",
+     "dominio": "diariojornada.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Chubut: una por una, las alianzas que competirán en las elecciones del 21 de marzo",
+     "url": "https://www.letrap.com.ar/chubut-una-una-las-alianzas-que-competiran-las-elecciones-del-21-marzo-n5429199",
+     "fecha": "2026-12-22T14:16-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Patagónico",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
+     "dominio": "elpatagonico.com"
+    },
+    {
+     "medio": "El Comodorense",
+     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
+     "dominio": "elcomodorense.net"
+    },
+    {
+     "medio": "La Posta Comodorense",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
+     "dominio": "lapostacomodorense.com.ar"
+    },
+    {
+     "medio": "abcdiario.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
+     "dominio": "abcdiario.com.ar"
+    },
+    {
+     "medio": "El Chubut",
+     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
+     "dominio": "elchubut.com.ar"
+    },
+    {
+     "medio": "Red43",
+     "url": "https://www.red43.com.ar/nota/2026-12-22-9-11-24-el-partido-justicialista-anuncio-la-conformacion-del-frente-unidos-por-chubut",
+     "dominio": "red43.com.ar"
+    },
+    {
+     "medio": "EQSnotas",
+     "url": "https://www.eqsnotas.com/politica/elecciones-chubut-2027-alianzas-pj-unidos-por-chubut_a6b2a5d0fa7f3ecd6ca6f20b3",
+     "dominio": "eqsnotas.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T05:33-03:00"
+  },
+  {
+   "id": "sebastian-galmarini-economia",
+   "titulo": "Sebastián Galmarini cuestionó al Gobierno por la caída de la economía",
+   "resumen": "Redacción Norte informó que Sebastián Galmarini criticó a Javier Milei por la caída de la economía y sostuvo que \"sin crecimiento, no hay solución\".",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Redacción Norte",
+     "titulo": "Sebastián Galmarini cruzó a Milei por la caída de la economía: «Sin crecimiento, no hay solución»",
+     "url": "https://www.redaccionnorte.com.ar/sebastian-galmarini-cruzo-a-milei-por-la-caida-de-la-economia-sin-crecimiento-no-hay-solucion/",
+     "fecha": "2026-12-22T06:20-03:00",
+     "dominio": "redaccionnorte.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "figueroa-neuquen-prensa-obrera",
+   "titulo": "Prensa Obrera cuestionó el apoyo de Kicillof y Massa a la reelección de Figueroa",
+   "resumen": "Prensa Obrera publicó un análisis crítico sobre el apoyo de Axel Kicillof y Sergio Massa a la reelección del gobernador de Neuquén, Rolando Figueroa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Prensa Obrera",
+     "titulo": "Qué significa el apoyo de Kicillof y Massa a la reelección de Figueroa",
+     "url": "https://prensaobrera.com/politicas/que-significa-el-apoyo-de-kicillof-y-massa-a-la-reeleccion-de-figueroa",
+     "fecha": "2026-12-22T12:56-03:00",
+     "dominio": "prensaobrera.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "interna-pj-cristina-kicillof",
+   "titulo": "Sin PASO, el peronismo debate entre un acuerdo de unidad y una interna",
+   "resumen": "Según Cityenlinea, el PJ bonaerense suma candidatos para suceder a Axel Kicillof, y Diario Río Negro contabilizó 16 nombres tras la incorporación de Victoria Tolosa Paz. Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales, y El Economista analizó el dilema entre internas y una mesa de acuerdo. HoyMercedes informó que Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa",
+    "Sabrina Selva"
    ],
    "principales": [
     {
@@ -81,14 +344,24 @@
      "dominio": "clarin.com"
     },
     {
-     "medio": "La Gaceta",
-     "titulo": "Sin PASO, el peronismo recalcula: la candidatura presidencial se definiría entre cuatro paredes",
-     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
-     "fecha": "2026-12-20T12:41-03:00",
-     "dominio": "lagaceta.com.ar"
+     "medio": "Diario Río Negro",
+     "titulo": "Sucesión de Kicillof: Tolosa Paz se sumó al PJ en Buenos Aires y ya son 16 nombres para las PASO bonaerenses 2027",
+     "url": "https://www.rionegro.com.ar/politica/sucesion-de-kicillof-tolosa-paz-se-sumo-al-pj-en-buenos-aires-y-ya-son-16-nombres-para-las-paso-bonaerenses-2027-4845017/",
+     "fecha": "2026-12-22T11:09-03:00",
+     "dominio": "rionegro.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "La Gaceta",
+     "url": "https://www.lagaceta.com.ar/nota/1167772/politica/sin-paso-peronismo-recalcula-candidatura-presidencial-se-definiria-entre-cuatro-paredes.html",
+     "dominio": "lagaceta.com.ar"
+    },
+    {
+     "medio": "El Economista - Últimas noticias económicas y financieras",
+     "url": "https://eleconomista.com.ar/politica/internas-o-mesa-redonda-peronismo-desafio-unidad-servirle-bandeja-triunfo-milei-n100723",
+     "dominio": "eleconomista.com.ar"
+    },
     {
      "medio": "Diario Democracia",
      "url": "https://www.diariodemocracia.com/nacionales/349696-acuerdo-de-unidad-o-una-interna-ese-es-el-debate-e/",
@@ -150,9 +423,9 @@
      "dominio": "cityenlinea.com.ar"
     }
    ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-12-22T14:08-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 17,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-19T22:08-03:00"
   },
   {
@@ -288,55 +561,6 @@
    "sumado": "2026-12-22T14:08-03:00"
   },
   {
-   "id": "chubut-unidos-por-chubut",
-   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
-   "resumen": "El Partido Justicialista de Chubut anunció la conformación del frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones de 2027. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Diario Jornada",
-     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
-     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
-     "fecha": "2026-12-21T19:55-03:00",
-     "dominio": "diariojornada.com.ar"
-    },
-    {
-     "medio": "El Patagónico",
-     "titulo": "El PJ de Chubut conformó un frente junto a otras cinco fuerzas",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
-     "fecha": "2026-12-21T20:01-03:00",
-     "dominio": "elpatagonico.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Comodorense",
-     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
-     "dominio": "elcomodorense.net"
-    },
-    {
-     "medio": "La Posta Comodorense",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
-     "dominio": "lapostacomodorense.com.ar"
-    },
-    {
-     "medio": "abcdiario.com.ar",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
-     "dominio": "abcdiario.com.ar"
-    },
-    {
-     "medio": "El Chubut",
-     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
-     "dominio": "elchubut.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-22T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-22T05:33-03:00"
-  },
-  {
    "id": "justicia-bonaerense-tribunal-fiscal",
    "titulo": "Justicia bonaerense: nueva disputa entre Kicillof, Máximo Kirchner y Massa",
    "resumen": "Letra P informó que Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense. Border Periodismo señaló que la pelea por el mapa judicial enfrenta a Kicillof con La Cámpora y reordena las alianzas en la Legislatura. Según Grupo La Provincia, el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador.",
@@ -372,201 +596,25 @@
    "vigente_desde": "2026-12-21T21:38-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-21T21:38-03:00"
-  },
-  {
-   "id": "galmarini-ley-negacionismo",
-   "titulo": "La Legislatura aprobó el proyecto de Malena Galmarini contra el negacionismo",
-   "resumen": "La Noticia Web informó que la Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura",
-     "url": "https://www.lanoticiaweb.com.ar/la-legislatura-bonaerense-aprobo-el-proyecto-de-malena-galmarini-para-sancionar-el-negacionismo-de-la-ultima-dictadura/",
-     "fecha": "2026-12-21T17:46-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T21:38-03:00"
-  },
-  {
-   "id": "guerrera-fr-135-municipios",
-   "titulo": "Guerrera convocó al Frente Renovador a armar listas propias en los 135 municipios",
-   "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses; según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Grupo La Provincia detalló el plan del FR para competir en todos los distritos en 2027.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Alexis Guerrera"
-   ],
-   "principales": [
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "“Nos está pidiendo que salgamos a competir”: el plan del massismo para jugar en los 135 municipios en 2027",
-     "url": "https://grupolaprovincia.com/contenido/604523/nos-esta-pidiendo-que-salgamos-a-competir-el-plan-del-massismo-para-jugar-en-los",
-     "fecha": "2026-12-21T11:22-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "La Letra Chica",
-     "titulo": "Alexis Guerrera convocó al FR a organizar listas propias en los 135 municipios",
-     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/",
-     "fecha": "2026-12-21T09:42-03:00",
-     "dominio": "laletrachica.com.ar"
-    },
-    {
-     "medio": "Cuarto Político",
-     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
-     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
-     "fecha": "2026-12-19T15:34-03:00",
-     "dominio": "cuartopolitico.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Nueva Provincia",
-     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
-     "dominio": "lanueva.com"
-    },
-    {
-     "medio": "Junín Digital",
-     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
-     "dominio": "junindigital.com"
-    },
-    {
-     "medio": "Chaves Digital",
-     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
-     "dominio": "chavesdigital.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-19T22:08-03:00"
-  },
-  {
-   "id": "fr-semillero-caba",
-   "titulo": "Letra P repasó el semillero del Frente Renovador en la Ciudad",
-   "resumen": "Letra P publicó quiénes asoman en el semillero del Frente Renovador para la competencia electoral en la Ciudad de Buenos Aires.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Quiénes asoman en el semillero del Frente Renovador para la pelea en la Ciudad de Buenos Aires",
-     "url": "https://www.letrap.com.ar/politica/quienes-asoman-el-semillero-del-frente-renovador-la-pelea-la-ciudad-buenos-aires-n5429174",
-     "fecha": "2026-12-21T17:20-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T21:38-03:00"
-  },
-  {
-   "id": "massa-imagen-encuestas",
-   "titulo": "Encuestas de fin de año: cómo mide Massa frente a Milei, Bullrich y Kicillof",
-   "resumen": "Perfil publicó una encuesta sobre quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Sergio Massa, y Qué Pasa Salta analizó cómo miden Milei, Kicillof y Massa. Según una encuesta difundida por Urgente24, Patricia Bullrich obtendría mejor resultado que Milei en un balotaje frente a Kicillof o Massa.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Urgente24",
-     "titulo": "Encuesta: Bullrich, mejor que Milei para ganarle el balotaje a Kicillof o Massa",
-     "url": "https://urgente24.com/actualidad/encuesta-bullrich-mejor-que-milei-ganarle-el-balotaje-kicillof-o-massa-n639014",
-     "fecha": "2026-12-21T15:20-03:00",
-     "dominio": "urgente24.com"
-    },
-    {
-     "medio": "Perfil",
-     "titulo": "Encuesta: quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Massa",
-     "url": "https://www.perfil.com/politica/encuesta-quien-gano-y-quien-perdio-imagen-en-el-ano-entre-javier-milei-karina-milei-cristina-kirchner-y-massa-a2YUO3e64HuD",
-     "fecha": "2026-12-21T05:37-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Qué Pasa Salta",
-     "titulo": "La interna que puede cambiar la elección: cómo miden Milei, Kicillof y Massa",
-     "url": "https://www.quepasasalta.com.ar/politica/2026/12/21/la-interna-que-puede-cambiar-la-eleccion-como-miden-milei-kicillof-y-massa-396872.html",
-     "fecha": "2026-12-21T10:20-03:00",
-     "dominio": "quepasasalta.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T14:08-03:00"
-  },
-  {
-   "id": "san-fernando-megaproyecto",
-   "titulo": "San Isidro llevó a la Corte un megaproyecto en San Fernando",
-   "resumen": "Infobonaerenses informó que San Isidro recurrió a la Suprema Corte bonaerense para frenar un megaemprendimiento en San Fernando. La Noticia Web lo presentó como un conflicto entre ambos municipios.",
-   "tono": "negativo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Infobonaerenses",
-     "titulo": "San Isidro fue a la Suprema Corte para frenar un megaemprendimiento en San Fernando",
-     "url": "https://infobonaerenses.com.ar/nota/45233/san-isidro-fue-a-la-suprema-corte-para-frenar-un-megaemprendimiento-en-san-fernando/",
-     "fecha": "2026-12-21T11:33-03:00",
-     "dominio": "infobonaerenses.com.ar"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Conflicto entre San Isidro y San Fernando: Lanús fue a la Justicia para frenar un megaproyecto inmobiliario",
-     "url": "https://www.lanoticiaweb.com.ar/conflicto-entre-san-isidro-y-san-fernando-lanus-fue-a-la-justicia-para-frenar-un-megaproyecto-inmobiliario/",
-     "fecha": "2026-12-21T17:47-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T21:38-03:00"
-  },
-  {
-   "id": "malpeli-clubes-barrio",
-   "titulo": "Clubes de barrio: Diputados debate descuentos de luz y agua",
-   "resumen": "Según Diputados Bonaerenses, el diputado provincial Juan Malpeli impulsa una iniciativa para garantizar tarifas diferenciadas a los clubes de barrio. Grupo La Provincia informó que, en plena revisión tarifaria, la Cámara pone en juego esos descuentos de luz y agua.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Malpeli"
-   ],
-   "principales": [
-    {
-     "medio": "Diputados Bonaerenses",
-     "titulo": "Malpeli busca garantizar tarifas diferenciadas a clubes de barrio",
-     "url": "https://diputadosbsas.com.ar/malpeli-tarifas-diferenciadas-clubes-de-barri/",
-     "fecha": "2026-12-20T16:06-03:00",
-     "dominio": "diputadosbsas.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "En plena revisión tarifaria, Diputados pone en juego los descuentos de luz y agua para los clubes de barrio",
-     "url": "https://grupolaprovincia.com/contenido/604515/en-plena-revision-tarifaria-diputados-pone-en-juego-los-descuentos-de-luz-y-agua",
-     "fecha": "2026-12-21T08:13-03:00",
-     "dominio": "grupolaprovincia.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-21T21:38-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-21T05:33-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://twitter.com/SabriSelva/status/2135153523994005986",
+   "autor": "@SabriSelva",
+   "nota": "Sabrina Selva sobre la sesión de Diputados.",
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/ceciliamoreauok/status/2135144678886445343",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau sobre la sesión de Diputados.",
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
   {
    "url": "https://twitter.com/vtolosapaz/status/2134991389314220124",
    "autor": "@vtolosapaz",
@@ -631,8 +679,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 50,
-  "medios": 41,
+  "notas_analizadas": 49,
+  "medios": 40,
   "temas": 12
  }
 }
