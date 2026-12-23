@@ -1,7 +1,51 @@
 {
- "generado": "2026-12-22T21:36-03:00",
+ "generado": "2026-12-23T04:24-03:00",
  "total": 120,
  "tuits": [
+  {
+   "id": "2135500192233259210",
+   "usuario": "Kicillofok",
+   "visto": "2026-12-23T04:24-03:00",
+   "url": "https://twitter.com/Kicillofok/status/2135500192233259210",
+   "citado_en": [
+    {
+     "medio": "Agencia DIB",
+     "titulo": "Banco Provincia: Kicillof y Cuattromo firmaron convenios con municipios para compra de bienes de capital",
+     "nota_id": "ff3f63499631"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
+     "nota_id": "4e2d5bb9cf5b"
+    }
+   ]
+  },
+  {
+   "id": "2135508630225162483",
+   "usuario": "FedericoAchaval",
+   "visto": "2026-12-23T04:24-03:00",
+   "url": "https://twitter.com/FedericoAchaval/status/2135508630225162483",
+   "citado_en": [
+    {
+     "medio": "Pilar a Diario",
+     "titulo": "Achával firmó un acuerdo con Kicillof para adquirir equipamiento",
+     "nota_id": "4e2d5bb9cf5b"
+    }
+   ]
+  },
+  {
+   "id": "2135438284041977929",
+   "usuario": "luispetri",
+   "visto": "2026-12-23T04:24-03:00",
+   "url": "https://twitter.com/luispetri/status/2135438284041977929",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Presupuesto 2027: Diputados aprobó la pauta de gastos con 144 votos a favor",
+     "nota_id": "93f47cda9e56"
+    }
+   ]
+  },
   {
    "id": "2135495350135951741",
    "usuario": "ceciliamoreauok",
@@ -69,6 +113,11 @@
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
      "nota_id": "8bd132e8cadc"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
     }
    ]
   },
@@ -78,6 +127,11 @@
    "visto": "2026-12-22T21:36-03:00",
    "url": "https://twitter.com/Letra_P/status/2135418438638088615",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    },
     {
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
@@ -95,6 +149,11 @@
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
      "nota_id": "8bd132e8cadc"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
     }
    ]
   },
@@ -104,6 +163,11 @@
    "visto": "2026-12-22T21:36-03:00",
    "url": "https://twitter.com/DiegoGiuliano/status/2135497623960224127",
    "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
+     "nota_id": "8bd132e8cadc"
+    },
     {
      "medio": "Letra P",
      "titulo": "Javier Milei fue a Diputados a festejar la ley de cabotaje, que libera la navegación de buques extranjeros",
@@ -2495,100 +2559,6 @@
      "medio": "Ambito",
      "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
      "nota_id": "6ce688f7aa8b"
-    }
-   ]
-  },
-  {
-   "id": "2131178110175621176",
-   "usuario": "LLibertadAvanza",
-   "visto": "2026-12-13T02:24-03:00",
-   "url": "https://twitter.com/LLibertadAvanza/status/2131178110175621176",
-   "citado_en": [
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    },
-    {
-     "medio": "C5N",
-     "titulo": "El peronismo busca ampliar y enciende las alarmas libertarias: Javier Milei ya está en campaña",
-     "nota_id": "45f418ca1001"
-    }
-   ]
-  },
-  {
-   "id": "2128483681190686870",
-   "usuario": "ProgresaLatam",
-   "visto": "2026-12-13T00:08-03:00",
-   "url": "https://twitter.com/ProgresaLatam/status/2128483681190686870",
-   "citado_en": [
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
-    },
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
-    },
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
-    }
-   ]
-  },
-  {
-   "id": "2131158542719627564",
-   "usuario": "alferdez",
-   "visto": "2026-12-13T00:08-03:00",
-   "url": "https://twitter.com/alferdez/status/2131158542719627564",
-   "citado_en": [
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
-    },
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
-    },
-    {
-     "medio": "El Observador España",
-     "titulo": "El líder del Partido Comunista de España denuncia que el gobierno de Javier Milei le impidió entrar a Argentina",
-     "nota_id": "8116e67c7a4d"
     }
    ]
   }
