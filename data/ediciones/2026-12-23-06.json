@@ -1,0 +1,600 @@
+{
+ "id": "2026-12-23-06",
+ "generado": "2026-12-23T05:39-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "La diputada nacional Cecilia Moreau denunció la presencia de personal con armas largas durante la sesión de la Cámara de Diputados, según El Intransigente. Primera Página informó que lo reclamó a viva voz al presidente de la Cámara, Martín Menem.",
+   "fuentes": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/continue-las-pelotas--el-grito-de-moreau-a-menem-por-las-armas-largas-en-diputados_a6b2b07fee3dc44542e025ee6"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado nacional Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino, según El Intransigente.",
+   "fuentes": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/22/diego-giuliano-rechazo-desregulacion-cabotaje-defendio-empleo-argentino/"
+    }
+   ]
+  },
+  {
+   "texto": "El intendente de San Fernando, Juan Andreotti, pidió una condena ejemplar por el crimen de Ramiro y anunció que duplicará el patrullaje municipal, según Redacción Norte e InfoBAN.",
+   "fuentes": [
+    {
+     "medio": "Redacción Norte",
+     "url": "https://www.redaccionnorte.com.ar/crimen-de-ramiro-andreotti-pidio-una-justicia-ejemplar-y-anuncio-que-duplicara-el-patrullaje-municipal/"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/22/12/2026/andreotti-pidio-una-condena-ejemplar-por-el-crimen-de-ramiro-y-reclamo-mas-prevencion-y-seguridad-en-san-jorge/"
+    }
+   ]
+  },
+  {
+   "texto": "Diario Hoy se sumó a los medios que informaron que Sergio Massa busca incorporar al gobernador de Córdoba, Martín Llaryora, al armado nacional. La versión surgió de La Política Online.",
+   "fuentes": [
+    {
+     "medio": "Diario Hoy En la noticia",
+     "url": "https://diariohoy.net/n291597"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "moreau-armas-largas-diputados",
+   "titulo": "Moreau denunció personal con armas largas en la sesión de Diputados",
+   "resumen": "Según El Intransigente, Cecilia Moreau denunció la presencia de personal con armas largas en plena sesión de la Cámara de Diputados. Primera Página informó que se lo reclamó a los gritos al presidente de la Cámara, Martín Menem. En la misma sesión, Diputados aprobó el proyecto contra el juego ilegal y lo giró al Senado, según El Intransigente.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
+     "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/",
+     "fecha": "2026-12-22T21:28-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "«¡Continúe las pelotas!»: el grito de Moreau a Menem por las armas largas en Diputados",
+     "url": "https://primerapagina.info/politica/continue-las-pelotas--el-grito-de-moreau-a-menem-por-las-armas-largas-en-diputados_a6b2b07fee3dc44542e025ee6",
+     "fecha": "2026-12-22T21:21-03:00",
+     "dominio": "primerapagina.info"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/22/camara-diputados-aprobo-proyecto-contra-juego-ilegal-giro-senado/",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "id": "massa-llaryora-cordoba",
+   "titulo": "Massa le aconsejó a Llaryora unir al peronismo cordobés",
+   "resumen": "Según La Política Online, Sergio Massa le aconsejó al gobernador Martín Llaryora unir al peronismo de Córdoba frente a Javier Milei y le dijo que en octubre puede convertirse en un actor central. El Zonda y Diario Hoy informaron que Massa busca sumarlo al armado nacional, y TeleSol Diario lo presentó como una presión para unificar al peronismo provincial.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Massa le aconseja a Llaryora unir al peronismo contra Milei: \"En octubre te convertis en un actor central\"",
+     "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/",
+     "fecha": "2026-12-22T14:43-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "El Zonda",
+     "titulo": "Massa busca sumar a Llaryora al armado nacional contra Milei",
+     "url": "https://www.diarioelzondasj.com.ar/politica/massa-busca-sumar-a-llaryora-al-armado-nacional-contra-milei",
+     "fecha": "2026-12-22T15:02-03:00",
+     "dominio": "diarioelzondasj.com.ar"
+    },
+    {
+     "medio": "Diario Hoy En la noticia",
+     "titulo": "Massa busca sumar a Llaryora al armado nacional",
+     "url": "https://diariohoy.net/n291597",
+     "fecha": "2026-12-23T00:00-03:00",
+     "dominio": "diariohoy.net"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Del Sur Diario",
+     "url": "https://delsurdiario.com/politica/massa-le-pide-a-llaryora-que-junte-al-peronismo-cordobes-y-le-abre-la-puerta-para-octubre",
+     "dominio": "delsurdiario.com"
+    },
+    {
+     "medio": "TeleSol Diario",
+     "url": "https://www.telesoldiario.com/politica/massa-presiona-a-llaryora-para-unir-al-peronismo-cordobes",
+     "dominio": "telesoldiario.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "giuliano-cabotaje",
+   "titulo": "Giuliano rechazó la desregulación del cabotaje",
+   "resumen": "El diputado nacional Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino, según El Intransigente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino",
+     "url": "https://elintransigente.com/2026/12/22/diego-giuliano-rechazo-desregulacion-cabotaje-defendio-empleo-argentino/",
+     "fecha": "2026-12-22T18:53-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "id": "andreotti-crimen-ramiro",
+   "titulo": "San Fernando: Andreotti pidió justicia por el crimen de Ramiro y reforzará el patrullaje",
+   "resumen": "El intendente Juan Andreotti pidió una condena ejemplar por el crimen de Ramiro en San Jorge y reclamó más prevención y seguridad, según InfoBAN. Redacción Norte informó que anunció que duplicará el patrullaje municipal.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Redacción Norte",
+     "titulo": "Crimen de Ramiro: Andreotti pidió una Justicia ejemplar y anunció que duplicará el patrullaje municipal",
+     "url": "https://www.redaccionnorte.com.ar/crimen-de-ramiro-andreotti-pidio-una-justicia-ejemplar-y-anuncio-que-duplicara-el-patrullaje-municipal/",
+     "fecha": "2026-12-22T16:10-03:00",
+     "dominio": "redaccionnorte.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "Andreotti pidió una condena ejemplar por el crimen de Ramiro y reclamó más prevención y seguridad en San Jorge",
+     "url": "https://www.infoban.com.ar/22/12/2026/andreotti-pidio-una-condena-ejemplar-por-el-crimen-de-ramiro-y-reclamo-mas-prevencion-y-seguridad-en-san-jorge/",
+     "fecha": "2026-12-22T21:31-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "id": "san-fernando-megaobra",
+   "titulo": "San Fernando: presentación judicial contra una megaobra",
+   "resumen": "Ramón Lanús acudió a la Justicia para frenar una megaobra en San Fernando, según El Conurbano. Nuevo Norte Digital informó sobre la polémica por el proyecto BLISS, con torres de hasta 74 metros.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "elconurbano.com.ar",
+     "titulo": "Ramón Lanús acudió a la Justicia para frenar una megaobra en San Fernando",
+     "url": "https://elconurbano.com.ar/ramon-lanus-explico-por-que-acudio-a-la-justicia-para-frenar-una-megaobra-en-san-fernando-necesitamos-reglas-claras/90395/",
+     "fecha": "2026-12-22T17:35-03:00",
+     "dominio": "elconurbano.com.ar"
+    },
+    {
+     "medio": "Nuevo Norte Digital",
+     "titulo": "BLISS: polémica por las torres de hasta 74 metros en San Fernando y un proyecto que amenaza con transformar los barrios de San Isidro",
+     "url": "https://nuevonortedigital.com.ar/municipios/san-isidro/bliss-polemica-por-las-torres-de-hasta-74-metros-en-san-fernando-y-un-proyecto-que-amenaza-con-transformar-los-barrios-de-san-isidro/",
+     "fecha": "2026-12-22T07:00-03:00",
+     "dominio": "nuevonortedigital.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía garantizó el aguinaldo y presentó mejoras en el Hospital Municipal",
+   "resumen": "El intendente de Chacabuco, Darío Golía, cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo, según Grupo La Provincia. Chacabuco en Red informó que presentó nuevas lavadoras y refacciones en el lavadero del Hospital Municipal. Además anunció la entrega de 30 terrenos para efectivos de la Policía Bonaerense.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Golía cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUp4eXRULU4xeFc1UzFadXg0cmZwWHU2VVpHR2RhMXNVeHZaZlR1dFhGSGRrbUN2Z3pCd2E4ajJISzcya3pEaHdybExBQkJzOFVId1ViZG05d0poRWtSYjdFdHZsblp6YnNNa1d1MFp5OVJWVjZralVoaURtMjFIaFdzUm5jQnJ0MW83Q2Jxdi14enVEaENLUXhGMDJpOGxLaDZmamRsT2ZuY3pQTEV0cTBFTlZaRDRyTjlwbG4tdmZ3MFU40gG8AUFVX3lxTFBrbVZpMkVUTWVhdlBrdHlqbHdaeTlZZUhBaXJISWVmZk90bTdVajQ5MTVLbnJ6dGVWbDlxM2I0Y1RlMDFOcVdEM05CRzhROFdyMkVMYjZ1MFFvYnNBeXY4X05wbU5obEJZX05kaFNYTTRmV2dzVUg0Ukd6UjRyNzBZbkNmNDFYRU56ZmowZk9KY2ZOUEttWDVyVG84OUUxc1A0N0FuUUs3bEY5YWZINEpISGc2dVFnOVNvYTlz?oc=5",
+     "fecha": "2026-12-21T14:00-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía presentó las nuevas lavadoras y las refacciones en el Lavadero del Hospital Municipal",
+     "url": "https://chacabucoenred.com/golia-presento-las-nuevas-lavadoras-y-las-refacciones-en-el-lavadero-del-hospital-municipal/",
+     "fecha": "2026-12-22T21:20-03:00",
+     "dominio": "chacabucoenred.com"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Golía destacó el trabajo de los municipales: “La prioridad es que estén cada día mejor”",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-22-7-27-0-golia-destaco-el-trabajo-de-los-municipales-la-prioridad-es-que-esten-cada-dia-mejor",
+     "fecha": "2026-12-22T07:30-03:00",
+     "dominio": "cuartopolitico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349754-golia-anuncio-la-entrega-de-30-terrenos-para-efect/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/golia-hizo-un-reconocimiento-a-la-trayectoria-de-la-docente-fabiana-gioia/",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "url": "https://infonoroeste.com.ar/nota/55962/chacabuco-golia-encabezo-una-nueva-entrega-de-anteojos-y-ya-superan-los-mil-pares-durante-su-gestion/",
+     "dominio": "infonoroeste.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "id": "fr-sexta-seccion-garibotti",
+   "titulo": "Cumbre del Frente Renovador de la sexta sección en Gonzales Chaves",
+   "resumen": "Chaves Digital informó que Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral bonaerense.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Chaves Digital",
+     "titulo": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección",
+     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/",
+     "fecha": "2026-12-22T16:22-03:00",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "guerrera-fr-135-municipios",
+   "titulo": "El Frente Renovador apunta a listas propias en los 135 municipios",
+   "resumen": "La Letra Chica y Junín Digital informaron que Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses; según La Nueva Provincia, pidió \"unidad\" pero advirtió que con el peronismo solo \"no alcanza\". Cronos Noticias también informó que el Frente Renovador buscará llegar a 2027 con listas propias en todos los distritos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Alexis Guerrera"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "“Nos está pidiendo que salgamos a competir”: el plan del massismo para jugar en los 135 municipios en 2027",
+     "url": "https://grupolaprovincia.com/contenido/604523/nos-esta-pidiendo-que-salgamos-a-competir-el-plan-del-massismo-para-jugar-en-los",
+     "fecha": "2026-12-21T11:22-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "titulo": "El massismo envía señales: buscará llegar a 2027 con listas propias en los 135 municipios bonaerenses",
+     "url": "https://infocronos.com.ar/nota/59495/el-massismo-envia-senales-buscara-llegar-a-2027-con-listas-propias-en-los-135-municipios-bonaerenses/",
+     "fecha": "2026-12-22T15:56-03:00",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Cuarto Político",
+     "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+     "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
+     "fecha": "2026-12-19T15:34-03:00",
+     "dominio": "cuartopolitico.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27189/alexis-guerrera-convoco-al-fr-a-organizar-listas-propias-en-los-135-municipios/",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "La Nueva Provincia",
+     "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
+     "dominio": "lanueva.com"
+    },
+    {
+     "medio": "Junín Digital",
+     "url": "https://www.junindigital.com/politica/2026-12-20-10-0-0-guerrera-llamo-al-massismo-a-construir-listas-propias-en-los-135-municipios-bonaerenses",
+     "dominio": "junindigital.com"
+    },
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-19T22:08-03:00"
+  },
+  {
+   "id": "michel-biocombustible-ue",
+   "titulo": "Michel pidió informes sobre una iniciativa europea que afectaría a un biocombustible argentino",
+   "resumen": "Según La Nación, el diputado Guillermo Michel le solicitó al Gobierno nacional que informe sobre una iniciativa de la Unión Europea que dejaría afuera a un biocombustible argentino.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "El diputado Guillermo Michel le solicitó al Gobierno que informe sobre una iniciativa europea que dejaría afuera a un biocombustible argentino",
+     "url": "https://www.lanacion.com.ar/economia/campo/el-diputado-guillermo-michel-le-solicito-al-gobierno-que-informe-sobre-una-iniciativa-europea-que-nid22122026/",
+     "fecha": "2026-12-22T14:40-03:00",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "chubut-unidos-por-chubut",
+   "titulo": "Chubut: el Frente Renovador integra el frente Unidos por Chubut que encabeza el PJ",
+   "resumen": "El Partido Justicialista de Chubut formalizó el frente Unidos por Chubut junto a otras cinco fuerzas políticas, de cara a las elecciones provinciales. Según Diario Jornada, el espacio incluye al Chusoto, al Frente Renovador y a Camioneros. Letra P repasó una por una las alianzas que competirán en esos comicios.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Crónica, Comodoro Rivadavia",
+     "titulo": "El peronismo formalizó la alianza Unidos por Chubut de cara a las elecciones de 2027",
+     "url": "https://www.diariocronica.com.ar/politica/el-peronismo-formalizo-la-alianza-unidos-por-chubut-de-cara-a-las-elecciones-de-2027/",
+     "fecha": "2026-12-22T15:57-03:00",
+     "dominio": "diariocronica.com.ar"
+    },
+    {
+     "medio": "Diario Jornada",
+     "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
+     "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
+     "fecha": "2026-12-21T19:55-03:00",
+     "dominio": "diariojornada.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Chubut: una por una, las alianzas que competirán en las elecciones del 21 de marzo",
+     "url": "https://www.letrap.com.ar/chubut-una-una-las-alianzas-que-competiran-las-elecciones-del-21-marzo-n5429199",
+     "fecha": "2026-12-22T14:16-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Patagónico",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkZ1SFdVUVhBYWZ2QjlGNmo5OEtjZkNxcm1DZnFWbEw5aG1NNjJvd0JuSEhmd3QtYnU4U1pyS1BORV9QeTQxQkZLbHZWQmN5REREd1p2bFBKRkhfUFEwZTFib0hzbFBoUEF6MjAxUGNXZ3NzbmtwcmVGa1ZCRWZlQV84MmVtMlhPT3RsNWpzbzZtVkppeGx1ckVDRQ?oc=5",
+     "dominio": "elpatagonico.com"
+    },
+    {
+     "medio": "El Comodorense",
+     "url": "https://www.elcomodorense.net/el-pj-chubut-anuncio-la-conformacion-del-frente-unidos-por-chubut/",
+     "dominio": "elcomodorense.net"
+    },
+    {
+     "medio": "La Posta Comodorense",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE1CcF9QUndGd25IX0huSnJ2MFFwVDFPX1FyN3ptVk5vTlQ0S0pHek1KSmExNnBianRaYWtSZzlrSk1HNGM2WV9INHl2Z0JXUEFRaHhCa3dNMzljWnJDZWd1allEQlBkQkxPeFhteU4xNTlDZXc5eXlBSEU2aFZuTk1KaXdlLWJybFFhdTZpamIwZw?oc=5",
+     "dominio": "lapostacomodorense.com.ar"
+    },
+    {
+     "medio": "abcdiario.com.ar",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjktSHU5NUR4NTk5TXFtbXBBcFQ4Q0tLNGUzaGs3OXgxaHkwOWFHY0d1T2VMeXRCVV9CM3U3RHBPNWd3VXdtcjRLblVuVlIyQTBYeFVFUGd6NEJBdVpiR0Y0SlZiLTZuTnhScU90Tm11SUhmcXNIUWFCdUIyby1tQUxRckt0T1loM3hwanQ3WkJUa2tfdXVfWkhhcnVDelR4M3k0bTZRLWptUFV0WnVpMl80dFdNOGg3NnB6OF8zQ2E1d1kyTzhuUVhB0gHEAUFVX3lxTE5lOTVuZTBWVmhncEVDT1dhTHNLeHctV3lxY3VrZTRGUEdHMWZxcDVUSFZLVldBSmo5S1JYNDAzZjc2WkFYQlEwZFJISmdOaTh5NmdORzROUDk3NzlqSV91ZWF2Umo4dVByZ05NaGYxR3JmdlRVZ3RSRmpuVkp4djdybW5Hb3dYVzhmcVFrTDJmcGdyUVZUMTBlX0d1dHV3QUdYY2I5bjFxcGJuNldDUUN4Z1hyTTZVOWI1RDJDcUdpVnJaTWo?oc=5",
+     "dominio": "abcdiario.com.ar"
+    },
+    {
+     "medio": "El Chubut",
+     "url": "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
+     "dominio": "elchubut.com.ar"
+    },
+    {
+     "medio": "Red43",
+     "url": "https://www.red43.com.ar/nota/2026-12-22-9-11-24-el-partido-justicialista-anuncio-la-conformacion-del-frente-unidos-por-chubut",
+     "dominio": "red43.com.ar"
+    },
+    {
+     "medio": "EQSnotas",
+     "url": "https://www.eqsnotas.com/politica/elecciones-chubut-2027-alianzas-pj-unidos-por-chubut_a6b2a5d0fa7f3ecd6ca6f20b3",
+     "dominio": "eqsnotas.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T05:33-03:00"
+  },
+  {
+   "id": "sebastian-galmarini-economia",
+   "titulo": "Sebastián Galmarini cuestionó al Gobierno por la caída de la economía",
+   "resumen": "Redacción Norte informó que Sebastián Galmarini criticó a Javier Milei por la caída de la economía y sostuvo que \"sin crecimiento, no hay solución\".",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Redacción Norte",
+     "titulo": "Sebastián Galmarini cruzó a Milei por la caída de la economía: «Sin crecimiento, no hay solución»",
+     "url": "https://www.redaccionnorte.com.ar/sebastian-galmarini-cruzo-a-milei-por-la-caida-de-la-economia-sin-crecimiento-no-hay-solucion/",
+     "fecha": "2026-12-22T06:20-03:00",
+     "dominio": "redaccionnorte.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "id": "figueroa-neuquen-prensa-obrera",
+   "titulo": "Prensa Obrera cuestionó el apoyo de Kicillof y Massa a la reelección de Figueroa",
+   "resumen": "Prensa Obrera publicó un análisis crítico sobre el apoyo de Axel Kicillof y Sergio Massa a la reelección del gobernador de Neuquén, Rolando Figueroa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Prensa Obrera",
+     "titulo": "Qué significa el apoyo de Kicillof y Massa a la reelección de Figueroa",
+     "url": "https://prensaobrera.com/politicas/que-significa-el-apoyo-de-kicillof-y-massa-a-la-reeleccion-de-figueroa",
+     "fecha": "2026-12-22T12:56-03:00",
+     "dominio": "prensaobrera.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://twitter.com/SabriSelva/status/2135153523994005986",
+   "autor": "@SabriSelva",
+   "nota": "Sabrina Selva sobre la sesión de Diputados.",
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/ceciliamoreauok/status/2135144678886445343",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau sobre la sesión de Diputados.",
+   "vigente_desde": "2026-12-22T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-22T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/vtolosapaz/status/2134991389314220124",
+   "autor": "@vtolosapaz",
+   "nota": "Victoria Tolosa Paz, sobre su candidatura a la gobernación bonaerense (citado por Pilar de Todos).",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/radiomitre/status/2132577419382923300",
+   "autor": "@radiomitre",
+   "nota": "Radio Mitre sobre la invitación de Lula a Cristina Kirchner, Massa, Kicillof y Macri.",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-22T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/GoliaDarioR/status/2132524965253550422",
+   "autor": "@GoliaDarioR",
+   "nota": "El intendente de Chacabuco respondió a un reposteo (citado por InfoBAN).",
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "0N08K2ootsA",
+   "titulo": "🟡 KANIBAL | Programa 21/12/2026 | Entrevista con Ruben Britez y Katia Blanc",
+   "canal": "RADIO FACUNDO QUIROGA",
+   "fecha_txt": "Transmitido hace 2 h",
+   "duracion": "1:27:09",
+   "url": "https://www.youtube.com/watch?v=0N08K2ootsA",
+   "vigente_desde": "2026-12-23T05:39-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "youtube": "ZLMDLJjaHKU",
+   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+   "canal": "Radio LT10",
+   "fecha_txt": "hace 3 h",
+   "duracion": "16:33",
+   "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "xr8iVgcinRM",
+   "titulo": "Natalia de la Sota: “No descarto competir por la gobernación en Córdoba”",
+   "canal": "NewsDigitales",
+   "fecha_txt": "hace 30 min",
+   "duracion": "34:39",
+   "url": "https://www.youtube.com/watch?v=xr8iVgcinRM",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "xWipjZjAMk4",
+   "titulo": "Gustavo Zandonadi sobre Massa: “A nadie le tocó una pandemia, una guerra y una sequía, todo junto”",
+   "canal": "RADIO REALPOLITIK FM",
+   "fecha_txt": "Transmitido hace 44 min",
+   "duracion": "23:39",
+   "url": "https://www.youtube.com/watch?v=xWipjZjAMk4",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  },
+  {
+   "youtube": "WGY5rpMTzyo",
+   "titulo": "\"Hoy arranca un piso de 42\": Daniel Ivoskus sobre Massa, Milei y el 2027",
+   "canal": "SendraNews",
+   "fecha_txt": "hace 14 min",
+   "duracion": "31:24",
+   "url": "https://www.youtube.com/watch?v=WGY5rpMTzyo",
+   "vigente_desde": "2026-12-22T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-21T14:08-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 59,
+  "medios": 49,
+  "temas": 12
+ }
+}
