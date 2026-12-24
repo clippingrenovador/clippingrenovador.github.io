@@ -1,7 +1,59 @@
 {
- "generado": "2026-12-23T22:35-03:00",
- "total": 141,
+ "generado": "2026-12-24T06:01-03:00",
+ "total": 133,
  "tuits": [
+  {
+   "id": "2135085859795870128",
+   "usuario": "nuriapiera",
+   "visto": "2026-12-24T06:01-03:00",
+   "url": "https://twitter.com/nuriapiera/status/2135085859795870128",
+   "citado_en": [
+    {
+     "medio": "N Digital",
+     "titulo": "«Volveremos a ser potencia»: Milei se burla de los diputados de oposición en Argentina",
+     "nota_id": "127ec184bb11"
+    }
+   ]
+  },
+  {
+   "id": "2135085536432066680",
+   "usuario": "nuriapiera",
+   "visto": "2026-12-24T06:01-03:00",
+   "url": "https://twitter.com/nuriapiera/status/2135085536432066680",
+   "citado_en": [
+    {
+     "medio": "N Digital",
+     "titulo": "«Volveremos a ser potencia»: Milei se burla de los diputados de oposición en Argentina",
+     "nota_id": "127ec184bb11"
+    }
+   ]
+  },
+  {
+   "id": "2135085210450698607",
+   "usuario": "nuriapiera",
+   "visto": "2026-12-24T06:01-03:00",
+   "url": "https://twitter.com/nuriapiera/status/2135085210450698607",
+   "citado_en": [
+    {
+     "medio": "N Digital",
+     "titulo": "«Volveremos a ser potencia»: Milei se burla de los diputados de oposición en Argentina",
+     "nota_id": "127ec184bb11"
+    }
+   ]
+  },
+  {
+   "id": "2135084560492728807",
+   "usuario": "nuriapiera",
+   "visto": "2026-12-24T06:01-03:00",
+   "url": "https://twitter.com/nuriapiera/status/2135084560492728807",
+   "citado_en": [
+    {
+     "medio": "N Digital",
+     "titulo": "«Volveremos a ser potencia»: Milei se burla de los diputados de oposición en Argentina",
+     "nota_id": "127ec184bb11"
+    }
+   ]
+  },
   {
    "id": "2135494551934545982",
    "usuario": "tronco",
@@ -2336,582 +2388,6 @@
      "medio": "El Cronista",
      "titulo": "Sin PASO y con la reelección en debate: la encrucijada de los intendentes bonaerenses para 2027",
      "nota_id": "2dc38cb944aa"
-    }
-   ]
-  },
-  {
-   "id": "2132130410318700788",
-   "usuario": "pabloquirno",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/pabloquirno/status/2132130410318700788",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132135618457272658",
-   "usuario": "JMilei",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/JMilei/status/2132135618457272658",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132149536135197036",
-   "usuario": "JMilei",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/JMilei/status/2132149536135197036",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132156227375542346",
-   "usuario": "JMilei",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/JMilei/status/2132156227375542346",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132156494854660519",
-   "usuario": "JMilei",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/JMilei/status/2132156494854660519",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132129241055875280",
-   "usuario": "fedesturze",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/fedesturze/status/2132129241055875280",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132123132450230740",
-   "usuario": "VickyVillarruel",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/VickyVillarruel/status/2132123132450230740",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132124404045820117",
-   "usuario": "SPettovelloOK",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/SPettovelloOK/status/2132124404045820117",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132099941371711605",
-   "usuario": "Weretilneck",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/Weretilneck/status/2132099941371711605",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132128157180498150",
-   "usuario": "Weretilneck",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/Weretilneck/status/2132128157180498150",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132115785313116522",
-   "usuario": "claudiojpoggi",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/claudiojpoggi/status/2132115785313116522",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    }
-   ]
-  },
-  {
-   "id": "2132113603281011187",
-   "usuario": "Rolo_Figueroa",
-   "visto": "2026-12-14T01:03-03:00",
-   "url": "https://twitter.com/Rolo_Figueroa/status/2132113603281011187",
-   "citado_en": [
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "Lo que dijeron en las redes: Milei, en racha de guiños, y Quirno salió a desmentir",
-     "nota_id": "7f5959b66045"
     }
    ]
   }
