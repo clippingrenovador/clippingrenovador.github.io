@@ -1,7 +1,7 @@
 {
- "id": "2026-12-24-06",
- "generado": "2026-12-24T06:10-03:00",
- "hora": "06",
+ "id": "2026-12-24-14",
+ "generado": "2026-12-24T13:33-03:00",
+ "hora": "14",
  "claves": [
   {
    "texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.",
@@ -13,15 +13,11 @@
    ]
   },
   {
-   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo y Chaves Digital.",
+   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo.",
    "fuentes": [
     {
      "medio": "La Voz del Pueblo",
      "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador"
-    },
-    {
-     "medio": "Chaves Digital",
-     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/"
     }
    ]
   },
@@ -30,7 +26,7 @@
    "fuentes": [
     {
      "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp"
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp"
     },
     {
      "medio": "Pilar a Diario",
@@ -39,16 +35,50 @@
    ]
   },
   {
-   "texto": "La UCR se sumó a La Cámpora y al Frente Renovador en la Legislatura bonaerense y presiona a la vicegobernadora Verónica Magario, según Infocielo.",
+   "texto": "Columnas de opinión de Perfil y TN plantearon que el peronismo atraviesa una etapa sin plan, sin liderazgos definidos ni rumbo.",
    "fuentes": [
     {
-     "medio": "Infocielo",
-     "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario"
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
+   "resumen": "Perfil publicó una columna titulada \"El peronismo sin plan\". TN sostuvo en una nota de opinión que el peronismo está sin líderes ni rumbo y obligado a buscar caras nuevas. Ambas notas mencionan a Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El peronismo sin plan",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
+     "fecha": "2026-12-24T05:36-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "¿Y si prueban con Pedro? El peronismo, sin líderes ni rumbo",
+     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
+     "fecha": "2026-12-23T20:35-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-24T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
   {
    "id": "contreras-moreno",
    "titulo": "Moreno: el Frente Renovador pone en carrera a Damián Contreras",
@@ -251,79 +281,6 @@
    "vigente_desde": "2026-12-23T22:14-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-23T05:39-03:00"
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Chacabuco: Golía hizo un balance positivo del año de gestión",
-   "resumen": "En una entrevista con Grupo La Provincia, el intendente de Chacabuco, Darío Golía, destacó que el año de gestión fue positivo a pesar del ajuste y los pocos recursos. Grupo La Provincia informó además que el municipio invirtió unos US$50.000 en el lavadero del Hospital Municipal, y la Municipalidad informó que Golía participó de la entrega de diplomas del CEA N° 29 y presentó la grilla del XXIX Festival Provincial de Tango y Folklore.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Entrevista GLP. Golía destaca que el año de gestión en Chacabuco fue \"positivo\" a pesar del \"ajuste y los pocos recursos\"",
-     "url": "https://grupolaprovincia.com/contenido/604614/entrevista-glp-golia-destaca-que-el-ano-de-gestion-en-chacabuco-fue-positivo-a-p",
-     "fecha": "2026-12-23T11:11-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Chacabuco invirtió unos US$50.000 en el lavadero del Hospital Municipal",
-     "url": "https://grupolaprovincia.com/contenido/604601/chacabuco-invirtio-unos-us50000-en-el-lavadero-del-hospital-municipal",
-     "fecha": "2026-12-23T09:16-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Chacabuco en Red",
-     "titulo": "Golía presentó las nuevas lavadoras y las refacciones en el Lavadero del Hospital Municipal",
-     "url": "https://chacabucoenred.com/golia-presento-las-nuevas-lavadoras-y-las-refacciones-en-el-lavadero-del-hospital-municipal/",
-     "fecha": "2026-12-22T21:20-03:00",
-     "dominio": "chacabucoenred.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUp4eXRULU4xeFc1UzFadXg0cmZwWHU2VVpHR2RhMXNVeHZaZlR1dFhGSGRrbUN2Z3pCd2E4ajJISzcya3pEaHdybExBQkJzOFVId1ViZG05d0poRWtSYjdFdHZsblp6YnNNa1d1MFp5OVJWVjZralVoaURtMjFIaFdzUm5jQnJ0MW83Q2Jxdi14enVEaENLUXhGMDJpOGxLaDZmamRsT2ZuY3pQTEV0cTBFTlZaRDRyTjlwbG4tdmZ3MFU40gG8AUFVX3lxTFBrbVZpMkVUTWVhdlBrdHlqbHdaeTlZZUhBaXJISWVmZk90bTdVajQ5MTVLbnJ6dGVWbDlxM2I0Y1RlMDFOcVdEM05CRzhROFdyMkVMYjZ1MFFvYnNBeXY4X05wbU5obEJZX05kaFNYTTRmV2dzVUg0Ukd6UjRyNzBZbkNmNDFYRU56ZmowZk9KY2ZOUEttWDVyVG84OUUxc1A0N0FuUUs3bEY5YWZINEpISGc2dVFnOVNvYTlz?oc=5",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-y-musicos-unidos-presentaron-la-grilla-oficial-del-xxix-festival-provincial-de-tango-y-folklore/",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-participo-de-la-entrega-de-diplomas-del-cea-n-29-de-rawson/",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "Cuarto Político",
-     "url": "https://www.cuartopolitico.com/nota/2026-12-22-7-27-0-golia-destaco-el-trabajo-de-los-municipales-la-prioridad-es-que-esten-cada-dia-mejor",
-     "dominio": "cuartopolitico.com"
-    },
-    {
-     "medio": "Diario Democracia",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349754-golia-anuncio-la-entrega-de-30-terrenos-para-efect/",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-hizo-un-reconocimiento-a-la-trayectoria-de-la-docente-fabiana-gioia/",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "Infonoroeste",
-     "url": "https://infonoroeste.com.ar/nota/55962/chacabuco-golia-encabezo-una-nueva-entrega-de-anteojos-y-ya-superan-los-mil-pares-durante-su-gestion/",
-     "dominio": "infonoroeste.com.ar"
-    }
-   ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-22T14:08-03:00"
   },
   {
    "id": "galmarini-ley-negacionismo",
@@ -574,8 +531,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 66,
-  "medios": 51,
+  "notas_analizadas": 27,
+  "medios": 24,
   "temas": 10
  }
 }

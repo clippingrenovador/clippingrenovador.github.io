@@ -1,16 +1,51 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
-  {"texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.", "fuentes": ["f0bd8a433fb1"]},
-  {"texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo y Chaves Digital.", "fuentes": ["1da2c93e02be", "791c132c63da"]},
-  {"texto": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para suceder al gobernador Axel Kicillof, y Pilar a Diario señaló que el debate por la reelección de intendentes en la Legislatura apunta a extenderse hasta febrero.", "fuentes": ["d9ca9a8bef6f", "43210476c19f"]},
-  {"texto": "La UCR se sumó a La Cámpora y al Frente Renovador en la Legislatura bonaerense y presiona a la vicegobernadora Verónica Magario, según Infocielo.", "fuentes": ["08b3e3a1029e"]}
+  {
+   "texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.",
+   "fuentes": [
+    "f0bd8a433fb1"
+   ]
+  },
+  {
+   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo.",
+   "fuentes": [
+    "1da2c93e02be"
+   ]
+  },
+  {
+   "texto": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para suceder al gobernador Axel Kicillof, y Pilar a Diario señaló que el debate por la reelección de intendentes en la Legislatura apunta a extenderse hasta febrero.",
+   "fuentes": [
+    "e4559a116863",
+    "43210476c19f"
+   ]
+  },
+  {
+   "texto": "Columnas de opinión de Perfil y TN plantearon que el peronismo atraviesa una etapa sin plan, sin liderazgos definidos ni rumbo.",
+   "fuentes": [
+    "9649ee3404e3",
+    "10433b0b60f0"
+   ]
+  }
  ],
- "retirar": [],
+ "retirar": [
+  "golia-chacabuco"
+ ],
  "temas": [
-  {"id": "contreras-moreno", "titulo": "Moreno: el Frente Renovador pone en carrera a Damián Contreras", "resumen": "Según Desalambrar, el Frente Renovador celebró y puso a Damián Contreras en carrera por la intendencia de Moreno.", "tono": "positivo", "dirigentes": ["Damián Contreras"], "principales": ["f0bd8a433fb1"], "otras": []},
-  {"id": "fr-sexta-seccion-garibotti", "titulo": "Cumbre del Frente Renovador de la sexta sección en Gonzales Chaves", "resumen": "La Voz del Pueblo y Chaves Digital informaron que Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral bonaerense.", "tono": "positivo", "dirigentes": [], "principales": ["1da2c93e02be", "791c132c63da"], "otras": []},
-  {"id": "sucesion-kicillof-paso-reeleccion", "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes", "resumen": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para la sucesión de Axel Kicillof. InfoPlatense y MDZ publicaron que Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, sin cerrar un acuerdo, mientras La Tecla describió una cena con los intendentes por la reelección. Según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.", "tono": "neutro", "dirigentes": [], "principales": ["d9ca9a8bef6f", "dcd300c9b7e3", "43210476c19f"], "otras": ["2978f1bf965b", "2dfc9dd9f4d9", "f370347e7f75", "e4559a116863"]}
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
+   "resumen": "Perfil publicó una columna titulada \"El peronismo sin plan\". TN sostuvo en una nota de opinión que el peronismo está sin líderes ni rumbo y obligado a buscar caras nuevas. Ambas notas mencionan a Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "9649ee3404e3",
+    "10433b0b60f0"
+   ],
+   "otras": []
+  }
  ],
  "redes": [],
  "entrevistas": []
