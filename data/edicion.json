@@ -1,8 +1,43 @@
 {
- "id": "2026-12-23-22",
- "generado": "2026-12-23T22:14-03:00",
- "hora": "22",
+ "id": "2026-12-24-06",
+ "generado": "2026-12-24T06:10-03:00",
+ "hora": "06",
  "claves": [
+  {
+   "texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.",
+   "fuentes": [
+    {
+     "medio": "Desalambrar",
+     "url": "https://desalambrar.com.ar/el-frente-renovador-levanta-la-copa-y-pone-a-damian-contreras-en-carrera-por-moreno/"
+    }
+   ]
+  },
+  {
+   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo y Chaves Digital.",
+   "fuentes": [
+    {
+     "medio": "La Voz del Pueblo",
+     "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador"
+    },
+    {
+     "medio": "Chaves Digital",
+     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/"
+    }
+   ]
+  },
+  {
+   "texto": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para suceder al gobernador Axel Kicillof, y Pilar a Diario señaló que el debate por la reelección de intendentes en la Legislatura apunta a extenderse hasta febrero.",
+   "fuentes": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323"
+    }
+   ]
+  },
   {
    "texto": "La UCR se sumó a La Cámpora y al Frente Renovador en la Legislatura bonaerense y presiona a la vicegobernadora Verónica Magario, según Infocielo.",
    "fuentes": [
@@ -11,44 +46,116 @@
      "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario"
     }
    ]
-  },
-  {
-   "texto": "TN informó una nueva disputa entre Cristina Kirchner y el gobernador Axel Kicillof por una reforma judicial en la Provincia de Buenos Aires.",
-   "fuentes": [
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/23/la-campora-impulsa-una-reforma-judicial-en-pba-y-profundiza-su-pelea-con-kicillof/"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604591/mapa-judicial-bonaerense-alianzas-cruzadas-territorios-en-disputa-y-una-reforma-"
-    }
-   ]
-  },
-  {
-   "texto": "El intendente de Chacabuco, Darío Golía, calificó como positivo el año de gestión pese al ajuste y a los pocos recursos, en una entrevista con Grupo La Provincia.",
-   "fuentes": [
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604614/entrevista-glp-golia-destaca-que-el-ano-de-gestion-en-chacabuco-fue-positivo-a-p"
-    }
-   ]
-  },
-  {
-   "texto": "El intendente de San Fernando, Juan Andreotti, pidió justicia por el asesinato de Ramiro y más seguridad, según El Conurbano y La Noticia Web.",
-   "fuentes": [
-    {
-     "medio": "elconurbano.com.ar",
-     "url": "https://elconurbano.com.ar/juan-andreotti-volvio-a-hablar-sobre-el-asesinato-de-ramiro-pidio-justicia-y-hablo-de-duplicar-esfuerzo-en-la-seguridad/90538/"
-    },
-    {
-     "medio": "La Noticia Web",
-     "url": "https://www.lanoticiaweb.com.ar/juan-andreotti-volvio-a-hablar-sobre-el-asesinato-de-ramiro-pidio-justicia-y-hablo-de-duplicar-esfuerzo-en-la-seguridad/"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "contreras-moreno",
+   "titulo": "Moreno: el Frente Renovador pone en carrera a Damián Contreras",
+   "resumen": "Según Desalambrar, el Frente Renovador celebró y puso a Damián Contreras en carrera por la intendencia de Moreno.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Damián Contreras"
+   ],
+   "principales": [
+    {
+     "medio": "Desalambrar",
+     "titulo": "El Frente Renovador levanta la copa y pone a Damián Contreras en carrera por Moreno",
+     "url": "https://desalambrar.com.ar/el-frente-renovador-levanta-la-copa-y-pone-a-damian-contreras-en-carrera-por-moreno/",
+     "fecha": "2026-12-23T20:04-03:00",
+     "dominio": "desalambrar.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-24T06:10-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "fr-sexta-seccion-garibotti",
+   "titulo": "Cumbre del Frente Renovador de la sexta sección en Gonzales Chaves",
+   "resumen": "La Voz del Pueblo y Chaves Digital informaron que Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral bonaerense.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Voz del Pueblo",
+     "titulo": "Garibotti encabezó en Chaves la cumbre del Frente Renovador",
+     "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador",
+     "fecha": "2026-12-23T19:03-03:00",
+     "dominio": "lavozdelpueblo.com.ar"
+    },
+    {
+     "medio": "Chaves Digital",
+     "titulo": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección",
+     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/",
+     "fecha": "2026-12-22T16:22-03:00",
+     "dominio": "chavesdigital.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-24T06:10-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
+   "resumen": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para la sucesión de Axel Kicillof. InfoPlatense y MDZ publicaron que Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, sin cerrar un acuerdo, mientras La Tecla describió una cena con los intendentes por la reelección. Según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sucesión de Axel Kicillof: en el peronismo nadie se baja de la PASO superpoblada",
+     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp",
+     "fecha": "2026-12-23T16:58-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, pero no cerraron ningún acuerdo",
+     "url": "https://www.infoplatense.com.ar/kicillof-y-maximo-kirchner-hablaron-de-reelecciones-y-paso-en-una-reunion-reservada-pero-no-cerraron-ningun-acuerdo/",
+     "fecha": "2026-12-23T16:08-03:00",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "titulo": "Reelección de intendentes: el debate en la Legislatura apunta a estirarse a febrero",
+     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323",
+     "fecha": "2026-12-23T17:22-03:00",
+     "dominio": "pilaradiario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172121-la-cena-del-poder-axel-a-la-rosada-y-los-intendentes-por-la-re-re",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/23/axel-kicillof-y-maximo-kirchner-volvieron-a-reunirse-re-re-y-paso-en-el-centro-de-la-discusion-2004081.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-24T06:10-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
   {
    "id": "justicia-bonaerense-tribunal-fiscal",
    "titulo": "Legislatura y Justicia bonaerense: la UCR se sumó a La Cámpora y al Frente Renovador",
@@ -376,59 +483,6 @@
    "vigente_desde": "2026-12-23T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "id": "giuliano-cabotaje",
-   "titulo": "Giuliano rechazó la desregulación del cabotaje",
-   "resumen": "El diputado nacional Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino, según El Intransigente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Diego Giuliano"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino",
-     "url": "https://elintransigente.com/2026/12/22/diego-giuliano-rechazo-desregulacion-cabotaje-defendio-empleo-argentino/",
-     "fecha": "2026-12-22T18:53-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-23T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-23T05:39-03:00"
-  },
-  {
-   "id": "san-fernando-megaobra",
-   "titulo": "San Fernando: presentación judicial contra una megaobra",
-   "resumen": "Ramón Lanús acudió a la Justicia para frenar una megaobra en San Fernando, según El Conurbano. Nuevo Norte Digital informó sobre la polémica por el proyecto BLISS, con torres de hasta 74 metros.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "elconurbano.com.ar",
-     "titulo": "Ramón Lanús acudió a la Justicia para frenar una megaobra en San Fernando",
-     "url": "https://elconurbano.com.ar/ramon-lanus-explico-por-que-acudio-a-la-justicia-para-frenar-una-megaobra-en-san-fernando-necesitamos-reglas-claras/90395/",
-     "fecha": "2026-12-22T17:35-03:00",
-     "dominio": "elconurbano.com.ar"
-    },
-    {
-     "medio": "Nuevo Norte Digital",
-     "titulo": "BLISS: polémica por las torres de hasta 74 metros en San Fernando y un proyecto que amenaza con transformar los barrios de San Isidro",
-     "url": "https://nuevonortedigital.com.ar/municipios/san-isidro/bliss-polemica-por-las-torres-de-hasta-74-metros-en-san-fernando-y-un-proyecto-que-amenaza-con-transformar-los-barrios-de-san-isidro/",
-     "fecha": "2026-12-22T07:00-03:00",
-     "dominio": "nuevonortedigital.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-23T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-23T05:39-03:00"
   }
  ],
  "redes": [
@@ -471,14 +525,6 @@
    "vigente_desde": "2026-12-23T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/GoliaDarioR/status/2132524965253550422",
-   "autor": "@GoliaDarioR",
-   "nota": "El intendente de Chacabuco respondió a un reposteo (citado por InfoBAN).",
-   "vigente_desde": "2026-12-23T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-23T05:39-03:00"
   }
  ],
  "entrevistas": [
@@ -525,22 +571,11 @@
    "vigente_desde": "2026-12-23T14:08-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "youtube": "0N08K2ootsA",
-   "titulo": "🟡 KANIBAL | Programa 21/12/2026 | Entrevista con Ruben Britez y Katia Blanc",
-   "canal": "RADIO FACUNDO QUIROGA",
-   "fecha_txt": "Transmitido hace 2 h",
-   "duracion": "1:27:09",
-   "url": "https://www.youtube.com/watch?v=0N08K2ootsA",
-   "vigente_desde": "2026-12-23T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-23T05:39-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 47,
-  "medios": 37,
-  "temas": 9
+  "notas_analizadas": 66,
+  "medios": 51,
+  "temas": 10
  }
 }
