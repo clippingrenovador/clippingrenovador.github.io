@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-24T06:01-03:00",
- "total": 133,
+ "generado": "2026-12-24T13:39-03:00",
+ "total": 134,
  "tuits": [
+  {
+   "id": "2135838755072151788",
+   "usuario": "kidlapicera",
+   "visto": "2026-12-24T13:39-03:00",
+   "url": "https://twitter.com/kidlapicera/status/2135838755072151788",
+   "citado_en": [
+    {
+     "medio": "ICN Diario",
+     "titulo": "El espectáculo del desborde: Cecilia Moreau y la política del grito",
+     "nota_id": "9484988e122e"
+    }
+   ]
+  },
+  {
+   "id": "2135850347226636490",
+   "usuario": "GordoDan_",
+   "visto": "2026-12-24T13:39-03:00",
+   "url": "https://twitter.com/GordoDan_/status/2135850347226636490",
+   "citado_en": [
+    {
+     "medio": "ICN Diario",
+     "titulo": "El streaming en la Casa Rosada: un cruce entre la militancia política, el show y el poder",
+     "nota_id": "aee6c89754ea"
+    }
+   ]
+  },
   {
    "id": "2135085859795870128",
    "usuario": "nuriapiera",
@@ -2375,19 +2401,6 @@
      "medio": "Letra P",
      "titulo": "Independiente y el mensaje de esperanza de Luciano Nakis: del ridículo se puede volver, y a lo grande",
      "nota_id": "de0d6ad62b1a"
-    }
-   ]
-  },
-  {
-   "id": "2128605995404312647",
-   "usuario": "SergioMassa",
-   "visto": "2026-12-14T10:06-03:00",
-   "url": "https://twitter.com/SergioMassa/status/2128605995404312647",
-   "citado_en": [
-    {
-     "medio": "El Cronista",
-     "titulo": "Sin PASO y con la reelección en debate: la encrucijada de los intendentes bonaerenses para 2027",
-     "nota_id": "2dc38cb944aa"
     }
    ]
   }
