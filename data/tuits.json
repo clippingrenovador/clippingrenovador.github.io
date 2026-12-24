@@ -1,7 +1,59 @@
 {
- "generado": "2026-12-23T17:47-03:00",
- "total": 137,
+ "generado": "2026-12-23T22:35-03:00",
+ "total": 141,
  "tuits": [
+  {
+   "id": "2135494551934545982",
+   "usuario": "tronco",
+   "visto": "2026-12-23T22:35-03:00",
+   "url": "https://twitter.com/tronco/status/2135494551934545982",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "El presidente Milei fue a la Cámara baja a presenciar la última sesión del año y hubo revuelo",
+     "nota_id": "9af489047c88"
+    }
+   ]
+  },
+  {
+   "id": "2135491853017309328",
+   "usuario": "KarenReichardt1",
+   "visto": "2026-12-23T22:35-03:00",
+   "url": "https://twitter.com/KarenReichardt1/status/2135491853017309328",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "El presidente Milei fue a la Cámara baja a presenciar la última sesión del año y hubo revuelo",
+     "nota_id": "9af489047c88"
+    }
+   ]
+  },
+  {
+   "id": "2135494335072272832",
+   "usuario": "RossiAgustinOk",
+   "visto": "2026-12-23T22:35-03:00",
+   "url": "https://twitter.com/RossiAgustinOk/status/2135494335072272832",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "El presidente Milei fue a la Cámara baja a presenciar la última sesión del año y hubo revuelo",
+     "nota_id": "9af489047c88"
+    }
+   ]
+  },
+  {
+   "id": "2135488176235888880",
+   "usuario": "MonicaFradeok",
+   "visto": "2026-12-23T22:35-03:00",
+   "url": "https://twitter.com/MonicaFradeok/status/2135488176235888880",
+   "citado_en": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "El presidente Milei fue a la Cámara baja a presenciar la última sesión del año y hubo revuelo",
+     "nota_id": "9af489047c88"
+    }
+   ]
+  },
   {
    "id": "2135472907052568976",
    "usuario": "gkatopodis",
@@ -330,6 +382,11 @@
      "medio": "Big Bang! News",
      "titulo": "Cecilia Moreau denunció armas largas en el Congreso: \"Solo así pueden sancionar leyes\"",
      "nota_id": "3158e86ef7ed"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "El presidente Milei fue a la Cámara baja a presenciar la última sesión del año y hubo revuelo",
+     "nota_id": "9af489047c88"
     }
    ]
   },
