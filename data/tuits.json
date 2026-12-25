@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-25T07:49-03:00",
- "total": 129,
+ "generado": "2026-12-25T14:53-03:00",
+ "total": 130,
  "tuits": [
+  {
+   "id": "2134348068569190701",
+   "usuario": "Letra_P",
+   "visto": "2026-12-25T14:53-03:00",
+   "url": "https://twitter.com/Letra_P/status/2134348068569190701",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Una encuesta expone la desconfianza sobre la unidad del peronismo rumbo a las elecciones 2027",
+     "nota_id": "87647aa0f441"
+    }
+   ]
+  },
+  {
+   "id": "2133591106206028108",
+   "usuario": "MyFconsultora",
+   "visto": "2026-12-25T14:53-03:00",
+   "url": "https://twitter.com/MyFconsultora/status/2133591106206028108",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Una encuesta expone la desconfianza sobre la unidad del peronismo rumbo a las elecciones 2027",
+     "nota_id": "87647aa0f441"
+    }
+   ]
+  },
   {
    "id": "2136192265014091824",
    "usuario": "porquetendencia",
@@ -2253,24 +2279,6 @@
      "medio": "La Nación",
      "titulo": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
      "nota_id": "13bb3b81a7e4"
-    }
-   ]
-  },
-  {
-   "id": "2132611516314619919",
-   "usuario": "JaviAlonsook",
-   "visto": "2026-12-15T11:08-03:00",
-   "url": "https://twitter.com/JaviAlonsook/status/2132611516314619919",
-   "citado_en": [
-    {
-     "medio": "La Nación",
-     "titulo": "Fuerte cruce entre el intendente de San Fernando y el ministro de Seguridad bonaerense por el letal tiroteo en el barrio San Jorge",
-     "nota_id": "559f84bf2a98"
-    },
-    {
-     "medio": "Diagonales",
-     "titulo": "El ministro de Seguridad bonaerense y el intendente de San Fernando se cruzaron tras el crimen de Ramiro",
-     "nota_id": "bc4eecf00458"
     }
    ]
   }
