@@ -1,112 +1,76 @@
 {
- "hora": "06",
+ "hora": "14",
  "claves": [
   {
-   "texto": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista del presidente Javier Milei con Rosemblat; según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no se refirieron a ella.",
+   "texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.",
    "fuentes": [
-    "c2ad96056b06",
-    "61f0887dcbb4"
+    "0ae8799826a5"
    ]
   },
   {
-   "texto": "Según Clarín, una nueva encuesta midió la imagen de 20 dirigentes políticos y seis de ellos registraron récord de imagen negativa.",
+   "texto": "Según Diario Neuquino, el peronismo cierra 2026 sin candidato y sin reglas de competencia interna definidas.",
    "fuentes": [
-    "9be787265e94"
+    "6e4b1ac7e593"
+   ]
+  },
+  {
+   "texto": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente.",
+   "fuentes": [
+    "b1d88361e5d0"
    ]
   },
   {
    "texto": "La Política Online informó que, tras el fallo de la Corte Suprema, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
    "fuentes": [
-    "df83b9dc52bd",
-    "d7f75bd27a23"
-   ]
-  },
-  {
-   "texto": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
-   "fuentes": [
-    "a3879a70231b"
+    "df83b9dc52bd"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
-   "id": "entrevista-milei-silencio-peronismo",
-   "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
-   "resumen": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista de Javier Milei con Rosemblat, mientras en la oposición destacaron lo que el Presidente dijo sobre $LIBRA. Según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no hablaron de la entrevista.",
-   "tono": "neutro",
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
+   "resumen": "Infobae informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral y que se discute entre una decisión de la cúpula o una interna abierta. Diario Neuquino señaló que el peronismo cierra 2026 sin candidato y sin reglas de competencia interna. Perfil y TN publicaron columnas de opinión sobre la falta de plan y de liderazgos en el peronismo.",
+   "tono": "negativo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "c2ad96056b06",
-    "61f0887dcbb4"
+    "0ae8799826a5",
+    "6e4b1ac7e593",
+    "9649ee3404e3"
    ],
-   "otras": []
+   "otras": [
+    "10433b0b60f0"
+   ]
   },
   {
    "id": "encuestas-fin-de-ano",
    "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
-   "resumen": "Clarín informó que una nueva encuesta midió la imagen de 20 dirigentes políticos y que seis terminaron con récord de imagen negativa; Punto Biz y ANDigital también publicaron mediciones de imagen. El Destape y Examedia difundieron encuestas sobre el escenario electoral de 2027 frente al peronismo.",
+   "resumen": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente, y otra que midió la imagen de 20 dirigentes, seis de ellos con récord de imagen negativa. Radio Mitre difundió una encuesta sobre la satisfacción con la gestión de Javier Milei, y El Destape y Examedia publicaron mediciones sobre el escenario electoral de 2027.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    "b1d88361e5d0",
     "9be787265e94",
     "cbe424ffb39e"
    ],
    "otras": [
+    "6957c55b23a3",
+    "1305b06a98e1",
     "92b363ebd840",
     "00654e90ba1a",
     "7134f6fd3b78"
    ]
-  },
-  {
-   "id": "videojuego-politicos",
-   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
-   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos; El Liberal informó que Milei es el rival final.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "1631e4f0b040",
-    "c2a6fd90f003"
-   ],
-   "otras": [
-    "156887ff7997",
-    "a3ff669d5df3",
-    "adc6030bc60e",
-    "d015b453763e",
-    "e671b8ed6262"
-   ]
   }
  ],
- "redes": [
-  {
-   "tuit_id": "2135839701789741216",
-   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat."
-  },
-  {
-   "tuit_id": "2135905244626165764",
-   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat."
-  },
-  {
-   "tuit_id": "2136146987686719619",
-   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat."
-  },
-  {
-   "tuit_id": "2135472907052568976",
-   "nota": "Citado por Letra P en la nota sobre la sucesión de Axel Kicillof y la PASO en el peronismo."
-  }
- ],
+ "redes": [],
  "entrevistas": [
   {
-   "video_id": "S-KnLw2fGX0"
-  },
-  {
-   "video_id": "yKJ93ePnIzo"
+   "video_id": "jS7Z1sYrgBU"
   }
  ]
 }

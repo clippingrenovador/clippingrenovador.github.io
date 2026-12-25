@@ -1,27 +1,32 @@
 {
- "id": "2026-12-25-06",
- "generado": "2026-12-25T06:15-03:00",
- "hora": "06",
+ "id": "2026-12-25-14",
+ "generado": "2026-12-25T14:14-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista del presidente Javier Milei con Rosemblat; según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no se refirieron a ella.",
+   "texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.",
    "fuentes": [
     {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/la-entrevista-milei-rosemblat-los-referentes-del-peronismo-guardaron-silencio-pero-en-la-oposicion-nid24122026/"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/kicillof-cristina-y-massa-no-hablaron-de-la-entrevista-de-milei-pero-la-oposicion-puso-la-lupa-en-lo-que-dijo-sobre-libra/"
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/25/decision-de-cupula-o-interna-abierta-en-el-pj-crece-la-necesidad-de-un-acuerdo-para-construir-una-alternativa-electoral/"
     }
    ]
   },
   {
-   "texto": "Según Clarín, una nueva encuesta midió la imagen de 20 dirigentes políticos y seis de ellos registraron récord de imagen negativa.",
+   "texto": "Según Diario Neuquino, el peronismo cierra 2026 sin candidato y sin reglas de competencia interna definidas.",
+   "fuentes": [
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/"
+    }
+   ]
+  },
+  {
+   "texto": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente.",
    "fuentes": [
     {
      "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html"
+     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html"
     }
    ]
   },
@@ -31,24 +36,117 @@
     {
      "medio": "La Política Online",
      "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/"
-    },
-    {
-     "medio": "Del Sur Diario",
-     "url": "https://delsurdiario.com/politica/cristina-y-massa-miran-a-manzur-si-la-corte-complica-a-jaldo-en-tucuman"
-    }
-   ]
-  },
-  {
-   "texto": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
-   "fuentes": [
-    {
-     "medio": "Infocielo",
-     "url": "https://www.infocielo.com/politica-y-economia/pliegos-judiciales-tras-el-cierre-de-la-comision-piden-a-magario-una-sesion-extraordinaria-para-el-29-de-diciembre"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
+   "resumen": "Infobae informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral y que se discute entre una decisión de la cúpula o una interna abierta. Diario Neuquino señaló que el peronismo cierra 2026 sin candidato y sin reglas de competencia interna. Perfil y TN publicaron columnas de opinión sobre la falta de plan y de liderazgos en el peronismo.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Decisión de cúpula o interna abierta: en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral",
+     "url": "https://www.infobae.com/politica/2026/12/25/decision-de-cupula-o-interna-abierta-en-el-pj-crece-la-necesidad-de-un-acuerdo-para-construir-una-alternativa-electoral/",
+     "fecha": "2026-12-25T02:18-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "El peronismo cierra 2026 sin candidato, sin reglas de competencia interna y con la necesidad de alcanzar un acuerdo electoral",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/",
+     "fecha": "2026-12-25T06:19-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "El peronismo sin plan",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
+     "fecha": "2026-12-24T05:36-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-25T14:14-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "encuestas-fin-de-ano",
+   "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
+   "resumen": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente, y otra que midió la imagen de 20 dirigentes, seis de ellos con récord de imagen negativa. Radio Mitre difundió una encuesta sobre la satisfacción con la gestión de Javier Milei, y El Destape y Examedia publicaron mediciones sobre el escenario electoral de 2027.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+     "fecha": "2026-12-25T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+     "fecha": "2026-12-24T10:28-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "La última encuesta antes de Navidad: cuánto saca Milei en 2027 y qué asusta a la oposición",
+     "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-antes-navidad-cuanto-saca-milei-2027-asusta-oposicion-20261224093456",
+     "fecha": "2026-12-24T09:37-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-satisfaccion-politica-de-la-gestion-de-javier-milei-que-piensan-los-argentinos-acerca-de-la-situacion-del-pais/",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/432419/nueva-encuesta-midio-a-20-dirigentes-politicos-quien-tiene-la-peor-imagen.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Punto Biz",
+     "url": "https://puntobiz.com.ar/politica/midieron-la-imagen-de-20-politicos-de-alto-rango-como-les-dio-20261224141600",
+     "dominio": "puntobiz.com.ar"
+    },
+    {
+     "medio": "ANDigital",
+     "url": "https://andigital.com.ar/nota/145799/milei-macri-y-cristina-kirchner-que-imagen-tienen-segun-una-nueva-encuesta/",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88490908",
+     "dominio": "examedia.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-25T14:14-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
   {
    "id": "entrevista-milei-silencio-peronismo",
    "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
@@ -75,52 +173,6 @@
    ],
    "otras": [],
    "cantidad_notas": 2,
-   "vigente_desde": "2026-12-25T06:15-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-25T06:15-03:00"
-  },
-  {
-   "id": "encuestas-fin-de-ano",
-   "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
-   "resumen": "Clarín informó que una nueva encuesta midió la imagen de 20 dirigentes políticos y que seis terminaron con récord de imagen negativa; Punto Biz y ANDigital también publicaron mediciones de imagen. El Destape y Examedia difundieron encuestas sobre el escenario electoral de 2027 frente al peronismo.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
-     "fecha": "2026-12-24T10:28-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "El Destape",
-     "titulo": "La última encuesta antes de Navidad: cuánto saca Milei en 2027 y qué asusta a la oposición",
-     "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-antes-navidad-cuanto-saca-milei-2027-asusta-oposicion-20261224093456",
-     "fecha": "2026-12-24T09:37-03:00",
-     "dominio": "eldestapeweb.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Punto Biz",
-     "url": "https://puntobiz.com.ar/politica/midieron-la-imagen-de-20-politicos-de-alto-rango-como-les-dio-20261224141600",
-     "dominio": "puntobiz.com.ar"
-    },
-    {
-     "medio": "ANDigital",
-     "url": "https://andigital.com.ar/nota/145799/milei-macri-y-cristina-kirchner-que-imagen-tienen-segun-una-nueva-encuesta/",
-     "dominio": "andigital.com.ar"
-    },
-    {
-     "medio": "www.examedia.com.ar",
-     "url": "https://www.examedia.com.ar/portada/post/88490908",
-     "dominio": "examedia.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
    "vigente_desde": "2026-12-25T06:15-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-25T06:15-03:00"
@@ -510,36 +562,6 @@
    "vigente_desde": "2026-12-24T21:39-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-24T21:39-03:00"
-  },
-  {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
-   "resumen": "Perfil publicó una columna titulada \"El peronismo sin plan\". TN sostuvo en una nota de opinión que el peronismo está sin líderes ni rumbo y obligado a buscar caras nuevas. Ambas notas mencionan a Sergio Massa.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "El peronismo sin plan",
-     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
-     "fecha": "2026-12-24T05:36-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "TN",
-     "titulo": "¿Y si prueban con Pedro? El peronismo, sin líderes ni rumbo",
-     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
-     "fecha": "2026-12-23T20:35-03:00",
-     "dominio": "tn.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-24T13:33-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-24T13:33-03:00"
   }
  ],
  "redes": [
@@ -586,6 +608,17 @@
  ],
  "entrevistas": [
   {
+   "youtube": "jS7Z1sYrgBU",
+   "titulo": "Secretario de Asuntos Municipales y Enlace, Hugo Moro. Visita de Sergio Massa a Chacabuco",
+   "canal": "Lider Chacabuco",
+   "fecha_txt": "",
+   "duracion": "27:23",
+   "url": "https://www.youtube.com/watch?v=jS7Z1sYrgBU",
+   "vigente_desde": "2026-12-25T14:14-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-25T14:14-03:00"
+  },
+  {
    "youtube": "S-KnLw2fGX0",
    "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
    "canal": "Radio10",
@@ -620,8 +653,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 45,
-  "medios": 38,
+  "notas_analizadas": 23,
+  "medios": 21,
   "temas": 10
  }
 }
