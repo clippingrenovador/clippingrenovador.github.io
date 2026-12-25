@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T14:53-03:00",
- "total": 130,
+ "generado": "2026-12-25T20:04-03:00",
+ "total": 126,
  "tuits": [
   {
    "id": "2134348068569190701",
@@ -64,6 +64,11 @@
      "medio": "La Nación",
      "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
      "nota_id": "c2ad96056b06"
+    },
+    {
+     "medio": "Mnews diario digital",
+     "titulo": "El peronismo calló tras la entrevista de Milei a Rosemblat (mobile)",
+     "nota_id": "194eb2693a8f"
     }
    ]
   },
@@ -77,6 +82,11 @@
      "medio": "La Nación",
      "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
      "nota_id": "c2ad96056b06"
+    },
+    {
+     "medio": "Mnews diario digital",
+     "titulo": "El peronismo calló tras la entrevista de Milei a Rosemblat (mobile)",
+     "nota_id": "194eb2693a8f"
     }
    ]
   },
@@ -90,6 +100,11 @@
      "medio": "La Nación",
      "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
      "nota_id": "c2ad96056b06"
+    },
+    {
+     "medio": "Mnews diario digital",
+     "titulo": "El peronismo calló tras la entrevista de Milei a Rosemblat (mobile)",
+     "nota_id": "194eb2693a8f"
     }
    ]
   },
@@ -2192,93 +2207,6 @@
      "medio": "Letra P",
      "titulo": "SIDE: el peronismo exige que Cristian Auguadra asista al Congreso a explicar la purga de 108 espías",
      "nota_id": "5777335d22a5"
-    }
-   ]
-  },
-  {
-   "id": "2132868847472374183",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-12-15T18:34-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2132868847472374183",
-   "citado_en": [
-    {
-     "medio": "Análisis Digital",
-     "titulo": "Michel advirtió algunas consecuencias con el Mercosur si avanza el acuerdo comercial entre Brasil y Canadá",
-     "nota_id": "20e63975a95a"
-    }
-   ]
-  },
-  {
-   "id": "2132085669312798787",
-   "usuario": "MichelGuilleOK",
-   "visto": "2026-12-15T16:52-03:00",
-   "url": "https://twitter.com/MichelGuilleOK/status/2132085669312798787",
-   "citado_en": [
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    },
-    {
-     "medio": "AgroLatam",
-     "titulo": "Brasil y Canadá negocian un acuerdo comercial que podría cambiar el negocio del trigo argentino",
-     "nota_id": "a9d4eecd6067"
-    }
-   ]
-  },
-  {
-   "id": "2132917801123999828",
-   "usuario": "eldiadeescobar",
-   "visto": "2026-12-15T16:52-03:00",
-   "url": "https://twitter.com/eldiadeescobar/status/2132917801123999828",
-   "citado_en": [
-    {
-     "medio": "El Día de Escobar",
-     "titulo": "De vivir en la calle a soñar con la NBA: la inspiradora historia de una adolescente de Garín",
-     "nota_id": "b810ac9fd1b2"
-    }
-   ]
-  },
-  {
-   "id": "2132542878098600284",
-   "usuario": "pabloquirno",
-   "visto": "2026-12-15T16:52-03:00",
-   "url": "https://twitter.com/pabloquirno/status/2132542878098600284",
-   "citado_en": [
-    {
-     "medio": "La Nación",
-     "titulo": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
-     "nota_id": "13bb3b81a7e4"
     }
    ]
   }
