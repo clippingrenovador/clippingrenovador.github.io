@@ -1,10 +1,32 @@
 {
- "id": "2026-12-24-22",
- "generado": "2026-12-24T21:39-03:00",
- "hora": "22",
+ "id": "2026-12-25-06",
+ "generado": "2026-12-25T06:15-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
+   "texto": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista del presidente Javier Milei con Rosemblat; según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no se refirieron a ella.",
+   "fuentes": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/la-entrevista-milei-rosemblat-los-referentes-del-peronismo-guardaron-silencio-pero-en-la-oposicion-nid24122026/"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-cristina-y-massa-no-hablaron-de-la-entrevista-de-milei-pero-la-oposicion-puso-la-lupa-en-lo-que-dijo-sobre-libra/"
+    }
+   ]
+  },
+  {
+   "texto": "Según Clarín, una nueva encuesta midió la imagen de 20 dirigentes políticos y seis de ellos registraron récord de imagen negativa.",
+   "fuentes": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html"
+    }
+   ]
+  },
+  {
+   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
    "fuentes": [
     {
      "medio": "La Política Online",
@@ -17,15 +39,6 @@
    ]
   },
   {
-   "texto": "Según El Intransigente, la diputada Lourdes Arrieta respaldó a Cecilia Moreau tras su cruce con el presidente de la Cámara de Diputados, Martín Menem.",
-   "fuentes": [
-    {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/24/arrieta-respaldo-cecilia-moreau-cruce-martin-menem-ovarios/"
-    }
-   ]
-  },
-  {
    "texto": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
    "fuentes": [
     {
@@ -33,22 +46,141 @@
      "url": "https://www.infocielo.com/politica-y-economia/pliegos-judiciales-tras-el-cierre-de-la-comision-piden-a-magario-una-sesion-extraordinaria-para-el-29-de-diciembre"
     }
    ]
-  },
-  {
-   "texto": "Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad, según Hoy Rojas; el intendente Darío Golía entregó diplomas de formación laboral.",
-   "fuentes": [
-    {
-     "medio": "HOY ROJAS",
-     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553"
-    },
-    {
-     "medio": "Chacabuco en Red",
-     "url": "https://chacabucoenred.com/golia-entrego-diplomas-de-los-cursos-del-instituto-provincial-de-formacion-laboral/"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "entrevista-milei-silencio-peronismo",
+   "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
+   "resumen": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista de Javier Milei con Rosemblat, mientras en la oposición destacaron lo que el Presidente dijo sobre $LIBRA. Según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no hablaron de la entrevista.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
+     "url": "https://www.lanacion.com.ar/politica/la-entrevista-milei-rosemblat-los-referentes-del-peronismo-guardaron-silencio-pero-en-la-oposicion-nid24122026/",
+     "fecha": "2026-12-24T16:50-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof, Cristina y Massa no hablaron de la entrevista de Milei, pero la oposición puso la lupa en lo que dijo sobre $LIBRA",
+     "url": "https://www.infoplatense.com.ar/kicillof-cristina-y-massa-no-hablaron-de-la-entrevista-de-milei-pero-la-oposicion-puso-la-lupa-en-lo-que-dijo-sobre-libra/",
+     "fecha": "2026-12-24T19:19-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "encuestas-fin-de-ano",
+   "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
+   "resumen": "Clarín informó que una nueva encuesta midió la imagen de 20 dirigentes políticos y que seis terminaron con récord de imagen negativa; Punto Biz y ANDigital también publicaron mediciones de imagen. El Destape y Examedia difundieron encuestas sobre el escenario electoral de 2027 frente al peronismo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+     "fecha": "2026-12-24T10:28-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "La última encuesta antes de Navidad: cuánto saca Milei en 2027 y qué asusta a la oposición",
+     "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-antes-navidad-cuanto-saca-milei-2027-asusta-oposicion-20261224093456",
+     "fecha": "2026-12-24T09:37-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Punto Biz",
+     "url": "https://puntobiz.com.ar/politica/midieron-la-imagen-de-20-politicos-de-alto-rango-como-les-dio-20261224141600",
+     "dominio": "puntobiz.com.ar"
+    },
+    {
+     "medio": "ANDigital",
+     "url": "https://andigital.com.ar/nota/145799/milei-macri-y-cristina-kirchner-que-imagen-tienen-segun-una-nueva-encuesta/",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88490908",
+     "dominio": "examedia.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "videojuego-politicos",
+   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
+   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos; El Liberal informó que Milei es el rival final.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El nuevo videojuego que enfrenta a los políticos argentinos: Milei, CFK, Massa, Villarruel y Bregman, a las trompadas",
+     "url": "https://www.perfil.com/sociedad/crearon-un-videojuego-de-lucha-con-milei-cristina-kirchner-y-massa-como-jugar-y-que-personajes-incluye-a50-aRDuj7a4agPg",
+     "fecha": "2026-12-24T11:18-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "24 políticos argentinos con superpoderes: el videojuego en el que los dirigentes nacionales se enfrentan",
+     "url": "https://noticiasargentinas.com/politica/24-politicos-argentinos-con-superpoderes--el-videojuego-en-el-que-los-dirigentes-nacionales-se-enfrentan-para-resolver-la-grieta_a6b2d42a5646f63353c828c6e",
+     "fecha": "2026-12-24T14:28-03:00",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Liberal",
+     "url": "https://www.elliberal.com.ar/nota/102202/2026/12/crearon-un-videojuego-con-24-politicos-argentinos-y-javier-milei-es-el-rival-final",
+     "dominio": "elliberal.com.ar"
+    },
+    {
+     "medio": "Elonce.com",
+     "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
+     "dominio": "elonce.com"
+    },
+    {
+     "medio": "Vox Populi",
+     "url": "https://www.voxpopuli.net.ar/es-viral/la-politica-a-las-pinas-el-insolito-videojuego-que-enfrenta-a-milei-massa-y-otros-dirigentes/",
+     "dominio": "voxpopuli.net.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/24-politicos-argentinos-con-superpoderes-asi-es-el-videojuego-viral.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "Vive Click",
+     "url": "https://vive.click/con-el-javo-la-jefa-y-toto-lanzaron-un-videojuego-donde-los-politicos-deben-resolver-la-grieta-con-sus-superpoderes/",
+     "dominio": "vive.click"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
   {
    "id": "manzur-tucuman",
    "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
@@ -380,57 +512,6 @@
    "sumado": "2026-12-24T21:39-03:00"
   },
   {
-   "id": "videojuego-politicos",
-   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
-   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "El nuevo videojuego que enfrenta a los políticos argentinos: Milei, CFK, Massa, Villarruel y Bregman, a las trompadas",
-     "url": "https://www.perfil.com/sociedad/crearon-un-videojuego-de-lucha-con-milei-cristina-kirchner-y-massa-como-jugar-y-que-personajes-incluye-a50-aRDuj7a4agPg",
-     "fecha": "2026-12-24T11:18-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Agencia Noticias Argentinas",
-     "titulo": "24 políticos argentinos con superpoderes: el videojuego en el que los dirigentes nacionales se enfrentan",
-     "url": "https://noticiasargentinas.com/politica/24-politicos-argentinos-con-superpoderes--el-videojuego-en-el-que-los-dirigentes-nacionales-se-enfrentan-para-resolver-la-grieta_a6b2d42a5646f63353c828c6e",
-     "fecha": "2026-12-24T14:28-03:00",
-     "dominio": "noticiasargentinas.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Elonce.com",
-     "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
-     "dominio": "elonce.com"
-    },
-    {
-     "medio": "Vox Populi",
-     "url": "https://www.voxpopuli.net.ar/es-viral/la-politica-a-las-pinas-el-insolito-videojuego-que-enfrenta-a-milei-massa-y-otros-dirigentes/",
-     "dominio": "voxpopuli.net.ar"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2026/12/24-politicos-argentinos-con-superpoderes-asi-es-el-videojuego-viral.html",
-     "dominio": "cholilaonline.ar"
-    },
-    {
-     "medio": "Vive Click",
-     "url": "https://vive.click/con-el-javo-la-jefa-y-toto-lanzaron-un-videojuego-donde-los-politicos-deben-resolver-la-grieta-con-sus-superpoderes/",
-     "dominio": "vive.click"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-24T21:39-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-24T21:39-03:00"
-  },
-  {
    "id": "peronismo-sin-liderazgo-columnas",
    "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
    "resumen": "Perfil publicó una columna titulada \"El peronismo sin plan\". TN sostuvo en una nota de opinión que el peronismo está sin líderes ni rumbo y obligado a buscar caras nuevas. Ambas notas mencionan a Sergio Massa.",
@@ -459,130 +540,6 @@
    "vigente_desde": "2026-12-24T13:33-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-24T13:33-03:00"
-  },
-  {
-   "id": "contreras-moreno",
-   "titulo": "Moreno: el Frente Renovador pone en carrera a Damián Contreras",
-   "resumen": "Según Desalambrar, el Frente Renovador celebró y puso a Damián Contreras en carrera por la intendencia de Moreno.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Damián Contreras"
-   ],
-   "principales": [
-    {
-     "medio": "Desalambrar",
-     "titulo": "El Frente Renovador levanta la copa y pone a Damián Contreras en carrera por Moreno",
-     "url": "https://desalambrar.com.ar/el-frente-renovador-levanta-la-copa-y-pone-a-damian-contreras-en-carrera-por-moreno/",
-     "fecha": "2026-12-23T20:04-03:00",
-     "dominio": "desalambrar.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-24T06:10-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-24T06:10-03:00"
-  },
-  {
-   "id": "fr-sexta-seccion-garibotti",
-   "titulo": "Cumbre del Frente Renovador de la sexta sección en Gonzales Chaves",
-   "resumen": "La Voz del Pueblo y Chaves Digital informaron que Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral bonaerense.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "La Voz del Pueblo",
-     "titulo": "Garibotti encabezó en Chaves la cumbre del Frente Renovador",
-     "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador",
-     "fecha": "2026-12-23T19:03-03:00",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "Chaves Digital",
-     "titulo": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección",
-     "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/",
-     "fecha": "2026-12-22T16:22-03:00",
-     "dominio": "chavesdigital.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-24T06:10-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-24T06:10-03:00"
-  },
-  {
-   "id": "andreotti-crimen-ramiro",
-   "titulo": "San Fernando: Andreotti pidió justicia por el crimen de Ramiro y reforzará la seguridad",
-   "resumen": "El intendente Juan Andreotti pidió una condena ejemplar por el crimen de Ramiro en San Jorge, según InfoBAN, y Redacción Norte informó que duplicará el patrullaje municipal. La Noticia Web y El Conurbano publicaron que volvió a hablar del caso, pidió justicia y planteó duplicar el esfuerzo en seguridad.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Juan Andreotti volvió a hablar sobre el asesinato de Ramiro: pidió justicia y habló de \"duplicar esfuerzo\" en la seguridad",
-     "url": "https://www.lanoticiaweb.com.ar/juan-andreotti-volvio-a-hablar-sobre-el-asesinato-de-ramiro-pidio-justicia-y-hablo-de-duplicar-esfuerzo-en-la-seguridad/",
-     "fecha": "2026-12-23T11:07-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "elconurbano.com.ar",
-     "titulo": "Andreotti pidió justicia por el asesinato de Ramiro y más seguridad",
-     "url": "https://elconurbano.com.ar/juan-andreotti-volvio-a-hablar-sobre-el-asesinato-de-ramiro-pidio-justicia-y-hablo-de-duplicar-esfuerzo-en-la-seguridad/90538/",
-     "fecha": "2026-12-23T10:56-03:00",
-     "dominio": "elconurbano.com.ar"
-    },
-    {
-     "medio": "InfoBAN",
-     "titulo": "Andreotti pidió una condena ejemplar por el crimen de Ramiro y reclamó más prevención y seguridad en San Jorge",
-     "url": "https://www.infoban.com.ar/22/12/2026/andreotti-pidio-una-condena-ejemplar-por-el-crimen-de-ramiro-y-reclamo-mas-prevencion-y-seguridad-en-san-jorge/",
-     "fecha": "2026-12-22T21:31-03:00",
-     "dominio": "infoban.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Redacción Norte",
-     "url": "https://www.redaccionnorte.com.ar/crimen-de-ramiro-andreotti-pidio-una-justicia-ejemplar-y-anuncio-que-duplicara-el-patrullaje-municipal/",
-     "dominio": "redaccionnorte.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T05:39-03:00"
-  },
-  {
-   "id": "galmarini-ley-negacionismo",
-   "titulo": "Ley de Malena Galmarini contra el negacionismo: aprobación y críticas",
-   "resumen": "La Noticia Web informó que la Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura. El sitio Prisionero en Argentina cuestionó la norma y la llamó \"ley bozal\".",
-   "tono": "mixto",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura",
-     "url": "https://www.lanoticiaweb.com.ar/la-legislatura-bonaerense-aprobo-el-proyecto-de-malena-galmarini-para-sancionar-el-negacionismo-de-la-ultima-dictadura/",
-     "fecha": "2026-12-21T17:46-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "Prisionero en Argentina",
-     "titulo": "¡MONTONEROS AL ATAQUE! APRUEBAN LEY BOZAL DE MALENA GALMARINI",
-     "url": "https://prisioneroenargentina.com/montoneros-al-ataque-aprueban-ley-bozal-de-malena-galmarini/",
-     "fecha": "2026-12-23T17:12-03:00",
-     "dominio": "prisioneroenargentina.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T22:14-03:00"
   }
  ],
  "redes": [
@@ -595,15 +552,61 @@
    "sumado": "2026-12-24T21:39-03:00"
   },
   {
-   "url": "https://twitter.com/fotermin/status/2135762083417575557",
-   "autor": "@fotermin",
-   "nota": "Citado por Letra P en su nota sobre la sucesión de Axel Kicillof en el peronismo.",
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T22:14-03:00"
+   "url": "https://twitter.com/EstebanPaulon/status/2136146987686719619",
+   "autor": "@EstebanPaulon",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Carli_Bianco/status/2135905244626165764",
+   "autor": "@Carli_Bianco",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Leonardo_Grosso/status/2135839701789741216",
+   "autor": "@Leonardo_Grosso",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/gkatopodis/status/2135472907052568976",
+   "autor": "@gkatopodis",
+   "nota": "Citado por Letra P en la nota sobre la sucesión de Axel Kicillof y la PASO en el peronismo.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "S-KnLw2fGX0",
+   "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
+   "canal": "Radio10",
+   "fecha_txt": "hace 1 h",
+   "duracion": "8:41",
+   "url": "https://www.youtube.com/watch?v=S-KnLw2fGX0",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T22:14-03:00"
+  },
+  {
+   "youtube": "yKJ93ePnIzo",
+   "titulo": "Diego Giuliano",
+   "canal": "GZ Radio (En vivo)",
+   "fecha_txt": "hace 1 h",
+   "duracion": "27:32",
+   "url": "https://www.youtube.com/watch?v=yKJ93ePnIzo",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T22:14-03:00"
+  },
   {
    "youtube": "UP4EufSWfKg",
    "titulo": "\"El peronismo va a salir más unido y fortalecido\" Cecilia Moreau a Pablo Duggan",
@@ -614,33 +617,11 @@
    "vigente_desde": "2026-12-24T21:39-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-24T21:39-03:00"
-  },
-  {
-   "youtube": "S-KnLw2fGX0",
-   "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
-   "canal": "Radio10",
-   "fecha_txt": "hace 1 h",
-   "duracion": "8:41",
-   "url": "https://www.youtube.com/watch?v=S-KnLw2fGX0",
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T22:14-03:00"
-  },
-  {
-   "youtube": "yKJ93ePnIzo",
-   "titulo": "Diego Giuliano",
-   "canal": "GZ Radio (En vivo)",
-   "fecha_txt": "hace 1 h",
-   "duracion": "27:32",
-   "url": "https://www.youtube.com/watch?v=yKJ93ePnIzo",
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T22:14-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 49,
-  "medios": 39,
-  "temas": 12
+  "notas_analizadas": 45,
+  "medios": 38,
+  "temas": 10
  }
 }
