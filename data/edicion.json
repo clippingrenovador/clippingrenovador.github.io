@@ -1,54 +1,435 @@
 {
- "id": "2026-12-24-14",
- "generado": "2026-12-24T13:33-03:00",
- "hora": "14",
+ "id": "2026-12-24-22",
+ "generado": "2026-12-24T21:39-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.",
+   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
    "fuentes": [
     {
-     "medio": "Desalambrar",
-     "url": "https://desalambrar.com.ar/el-frente-renovador-levanta-la-copa-y-pone-a-damian-contreras-en-carrera-por-moreno/"
-    }
-   ]
-  },
-  {
-   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo.",
-   "fuentes": [
-    {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador"
-    }
-   ]
-  },
-  {
-   "texto": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para suceder al gobernador Axel Kicillof, y Pilar a Diario señaló que el debate por la reelección de intendentes en la Legislatura apunta a extenderse hasta febrero.",
-   "fuentes": [
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp"
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/"
     },
     {
-     "medio": "Pilar a Diario",
-     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323"
+     "medio": "Del Sur Diario",
+     "url": "https://delsurdiario.com/politica/cristina-y-massa-miran-a-manzur-si-la-corte-complica-a-jaldo-en-tucuman"
     }
    ]
   },
   {
-   "texto": "Columnas de opinión de Perfil y TN plantearon que el peronismo atraviesa una etapa sin plan, sin liderazgos definidos ni rumbo.",
+   "texto": "Según El Intransigente, la diputada Lourdes Arrieta respaldó a Cecilia Moreau tras su cruce con el presidente de la Cámara de Diputados, Martín Menem.",
    "fuentes": [
     {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H"
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/24/arrieta-respaldo-cecilia-moreau-cruce-martin-menem-ovarios/"
+    }
+   ]
+  },
+  {
+   "texto": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
+   "fuentes": [
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/pliegos-judiciales-tras-el-cierre-de-la-comision-piden-a-magario-una-sesion-extraordinaria-para-el-29-de-diciembre"
+    }
+   ]
+  },
+  {
+   "texto": "Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad, según Hoy Rojas; el intendente Darío Golía entregó diplomas de formación laboral.",
+   "fuentes": [
+    {
+     "medio": "HOY ROJAS",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553"
     },
     {
-     "medio": "TN",
-     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/"
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-entrego-diplomas-de-los-cursos-del-instituto-provincial-de-formacion-laboral/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "manzur-tucuman",
+   "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
+   "resumen": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán. Otros medios replicaron que lo ven como opción si la Corte complica al gobernador Osvaldo Jaldo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Tras el fallo de la Corte, Cristina y Massa se inclinan por Manzur para competir en Tucumán",
+     "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/",
+     "fecha": "2026-12-24T11:52-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "Del Sur Diario",
+     "titulo": "Cristina y Massa miran a Manzur si la Corte complica a Jaldo en Tucumán",
+     "url": "https://delsurdiario.com/politica/cristina-y-massa-miran-a-manzur-si-la-corte-complica-a-jaldo-en-tucuman",
+     "fecha": "2026-12-24T13:20-03:00",
+     "dominio": "delsurdiario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Enterate Noticias",
+     "url": "https://www.enteratenoticias.com.ar/politica/tras-fallo-corte-cristina-massa-se-inclinan-por-manzur-tucuman/",
+     "dominio": "enteratenoticias.com.ar"
+    },
+    {
+     "medio": "El Zonda",
+     "url": "https://www.diarioelzondasj.com.ar/politica/cristina-kirchner-y-massa-impulsan-a-manzur-ante-la-definicion-sobre-jaldo",
+     "dominio": "diarioelzondasj.com.ar"
+    },
+    {
+     "medio": "TeleSol Diario",
+     "url": "https://telesoldiario.com/politica/cristina-y-massa-ven-a-manzur-como-opcion-si-la-corte-frena-a-jaldo",
+     "dominio": "telesoldiario.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
+  {
+   "id": "moreau-armas-largas-diputados",
+   "titulo": "Moreau denunció personal con armas largas en Diputados: respaldos y críticas",
+   "resumen": "Según El Intransigente, Cecilia Moreau denunció la presencia de personal con armas largas en plena sesión de la Cámara de Diputados y se lo reclamó al presidente de la Cámara, Martín Menem, quien le respondió. El Intransigente informó que la diputada Lourdes Arrieta respaldó a Moreau, mientras que ICN Diario publicó una columna crítica sobre su actuación.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Arrieta respaldó a Cecilia Moreau tras el cruce con Martín Menem: “Qué ovarios”",
+     "url": "https://elintransigente.com/2026/12/24/arrieta-respaldo-cecilia-moreau-cruce-martin-menem-ovarios/",
+     "fecha": "2026-12-24T18:07-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
+     "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/",
+     "fecha": "2026-12-22T21:28-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Martín Menem le respondió a Cecilia Moreau tras su denuncia por la presencia de personal armado en Diputados",
+     "url": "https://elintransigente.com/2026/12/23/martin-menem-le-respondio-cecilia-moreau-denuncia-presencia-personal-armado-diputados/",
+     "fecha": "2026-12-23T09:04-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/continue-las-pelotas--el-grito-de-moreau-a-menem-por-las-armas-largas-en-diputados_a6b2b07fee3dc44542e025ee6",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "ICN Diario",
+     "url": "https://icndiario.com/2026/12/el-espectaculo-del-desborde-cecilia-moreau-y-la-politica-del-grito",
+     "dominio": "icndiario.com"
+    },
+    {
+     "medio": "Big Bang! News",
+     "url": "https://www.bigbangnews.com/politica/cecilia-moreau-denuncio-armas-largas-congreso-solo-asi-pueden-sancionar-leyes-n104327",
+     "dominio": "bigbangnews.com"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/lo-que-dijeron-en-las-redes--milei-le-tomo-nota-a-sturzenegger-y-menem-cruzo-a-moreau_a6b2bc7c8b45510c43e12b5ea",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/22/camara-diputados-aprobo-proyecto-contra-juego-ilegal-giro-senado/",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-23T05:39-03:00"
+  },
+  {
+   "id": "justicia-bonaerense-tribunal-fiscal",
+   "titulo": "Pliegos judiciales bonaerenses: piden a Magario una sesión extraordinaria",
+   "resumen": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. El mismo medio había publicado que la UCR se sumó a La Cámpora y al Frente Renovador para presionar a Magario, y TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infocielo",
+     "titulo": "Pliegos judiciales: tras el cierre de la comisión, piden a Magario una sesión extraordinaria para el 29 de diciembre",
+     "url": "https://www.infocielo.com/politica-y-economia/pliegos-judiciales-tras-el-cierre-de-la-comision-piden-a-magario-una-sesion-extraordinaria-para-el-29-de-diciembre",
+     "fecha": "2026-12-24T15:41-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "La UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a Magario",
+     "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario",
+     "fecha": "2026-12-23T13:39-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "Nueva pelea entre Cristina Kirchner y Kicillof por una sorpresiva reforma judicial en Provincia",
+     "url": "https://tn.com.ar/politica/2026/12/23/la-campora-impulsa-una-reforma-judicial-en-pba-y-profundiza-su-pelea-con-kicillof/",
+     "fecha": "2026-12-23T13:49-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604591/mapa-judicial-bonaerense-alianzas-cruzadas-territorios-en-disputa-y-una-reforma-",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/judiciales/axel-kicillof-maximo-kirchner-y-sergio-massa-abrieron-otra-disputa-el-control-la-justicia-bonaerense-n5429168",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/politica/la-pelea-por-el-mapa-judicial-bonaerense-enfrenta-a-kicillof-con-la-campora-y-reordena-las-alianzas-en-la-legislatura/",
+     "dominio": "borderperiodismo.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-23T22:14-03:00"
+  },
+  {
+   "id": "massa-golia-chacabuco",
+   "titulo": "Chacabuco: Massa con productores y transportistas; Golía entregó diplomas de formación laboral",
+   "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad. El intendente Darío Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral y, según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "HOY ROJAS",
+     "titulo": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553",
+     "fecha": "2026-12-23T17:55-03:00",
+     "dominio": "hoyrojas.com.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Golía contrapuso el ajuste nacional con las inversiones municipales en Chacabuco",
+     "url": "https://infonoroeste.com.ar/nota/55995/golia-contrapuso-el-ajuste-nacional-con-las-inversiones-municipales-en-chacabuco/",
+     "fecha": "2026-12-24T08:38-03:00",
+     "dominio": "infonoroeste.com.ar"
+    },
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral",
+     "url": "https://chacabucoenred.com/golia-entrego-diplomas-de-los-cursos-del-instituto-provincial-de-formacion-laboral/",
+     "fecha": "2026-12-24T10:19-03:00",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604645/golia-entrego-diplomas-de-tres-cursos-de-formacion-laboral-en-chacabuco",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349876-se-entregaron-diplomas-a-egresados-de-formacion-la/",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
+   "resumen": "Política y Medios informó que la sucesión de Axel Kicillof acumula 16 aspirantes en el peronismo, y Letra P y Grupo La Provincia señalaron que nadie se baja de la carrera por la Gobernación. InfoPlatense publicó que Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada sin cerrar un acuerdo; según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Política y Medios",
+     "titulo": "La sucesión de Kicillof acumula 16 aspirantes en el peronismo mientras estalla una disputa por el control de la Justicia bonaerense",
+     "url": "http://politicaymedios.com.ar/nota/25234/la-sucesion-de-kicillof-acumula-16-aspirantes-en-el-peronismo-mientras-estalla-una-disputa-por-el-control-de-la-justicia-bonaerense/",
+     "fecha": "2026-12-24T11:03-03:00",
+     "dominio": "politicaymedios.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Sucesión de Axel Kicillof: en el peronismo nadie se baja de la PASO superpoblada",
+     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp",
+     "fecha": "2026-12-23T16:58-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, pero no cerraron ningún acuerdo",
+     "url": "https://www.infoplatense.com.ar/kicillof-y-maximo-kirchner-hablaron-de-reelecciones-y-paso-en-una-reunion-reservada-pero-no-cerraron-ningun-acuerdo/",
+     "fecha": "2026-12-23T16:08-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVltZFFIMVRtaGhJaUJtNVZrLWs4T3doc2FxbUpfUmk5OVB0Q2cySW0yNlU4ZURfdTIxSWtVMDN2STQ3UTRLdUljeGFuOFBpbUs1N0E1OWJXeFFFcWMtbmFRVXUycFZad1Jwb3hWNU56dXdWQXFSamtvTHVZQ0k3UVAtdmNwd3RnaGZQS2RMWVRPeWNxNVFINkhxRlBTcXlJX2hUU1ZVZHZhZmh6T2M4WHZZZ1JRTWFzOGJGX1RKaUdZdmlv0gG8AUFVX3lxTE90WUk3enBOd1VTZWdzZ1pVdHN4SWZqcTQtR3R1WnU2Q0NZeGE0N0FuSlBCR3lGRHdqckx3WUVEdmFRUDNOb3pFaFVlSWNWSklfeUtoQjZ1Rlh5QlU3aU44clJyWUZ4bFhjZmNNdGFWZmN1ZzZCSTdxd2tKbXJVSVZLdlcxUGVQUHdKcUt5a0k4X29YSkp2dGFWUVpEZ0VDbEtOTHE2azVFS0hybEt6STdkeHAwTFhHZEhIclZ5?oc=5",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323",
+     "dominio": "pilaradiario.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172121-la-cena-del-poder-axel-a-la-rosada-y-los-intendentes-por-la-re-re",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/23/axel-kicillof-y-maximo-kirchner-volvieron-a-reunirse-re-re-y-paso-en-el-centro-de-la-discusion-2004081.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "cantidad_notas": 9,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "michel-entre-rios-concordia",
+   "titulo": "Michel: frustración con el gobierno provincial y Concordia como intendencia a recuperar",
+   "resumen": "Guillermo Michel afirmó que ve frustración con el gobierno provincial y un enojo fuerte con el nacional. También sostuvo que Concordia es una de las intendencias que puede recuperar el PJ y acusó al gobernador Rogelio Frigerio de buscar una ventaja con la suspensión de las PASO, según Elentrerios.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "R2820",
+     "titulo": "Michel: “Veo frustración con el gobierno provincial y enojo fuerte con el nacional”",
+     "url": "https://www.r2820.com/noticias/2026/12/24/124679-michel-veo-frustracion-con-el-gobierno-provincial-y-enojo-fuerte-con-el-nacional",
+     "fecha": "2026-12-24T15:42-03:00",
+     "dominio": "r2820.com"
+    },
+    {
+     "medio": "CONCORDIA 102.1 DIGITAL",
+     "titulo": "Guillermo Michel afirmó que Concordia es una de las intendencias que puede recuperar el PJ y acusó a Frigerio de interferir en la interna",
+     "url": "https://concordia1021digital.com.ar/2026/12/24/guillermo-michel-afirmo-que-concordia-es-una-de-las-intendencias-que-puede-recuperar-el-pj-y-acuso-a-frigerio-de-interferir-en-la-interna/",
+     "fecha": "2026-12-24T14:30-03:00",
+     "dominio": "concordia1021digital.com.ar"
+    },
+    {
+     "medio": "Elentrerios",
+     "titulo": "Michel habló de la interna en Concordia y dijo que Frigerio buscó una “ventajita” con la suspensión de las PASO",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdHNadVhseExtcUtTbThlZGRCcWRXTlBQRWdoX1JPdGY0dWJKYXQ1Q3BybFIzSDQzOWQzYngxOHFHdlN4N3c0OWxhOV9tQ2dOVS12bS1RUS1DUmd0V1p2endrVDBkSXFzb1JIRUxqaGVjU0tUYVhfYnp4Tmh2MEozd2NyVDd0WV85RHRDb1RzMDNLM3BlZnhmcjdXZllhY1JqM2V1Yi1fQUVobDBGSXBhM201azIzdzhHX18weEhUN0J6X3BtbkY1WnljZTdYTlhSUzNzXzd4MkhaVVQ5NU9WYWNfSlNPTXZ3U1ZmYW14V2U?oc=5",
+     "fecha": "2026-12-24T07:33-03:00",
+     "dominio": "elentrerios.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Análisis Digital",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT2QwUjRkdnhCSmt0UUI0cExUb29XbmotSzVkMlFPRmkzY1BiLTI1SkNHT1g1S3Fha0htY1ZXQXBFUVM4elN0TEJyZUx3U0ZrakVEeDBKZE5tZE9aWW9IYWxlZlU5OVdlck1GcjkxaGpGZ2dlVnZsVHdpelphN3JfclhESVdxcnAxOEZ2ZDFOcVd5eDVrVDhiNUJXTlFuWUltR3RtYjdQRml2RnJqLTEyZUlsbWVwc3UxYTV5d0MtT2ZtOWJGUlZhLTViNFd2V0pDNVU3NlB3bGdNS0xncVBOVWJEMW5CMTA5ZzBpZWtIVWZHdll1VE9xRQ?oc=5",
+     "dominio": "analisisdigital.com.ar"
+    },
+    {
+     "medio": "Diario Río Uruguay",
+     "url": "http://diarioriouruguay.com/politica/michel-aseguro-que-concordia-es-una-de-las-intendencias-que-puede-recuperar-el-pj.htm",
+     "dominio": "diarioriouruguay.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
+  {
+   "id": "videojuego-politicos",
+   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
+   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El nuevo videojuego que enfrenta a los políticos argentinos: Milei, CFK, Massa, Villarruel y Bregman, a las trompadas",
+     "url": "https://www.perfil.com/sociedad/crearon-un-videojuego-de-lucha-con-milei-cristina-kirchner-y-massa-como-jugar-y-que-personajes-incluye-a50-aRDuj7a4agPg",
+     "fecha": "2026-12-24T11:18-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "24 políticos argentinos con superpoderes: el videojuego en el que los dirigentes nacionales se enfrentan",
+     "url": "https://noticiasargentinas.com/politica/24-politicos-argentinos-con-superpoderes--el-videojuego-en-el-que-los-dirigentes-nacionales-se-enfrentan-para-resolver-la-grieta_a6b2d42a5646f63353c828c6e",
+     "fecha": "2026-12-24T14:28-03:00",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Elonce.com",
+     "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
+     "dominio": "elonce.com"
+    },
+    {
+     "medio": "Vox Populi",
+     "url": "https://www.voxpopuli.net.ar/es-viral/la-politica-a-las-pinas-el-insolito-videojuego-que-enfrenta-a-milei-massa-y-otros-dirigentes/",
+     "dominio": "voxpopuli.net.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/24-politicos-argentinos-con-superpoderes-asi-es-el-videojuego-viral.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "Vive Click",
+     "url": "https://vive.click/con-el-javo-la-jefa-y-toto-lanzaron-un-videojuego-donde-los-politicos-deben-resolver-la-grieta-con-sus-superpoderes/",
+     "dominio": "vive.click"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
   {
    "id": "peronismo-sin-liderazgo-columnas",
    "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
@@ -131,115 +512,6 @@
    "sumado": "2026-12-24T06:10-03:00"
   },
   {
-   "id": "sucesion-kicillof-paso-reeleccion",
-   "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
-   "resumen": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para la sucesión de Axel Kicillof. InfoPlatense y MDZ publicaron que Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, sin cerrar un acuerdo, mientras La Tecla describió una cena con los intendentes por la reelección. Según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sucesión de Axel Kicillof: en el peronismo nadie se baja de la PASO superpoblada",
-     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp",
-     "fecha": "2026-12-23T16:58-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada, pero no cerraron ningún acuerdo",
-     "url": "https://www.infoplatense.com.ar/kicillof-y-maximo-kirchner-hablaron-de-reelecciones-y-paso-en-una-reunion-reservada-pero-no-cerraron-ningun-acuerdo/",
-     "fecha": "2026-12-23T16:08-03:00",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Pilar a Diario",
-     "titulo": "Reelección de intendentes: el debate en la Legislatura apunta a estirarse a febrero",
-     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323",
-     "fecha": "2026-12-23T17:22-03:00",
-     "dominio": "pilaradiario.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/172121-la-cena-del-poder-axel-a-la-rosada-y-los-intendentes-por-la-re-re",
-     "dominio": "latecla.info"
-    },
-    {
-     "medio": "MDZ Online",
-     "url": "https://www.mdzol.com/politica/2026/12/23/axel-kicillof-y-maximo-kirchner-volvieron-a-reunirse-re-re-y-paso-en-el-centro-de-la-discusion-2004081.html",
-     "dominio": "mdzol.com"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-24T06:10-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-24T06:10-03:00"
-  },
-  {
-   "id": "justicia-bonaerense-tribunal-fiscal",
-   "titulo": "Legislatura y Justicia bonaerense: la UCR se sumó a La Cámpora y al Frente Renovador",
-   "resumen": "Según Infocielo, la UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a la vicegobernadora Verónica Magario. TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia, y Grupo La Provincia describió alianzas cruzadas y territorios en disputa en el mapa judicial bonaerense. Días atrás, Letra P había informado que Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infocielo",
-     "titulo": "La UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a Magario",
-     "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario",
-     "fecha": "2026-12-23T13:39-03:00",
-     "dominio": "infocielo.com"
-    },
-    {
-     "medio": "TN",
-     "titulo": "Nueva pelea entre Cristina Kirchner y Kicillof por una sorpresiva reforma judicial en Provincia",
-     "url": "https://tn.com.ar/politica/2026/12/23/la-campora-impulsa-una-reforma-judicial-en-pba-y-profundiza-su-pelea-con-kicillof/",
-     "fecha": "2026-12-23T13:49-03:00",
-     "dominio": "tn.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Mapa judicial bonaerense: alianzas cruzadas, territorios en disputa y una reforma que complica los acuerdos políticos",
-     "url": "https://grupolaprovincia.com/contenido/604591/mapa-judicial-bonaerense-alianzas-cruzadas-territorios-en-disputa-y-una-reforma-",
-     "fecha": "2026-12-23T07:00-03:00",
-     "dominio": "grupolaprovincia.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/judiciales/axel-kicillof-maximo-kirchner-y-sergio-massa-abrieron-otra-disputa-el-control-la-justicia-bonaerense-n5429168",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Border Periodismo",
-     "url": "https://borderperiodismo.com/politica/la-pelea-por-el-mapa-judicial-bonaerense-enfrenta-a-kicillof-con-la-campora-y-reordena-las-alianzas-en-la-legislatura/",
-     "dominio": "borderperiodismo.com"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-23T22:14-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-23T22:14-03:00"
-  },
-  {
    "id": "andreotti-crimen-ramiro",
    "titulo": "San Fernando: Andreotti pidió justicia por el crimen de Ramiro y reforzará la seguridad",
    "resumen": "El intendente Juan Andreotti pidió una condena ejemplar por el crimen de Ramiro en San Jorge, según InfoBAN, y Redacción Norte informó que duplicará el patrullaje municipal. La Noticia Web y El Conurbano publicaron que volvió a hablar del caso, pidió justicia y planteó duplicar el esfuerzo en seguridad.",
@@ -311,138 +583,17 @@
    "vigente_desde": "2026-12-23T22:14-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-23T22:14-03:00"
-  },
-  {
-   "id": "moreau-armas-largas-diputados",
-   "titulo": "Moreau denunció personal con armas largas en Diputados y Menem le respondió",
-   "resumen": "Según El Intransigente, Cecilia Moreau denunció la presencia de personal con armas largas en plena sesión de la Cámara de Diputados y se lo reclamó a los gritos al presidente de la Cámara, Martín Menem, según Primera Página. El Intransigente informó después que Menem le respondió, y Primera Página recogió ese cruce en redes.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
-     "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/",
-     "fecha": "2026-12-22T21:28-03:00",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Martín Menem le respondió a Cecilia Moreau tras su denuncia por la presencia de personal armado en Diputados",
-     "url": "https://elintransigente.com/2026/12/23/martin-menem-le-respondio-cecilia-moreau-denuncia-presencia-personal-armado-diputados/",
-     "fecha": "2026-12-23T09:04-03:00",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "Primera Página",
-     "titulo": "«¡Continúe las pelotas!»: el grito de Moreau a Menem por las armas largas en Diputados",
-     "url": "https://primerapagina.info/politica/continue-las-pelotas--el-grito-de-moreau-a-menem-por-las-armas-largas-en-diputados_a6b2b07fee3dc44542e025ee6",
-     "fecha": "2026-12-22T21:21-03:00",
-     "dominio": "primerapagina.info"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Big Bang! News",
-     "url": "https://www.bigbangnews.com/politica/cecilia-moreau-denuncio-armas-largas-congreso-solo-asi-pueden-sancionar-leyes-n104327",
-     "dominio": "bigbangnews.com"
-    },
-    {
-     "medio": "Primera Página",
-     "url": "https://primerapagina.info/politica/lo-que-dijeron-en-las-redes--milei-le-tomo-nota-a-sturzenegger-y-menem-cruzo-a-moreau_a6b2bc7c8b45510c43e12b5ea",
-     "dominio": "primerapagina.info"
-    },
-    {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/22/camara-diputados-aprobo-proyecto-contra-juego-ilegal-giro-senado/",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T05:39-03:00"
-  },
-  {
-   "id": "massa-llaryora-cordoba",
-   "titulo": "Massa le aconsejó a Llaryora unir al peronismo cordobés",
-   "resumen": "Según La Política Online, Sergio Massa le aconsejó al gobernador Martín Llaryora unir al peronismo de Córdoba frente a Javier Milei y le dijo que en octubre puede convertirse en un actor central. Política y Medios replicó la versión, y El Zonda y Diario Hoy informaron que Massa busca sumarlo al armado nacional.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Política Online",
-     "titulo": "Massa le aconseja a Llaryora unir al peronismo contra Milei: \"En octubre te convertis en un actor central\"",
-     "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/",
-     "fecha": "2026-12-22T14:43-03:00",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "Política y Medios",
-     "titulo": "Massa le propuso a Llaryora unir al peronismo en Córdoba contra Milei: «En octubre te convertís en un actor central",
-     "url": "http://politicaymedios.com.ar/nota/25219/massa-le-propuso-a-llaryora-unir-al-peronismo-en-cordoba-contra-milei-laquo-en-octubre-te-convertis-en-un-actor-central-raquo/",
-     "fecha": "2026-12-23T09:35-03:00",
-     "dominio": "politicaymedios.com.ar"
-    },
-    {
-     "medio": "El Zonda",
-     "titulo": "Massa busca sumar a Llaryora al armado nacional contra Milei",
-     "url": "https://www.diarioelzondasj.com.ar/politica/massa-busca-sumar-a-llaryora-al-armado-nacional-contra-milei",
-     "fecha": "2026-12-22T15:02-03:00",
-     "dominio": "diarioelzondasj.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Hoy En la noticia",
-     "url": "https://diariohoy.net/n291597",
-     "dominio": "diariohoy.net"
-    },
-    {
-     "medio": "Del Sur Diario",
-     "url": "https://delsurdiario.com/politica/massa-le-pide-a-llaryora-que-junte-al-peronismo-cordobes-y-le-abre-la-puerta-para-octubre",
-     "dominio": "delsurdiario.com"
-    },
-    {
-     "medio": "TeleSol Diario",
-     "url": "https://www.telesoldiario.com/politica/massa-presiona-a-llaryora-para-unir-al-peronismo-cordobes",
-     "dominio": "telesoldiario.com"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-22T21:33-03:00"
-  },
-  {
-   "id": "russo-massa-presidente",
-   "titulo": "Russo: \"Sergio Massa sería el mejor presidente para la Argentina\"",
-   "resumen": "Según El Termómetro, Russo afirmó que Sergio Massa sería el mejor presidente para la Argentina.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "El Termometro",
-     "titulo": "Russo: “Sergio Massa sería el mejor presidente para la Argentina”",
-     "url": "https://eltermometroweb.com/2026/12/russo-sergio-massa-seria-el-mejor-presidente-para-la-argentina/",
-     "fecha": "2026-12-23T09:51-03:00",
-     "dominio": "eltermometroweb.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://twitter.com/porquetendencia/status/2136192265014091824",
+   "autor": "@porquetendencia",
+   "nota": "Citado por El Intransigente en la nota sobre el respaldo de Lourdes Arrieta a Cecilia Moreau.",
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
   {
    "url": "https://twitter.com/fotermin/status/2135762083417575557",
    "autor": "@fotermin",
@@ -450,41 +601,20 @@
    "vigente_desde": "2026-12-23T22:14-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-23T22:14-03:00"
-  },
-  {
-   "url": "https://twitter.com/MenemMartin/status/2135598150496711035",
-   "autor": "@MenemMartin",
-   "nota": "Respuesta de Martín Menem a la denuncia de Cecilia Moreau.",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/DiegoGiuliano/status/2135497623960224127",
-   "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano, sobre la visita de Milei a Diputados.",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/ceciliamoreauok/status/2135495350135951741",
-   "autor": "@ceciliamoreauok",
-   "nota": "Cecilia Moreau, sobre la sesión en Diputados.",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/DiegoGiuliano/status/2135474004429525043",
-   "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano, contra la desregulación del cabotaje.",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "UP4EufSWfKg",
+   "titulo": "\"El peronismo va a salir más unido y fortalecido\" Cecilia Moreau a Pablo Duggan",
+   "canal": "Radio10",
+   "fecha_txt": "hace 5 min",
+   "duracion": "8:16",
+   "url": "https://www.youtube.com/watch?v=UP4EufSWfKg",
+   "vigente_desde": "2026-12-24T21:39-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
   {
    "youtube": "S-KnLw2fGX0",
    "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
@@ -506,33 +636,11 @@
    "vigente_desde": "2026-12-23T22:14-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-23T22:14-03:00"
-  },
-  {
-   "youtube": "fXsiMyJ8Or8",
-   "titulo": " ( 1° Parte ) FEDERICO GUIBAUD: Concejal por el Frente Renovador de Luján ",
-   "canal": "Fenix Audiovisual",
-   "fecha_txt": "hace 4 h",
-   "duracion": "10:19",
-   "url": "https://www.youtube.com/watch?v=fXsiMyJ8Or8",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
-  },
-  {
-   "youtube": "Fkjr9xzUueM",
-   "titulo": "( 2° Parte ) FEDERICO GUIBAUD: Concejal por el Frente Renovador de Luján ",
-   "canal": "Fenix Audiovisual",
-   "fecha_txt": "hace 4 h",
-   "duracion": "8:22",
-   "url": "https://www.youtube.com/watch?v=Fkjr9xzUueM",
-   "vigente_desde": "2026-12-23T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-23T14:08-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 27,
-  "medios": 24,
-  "temas": 10
+  "notas_analizadas": 49,
+  "medios": 39,
+  "temas": 12
  }
 }

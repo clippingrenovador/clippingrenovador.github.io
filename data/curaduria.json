@@ -1,52 +1,180 @@
 {
- "hora": "14",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según Desalambrar, el Frente Renovador posicionó a Damián Contreras en carrera por la intendencia de Moreno.",
+   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
    "fuentes": [
-    "f0bd8a433fb1"
+    "df83b9dc52bd",
+    "d7f75bd27a23"
    ]
   },
   {
-   "texto": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según La Voz del Pueblo.",
+   "texto": "Según El Intransigente, la diputada Lourdes Arrieta respaldó a Cecilia Moreau tras su cruce con el presidente de la Cámara de Diputados, Martín Menem.",
    "fuentes": [
-    "1da2c93e02be"
+    "43958727968b"
    ]
   },
   {
-   "texto": "Letra P informó que en el peronismo nadie se baja de una PASO superpoblada para suceder al gobernador Axel Kicillof, y Pilar a Diario señaló que el debate por la reelección de intendentes en la Legislatura apunta a extenderse hasta febrero.",
+   "texto": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
    "fuentes": [
-    "e4559a116863",
-    "43210476c19f"
+    "a3879a70231b"
    ]
   },
   {
-   "texto": "Columnas de opinión de Perfil y TN plantearon que el peronismo atraviesa una etapa sin plan, sin liderazgos definidos ni rumbo.",
+   "texto": "Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad, según Hoy Rojas; el intendente Darío Golía entregó diplomas de formación laboral.",
    "fuentes": [
-    "9649ee3404e3",
-    "10433b0b60f0"
+    "41973054bd52",
+    "729311e800b6"
    ]
   }
  ],
- "retirar": [
-  "golia-chacabuco"
- ],
+ "retirar": [],
  "temas": [
   {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "Columnas de opinión: el peronismo, sin plan ni liderazgos",
-   "resumen": "Perfil publicó una columna titulada \"El peronismo sin plan\". TN sostuvo en una nota de opinión que el peronismo está sin líderes ni rumbo y obligado a buscar caras nuevas. Ambas notas mencionan a Sergio Massa.",
-   "tono": "negativo",
+   "id": "manzur-tucuman",
+   "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
+   "resumen": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán. Otros medios replicaron que lo ven como opción si la Corte complica al gobernador Osvaldo Jaldo.",
+   "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "9649ee3404e3",
-    "10433b0b60f0"
+    "df83b9dc52bd",
+    "d7f75bd27a23"
    ],
-   "otras": []
+   "otras": [
+    "3364fd65ca16",
+    "29486d9d470b",
+    "6e4f0c0e3834"
+   ]
+  },
+  {
+   "id": "moreau-armas-largas-diputados",
+   "titulo": "Moreau denunció personal con armas largas en Diputados: respaldos y críticas",
+   "resumen": "Según El Intransigente, Cecilia Moreau denunció la presencia de personal con armas largas en plena sesión de la Cámara de Diputados y se lo reclamó al presidente de la Cámara, Martín Menem, quien le respondió. El Intransigente informó que la diputada Lourdes Arrieta respaldó a Moreau, mientras que ICN Diario publicó una columna crítica sobre su actuación.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    "43958727968b",
+    "5f5c0f8d8c04",
+    "3fe884baaedb"
+   ],
+   "otras": [
+    "1442f712e56c",
+    "9484988e122e",
+    "3158e86ef7ed",
+    "fe6258a37985",
+    "5c8bdcf41352"
+   ]
+  },
+  {
+   "id": "justicia-bonaerense-tribunal-fiscal",
+   "titulo": "Pliegos judiciales bonaerenses: piden a Magario una sesión extraordinaria",
+   "resumen": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. El mismo medio había publicado que la UCR se sumó a La Cámpora y al Frente Renovador para presionar a Magario, y TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "a3879a70231b",
+    "08b3e3a1029e",
+    "c12aafcecbb5"
+   ],
+   "otras": [
+    "a3323fb803f7",
+    "8826d3471d5b",
+    "64baa926ac58",
+    "52b42d8b4483"
+   ]
+  },
+  {
+   "id": "massa-golia-chacabuco",
+   "titulo": "Chacabuco: Massa con productores y transportistas; Golía entregó diplomas de formación laboral",
+   "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad. El intendente Darío Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral y, según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Darío Golía"
+   ],
+   "principales": [
+    "41973054bd52",
+    "85f256dbaef9",
+    "729311e800b6"
+   ],
+   "otras": [
+    "cde656288250",
+    "0f52f49483cb"
+   ]
+  },
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
+   "resumen": "Política y Medios informó que la sucesión de Axel Kicillof acumula 16 aspirantes en el peronismo, y Letra P y Grupo La Provincia señalaron que nadie se baja de la carrera por la Gobernación. InfoPlatense publicó que Kicillof y Máximo Kirchner hablaron de reelecciones y PASO en una reunión reservada sin cerrar un acuerdo; según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    "964c64310d5b",
+    "d9ca9a8bef6f",
+    "dcd300c9b7e3"
+   ],
+   "otras": [
+    "00ee83eb4dd0",
+    "43210476c19f",
+    "2978f1bf965b",
+    "2dfc9dd9f4d9",
+    "f370347e7f75",
+    "e4559a116863"
+   ]
+  },
+  {
+   "id": "michel-entre-rios-concordia",
+   "titulo": "Michel: frustración con el gobierno provincial y Concordia como intendencia a recuperar",
+   "resumen": "Guillermo Michel afirmó que ve frustración con el gobierno provincial y un enojo fuerte con el nacional. También sostuvo que Concordia es una de las intendencias que puede recuperar el PJ y acusó al gobernador Rogelio Frigerio de buscar una ventaja con la suspensión de las PASO, según Elentrerios.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
+    "22c4cc2bd596",
+    "508834cb7e1f",
+    "6a58845d9838"
+   ],
+   "otras": [
+    "a669b68ba119",
+    "822650aa4365"
+   ]
+  },
+  {
+   "id": "videojuego-politicos",
+   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
+   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "1631e4f0b040",
+    "c2a6fd90f003"
+   ],
+   "otras": [
+    "a3ff669d5df3",
+    "adc6030bc60e",
+    "d015b453763e",
+    "e671b8ed6262"
+   ]
   }
  ],
- "redes": [],
- "entrevistas": []
+ "redes": [
+  {
+   "tuit_id": "2136192265014091824",
+   "nota": "Citado por El Intransigente en la nota sobre el respaldo de Lourdes Arrieta a Cecilia Moreau."
+  }
+ ],
+ "entrevistas": [
+  {
+   "video_id": "UP4EufSWfKg"
+  }
+ ]
 }
