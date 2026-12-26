@@ -1,30 +1,31 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
     {
-      "texto": "La Nación publicó la lista de los 80 intendentes bonaerenses que, con las reglas vigentes, no pueden aspirar a otro mandato.",
+      "texto": "Según InfoPlatense, sin acuerdo entre el gobernador Axel Kicillof y Máximo Kirchner, la reelección de los intendentes bonaerenses queda para febrero.",
       "fuentes": [
-        "ec989594643b"
-      ]
-    },
-    {
-      "texto": "La Política Online informó que el gobernador Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes.",
-      "fuentes": [
+        "e24e92aaff19",
         "fa9ead7ce01a"
       ]
     },
     {
-      "texto": "Infobae publicó un balance según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado. Patagonia Nexo señaló que el peronismo cierra el año dividido y sin un liderazgo definido rumbo a 2027.",
+      "texto": "TN informó que el PJ apura una cumbre en la casa de Cristina Kirchner, mientras Kicillof analiza una estrategia electoral que, según Diario Neuquino, incluye evaluar el desdoblamiento de las elecciones bonaerenses.",
       "fuentes": [
-        "4e5ba8d6bcc6",
-        "6ff1e583a92b"
+        "71359a344af4",
+        "34ef7a5cd962"
       ]
     },
     {
-      "texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.",
+      "texto": "Distintos medios analizaron el escenario electoral de 2027 sin PASO. El Día y EntreMedios informaron que los especialistas prevén una oferta más amplia de candidatos y voto útil desde la primera vuelta.",
       "fuentes": [
-        "ed4738b7fa30",
-        "20a9a926a960"
+        "024f8472ddf3",
+        "5a9e5051e468"
+      ]
+    },
+    {
+      "texto": "Una encuesta de Haime difundida por Diario Neuquino registró un 38,4% de intención de voto para el peronismo frente a un 34,1% para el oficialismo libertario.",
+      "fuentes": [
+        "1394616700f3"
       ]
     }
   ],
@@ -32,106 +33,109 @@
   "temas": [
     {
       "id": "sucesion-kicillof-paso-reeleccion",
-      "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
-      "resumen": "La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y La Política Online informó que Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes. Política y Medios informó que la sucesión de Axel Kicillof acumula 16 aspirantes en el peronismo; según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+      "titulo": "Provincia de Buenos Aires: la reelección de intendentes queda para febrero",
+      "resumen": "La Política Online informó que Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes; según InfoPlatense, al no haber acuerdo, el tema queda para febrero. La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y El Cronista publicó el mapa de los candidatos a gobernador del peronismo y a qué sector pertenece cada uno.",
       "tono": "neutro",
       "dirigentes": [],
       "principales": [
-        "ec989594643b",
+        "e24e92aaff19",
         "fa9ead7ce01a",
-        "964c64310d5b"
+        "f030d6e024ba"
       ],
       "otras": [
-        "d9ca9a8bef6f",
-        "dcd300c9b7e3",
-        "00ee83eb4dd0",
-        "43210476c19f",
-        "bdf5ad35b10c",
-        "2978f1bf965b",
-        "2dfc9dd9f4d9",
-        "f370347e7f75",
-        "e4559a116863"
+        "ec989594643b",
+        "f1d094875446",
+        "585b26280517",
+        "964c64310d5b",
+        "bdf5ad35b10c"
       ]
     },
     {
-      "id": "peronismo-sin-liderazgo-columnas",
-      "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
-      "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y Patagonia Nexo, que termina dividido y sin un liderazgo definido rumbo a 2027.",
-      "tono": "negativo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "4e5ba8d6bcc6",
-        "0ae8799826a5",
-        "6e4b1ac7e593"
-      ],
-      "otras": [
-        "6ff1e583a92b",
-        "e323eefceda3",
-        "9649ee3404e3",
-        "10433b0b60f0"
-      ]
-    },
-    {
-      "id": "manzur-tucuman",
-      "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
-      "resumen": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán. Otros medios replicaron que lo ven como opción si la Corte complica al gobernador Osvaldo Jaldo.",
+      "id": "cumbre-pj-cristina-desdoblamiento",
+      "titulo": "El PJ busca una cumbre con Cristina Kirchner; Kicillof evalúa desdoblar",
+      "resumen": "TN informó que el PJ apura una cumbre en la casa de Cristina Kirchner y repasó la estrategia electoral que analiza Kicillof. Diario Neuquino y Punto Capital señalaron que el gobernador evalúa desdoblar las elecciones bonaerenses, y el1 publicó el reclamo de un candidato de consenso para el peronismo.",
       "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
+      "dirigentes": [],
       "principales": [
-        "df83b9dc52bd",
-        "d7f75bd27a23"
+        "71359a344af4",
+        "34ef7a5cd962",
+        "fc25a6c5348f"
       ],
       "otras": [
-        "26acf95dbc7c",
-        "3364fd65ca16",
-        "29486d9d470b",
-        "6e4f0c0e3834"
+        "928dd5123d75",
+        "b65bc59e28c7"
       ]
     },
     {
-      "id": "justicia-bonaerense-tribunal-fiscal",
-      "titulo": "Pliegos judiciales bonaerenses: piden a Magario una sesión extraordinaria",
-      "resumen": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. El mismo medio había publicado que la UCR se sumó a La Cámpora y al Frente Renovador para presionar a Magario, y TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia.",
+      "id": "sin-paso-mas-candidatos",
+      "titulo": "Elecciones 2027 sin PASO: se prevé una oferta más amplia de candidatos",
+      "resumen": "El Día analizó que la eliminación de las PASO podría ampliar la oferta de candidatos a presidente y a quién le conviene. Según EntreMedios, los especialistas advierten que habrá voto útil desde la primera vuelta; Examedia informó que se prevén más candidatos, pero no menos polarización.",
+      "tono": "neutro",
+      "dirigentes": [],
+      "principales": [
+        "024f8472ddf3",
+        "5a9e5051e468"
+      ],
+      "otras": [
+        "74366cf9a364"
+      ]
+    },
+    {
+      "id": "encuestas-fin-de-ano",
+      "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
+      "resumen": "Diario Neuquino difundió una encuesta de Haime que registra un 38,4% de intención de voto para el peronismo y un 34,1% para el oficialismo libertario; El Norte la tituló como un liderazgo peronista con desgaste de Milei. Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable, y Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen en otra medición nacional.",
       "tono": "mixto",
       "dirigentes": [
         "Sergio Massa"
       ],
       "principales": [
-        "a3879a70231b",
-        "08b3e3a1029e",
-        "c12aafcecbb5"
+        "1394616700f3",
+        "6f58b1e57912",
+        "ed4738b7fa30"
       ],
       "otras": [
-        "a3323fb803f7",
-        "8826d3471d5b",
-        "64baa926ac58",
-        "52b42d8b4483"
+        "0c5e00c96062",
+        "062d4744c074",
+        "4fc4d448468a",
+        "87647aa0f441",
+        "b1d88361e5d0",
+        "edf7ada73bad",
+        "f5229d1d7541",
+        "1d46bf9748ff",
+        "20a9a926a960"
       ]
     },
     {
-      "id": "massa-golia-chacabuco",
-      "titulo": "Chacabuco: Massa con productores y transportistas; Golía entregó diplomas de formación laboral",
-      "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad. El intendente Darío Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral y, según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales.",
-      "tono": "positivo",
+      "id": "entrevista-milei-silencio-peronismo",
+      "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
+      "resumen": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista de Javier Milei con Rosemblat, mientras en la oposición destacaron lo que el Presidente dijo sobre $LIBRA. Según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no hablaron de la entrevista; TN publicó detalles de los 15 minutos a solas entre Milei y Rosemblat.",
+      "tono": "neutro",
       "dirigentes": [
-        "Sergio Massa",
-        "Darío Golía"
+        "Sergio Massa"
       ],
       "principales": [
-        "41973054bd52",
-        "85f256dbaef9",
-        "729311e800b6"
+        "c2ad96056b06",
+        "61f0887dcbb4"
       ],
       "otras": [
-        "cde656288250",
-        "0f52f49483cb"
+        "b93a70003096",
+        "194eb2693a8f"
       ]
     }
   ],
-  "redes": [],
+  "redes": [
+    {
+      "tuit_id": "2135838755072151788",
+      "nota": "Citado en una nota sobre la actuación de Cecilia Moreau en Diputados."
+    },
+    {
+      "tuit_id": "2136183244416786559",
+      "nota": "Citado por El Intransigente: Guillermo Moreno pidió dejar de lado las discusiones estériles."
+    },
+    {
+      "tuit_id": "2131502876925055267",
+      "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa."
+    }
+  ],
   "entrevistas": []
 }
