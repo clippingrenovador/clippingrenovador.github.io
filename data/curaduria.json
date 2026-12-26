@@ -1,76 +1,34 @@
 {
- "hora": "14",
- "claves": [
-  {
-   "texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.",
-   "fuentes": [
-    "0ae8799826a5"
-   ]
-  },
-  {
-   "texto": "Según Diario Neuquino, el peronismo cierra 2026 sin candidato y sin reglas de competencia interna definidas.",
-   "fuentes": [
-    "6e4b1ac7e593"
-   ]
-  },
-  {
-   "texto": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente.",
-   "fuentes": [
-    "b1d88361e5d0"
-   ]
-  },
-  {
-   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
-   "fuentes": [
-    "df83b9dc52bd"
-   ]
-  }
- ],
- "retirar": [],
- "temas": [
-  {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
-   "resumen": "Infobae informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral y que se discute entre una decisión de la cúpula o una interna abierta. Diario Neuquino señaló que el peronismo cierra 2026 sin candidato y sin reglas de competencia interna. Perfil y TN publicaron columnas de opinión sobre la falta de plan y de liderazgos en el peronismo.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "0ae8799826a5",
-    "6e4b1ac7e593",
-    "9649ee3404e3"
-   ],
-   "otras": [
-    "10433b0b60f0"
-   ]
-  },
-  {
-   "id": "encuestas-fin-de-ano",
-   "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
-   "resumen": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente, y otra que midió la imagen de 20 dirigentes, seis de ellos con récord de imagen negativa. Radio Mitre difundió una encuesta sobre la satisfacción con la gestión de Javier Milei, y El Destape y Examedia publicaron mediciones sobre el escenario electoral de 2027.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "b1d88361e5d0",
-    "9be787265e94",
-    "cbe424ffb39e"
-   ],
-   "otras": [
-    "6957c55b23a3",
-    "1305b06a98e1",
-    "92b363ebd840",
-    "00654e90ba1a",
-    "7134f6fd3b78"
-   ]
-  }
- ],
- "redes": [],
- "entrevistas": [
-  {
-   "video_id": "jS7Z1sYrgBU"
-  }
- ]
+  "hora": "22",
+  "claves": [
+    {"texto": "Infobae publicó un balance de fin de año según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado y una sociedad fatigada en lo económico.", "fuentes": ["4e5ba8d6bcc6"]},
+    {"texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.", "fuentes": ["0ae8799826a5", "6e4b1ac7e593"]},
+    {"texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.", "fuentes": ["ed4738b7fa30", "20a9a926a960", "9be787265e94"]},
+    {"texto": "Letra P informó sobre una encuesta que expone desconfianza acerca de la unidad del peronismo rumbo a las elecciones de 2027.", "fuentes": ["87647aa0f441"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "peronismo-sin-liderazgo-columnas", "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
+     "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y El Cronista analizó las certezas del peronismo.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"],
+     "principales": ["4e5ba8d6bcc6", "0ae8799826a5", "6e4b1ac7e593"], "otras": ["e323eefceda3", "9649ee3404e3", "10433b0b60f0"]},
+    {"id": "encuestas-fin-de-ano", "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
+     "resumen": "Una encuesta nacional que midió la imagen de 20 dirigentes fue difundida por varios medios; Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen, y El Observador señaló a Patricia Bullrich y Javier Milei entre los de mayor imagen positiva. Letra P informó sobre una medición que expone desconfianza sobre la unidad del peronismo, y Clarín publicó escenarios bonaerenses para gobernador y presidente.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"],
+     "principales": ["ed4738b7fa30", "87647aa0f441", "b1d88361e5d0"], "otras": ["edf7ada73bad", "f5229d1d7541", "1d46bf9748ff", "20a9a926a960", "9be787265e94", "cc43d98f35f8", "1305b06a98e1", "92b363ebd840", "00654e90ba1a", "7134f6fd3b78"]},
+    {"id": "ranking-diputados-bonaerenses", "titulo": "Ranking de actividad de los diputados bonaerenses en 2026",
+     "resumen": "Cronos Noticias publicó un ranking de los diputados bonaerenses más activos de 2026 y de quienes casi no presentaron proyectos. DataTrenque informó que el diputado Valentín Miranda, de Trenque Lauquen, quedó entre los diez que más trabajaron, con 57 proyectos presentados.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["16ecfea1d8b0", "e8d3eff0e10e"], "otras": []},
+    {"id": "narcotest-proyecto-peronismo", "titulo": "Proyecto de narcotest para funcionarios, jueces y diputados",
+     "resumen": "NewsDigitales informó sobre un proyecto del peronismo que propone realizar narcotest al presidente, a jueces y a diputados, en una nota que menciona a Cecilia Moreau.",
+     "tono": "neutro", "dirigentes": ["Cecilia Moreau"],
+     "principales": ["0e13c0fb1b93"], "otras": []}
+  ],
+  "redes": [
+    {"tuit_id": "2134348068569190701", "nota": "Citado por Letra P en la nota sobre la encuesta acerca de la unidad del peronismo."},
+    {"tuit_id": "2133591106206028108", "nota": "Publicación de la consultora citada por Letra P en la nota sobre la unidad del peronismo."},
+    {"tuit_id": "2131499208821874835", "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa."}
+  ],
+  "entrevistas": [{"video_id": "FzqCUS35ayY"}]
 }

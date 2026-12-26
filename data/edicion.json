@@ -1,20 +1,24 @@
 {
- "id": "2026-12-25-14",
- "generado": "2026-12-25T14:14-03:00",
- "hora": "14",
+ "id": "2026-12-25-22",
+ "generado": "2026-12-25T21:33-03:00",
+ "hora": "22",
  "claves": [
+  {
+   "texto": "Infobae publicó un balance de fin de año según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado y una sociedad fatigada en lo económico.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/"
+    }
+   ]
+  },
   {
    "texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.",
    "fuentes": [
     {
      "medio": "Infobae",
      "url": "https://www.infobae.com/politica/2026/12/25/decision-de-cupula-o-interna-abierta-en-el-pj-crece-la-necesidad-de-un-acuerdo-para-construir-una-alternativa-electoral/"
-    }
-   ]
-  },
-  {
-   "texto": "Según Diario Neuquino, el peronismo cierra 2026 sin candidato y sin reglas de competencia interna definidas.",
-   "fuentes": [
+    },
     {
      "medio": "Diario Neuquino",
      "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/"
@@ -22,20 +26,28 @@
    ]
   },
   {
-   "texto": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente.",
+   "texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.",
    "fuentes": [
     {
+     "medio": "Qué Pasa Jujuy",
+     "url": "https://www.quepasajujuy.com.ar/politica/2026/12/25/encuesta-udesa-quienes-son-los-politicos-con-peor-imagen-del-pais-211676.html"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/la-dirigencia-politica-cierra-2026-con-altos-niveles-de-rechazo-una-encuesta-nacional-evaluo-a-20-referentes-del-oficialismo-y-la-oposicion/"
+    },
+    {
      "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html"
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html"
     }
    ]
   },
   {
-   "texto": "La Política Online informó que, tras el fallo de la Corte Suprema, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán.",
+   "texto": "Letra P informó sobre una encuesta que expone desconfianza acerca de la unidad del peronismo rumbo a las elecciones de 2027.",
    "fuentes": [
     {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/"
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/una-encuesta-expone-la-desconfianza-la-unidad-del-peronismo-rumbo-las-elecciones-2027-n5429258"
     }
    ]
   }
@@ -44,12 +56,19 @@
   {
    "id": "peronismo-sin-liderazgo-columnas",
    "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
-   "resumen": "Infobae informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral y que se discute entre una decisión de la cúpula o una interna abierta. Diario Neuquino señaló que el peronismo cierra 2026 sin candidato y sin reglas de competencia interna. Perfil y TN publicaron columnas de opinión sobre la falta de plan y de liderazgos en el peronismo.",
+   "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y El Cronista analizó las certezas del peronismo.",
    "tono": "negativo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Milei llegó al final del 2026 fortalecido, con un peronismo desarticulado y una sociedad fatigada en lo económico",
+     "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/",
+     "fecha": "2026-12-25T19:45-03:00",
+     "dominio": "infobae.com"
+    },
     {
      "medio": "Infobae",
      "titulo": "Decisión de cúpula o interna abierta: en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral",
@@ -63,63 +82,91 @@
      "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/",
      "fecha": "2026-12-25T06:19-03:00",
      "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Perfil",
-     "titulo": "El peronismo sin plan",
-     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
-     "fecha": "2026-12-24T05:36-03:00",
-     "dominio": "perfil.com"
     }
    ],
    "otras": [
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/las-tres-certezas-del-peronismo-y-los-fantasmas-que-agitan-al-pro/",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
+     "dominio": "perfil.com"
+    },
     {
      "medio": "TN",
      "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
      "dominio": "tn.com.ar"
     }
    ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-25T14:14-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-24T13:33-03:00"
   },
   {
    "id": "encuestas-fin-de-ano",
    "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
-   "resumen": "Clarín publicó una nueva encuesta en la provincia de Buenos Aires que midió cinco escenarios para gobernador y cinco para presidente, y otra que midió la imagen de 20 dirigentes, seis de ellos con récord de imagen negativa. Radio Mitre difundió una encuesta sobre la satisfacción con la gestión de Javier Milei, y El Destape y Examedia publicaron mediciones sobre el escenario electoral de 2027.",
-   "tono": "neutro",
+   "resumen": "Una encuesta nacional que midió la imagen de 20 dirigentes fue difundida por varios medios; Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen, y El Observador señaló a Patricia Bullrich y Javier Milei entre los de mayor imagen positiva. Letra P informó sobre una medición que expone desconfianza sobre la unidad del peronismo, y Clarín publicó escenarios bonaerenses para gobernador y presidente.",
+   "tono": "negativo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Qué Pasa Jujuy",
+     "titulo": "Massa, Máximo Kirchner y Karina Milei, los dirigentes con peor imagen",
+     "url": "https://www.quepasajujuy.com.ar/politica/2026/12/25/encuesta-udesa-quienes-son-los-politicos-con-peor-imagen-del-pais-211676.html",
+     "fecha": "2026-12-25T12:11-03:00",
+     "dominio": "quepasajujuy.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Una encuesta expone la desconfianza sobre la unidad del peronismo rumbo a las elecciones 2027",
+     "url": "https://www.letrap.com.ar/politica/una-encuesta-expone-la-desconfianza-la-unidad-del-peronismo-rumbo-las-elecciones-2027-n5429258",
+     "fecha": "2026-12-25T09:04-03:00",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "Clarin.com",
      "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
      "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
      "fecha": "2026-12-25T06:00-03:00",
      "dominio": "clarin.com"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
-     "fecha": "2026-12-24T10:28-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "El Destape",
-     "titulo": "La última encuesta antes de Navidad: cuánto saca Milei en 2027 y qué asusta a la oposición",
-     "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-antes-navidad-cuanto-saca-milei-2027-asusta-oposicion-20261224093456",
-     "fecha": "2026-12-24T09:37-03:00",
-     "dominio": "eldestapeweb.com"
     }
    ],
    "otras": [
     {
-     "medio": "Radio Mitre",
-     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-satisfaccion-politica-de-la-gestion-de-javier-milei-que-piensan-los-argentinos-acerca-de-la-situacion-del-pais/",
-     "dominio": "radiomitre.cienradios.com"
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/473352-encuesta-revela-politicos-con-mejor-y-peor-imagen-como-quedan-milei-y-kicillof",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "El Observador Argentina",
+     "url": "https://www.elobservador.com/argentina/politica/patricia-bullrich-y-javier-milei-los-dirigentes-mayor-imagen-positiva-como-quedo-el-ranking-los-politicos-n6068251",
+     "dominio": "elobservador.com"
+    },
+    {
+     "medio": "Info del Estero",
+     "url": "https://infodelestero.com/2026/12/25/una-encuesta-midio-la-imagen-de-20-politicos-quienes-concentran-el-mayor-rechazo",
+     "dominio": "infodelestero.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/la-dirigencia-politica-cierra-2026-con-altos-niveles-de-rechazo-una-encuesta-nacional-evaluo-a-20-referentes-del-oficialismo-y-la-oposicion/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/23452/encuesta-bonaerense-2027-kicillof-lidera-y-santilli-se-impone",
+     "dominio": "impactocastex.com.ar"
     },
     {
      "medio": "Contexto Tucumán",
@@ -142,10 +189,61 @@
      "dominio": "examedia.com.ar"
     }
    ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-25T14:14-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 13,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "ranking-diputados-bonaerenses",
+   "titulo": "Ranking de actividad de los diputados bonaerenses en 2026",
+   "resumen": "Cronos Noticias publicó un ranking de los diputados bonaerenses más activos de 2026 y de quienes casi no presentaron proyectos. DataTrenque informó que el diputado Valentín Miranda, de Trenque Lauquen, quedó entre los diez que más trabajaron, con 57 proyectos presentados.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Cronos noticias",
+     "titulo": "Ranking 2026: qué diputados bonaerenses fueron los más activos y quiénes casi no presentaron proyectos",
+     "url": "https://infocronos.com.ar/nota/59549/ranking-2026-que-diputados-bonaerenses-fueron-los-mas-activos-y-quienes-casi-no-presentaron-proyectos/",
+     "fecha": "2026-12-25T10:00-03:00",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "DataTrenque",
+     "titulo": "EL TRENQUELAUQUENSE VALENTÍN MIRANDA QUEDÓ EN EL TOP TEN DE LOS DIPUTADOS QUE MÁS TRABAJARON EN 2026: PRESENTÓ 57 PROYECTOS",
+     "url": "https://datatrenque.com.ar/el-trenquelauquense-valentin-miranda-quedo-en-el-top-ten-de-los-diputados-que-mas-trabajaron-en-2026-presento-57-proyectos/",
+     "fecha": "2026-12-25T18:13-03:00",
+     "dominio": "datatrenque.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "id": "narcotest-proyecto-peronismo",
+   "titulo": "Proyecto de narcotest para funcionarios, jueces y diputados",
+   "resumen": "NewsDigitales informó sobre un proyecto del peronismo que propone realizar narcotest al presidente, a jueces y a diputados, en una nota que menciona a Cecilia Moreau.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "¿Narcotest para Milei, jueces y diputados? El polémico proyecto del peronismo",
+     "url": "https://www.newsdigitales.com/politica/353387-narcotest-para-milei-jueces-y-diputados-el-polemico-proyecto-del-peronismo/",
+     "fecha": "2026-12-25T13:00-03:00",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
   },
   {
    "id": "entrevista-milei-silencio-peronismo",
@@ -604,9 +702,44 @@
    "vigente_desde": "2026-12-25T06:15-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Letra_P/status/2134348068569190701",
+   "autor": "@Letra_P",
+   "nota": "Citado por Letra P en la nota sobre la encuesta acerca de la unidad del peronismo.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/MyFconsultora/status/2133591106206028108",
+   "autor": "@MyFconsultora",
+   "nota": "Publicación de la consultora citada por Letra P en la nota sobre la unidad del peronismo.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/aStreamFighter/status/2131499208821874835",
+   "autor": "@aStreamFighter",
+   "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
   }
  ],
  "entrevistas": [
+  {
+   "youtube": "FzqCUS35ayY",
+   "titulo": "\"ENCUENTRO PARALELISMOS ENTRE MASSA Y BULLRICH\" | Marcelo Cavarozzi en Modo Fontevecchia ⚖️",
+   "canal": "Perfil",
+   "fecha_txt": "hace 51 min",
+   "duracion": "30:13",
+   "url": "https://www.youtube.com/watch?v=FzqCUS35ayY",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
   {
    "youtube": "jS7Z1sYrgBU",
    "titulo": "Secretario de Asuntos Municipales y Enlace, Hugo Moro. Visita de Sergio Massa a Chacabuco",
@@ -653,8 +786,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 23,
-  "medios": 21,
-  "temas": 10
+  "notas_analizadas": 36,
+  "medios": 31,
+  "temas": 12
  }
 }
