@@ -1,0 +1,662 @@
+{
+ "id": "2026-12-26-06",
+ "generado": "2026-12-26T06:09-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "La Nación publicó la lista de los 80 intendentes bonaerenses que, con las reglas vigentes, no pueden aspirar a otro mandato.",
+   "fuentes": [
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/"
+    }
+   ]
+  },
+  {
+   "texto": "La Política Online informó que el gobernador Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes.",
+   "fuentes": [
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/"
+    }
+   ]
+  },
+  {
+   "texto": "Infobae publicó un balance según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado. Patagonia Nexo señaló que el peronismo cierra el año dividido y sin un liderazgo definido rumbo a 2027.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/"
+    },
+    {
+     "medio": "patagonianexo",
+     "url": "https://patagonianexo.com.ar/contenido/11929/el-peronismo-cierra-el-ano-dividido-y-sin-un-liderazgo-definido-rumbo-a-2027"
+    }
+   ]
+  },
+  {
+   "texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.",
+   "fuentes": [
+    {
+     "medio": "Qué Pasa Jujuy",
+     "url": "https://www.quepasajujuy.com.ar/politica/2026/12/25/encuesta-udesa-quienes-son-los-politicos-con-peor-imagen-del-pais-211676.html"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/la-dirigencia-politica-cierra-2026-con-altos-niveles-de-rechazo-una-encuesta-nacional-evaluo-a-20-referentes-del-oficialismo-y-la-oposicion/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
+   "resumen": "La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y La Política Online informó que Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes. Política y Medios informó que la sucesión de Axel Kicillof acumula 16 aspirantes en el peronismo; según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "Quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato",
+     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
+     "fecha": "2026-12-26T00:01-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "titulo": "Kicillof se reunió con Máximo y abrió una negociación por la reelección de los intendentes",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
+     "fecha": "2026-12-25T20:02-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "Política y Medios",
+     "titulo": "La sucesión de Kicillof acumula 16 aspirantes en el peronismo mientras estalla una disputa por el control de la Justicia bonaerense",
+     "url": "http://politicaymedios.com.ar/nota/25234/la-sucesion-de-kicillof-acumula-16-aspirantes-en-el-peronismo-mientras-estalla-una-disputa-por-el-control-de-la-justicia-bonaerense/",
+     "fecha": "2026-12-24T11:03-03:00",
+     "dominio": "politicaymedios.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248/amp",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-y-maximo-kirchner-hablaron-de-reelecciones-y-paso-en-una-reunion-reservada-pero-no-cerraron-ningun-acuerdo/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVltZFFIMVRtaGhJaUJtNVZrLWs4T3doc2FxbUpfUmk5OVB0Q2cySW0yNlU4ZURfdTIxSWtVMDN2STQ3UTRLdUljeGFuOFBpbUs1N0E1OWJXeFFFcWMtbmFRVXUycFZad1Jwb3hWNU56dXdWQXFSamtvTHVZQ0k3UVAtdmNwd3RnaGZQS2RMWVRPeWNxNVFINkhxRlBTcXlJX2hUU1ZVZHZhZmh6T2M4WHZZZ1JRTWFzOGJGX1RKaUdZdmlv0gG8AUFVX3lxTE90WUk3enBOd1VTZWdzZ1pVdHN4SWZqcTQtR3R1WnU2Q0NZeGE0N0FuSlBCR3lGRHdqckx3WUVEdmFRUDNOb3pFaFVlSWNWSklfeUtoQjZ1Rlh5QlU3aU44clJyWUZ4bFhjZmNNdGFWZmN1ZzZCSTdxd2tKbXJVSVZLdlcxUGVQUHdKcUt5a0k4X29YSkp2dGFWUVpEZ0VDbEtOTHE2azVFS0hybEt6STdkeHAwTFhHZEhIclZ5?oc=5",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Pilar a Diario",
+     "url": "https://www.pilaradiario.com/politica/reeleccion-intendentesel-debate-la-legislaturaapunta-estirarse-febrero-n5474323",
+     "dominio": "pilaradiario.com"
+    },
+    {
+     "medio": "esposta.com.ar",
+     "url": "https://esposta.com.ar/contenido/5879/tu-intendente-puede-ir-por-otra-reeleccion-en-2027-quien-frena-el-cambio",
+     "dominio": "esposta.com.ar"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172121-la-cena-del-poder-axel-a-la-rosada-y-los-intendentes-por-la-re-re",
+     "dominio": "latecla.info"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/23/axel-kicillof-y-maximo-kirchner-volvieron-a-reunirse-re-re-y-paso-en-el-centro-de-la-discusion-2004081.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-la-paso-superpoblada-n5429248",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/la-sucesion-axel-kicillof-el-peronismo-nadie-se-baja-las-paso-superpoblada-n5429248/amp",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-26T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
+   "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y Patagonia Nexo, que termina dividido y sin un liderazgo definido rumbo a 2027.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Milei llegó al final del 2026 fortalecido, con un peronismo desarticulado y una sociedad fatigada en lo económico",
+     "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/",
+     "fecha": "2026-12-25T19:45-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Decisión de cúpula o interna abierta: en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral",
+     "url": "https://www.infobae.com/politica/2026/12/25/decision-de-cupula-o-interna-abierta-en-el-pj-crece-la-necesidad-de-un-acuerdo-para-construir-una-alternativa-electoral/",
+     "fecha": "2026-12-25T02:18-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "El peronismo cierra 2026 sin candidato, sin reglas de competencia interna y con la necesidad de alcanzar un acuerdo electoral",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/",
+     "fecha": "2026-12-25T06:19-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "patagonianexo",
+     "url": "https://patagonianexo.com.ar/contenido/11929/el-peronismo-cierra-el-ano-dividido-y-sin-un-liderazgo-definido-rumbo-a-2027",
+     "dominio": "patagonianexo.com.ar"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/las-tres-certezas-del-peronismo-y-los-fantasmas-que-agitan-al-pro/",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-26T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "manzur-tucuman",
+   "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
+   "resumen": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán. Otros medios replicaron que lo ven como opción si la Corte complica al gobernador Osvaldo Jaldo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Política Online",
+     "titulo": "Tras el fallo de la Corte, Cristina y Massa se inclinan por Manzur para competir en Tucumán",
+     "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/",
+     "fecha": "2026-12-24T11:52-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "Del Sur Diario",
+     "titulo": "Cristina y Massa miran a Manzur si la Corte complica a Jaldo en Tucumán",
+     "url": "https://delsurdiario.com/politica/cristina-y-massa-miran-a-manzur-si-la-corte-complica-a-jaldo-en-tucuman",
+     "fecha": "2026-12-24T13:20-03:00",
+     "dominio": "delsurdiario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/432442/despues-el-fallo-de-la-corte-cristina-kirchner-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Enterate Noticias",
+     "url": "https://www.enteratenoticias.com.ar/politica/tras-fallo-corte-cristina-massa-se-inclinan-por-manzur-tucuman/",
+     "dominio": "enteratenoticias.com.ar"
+    },
+    {
+     "medio": "El Zonda",
+     "url": "https://www.diarioelzondasj.com.ar/politica/cristina-kirchner-y-massa-impulsan-a-manzur-ante-la-definicion-sobre-jaldo",
+     "dominio": "diarioelzondasj.com.ar"
+    },
+    {
+     "medio": "TeleSol Diario",
+     "url": "https://telesoldiario.com/politica/cristina-y-massa-ven-a-manzur-como-opcion-si-la-corte-frena-a-jaldo",
+     "dominio": "telesoldiario.com"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-26T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
+  {
+   "id": "justicia-bonaerense-tribunal-fiscal",
+   "titulo": "Pliegos judiciales bonaerenses: piden a Magario una sesión extraordinaria",
+   "resumen": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. El mismo medio había publicado que la UCR se sumó a La Cámpora y al Frente Renovador para presionar a Magario, y TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infocielo",
+     "titulo": "Pliegos judiciales: tras el cierre de la comisión, piden a Magario una sesión extraordinaria para el 29 de diciembre",
+     "url": "https://www.infocielo.com/politica-y-economia/pliegos-judiciales-tras-el-cierre-de-la-comision-piden-a-magario-una-sesion-extraordinaria-para-el-29-de-diciembre",
+     "fecha": "2026-12-24T15:41-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "La UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a Magario",
+     "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario",
+     "fecha": "2026-12-23T13:39-03:00",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "Nueva pelea entre Cristina Kirchner y Kicillof por una sorpresiva reforma judicial en Provincia",
+     "url": "https://tn.com.ar/politica/2026/12/23/la-campora-impulsa-una-reforma-judicial-en-pba-y-profundiza-su-pelea-con-kicillof/",
+     "fecha": "2026-12-23T13:49-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604591/mapa-judicial-bonaerense-alianzas-cruzadas-territorios-en-disputa-y-una-reforma-",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/judiciales/axel-kicillof-maximo-kirchner-y-sergio-massa-abrieron-otra-disputa-el-control-la-justicia-bonaerense-n5429168",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/politica/la-pelea-por-el-mapa-judicial-bonaerense-enfrenta-a-kicillof-con-la-campora-y-reordena-las-alianzas-en-la-legislatura/",
+     "dominio": "borderperiodismo.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-26T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-23T22:14-03:00"
+  },
+  {
+   "id": "massa-golia-chacabuco",
+   "titulo": "Chacabuco: Massa con productores y transportistas; Golía entregó diplomas de formación laboral",
+   "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad. El intendente Darío Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral y, según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "HOY ROJAS",
+     "titulo": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector",
+     "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553",
+     "fecha": "2026-12-23T17:55-03:00",
+     "dominio": "hoyrojas.com.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Golía contrapuso el ajuste nacional con las inversiones municipales en Chacabuco",
+     "url": "https://infonoroeste.com.ar/nota/55995/golia-contrapuso-el-ajuste-nacional-con-las-inversiones-municipales-en-chacabuco/",
+     "fecha": "2026-12-24T08:38-03:00",
+     "dominio": "infonoroeste.com.ar"
+    },
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral",
+     "url": "https://chacabucoenred.com/golia-entrego-diplomas-de-los-cursos-del-instituto-provincial-de-formacion-laboral/",
+     "fecha": "2026-12-24T10:19-03:00",
+     "dominio": "chacabucoenred.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604645/golia-entrego-diplomas-de-tres-cursos-de-formacion-laboral-en-chacabuco",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349876-se-entregaron-diplomas-a-egresados-de-formacion-la/",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-26T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T21:39-03:00"
+  },
+  {
+   "id": "encuestas-fin-de-ano",
+   "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
+   "resumen": "Una encuesta nacional que midió la imagen de 20 dirigentes fue difundida por varios medios; Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen, y El Observador señaló a Patricia Bullrich y Javier Milei entre los de mayor imagen positiva. Letra P informó sobre una medición que expone desconfianza sobre la unidad del peronismo, y Clarín publicó escenarios bonaerenses para gobernador y presidente.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Qué Pasa Jujuy",
+     "titulo": "Massa, Máximo Kirchner y Karina Milei, los dirigentes con peor imagen",
+     "url": "https://www.quepasajujuy.com.ar/politica/2026/12/25/encuesta-udesa-quienes-son-los-politicos-con-peor-imagen-del-pais-211676.html",
+     "fecha": "2026-12-25T12:11-03:00",
+     "dominio": "quepasajujuy.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Una encuesta expone la desconfianza sobre la unidad del peronismo rumbo a las elecciones 2027",
+     "url": "https://www.letrap.com.ar/politica/una-encuesta-expone-la-desconfianza-la-unidad-del-peronismo-rumbo-las-elecciones-2027-n5429258",
+     "fecha": "2026-12-25T09:04-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+     "fecha": "2026-12-25T06:00-03:00",
+     "dominio": "clarin.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/473352-encuesta-revela-politicos-con-mejor-y-peor-imagen-como-quedan-milei-y-kicillof",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "El Observador Argentina",
+     "url": "https://www.elobservador.com/argentina/politica/patricia-bullrich-y-javier-milei-los-dirigentes-mayor-imagen-positiva-como-quedo-el-ranking-los-politicos-n6068251",
+     "dominio": "elobservador.com"
+    },
+    {
+     "medio": "Info del Estero",
+     "url": "https://infodelestero.com/2026/12/25/una-encuesta-midio-la-imagen-de-20-politicos-quienes-concentran-el-mayor-rechazo",
+     "dominio": "infodelestero.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/la-dirigencia-politica-cierra-2026-con-altos-niveles-de-rechazo-una-encuesta-nacional-evaluo-a-20-referentes-del-oficialismo-y-la-oposicion/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/23452/encuesta-bonaerense-2027-kicillof-lidera-y-santilli-se-impone",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/432419/nueva-encuesta-midio-a-20-dirigentes-politicos-quien-tiene-la-peor-imagen.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Punto Biz",
+     "url": "https://puntobiz.com.ar/politica/midieron-la-imagen-de-20-politicos-de-alto-rango-como-les-dio-20261224141600",
+     "dominio": "puntobiz.com.ar"
+    },
+    {
+     "medio": "ANDigital",
+     "url": "https://andigital.com.ar/nota/145799/milei-macri-y-cristina-kirchner-que-imagen-tienen-segun-una-nueva-encuesta/",
+     "dominio": "andigital.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88490908",
+     "dominio": "examedia.com.ar"
+    }
+   ],
+   "cantidad_notas": 13,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "ranking-diputados-bonaerenses",
+   "titulo": "Ranking de actividad de los diputados bonaerenses en 2026",
+   "resumen": "Cronos Noticias publicó un ranking de los diputados bonaerenses más activos de 2026 y de quienes casi no presentaron proyectos. DataTrenque informó que el diputado Valentín Miranda, de Trenque Lauquen, quedó entre los diez que más trabajaron, con 57 proyectos presentados.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Cronos noticias",
+     "titulo": "Ranking 2026: qué diputados bonaerenses fueron los más activos y quiénes casi no presentaron proyectos",
+     "url": "https://infocronos.com.ar/nota/59549/ranking-2026-que-diputados-bonaerenses-fueron-los-mas-activos-y-quienes-casi-no-presentaron-proyectos/",
+     "fecha": "2026-12-25T10:00-03:00",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "DataTrenque",
+     "titulo": "EL TRENQUELAUQUENSE VALENTÍN MIRANDA QUEDÓ EN EL TOP TEN DE LOS DIPUTADOS QUE MÁS TRABAJARON EN 2026: PRESENTÓ 57 PROYECTOS",
+     "url": "https://datatrenque.com.ar/el-trenquelauquense-valentin-miranda-quedo-en-el-top-ten-de-los-diputados-que-mas-trabajaron-en-2026-presento-57-proyectos/",
+     "fecha": "2026-12-25T18:13-03:00",
+     "dominio": "datatrenque.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "id": "narcotest-proyecto-peronismo",
+   "titulo": "Proyecto de narcotest para funcionarios, jueces y diputados",
+   "resumen": "NewsDigitales informó sobre un proyecto del peronismo que propone realizar narcotest al presidente, a jueces y a diputados, en una nota que menciona a Cecilia Moreau.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "¿Narcotest para Milei, jueces y diputados? El polémico proyecto del peronismo",
+     "url": "https://www.newsdigitales.com/politica/353387-narcotest-para-milei-jueces-y-diputados-el-polemico-proyecto-del-peronismo/",
+     "fecha": "2026-12-25T13:00-03:00",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "id": "entrevista-milei-silencio-peronismo",
+   "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
+   "resumen": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista de Javier Milei con Rosemblat, mientras en la oposición destacaron lo que el Presidente dijo sobre $LIBRA. Según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no hablaron de la entrevista.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
+     "url": "https://www.lanacion.com.ar/politica/la-entrevista-milei-rosemblat-los-referentes-del-peronismo-guardaron-silencio-pero-en-la-oposicion-nid24122026/",
+     "fecha": "2026-12-24T16:50-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof, Cristina y Massa no hablaron de la entrevista de Milei, pero la oposición puso la lupa en lo que dijo sobre $LIBRA",
+     "url": "https://www.infoplatense.com.ar/kicillof-cristina-y-massa-no-hablaron-de-la-entrevista-de-milei-pero-la-oposicion-puso-la-lupa-en-lo-que-dijo-sobre-libra/",
+     "fecha": "2026-12-24T19:19-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "videojuego-politicos",
+   "titulo": "Un videojuego viral enfrenta a dirigentes argentinos, entre ellos Massa",
+   "resumen": "Perfil y otros medios difundieron un videojuego en el que dirigentes como Javier Milei, Cristina Kirchner, Sergio Massa, Victoria Villarruel y Myriam Bregman se enfrentan a las trompadas. Según Agencia Noticias Argentinas, reúne a 24 políticos argentinos; El Liberal informó que Milei es el rival final.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "El nuevo videojuego que enfrenta a los políticos argentinos: Milei, CFK, Massa, Villarruel y Bregman, a las trompadas",
+     "url": "https://www.perfil.com/sociedad/crearon-un-videojuego-de-lucha-con-milei-cristina-kirchner-y-massa-como-jugar-y-que-personajes-incluye-a50-aRDuj7a4agPg",
+     "fecha": "2026-12-24T11:18-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "24 políticos argentinos con superpoderes: el videojuego en el que los dirigentes nacionales se enfrentan",
+     "url": "https://noticiasargentinas.com/politica/24-politicos-argentinos-con-superpoderes--el-videojuego-en-el-que-los-dirigentes-nacionales-se-enfrentan-para-resolver-la-grieta_a6b2d42a5646f63353c828c6e",
+     "fecha": "2026-12-24T14:28-03:00",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Liberal",
+     "url": "https://www.elliberal.com.ar/nota/102202/2026/12/crearon-un-videojuego-con-24-politicos-argentinos-y-javier-milei-es-el-rival-final",
+     "dominio": "elliberal.com.ar"
+    },
+    {
+     "medio": "Elonce.com",
+     "url": "https://www.elonce.com/sociedad/crearon-un-videojuego-de-pelea-con-politicos-argentinos-de-milei-a-cristina-kirchner.htm",
+     "dominio": "elonce.com"
+    },
+    {
+     "medio": "Vox Populi",
+     "url": "https://www.voxpopuli.net.ar/es-viral/la-politica-a-las-pinas-el-insolito-videojuego-que-enfrenta-a-milei-massa-y-otros-dirigentes/",
+     "dominio": "voxpopuli.net.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2026/12/24-politicos-argentinos-con-superpoderes-asi-es-el-videojuego-viral.html",
+     "dominio": "cholilaonline.ar"
+    },
+    {
+     "medio": "Vive Click",
+     "url": "https://vive.click/con-el-javo-la-jefa-y-toto-lanzaron-un-videojuego-donde-los-politicos-deben-resolver-la-grieta-con-sus-superpoderes/",
+     "dominio": "vive.click"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T21:39-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://twitter.com/EstebanPaulon/status/2136146987686719619",
+   "autor": "@EstebanPaulon",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Carli_Bianco/status/2135905244626165764",
+   "autor": "@Carli_Bianco",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Leonardo_Grosso/status/2135839701789741216",
+   "autor": "@Leonardo_Grosso",
+   "nota": "Citado por La Nación en la nota sobre las reacciones a la entrevista de Milei con Rosemblat.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/gkatopodis/status/2135472907052568976",
+   "autor": "@gkatopodis",
+   "nota": "Citado por Letra P en la nota sobre la sucesión de Axel Kicillof y la PASO en el peronismo.",
+   "vigente_desde": "2026-12-25T06:15-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "url": "https://twitter.com/Letra_P/status/2134348068569190701",
+   "autor": "@Letra_P",
+   "nota": "Citado por Letra P en la nota sobre la encuesta acerca de la unidad del peronismo.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/MyFconsultora/status/2133591106206028108",
+   "autor": "@MyFconsultora",
+   "nota": "Publicación de la consultora citada por Letra P en la nota sobre la unidad del peronismo.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "url": "https://twitter.com/aStreamFighter/status/2131499208821874835",
+   "autor": "@aStreamFighter",
+   "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa.",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "FzqCUS35ayY",
+   "titulo": "\"ENCUENTRO PARALELISMOS ENTRE MASSA Y BULLRICH\" | Marcelo Cavarozzi en Modo Fontevecchia ⚖️",
+   "canal": "Perfil",
+   "fecha_txt": "hace 51 min",
+   "duracion": "30:13",
+   "url": "https://www.youtube.com/watch?v=FzqCUS35ayY",
+   "vigente_desde": "2026-12-25T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T21:33-03:00"
+  },
+  {
+   "youtube": "jS7Z1sYrgBU",
+   "titulo": "Secretario de Asuntos Municipales y Enlace, Hugo Moro. Visita de Sergio Massa a Chacabuco",
+   "canal": "Lider Chacabuco",
+   "fecha_txt": "",
+   "duracion": "27:23",
+   "url": "https://www.youtube.com/watch?v=jS7Z1sYrgBU",
+   "vigente_desde": "2026-12-25T14:14-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-25T14:14-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 37,
+  "medios": 33,
+  "temas": 10
+ }
+}

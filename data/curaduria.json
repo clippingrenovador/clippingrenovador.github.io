@@ -1,34 +1,137 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "Infobae publicó un balance de fin de año según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado y una sociedad fatigada en lo económico.", "fuentes": ["4e5ba8d6bcc6"]},
-    {"texto": "Infobae informó que en el Partido Justicialista crece la necesidad de un acuerdo para construir una alternativa electoral, con la disyuntiva entre una decisión de la cúpula o una interna abierta.", "fuentes": ["0ae8799826a5", "6e4b1ac7e593"]},
-    {"texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.", "fuentes": ["ed4738b7fa30", "20a9a926a960", "9be787265e94"]},
-    {"texto": "Letra P informó sobre una encuesta que expone desconfianza acerca de la unidad del peronismo rumbo a las elecciones de 2027.", "fuentes": ["87647aa0f441"]}
+    {
+      "texto": "La Nación publicó la lista de los 80 intendentes bonaerenses que, con las reglas vigentes, no pueden aspirar a otro mandato.",
+      "fuentes": [
+        "ec989594643b"
+      ]
+    },
+    {
+      "texto": "La Política Online informó que el gobernador Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes.",
+      "fuentes": [
+        "fa9ead7ce01a"
+      ]
+    },
+    {
+      "texto": "Infobae publicó un balance según el cual el presidente Javier Milei llega al cierre de 2026 fortalecido, frente a un peronismo desarticulado. Patagonia Nexo señaló que el peronismo cierra el año dividido y sin un liderazgo definido rumbo a 2027.",
+      "fuentes": [
+        "4e5ba8d6bcc6",
+        "6ff1e583a92b"
+      ]
+    },
+    {
+      "texto": "Distintos medios difundieron una encuesta nacional que evaluó la imagen de 20 dirigentes. Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen.",
+      "fuentes": [
+        "ed4738b7fa30",
+        "20a9a926a960"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "peronismo-sin-liderazgo-columnas", "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
-     "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y El Cronista analizó las certezas del peronismo.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["4e5ba8d6bcc6", "0ae8799826a5", "6e4b1ac7e593"], "otras": ["e323eefceda3", "9649ee3404e3", "10433b0b60f0"]},
-    {"id": "encuestas-fin-de-ano", "titulo": "Encuestas de fin de año: imagen de dirigentes y escenarios para 2027",
-     "resumen": "Una encuesta nacional que midió la imagen de 20 dirigentes fue difundida por varios medios; Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen, y El Observador señaló a Patricia Bullrich y Javier Milei entre los de mayor imagen positiva. Letra P informó sobre una medición que expone desconfianza sobre la unidad del peronismo, y Clarín publicó escenarios bonaerenses para gobernador y presidente.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["ed4738b7fa30", "87647aa0f441", "b1d88361e5d0"], "otras": ["edf7ada73bad", "f5229d1d7541", "1d46bf9748ff", "20a9a926a960", "9be787265e94", "cc43d98f35f8", "1305b06a98e1", "92b363ebd840", "00654e90ba1a", "7134f6fd3b78"]},
-    {"id": "ranking-diputados-bonaerenses", "titulo": "Ranking de actividad de los diputados bonaerenses en 2026",
-     "resumen": "Cronos Noticias publicó un ranking de los diputados bonaerenses más activos de 2026 y de quienes casi no presentaron proyectos. DataTrenque informó que el diputado Valentín Miranda, de Trenque Lauquen, quedó entre los diez que más trabajaron, con 57 proyectos presentados.",
-     "tono": "neutro", "dirigentes": [],
-     "principales": ["16ecfea1d8b0", "e8d3eff0e10e"], "otras": []},
-    {"id": "narcotest-proyecto-peronismo", "titulo": "Proyecto de narcotest para funcionarios, jueces y diputados",
-     "resumen": "NewsDigitales informó sobre un proyecto del peronismo que propone realizar narcotest al presidente, a jueces y a diputados, en una nota que menciona a Cecilia Moreau.",
-     "tono": "neutro", "dirigentes": ["Cecilia Moreau"],
-     "principales": ["0e13c0fb1b93"], "otras": []}
+    {
+      "id": "sucesion-kicillof-paso-reeleccion",
+      "titulo": "Provincia de Buenos Aires: PASO para la sucesión de Kicillof y reelección de intendentes",
+      "resumen": "La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y La Política Online informó que Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes. Política y Medios informó que la sucesión de Axel Kicillof acumula 16 aspirantes en el peronismo; según Pilar a Diario, el debate en la Legislatura apunta a estirarse hasta febrero.",
+      "tono": "neutro",
+      "dirigentes": [],
+      "principales": [
+        "ec989594643b",
+        "fa9ead7ce01a",
+        "964c64310d5b"
+      ],
+      "otras": [
+        "d9ca9a8bef6f",
+        "dcd300c9b7e3",
+        "00ee83eb4dd0",
+        "43210476c19f",
+        "bdf5ad35b10c",
+        "2978f1bf965b",
+        "2dfc9dd9f4d9",
+        "f370347e7f75",
+        "e4559a116863"
+      ]
+    },
+    {
+      "id": "peronismo-sin-liderazgo-columnas",
+      "titulo": "El peronismo cierra el año sin candidato ni reglas de competencia interna",
+      "resumen": "Infobae publicó un balance según el cual Milei llega al final de 2026 fortalecido y con un peronismo desarticulado; en otra nota informó que en el PJ crece la necesidad de un acuerdo para construir una alternativa electoral. Diario Neuquino señaló que el peronismo cierra el año sin candidato y sin reglas de competencia interna, y Patagonia Nexo, que termina dividido y sin un liderazgo definido rumbo a 2027.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "4e5ba8d6bcc6",
+        "0ae8799826a5",
+        "6e4b1ac7e593"
+      ],
+      "otras": [
+        "6ff1e583a92b",
+        "e323eefceda3",
+        "9649ee3404e3",
+        "10433b0b60f0"
+      ]
+    },
+    {
+      "id": "manzur-tucuman",
+      "titulo": "Tucumán: Cristina Kirchner y Massa miran a Manzur, según La Política Online",
+      "resumen": "La Política Online informó que, tras el fallo de la Corte Suprema contra la reelección de Gildo Insfrán, Cristina Kirchner y Sergio Massa se inclinan por Juan Manzur para competir en Tucumán. Otros medios replicaron que lo ven como opción si la Corte complica al gobernador Osvaldo Jaldo.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "df83b9dc52bd",
+        "d7f75bd27a23"
+      ],
+      "otras": [
+        "26acf95dbc7c",
+        "3364fd65ca16",
+        "29486d9d470b",
+        "6e4f0c0e3834"
+      ]
+    },
+    {
+      "id": "justicia-bonaerense-tribunal-fiscal",
+      "titulo": "Pliegos judiciales bonaerenses: piden a Magario una sesión extraordinaria",
+      "resumen": "Infocielo informó que, tras el cierre de la comisión, se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. El mismo medio había publicado que la UCR se sumó a La Cámpora y al Frente Renovador para presionar a Magario, y TN informó una nueva pelea entre Cristina Kirchner y Axel Kicillof por una reforma judicial en la Provincia.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "a3879a70231b",
+        "08b3e3a1029e",
+        "c12aafcecbb5"
+      ],
+      "otras": [
+        "a3323fb803f7",
+        "8826d3471d5b",
+        "64baa926ac58",
+        "52b42d8b4483"
+      ]
+    },
+    {
+      "id": "massa-golia-chacabuco",
+      "titulo": "Chacabuco: Massa con productores y transportistas; Golía entregó diplomas de formación laboral",
+      "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad. El intendente Darío Golía entregó diplomas de los cursos del Instituto Provincial de Formación Laboral y, según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa",
+        "Darío Golía"
+      ],
+      "principales": [
+        "41973054bd52",
+        "85f256dbaef9",
+        "729311e800b6"
+      ],
+      "otras": [
+        "cde656288250",
+        "0f52f49483cb"
+      ]
+    }
   ],
-  "redes": [
-    {"tuit_id": "2134348068569190701", "nota": "Citado por Letra P en la nota sobre la encuesta acerca de la unidad del peronismo."},
-    {"tuit_id": "2133591106206028108", "nota": "Publicación de la consultora citada por Letra P en la nota sobre la unidad del peronismo."},
-    {"tuit_id": "2131499208821874835", "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa."}
-  ],
-  "entrevistas": [{"video_id": "FzqCUS35ayY"}]
+  "redes": [],
+  "entrevistas": []
 }
