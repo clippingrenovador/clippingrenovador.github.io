@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-27T12:28-03:00",
- "total": 110,
+ "generado": "2026-12-27T17:47-03:00",
+ "total": 111,
  "tuits": [
+  {
+   "id": "2137210195117777158",
+   "usuario": "VickyVillarruel",
+   "visto": "2026-12-27T17:47-03:00",
+   "url": "https://twitter.com/VickyVillarruel/status/2137210195117777158",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Victoria Villarruel llamó a “cuidar la institución familiar” y pidió por los hogares que sufren",
+     "nota_id": "d9a29315a8db"
+    }
+   ]
+  },
+  {
+   "id": "2137192246936031238",
+   "usuario": "lulumicart",
+   "visto": "2026-12-27T17:47-03:00",
+   "url": "https://twitter.com/lulumicart/status/2137192246936031238",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Lourdes Arrieta llamó «sra re gagá» a Lilia Lemoine y la acusó de vivir del Estado",
+     "nota_id": "7ba49a915551"
+    }
+   ]
+  },
+  {
+   "id": "2137176155270570349",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-12-27T17:47-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2137176155270570349",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cruzó a de Javier Milei en las provincias: “Es supervivencia”",
+     "nota_id": "6828166f1121"
+    }
+   ]
+  },
   {
    "id": "2136890560208150694",
    "usuario": "taniakysha",
@@ -1878,32 +1917,6 @@
      "medio": "Letra P",
      "titulo": "Biocombustibles: el PJ de Santa Fe votó en pleno a favor de la ley, pero Tepp se cortó sola y se abstuvo",
      "nota_id": "f1c597d1f953"
-    }
-   ]
-  },
-  {
-   "id": "2133405150718881861",
-   "usuario": "DiputadosAR",
-   "visto": "2026-12-17T14:02-03:00",
-   "url": "https://twitter.com/DiputadosAR/status/2133405150718881861",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la Ley Malvinas y cambios en biocombustibles: ¿Cómo votaron los bonaerenses?",
-     "nota_id": "689d267a6437"
-    }
-   ]
-  },
-  {
-   "id": "2133445567992766917",
-   "usuario": "DiputadosAR",
-   "visto": "2026-12-17T14:02-03:00",
-   "url": "https://twitter.com/DiputadosAR/status/2133445567992766917",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Diputados aprobó la Ley Malvinas y cambios en biocombustibles: ¿Cómo votaron los bonaerenses?",
-     "nota_id": "689d267a6437"
     }
    ]
   }
