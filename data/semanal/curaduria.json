@@ -1,355 +1,352 @@
 {
- "desde": "2026-12-13",
- "hasta": "2026-12-20",
+ "desde": "2026-12-20",
+ "hasta": "2026-12-27",
  "claves": [
   {
-   "texto": "La Cámara de Diputados aprobó la reforma electoral que suspende las PASO de 2027 y establece Ficha Limpia. Cecilia Moreau anticipó que el peronismo competirá unido y organizado, y Diego Giuliano cuestionó la suspensión.",
+   "texto": "El gobernador Axel Kicillof abrió con Máximo Kirchner una negociación por la reelección de los intendentes bonaerenses, según La Política Online; InfoPlatense informó que, sin acuerdo, el tema queda para febrero. Según TN, el PJ apura una cumbre en la casa de Cristina Kirchner.",
    "fuentes": [
-    "93389a135468",
-    "2f8cdd50b039",
-    "87c02b8250d5"
+    "fa9ead7ce01a",
+    "e24e92aaff19",
+    "71359a344af4"
    ]
   },
   {
-   "texto": "Lula da Silva invitó a Sergio Massa a su asunción presidencial del 5 de enero de 2027 en Brasilia, junto con Cristina Kirchner, Axel Kicillof y Mauricio Macri, y excluyó a Javier Milei. Según ECO Medios, Massa confirmó su asistencia.",
+   "texto": "Según La Política Online, Sergio Massa le aconsejó al gobernador de Córdoba, Martín Llaryora, unir al peronismo provincial frente a Javier Milei, y Cristina Kirchner y Massa se inclinan por Juan Manzur para competir en Tucumán. Letra P analizó el 2027 de Massa como un año en dos etapas, con una apuesta por las provincias.",
    "fuentes": [
-    "d87bc637473e",
-    "d8f9bce89929",
-    "0f618d539ee7"
+    "9f1140b2363c",
+    "df83b9dc52bd",
+    "3d5f045e1447"
    ]
   },
   {
-   "texto": "Sergio Massa recibió al senador nacional por Río Negro Martín Soria, y Pedro Pesatti confirmó que competirá por la gobernación rionegrina con la estructura del Frente Renovador. En Misiones, Massa respaldó al gobernador Hugo Passalacqua.",
+   "texto": "Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses, y Garibotti encabezó en Gonzales Chaves la cumbre del FR de la sexta sección electoral. En Chubut, el Frente Renovador integra el frente Unidos por Chubut que anunció el PJ provincial.",
    "fuentes": [
-    "90eb3ed39fe9",
-    "529b99172a3f",
-    "1e479148867b"
+    "0dd82da10b99",
+    "791c132c63da",
+    "7ee4c9d2384a"
    ]
   },
   {
-   "texto": "Sin PASO nacionales, el peronismo analiza cómo definir su candidato presidencial. Según Infobae, el gobernador Axel Kicillof sostiene por ahora las PASO bonaerenses; según NorteOnline, Massa busca reunir a Kicillof y a Máximo Kirchner antes de fin de año.",
+   "texto": "La diputada nacional Cecilia Moreau denunció la presencia de personal con armas largas en plena sesión de la Cámara de Diputados, a la que asistió el presidente Javier Milei. El presidente de la Cámara, Martín Menem, le respondió.",
    "fuentes": [
-    "36f62d919b9e",
-    "6eaaabfd98d1",
-    "5a2728a4d08e"
+    "5f5c0f8d8c04",
+    "9af489047c88",
+    "3fe884baaedb"
    ]
   },
   {
-   "texto": "Alexis Guerrera llamó al Frente Renovador a organizarse en los 135 municipios bonaerenses. Según Código Baires, en el FR sostienen que la prioridad es la unidad, pero que si hay interna la fórmula para la gobernación sería Juan Andreotti y Alexis Guerrera.",
+   "texto": "Según Letra P, Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense; Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador. Infocielo informó que se pidió a la vicegobernadora Verónica Magario una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales.",
    "fuentes": [
-    "a5be2dae9b11",
-    "84950370ae40"
+    "8826d3471d5b",
+    "64baa926ac58",
+    "a3879a70231b"
    ]
   }
  ],
  "retirar": [],
  "temas": [
   {
-   "id": "semanal-paso-diputados",
-   "titulo": "Diputados aprobó la suspensión de las PASO: la posición de los legisladores del FR",
-   "resumen": "La Cámara de Diputados aprobó la reforma electoral que suspende las primarias de 2027 y establece Ficha Limpia para los candidatos. Cecilia Moreau anticipó que el peronismo competirá unido y organizado; Diego Giuliano sostuvo que se les devolvió el poder «a los que tienen la lapicera», y Sebastián Galmarini acusó al Gobierno de «hacer trampa». En Radio Brisas, Moreau cuestionó a los legisladores peronistas que votaron la suspensión y sostuvo que «van a terminar siendo las víctimas de la lapicera de Karina Milei», según Infobrisas. También le pidió a Agustín Tita que deje el bloque luego de que votara a favor de la suspensión; según La Licuadora, fue el único diputado de Unión por la Patria que lo hizo. Además, según Parlamentario, el diputado Germán Martínez destacó el papel de Sergio Massa en la defensa de las PASO.",
+   "id": "semanal-massa-provincias",
+   "titulo": "Massa y las provincias: Córdoba, Tucumán y la estrategia para 2027",
+   "resumen": "Según La Política Online, Sergio Massa le aconsejó al gobernador de Córdoba, Martín Llaryora, unir al peronismo provincial frente a Javier Milei y le planteó que en octubre puede convertirse en un actor central; El Zonda y Diario Hoy informaron que Massa busca sumarlo al armado nacional. Según La Política Online y Enterate Noticias, tras el fallo de la Corte contra la reelección de Gildo Insfrán, Cristina Kirchner y Massa se inclinan por Juan Manzur para competir en Tucumán. Letra P analizó el 2027 de Massa como un año en dos etapas, con una apuesta por las provincias, y MDZ analizó su estrategia electoral. Prensa Obrera publicó una nota crítica sobre el apoyo de Axel Kicillof y Massa a la reelección del gobernador de Neuquén, Rolando Figueroa.",
    "tono": "mixto",
    "dirigentes": [
-    "Cecilia Moreau",
-    "Diego Giuliano",
-    "Sebastián Galmarini",
     "Sergio Massa"
    ],
    "principales": [
-    "93389a135468",
-    "2f8cdd50b039",
-    "87c02b8250d5"
+    "9f1140b2363c",
+    "df83b9dc52bd",
+    "3d5f045e1447"
    ],
    "otras": [
-    "082aa574f7d3",
-    "32fb3b601a0a",
-    "4454425248a8",
-    "eda651d61684",
-    "84f7594e760e",
-    "7396d3fa9778",
-    "a5137f2d498a",
-    "d986985f5230",
-    "df7a30d7b1ab",
-    "685ebb084916"
+    "a0dc8e9d80a3",
+    "bbe99e0f82d9",
+    "27fa4c72a4b2",
+    "a0d5a2e6d8c9",
+    "3e0b89916a54",
+    "d7f75bd27a23",
+    "29486d9d470b",
+    "26acf95dbc7c",
+    "3364fd65ca16",
+    "6e4f0c0e3834",
+    "cd1f660938c8",
+    "1c342590d361"
    ]
   },
   {
-   "id": "semanal-lula-asuncion",
-   "titulo": "Lula invitó a Massa a su asunción en Brasilia y excluyó a Milei",
-   "resumen": "Lula da Silva invitó a su asunción del 5 de enero de 2027 en Brasilia a Sergio Massa, Cristina Kirchner, Máximo Kirchner, Axel Kicillof y Mauricio Macri, y no invitó a Javier Milei, según Infobae, Ámbito y Perfil. ECO Medios informó que Massa confirmó su asistencia. El Cronista anticipó una cumbre peronista en la asunción, y El Destape la leyó como un respaldo de Lula a la unidad del peronismo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "d87bc637473e",
-    "4eb5fb6f9307",
-    "d8f9bce89929"
-   ],
-   "otras": [
-    "0f618d539ee7",
-    "dab17eff26a4",
-    "c46ab8bff305",
-    "c318105ec258",
-    "1e8a05cc3bbd",
-    "40688f57cdb7",
-    "f5ceed143316",
-    "c816386c6617",
-    "2945543e07fc"
-   ]
-  },
-  {
-   "id": "semanal-peronismo-sin-paso",
-   "titulo": "Sin PASO, el peronismo discute cómo elegir a su candidato",
-   "resumen": "Tras la suspensión de las PASO nacionales, el peronismo analiza alternativas para definir su candidato presidencial, según Infobae y La Nación. Provincia Noticias informó que el Frente Renovador reclama diálogo y organización, y Diario Panorama recogió la afirmación de que la idea de Massa es una interna organizada por delegados en cada provincia. Según Infobae, Axel Kicillof sostiene por ahora las PASO bonaerenses; NorteOnline informó que Massa busca reunir a Kicillof y a Máximo Kirchner antes de fin de año, y Agencia NOVA describió la relación entre Kicillof y Massa como una «guerra fría».",
+   "id": "semanal-peronismo-bonaerense",
+   "titulo": "Provincia de Buenos Aires: Kicillof y Máximo Kirchner negocian la reelección de los intendentes",
+   "resumen": "Según MDZ e InfoPlatense, el gobernador Axel Kicillof y Máximo Kirchner volvieron a reunirse y hablaron de la reelección de los intendentes y de las PASO, sin cerrar un acuerdo. La Política Online informó que Kicillof abrió con Máximo Kirchner una negociación por la reelección de los intendentes; según InfoPlatense, sin acuerdo, el tema queda para febrero. Border Periodismo señaló que el peronismo busca cambiar la ley para habilitar a 80 intendentes que no pueden reelegir en 2027. En la discusión por la sucesión, Victoria Tolosa Paz lanzó en Chascomús su candidatura a gobernadora por el Peronismo Federal y, según Diario Río Negro, ya son 16 los nombres para las PASO bonaerenses. Según HoyMercedes, Sabrina Selva respaldó a Kicillof como candidato y destacó el trabajo de Sergio Massa por la unidad.",
    "tono": "neutro",
    "dirigentes": [
+    "Sabrina Selva",
     "Sergio Massa"
    ],
    "principales": [
-    "36f62d919b9e",
-    "a1cd99655a22",
-    "6eaaabfd98d1"
+    "dcd300c9b7e3",
+    "fa9ead7ce01a",
+    "e24e92aaff19"
    ],
    "otras": [
-    "5a2728a4d08e",
-    "f1069430b908",
-    "e44fae324b02",
-    "2e863e8c29a3",
-    "588eed1f36d4",
-    "32712efa59ea",
-    "3692f73f85e5",
-    "fd2f82d08061",
-    "148d887874e3",
-    "ffc2509260ca"
+    "2dfc9dd9f4d9",
+    "b3fe19457177",
+    "585b26280517",
+    "f1d094875446",
+    "ffea18eb4669",
+    "a4b5801c37a5",
+    "c8e83cda4699",
+    "5e236c5ddd0b",
+    "ef70f535485d",
+    "e4559a116863",
+    "1b38abd0ea1a"
    ]
   },
   {
-   "id": "semanal-rio-negro-misiones",
-   "titulo": "Río Negro y Misiones: Massa recibió a Soria y respaldó a Passalacqua",
-   "resumen": "Sergio Massa recibió al senador nacional por Río Negro Martín Soria, en medio de las negociaciones por la candidatura a gobernador, según Diario Neuquino; Bariloche Digital y El Sello informaron que se habla de un frente con el vicegobernador Pedro Pesatti. Pesatti confirmó que competirá por la gobernación con la estructura del Frente Renovador y no descartó un armado con Massa y Soria, según Diario Río Negro y Bariloche2000. En Misiones, Massa marcó su respaldo al gobernador Hugo Passalacqua, según Norte Misionero; Passalacqua anunció que la provincia elegirá gobernador el 4 de abril.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa",
-    "Pedro Pesatti"
-   ],
-   "principales": [
-    "90eb3ed39fe9",
-    "529b99172a3f",
-    "1e479148867b"
-   ],
-   "otras": [
-    "94d172c31fd1",
-    "2a0c36f09650",
-    "74bf064170e9",
-    "b902623077f1",
-    "f98253ea259b",
-    "0eb68f3d437d",
-    "d41121bfcf41",
-    "a80b28e141a9",
-    "e79ca6041fd2",
-    "fc0600039d6e"
-   ]
-  },
-  {
-   "id": "semanal-guerrera-andreotti",
-   "titulo": "Provincia de Buenos Aires: la fórmula Andreotti-Guerrera y el FR en los 135 municipios",
-   "resumen": "Según Código Baires, en el Frente Renovador sostienen que la prioridad es la unidad, pero que si hay interna la fórmula para la gobernación sería Juan Andreotti y Alexis Guerrera; Infocielo informó que el FR pone esa fórmula sobre la mesa para suceder a Axel Kicillof. Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia, según Cuarto Político, y pidió «unidad», aunque advirtió que con el peronismo solo «no alcanza», según La Nueva Provincia.",
+   "id": "semanal-fr-organizacion",
+   "titulo": "El Frente Renovador se organiza: listas en los 135 municipios y cumbre de la sexta sección",
+   "resumen": "Alexis Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios bonaerenses, según La Letra Chica y Junín Digital; Grupo La Provincia detalló el plan para competir en todos los distritos en 2027, y Cronos Noticias informó que el FR buscará llegar a ese año con listas propias en los 135 municipios. Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección electoral, según Chaves Digital y La Voz del Pueblo. Según Desalambrar, el Frente Renovador puso a Damián Contreras en carrera por Moreno, y Redacción Norte planteó una posible candidatura de Malena Galmarini a intendenta de Tigre. Letra P repasó quiénes asoman en el semillero del Frente Renovador para la competencia en la Ciudad de Buenos Aires.",
    "tono": "positivo",
    "dirigentes": [
     "Alexis Guerrera",
-    "Juan Andreotti",
-    "Sergio Massa"
+    "Damián Contreras",
+    "Malena Galmarini"
    ],
    "principales": [
-    "84950370ae40",
-    "a5be2dae9b11",
-    "ab6b1570c3b3"
+    "0dd82da10b99",
+    "ccbfe18e9b0a",
+    "791c132c63da"
    ],
    "otras": [
-    "5fc734e2208b",
-    "804b23b6554e",
-    "d297991b3a80",
     "f6561a80700b",
-    "9efa7ca75059",
-    "3ed5c85c8d3a"
+    "871fca6be3a2",
+    "1da2c93e02be",
+    "f0bd8a433fb1",
+    "9fba4a22267c",
+    "6a7b0a40c254"
    ]
   },
   {
-   "id": "semanal-san-fernando-seguridad",
-   "titulo": "San Fernando: diferencias entre Andreotti y el ministro Alonso por la seguridad",
-   "resumen": "Tras la muerte de Ramiro, un niño baleado en el barrio San Jorge, el intendente de San Fernando, Juan Andreotti, reclamó a la Provincia mayor presencia policial. El ministro de Seguridad bonaerense, Javier Alonso, le respondió y lo acusó de hacer «comunicados para la tribuna», según Noticias Argentinas. La Nación informó el intercambio entre ambos, e Infobae y Clarín lo leyeron como parte de la interna del peronismo bonaerense.",
+   "id": "semanal-justicia-bonaerense",
+   "titulo": "Justicia bonaerense: el Tribunal Fiscal, los pliegos judiciales y la reforma judicial",
+   "resumen": "Letra P informó que Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense, y Grupo La Provincia publicó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al Frente Renovador. Según Infocielo, la UCR se sumó a La Cámpora y al Frente Renovador para presionar a la vicegobernadora Verónica Magario y, tras el cierre de la comisión, se le pidió una sesión extraordinaria el 29 de diciembre para tratar pliegos judiciales. La Plata 1 informó que Máximo Kirchner y Massa impulsan una reforma judicial que incomoda al gobernador, y TN informó una nueva pelea entre Cristina Kirchner y Kicillof por una reforma judicial en la Provincia.",
    "tono": "mixto",
    "dirigentes": [
-    "Juan Andreotti"
+    "Sergio Massa"
    ],
    "principales": [
-    "559f84bf2a98",
-    "c64cc9be41a9",
-    "943e8098c026"
+    "8826d3471d5b",
+    "64baa926ac58",
+    "a3879a70231b"
    ],
    "otras": [
-    "e0fbc18e0068",
-    "b7eb143ffbf8",
-    "afe821119096",
-    "a38f3fb6ac90",
-    "154e0059ab0d",
-    "f2a931b8e950",
-    "e0c42f7f79c0"
+    "08b3e3a1029e",
+    "48921eb21507",
+    "c12aafcecbb5"
    ]
   },
   {
-   "id": "semanal-legislatura-bonaerense",
-   "titulo": "Legislatura bonaerense: el Presupuesto 2027 es ley y las reelecciones quedan lejos",
-   "resumen": "La Legislatura bonaerense convirtió en ley el Presupuesto y la Ley Impositiva 2027, pero postergó el pedido de endeudamiento del gobernador Axel Kicillof, según Deuda Prometida y La Noticia 1; Perfil publicó la explicación del presidente de la Cámara de Diputados bonaerense, cargo que ocupa Alexis Guerrera. Nueve bloques de la Cámara de Diputados bonaerense expresaron su rechazo a las reelecciones indefinidas de los intendentes, según Infobae, y NewsDigitales informó que la posibilidad de votarlas es cada vez más lejana.",
-   "tono": "neutro",
+   "id": "semanal-moreau-diputados",
+   "titulo": "Diputados: Moreau denunció personal con armas largas en la sesión a la que asistió Milei",
+   "resumen": "El presidente Javier Milei fue a la Cámara de Diputados a presenciar la última sesión del año, según Parlamentario. En plena sesión, Cecilia Moreau denunció la presencia de personal con armas largas y se lo reclamó al presidente de la Cámara, Martín Menem, quien luego le respondió, según El Intransigente y Primera Página. La diputada Lourdes Arrieta respaldó a Moreau, según El Intransigente, mientras que ICN Diario publicó una columna crítica sobre su actuación.",
+   "tono": "mixto",
    "dirigentes": [
-    "Alexis Guerrera"
+    "Cecilia Moreau"
    ],
    "principales": [
-    "548d3b0e523d",
-    "743590a9c0a9",
-    "ee4e59fcf4f2"
+    "5f5c0f8d8c04",
+    "3fe884baaedb",
+    "9af489047c88"
    ],
    "otras": [
-    "2e8bf9f46566",
-    "681d8588a66c",
-    "8a9ea2802d69",
-    "9a8d84a698af",
-    "8c34cb792c0a",
-    "4dde831d4d97"
+    "1442f712e56c",
+    "3158e86ef7ed",
+    "43958727968b",
+    "fe6258a37985",
+    "9484988e122e",
+    "05207224cf5d"
    ]
   },
   {
-   "id": "semanal-respaldos-massa",
-   "titulo": "Berni, Bertolotto y Plaini mencionaron a Massa de cara a 2027",
-   "resumen": "Sergio Berni volvió a cuestionar al gobernador Axel Kicillof y puso a Sergio Massa en carrera para la presidencia, según La Noticia Web; El Argentino informó que respaldó a Massa. Luca Bertolotto destacó a Massa como posible candidato del peronismo y sostuvo que «el que más suma es Sergio», según Agencia El Vigía. Omar Plaini se refirió a Cristina Kirchner y a Massa como estadistas, según Página/12, y El Intransigente publicó que desde el entorno de Massa confirmaron que «tiene ganas».",
-   "tono": "positivo",
+   "id": "semanal-peronismo-nacional",
+   "titulo": "Sin PASO, el peronismo discute reglas para 2027 y busca una cumbre con Cristina Kirchner",
+   "resumen": "TN informó que el PJ apura una cumbre en la casa de Cristina Kirchner y repasó la estrategia electoral que analiza Axel Kicillof; según Diario Neuquino, el gobernador evalúa desdoblar las elecciones bonaerenses. Diario Neuquino también publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Kicillof, Cristina Kirchner y Sergio Massa. Clarín informó que, sin PASO, el peronismo se propone acordar cuatro puntos centrales, e Infobae señaló que en el PJ crece la necesidad de un acuerdo, con la disyuntiva entre una decisión de la cúpula o una interna abierta. Según TN, Massa busca instalar una fórmula que el medio presentó como sorpresiva, y El Día analizó que sin PASO podría ampliarse la oferta de candidatos a presidente.",
+   "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "d11dd755aae3",
-    "a2503147d59c",
-    "7bf22976f458"
+    "71359a344af4",
+    "14a455d136f4",
+    "0a261ada98bc"
    ],
    "otras": [
-    "de0c10a55a49",
-    "fe9014dfd161",
-    "c56de3f3f31e",
-    "816dce1eff3d",
-    "d170364978f5",
-    "934705115354",
-    "71d52595c812"
+    "34ef7a5cd962",
+    "0ae8799826a5",
+    "32712efa59ea",
+    "024f8472ddf3",
+    "5a9e5051e468",
+    "f01efd25396c",
+    "4e5ba8d6bcc6",
+    "9649ee3404e3",
+    "10433b0b60f0"
    ]
   },
   {
    "id": "semanal-encuestas",
-   "titulo": "Encuestas 2027: rechazo alto y balotajes con Kicillof y Massa",
-   "resumen": "Un relevamiento publicado por Clarín encontró que más de la mitad de los consultados afirma que nunca votaría a Sergio Massa, Javier Milei, Axel Kicillof o Patricia Bullrich. Según PalpaláInforma, Milei perdería un eventual balotaje contra Kicillof y contra Massa; Examedia informó que en esos balotajes el ganador no supera los cinco puntos de ventaja, e InfoPlatense publicó que Kicillof mide mejor que Massa. Clarín también informó sobre una encuesta que llegó al Gobierno con un pronóstico optimista para 2027.",
+   "titulo": "Encuestas de fin de año: balotajes, intención de voto e imagen",
+   "resumen": "Clarín informó que una nueva encuesta midió tres balotajes, entre ellos Javier Milei frente a Sergio Massa; según Impacto Castex, el presidente ganaría los tres escenarios. Una encuesta de Haime difundida por Diario Neuquino registró un 38,4% de intención de voto para el peronismo frente a un 34,1% del oficialismo libertario. Qué Pasa Jujuy destacó que Massa, Máximo Kirchner y Karina Milei figuran entre los dirigentes con peor imagen, y Urgente24 difundió una encuesta según la cual Patricia Bullrich obtendría mejor resultado que Milei en un balotaje frente a Axel Kicillof o Massa. Según InfoPlatense, en un eventual balotaje Kicillof le saca casi cinco puntos a Milei y mide mejor que Massa.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "4b7dd7cb8e8a",
-    "859f91bb2c53",
-    "e87b2b572269"
+    "5b4dd2e6ddb4",
+    "1394616700f3",
+    "ed4738b7fa30"
    ],
    "otras": [
+    "cc5629d80d7f",
+    "1aa413166c14",
+    "58cd7216ae11",
+    "5c32aa219146",
     "ae9efc4516f8",
-    "b4ed5fabbb1b",
-    "87588805e95a",
-    "a0986717c189",
-    "1ac1be0f167d"
+    "7b1d4c556f13",
+    "798db396584a",
+    "87647aa0f441",
+    "9be787265e94"
    ]
   },
   {
-   "id": "semanal-michel",
-   "titulo": "Guillermo Michel: trigo, Mercosur, AySA y biocombustibles",
-   "resumen": "La Nación informó un intercambio entre el canciller Pablo Quirno y el diputado Guillermo Michel por el trigo. Michel cuestionó la política exterior de Javier Milei y advirtió sobre las consecuencias del acuerdo comercial entre Brasil y Canadá para el Mercosur; además, sostuvo que el precio de la venta de AySA «no resiste ningún análisis técnico». En el debate sobre biocombustibles, cuestionó al oficialismo y advirtió sobre el futuro de las pymes entrerrianas, según Análisis Digital. Tras la sanción de la ley, cuestionó la reducción del cupo reservado a las pymes de biodiésel y difundió una nota de la Bolsa de Cereales de Entre Ríos sobre las plantas de Nogoyá y Aldea María Luisa, según Entremedios.",
+   "id": "semanal-chacabuco",
+   "titulo": "Chacabuco: Massa con productores y transportistas; Golía hizo el balance del año",
+   "resumen": "Según Hoy Rojas, Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de la rentabilidad del sector. En una entrevista con Grupo La Provincia, el intendente Darío Golía sostuvo que el año de gestión fue positivo pese al ajuste y a los pocos recursos; según Infonoroeste, contrapuso el ajuste nacional con las inversiones municipales. Golía también entregó diplomas de cursos del Instituto Provincial de Formación Laboral y, según Grupo La Provincia, cuestionó el recorte de fondos nacionales y garantizó el pago del aguinaldo.",
    "tono": "positivo",
    "dirigentes": [
-    "Guillermo Michel"
+    "Sergio Massa",
+    "Darío Golía"
    ],
    "principales": [
-    "13bb3b81a7e4",
-    "d03e07c2b46a",
-    "5143e07fc13a"
+    "41973054bd52",
+    "8055450c480e",
+    "85f256dbaef9"
+   ],
+   "otras": [
+    "729311e800b6",
+    "cde656288250",
+    "d48bc3e3225a",
+    "9c15af77adbc",
+    "fbda42df635c",
+    "949e9f30ca93"
+   ]
+  },
+  {
+   "id": "semanal-santa-fe-chubut",
+   "titulo": "Santa Fe y Chubut: la candidatura de Giuliano y el FR en Unidos por Chubut",
+   "resumen": "Diego Giuliano perfiló su candidatura a gobernador de Santa Fe, según LT10. En Chubut, el Partido Justicialista anunció el frente Unidos por Chubut, que integran el Chusoto, el Frente Renovador y Camioneros, según Diario Jornada; El Patagónico informó que el PJ conformó el frente junto a otras cinco fuerzas. Letra P repasó las alianzas que competirán en las elecciones provinciales del 21 de marzo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    "5a61fb4f7005",
+    "7ee4c9d2384a",
+    "931ca04f29dd"
+   ],
+   "otras": [
+    "31758c47fbd9",
+    "5bc4485edbf3",
+    "1c19e0447442",
+    "6e973dc7af30",
+    "f05a03adc4f9",
+    "1e19eb0fa726"
+   ]
+  },
+  {
+   "id": "semanal-iniciativas-dirigentes",
+   "titulo": "Biocombustibles, cabotaje, economía y la ley contra el negacionismo: las posiciones de los dirigentes del FR",
+   "resumen": "Guillermo Michel cuestionó la reducción del cupo para las pymes de biodiésel y, según La Nación, solicitó al Gobierno que informe sobre una iniciativa europea que dejaría afuera a un biocombustible argentino. En Entre Ríos, Michel afirmó que Concordia es una de las intendencias que puede recuperar el PJ y, según Elentrerios, sostuvo que el gobernador Rogelio Frigerio buscó una «ventajita» con la suspensión de las PASO. Diego Giuliano rechazó la desregulación del cabotaje, según El Intransigente, y Sebastián Galmarini cuestionó a Javier Milei por la caída de la economía y por la respuesta del Gobierno ante las inundaciones, según Redacción Norte y El Intransigente. La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura, según La Noticia Web, y el sitio Prisionero en Argentina cuestionó la norma. Según Diputados Bonaerenses, Juan Malpeli busca garantizar tarifas diferenciadas para los clubes de barrio.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Guillermo Michel",
+    "Diego Giuliano",
+    "Sebastián Galmarini",
+    "Malena Galmarini",
+    "Juan Malpeli"
+   ],
+   "principales": [
+    "92898fc993fb",
+    "f3b0f4769b4f",
+    "7bd88fbd2fac"
    ],
    "otras": [
     "0de58c21dd4e",
-    "724e52770de8",
-    "20e63975a95a",
-    "37f8e35fb5c2",
-    "95f27b4cde10",
-    "58b83f89b102"
+    "508834cb7e1f",
+    "6a58845d9838",
+    "22c4cc2bd596",
+    "928f60e6e419",
+    "9818c6d0150e",
+    "3286f4785289",
+    "b7f49dcf6721"
    ]
   }
  ],
  "redes": [
   {
-   "url": "https://x.com/FrenteRenovador/status/2133324045223710985",
-   "autor": "@FrenteRenovador",
-   "nota": "Reunión de Sergio Massa con el senador nacional por Río Negro Martín Soria."
-  },
-  {
-   "url": "https://x.com/ceciliamoreauok/status/2133327578794766414",
-   "autor": "@ceciliamoreauok",
-   "nota": "Cecilia Moreau, sobre la unidad del peronismo tras la suspensión de las PASO."
-  },
-  {
-   "url": "https://x.com/SebasGalmarini/status/2133686829966868700",
+   "url": "https://twitter.com/SebasGalmarini/status/2136950471814259035",
    "autor": "@SebasGalmarini",
-   "nota": "Sebastián Galmarini, sobre la reforma electoral: las PASO fueron suspendidas, no eliminadas."
+   "nota": "Sebastián Galmarini, sobre la respuesta del Gobierno ante las inundaciones (citado por El Intransigente)."
   },
   {
-   "url": "https://x.com/DiegoGiuliano/status/2133188844518347128",
+   "url": "https://twitter.com/Letra_P/status/2136069392228045015",
+   "autor": "@Letra_P",
+   "nota": "Letra P, sobre el plan de Sergio Massa para 2027."
+  },
+  {
+   "url": "https://twitter.com/MenemMartin/status/2135598150496711035",
+   "autor": "@MenemMartin",
+   "nota": "Martín Menem respondió a la denuncia de Cecilia Moreau."
+  },
+  {
+   "url": "https://twitter.com/DiegoGiuliano/status/2135497623960224127",
    "autor": "@DiegoGiuliano",
-   "nota": "Diego Giuliano cuestionó a Maximiliano Pullaro por defender las PASO en Santa Fe y acompañar su suspensión a nivel nacional."
+   "nota": "Diego Giuliano, sobre la visita de Milei a Diputados."
   },
   {
-   "url": "https://x.com/marinadorotea/status/2133409927448195107",
-   "autor": "@marinadorotea",
-   "nota": "Marina Salzmann, sobre la suspensión de las PASO y la organización del peronismo."
+   "url": "https://twitter.com/ceciliamoreauok/status/2135495350135951741",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau, sobre la sesión en Diputados."
   },
   {
-   "url": "https://x.com/MichelGuilleOK/status/2132575655263084806",
-   "autor": "@MichelGuilleOK",
-   "nota": "Guillermo Michel respondió al canciller sobre el Mercosur y el trigo."
+   "url": "https://twitter.com/DiegoGiuliano/status/2135474004429525043",
+   "autor": "@DiegoGiuliano",
+   "nota": "Diego Giuliano, contra la desregulación del cabotaje."
   },
   {
-   "url": "https://twitter.com/GoliaDarioR/status/2132524965253550422",
-   "autor": "@GoliaDarioR",
-   "nota": "Darío Golía respondió a Marcos Galperin por la reunión de Massa con productores en Chacabuco."
+   "url": "https://twitter.com/SabriSelva/status/2135153523994005986",
+   "autor": "@SabriSelva",
+   "nota": "Sabrina Selva, sobre la sesión de Diputados."
   },
   {
-   "url": "https://twitter.com/AlexisGuerrera/status/2133782412450505054",
-   "autor": "@AlexisGuerrera",
-   "nota": "Alexis Guerrera, tras la aprobación del Presupuesto bonaerense; citado por Letra P."
+   "url": "https://twitter.com/ceciliamoreauok/status/2135144678886445343",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau, sobre la sesión de Diputados."
   }
  ],
  "entrevistas": [
   {
-   "video_id": "eIDYgTH8z74"
+   "video_id": "ZLMDLJjaHKU"
   },
   {
-   "video_id": "3xKtMnWhecc"
+   "video_id": "yKJ93ePnIzo"
   },
   {
-   "video_id": "22WMbOuKKok"
+   "video_id": "S-KnLw2fGX0"
   },
   {
-   "video_id": "U_lfMBx6sgI"
+   "video_id": "0N08K2ootsA"
   },
   {
-   "video_id": "5AKpnbYSe1I"
-  },
-  {
-   "video_id": "UP4EufSWfKg"
-  },
-  {
-   "video_id": "jS7Z1sYrgBU"
+   "video_id": "fXsiMyJ8Or8"
   }
  ]
 }
