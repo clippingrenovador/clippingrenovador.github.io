@@ -1,11 +1,11 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
     {
-      "texto": "Según InfoPlatense, sin acuerdo entre el gobernador Axel Kicillof y Máximo Kirchner, la reelección de los intendentes bonaerenses queda para febrero.",
+      "texto": "Según InfoPlatense, sin acuerdo entre el gobernador Axel Kicillof y Máximo Kirchner, la reelección de los intendentes bonaerenses queda para febrero. Border Periodismo informó que el peronismo busca cambiar la ley para habilitar a 80 intendentes que hoy no pueden reelegir en 2027.",
       "fuentes": [
         "e24e92aaff19",
-        "fa9ead7ce01a"
+        "ffea18eb4669"
       ]
     },
     {
@@ -16,10 +16,10 @@
       ]
     },
     {
-      "texto": "Distintos medios analizaron el escenario electoral de 2027 sin PASO. El Día y EntreMedios informaron que los especialistas prevén una oferta más amplia de candidatos y voto útil desde la primera vuelta.",
+      "texto": "InfoPlatense y El Cronista publicaron el mapa de los precandidatos a gobernador del peronismo bonaerense y el sector al que responde cada uno.",
       "fuentes": [
-        "024f8472ddf3",
-        "5a9e5051e468"
+        "e9aa64c21bba",
+        "f030d6e024ba"
       ]
     },
     {
@@ -34,15 +34,18 @@
     {
       "id": "sucesion-kicillof-paso-reeleccion",
       "titulo": "Provincia de Buenos Aires: la reelección de intendentes queda para febrero",
-      "resumen": "La Política Online informó que Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes; según InfoPlatense, al no haber acuerdo, el tema queda para febrero. La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y El Cronista publicó el mapa de los candidatos a gobernador del peronismo y a qué sector pertenece cada uno.",
+      "resumen": "La Política Online informó que Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes; según InfoPlatense, al no haber acuerdo, el tema queda para febrero. Border Periodismo señaló que el peronismo quiere cambiar la ley para habilitar a 80 intendentes que no pueden reelegir, y MDZ vinculó el freno a las re-reelecciones con el fallo de la Corte contra Gildo Insfrán. InfoPlatense y El Cronista publicaron a qué sector responde cada uno de los precandidatos a gobernador del peronismo.",
       "tono": "neutro",
       "dirigentes": [],
       "principales": [
         "e24e92aaff19",
-        "fa9ead7ce01a",
-        "f030d6e024ba"
+        "ffea18eb4669",
+        "e9aa64c21bba"
       ],
       "otras": [
+        "fa9ead7ce01a",
+        "b2873334fdc7",
+        "f030d6e024ba",
         "ec989594643b",
         "f1d094875446",
         "585b26280517",
@@ -62,6 +65,7 @@
         "fc25a6c5348f"
       ],
       "otras": [
+        "f2624f175a12",
         "928dd5123d75",
         "b65bc59e28c7"
       ]
@@ -77,13 +81,14 @@
         "5a9e5051e468"
       ],
       "otras": [
-        "74366cf9a364"
+        "74366cf9a364",
+        "1663a715e49d"
       ]
     },
     {
       "id": "encuestas-fin-de-ano",
       "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
-      "resumen": "Diario Neuquino difundió una encuesta de Haime que registra un 38,4% de intención de voto para el peronismo y un 34,1% para el oficialismo libertario; El Norte la tituló como un liderazgo peronista con desgaste de Milei. Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable, y Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen en otra medición nacional.",
+      "resumen": "Diario Neuquino difundió una encuesta de Haime que registra un 38,4% de intención de voto para el peronismo y un 34,1% para el oficialismo libertario; El Norte la tituló como un liderazgo peronista con desgaste de Milei. Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable, y Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen en otra medición nacional. La Nueva Provincia publicó que, según una encuesta, el peronismo busca avanzar a partir del descontento con el Gobierno, y Aries informó que otra medición lo ubica por encima de Milei.",
       "tono": "mixto",
       "dirigentes": [
         "Sergio Massa"
@@ -94,6 +99,8 @@
         "ed4738b7fa30"
       ],
       "otras": [
+        "ffabbec87744",
+        "6455b40a7d7c",
         "0c5e00c96062",
         "062d4744c074",
         "4fc4d448468a",
@@ -104,38 +111,8 @@
         "1d46bf9748ff",
         "20a9a926a960"
       ]
-    },
-    {
-      "id": "entrevista-milei-silencio-peronismo",
-      "titulo": "Entrevista de Milei con Rosemblat: silencio de los referentes del peronismo",
-      "resumen": "La Nación informó que los referentes del peronismo guardaron silencio sobre la entrevista de Javier Milei con Rosemblat, mientras en la oposición destacaron lo que el Presidente dijo sobre $LIBRA. Según InfoPlatense, Axel Kicillof, Cristina Kirchner y Sergio Massa no hablaron de la entrevista; TN publicó detalles de los 15 minutos a solas entre Milei y Rosemblat.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "c2ad96056b06",
-        "61f0887dcbb4"
-      ],
-      "otras": [
-        "b93a70003096",
-        "194eb2693a8f"
-      ]
     }
   ],
-  "redes": [
-    {
-      "tuit_id": "2135838755072151788",
-      "nota": "Citado en una nota sobre la actuación de Cecilia Moreau en Diputados."
-    },
-    {
-      "tuit_id": "2136183244416786559",
-      "nota": "Citado por El Intransigente: Guillermo Moreno pidió dejar de lado las discusiones estériles."
-    },
-    {
-      "tuit_id": "2131502876925055267",
-      "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa."
-    }
-  ],
+  "redes": [],
   "entrevistas": []
 }

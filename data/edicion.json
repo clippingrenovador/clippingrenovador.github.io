@@ -1,18 +1,18 @@
 {
- "id": "2026-12-26-14",
- "generado": "2026-12-26T14:09-03:00",
- "hora": "14",
+ "id": "2026-12-26-22",
+ "generado": "2026-12-26T21:33-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según InfoPlatense, sin acuerdo entre el gobernador Axel Kicillof y Máximo Kirchner, la reelección de los intendentes bonaerenses queda para febrero.",
+   "texto": "Según InfoPlatense, sin acuerdo entre el gobernador Axel Kicillof y Máximo Kirchner, la reelección de los intendentes bonaerenses queda para febrero. Border Periodismo informó que el peronismo busca cambiar la ley para habilitar a 80 intendentes que hoy no pueden reelegir en 2027.",
    "fuentes": [
     {
      "medio": "InfoPlatense",
      "url": "https://www.infoplatense.com.ar/reeleccion-intendentes-febrero-kicillof-maximo-corte/"
     },
     {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/"
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/actualidad/el-peronismo-quiere-cambiar-la-ley-para-salvar-a-80-intendentes-bonaerenses-que-no-pueden-reelegir-en-2027/"
     }
    ]
   },
@@ -30,15 +30,15 @@
    ]
   },
   {
-   "texto": "Distintos medios analizaron el escenario electoral de 2027 sin PASO. El Día y EntreMedios informaron que los especialistas prevén una oferta más amplia de candidatos y voto útil desde la primera vuelta.",
+   "texto": "InfoPlatense y El Cronista publicaron el mapa de los precandidatos a gobernador del peronismo bonaerense y el sector al que responde cada uno.",
    "fuentes": [
     {
-     "medio": "Diario El Día de La Plata",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUk5qOVFPdmMwM1RzNG96SUh4cGtXREl1NjBjalo1X0dLYnM4VVhCVVBxY2NfX2JxdWJZamVXUzZQMnJXdHJCSE84NGpmelRlbkJSd284LVJMeE5WdXVzNlVrWDRrRmtpOGNJbl9TeXEtdl8zVDdEanh3ZGJTX2FKMy13eV9oRk4xNzVocFJabEdpc0FTYmN6Z1ZhYS1yZHQxOHNVZE1QOXQzYTE3czdFWUVJaWZFVzcxVVQ1Z28zVkJwT2Q4TVRfSzdXWXExcWRIVkNxYmlodTd3T2ZZdVhIanN5UWZLazQ0NEJVd1YwR1NiU05MUlE?oc=5"
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/a-que-sector-responde-cada-uno-de-los-18-precandidatos-a-gobernador-del-peronismo-bonaerense/"
     },
     {
-     "medio": "EntreMedios",
-     "url": "https://entremediosweb.com/sin-paso-en-2027-especialistas-preven-mas-candidatos-y-advierten-que-habra-voto-util-desde-la-primera-vuelta/"
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/arranco-la-pelea-en-el-peronismo-por-pba-todos-los-candidatos-para-suceder-a-kicillof-y-a-quien-responden/"
     }
    ]
   },
@@ -56,7 +56,7 @@
   {
    "id": "sucesion-kicillof-paso-reeleccion",
    "titulo": "Provincia de Buenos Aires: la reelección de intendentes queda para febrero",
-   "resumen": "La Política Online informó que Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes; según InfoPlatense, al no haber acuerdo, el tema queda para febrero. La Nación publicó quiénes son los 80 intendentes bonaerenses que hoy no pueden ir por otro mandato, y El Cronista publicó el mapa de los candidatos a gobernador del peronismo y a qué sector pertenece cada uno.",
+   "resumen": "La Política Online informó que Axel Kicillof se reunió con Máximo Kirchner y abrió una negociación por la reelección de los intendentes; según InfoPlatense, al no haber acuerdo, el tema queda para febrero. Border Periodismo señaló que el peronismo quiere cambiar la ley para habilitar a 80 intendentes que no pueden reelegir, y MDZ vinculó el freno a las re-reelecciones con el fallo de la Corte contra Gildo Insfrán. InfoPlatense y El Cronista publicaron a qué sector responde cada uno de los precandidatos a gobernador del peronismo.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
@@ -68,21 +68,36 @@
      "dominio": "infoplatense.com.ar"
     },
     {
-     "medio": "La Política Online",
-     "titulo": "Kicillof se reunió con Máximo y abrió una negociación por la reelección de los intendentes",
-     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
-     "fecha": "2026-12-25T20:02-03:00",
-     "dominio": "lapoliticaonline.com"
+     "medio": "Border Periodismo",
+     "titulo": "El peronismo quiere cambiar la ley para salvar a 80 intendentes bonaerenses que no pueden reelegir en 2027",
+     "url": "https://borderperiodismo.com/actualidad/el-peronismo-quiere-cambiar-la-ley-para-salvar-a-80-intendentes-bonaerenses-que-no-pueden-reelegir-en-2027/",
+     "fecha": "2026-12-26T17:09-03:00",
+     "dominio": "borderperiodismo.com"
     },
     {
-     "medio": "El Cronista",
-     "titulo": "El mapa de los candidatos a gobernador del peronismo: uno por uno y a qué tribu pertenecen",
-     "url": "https://www.cronista.com/economia-politica/arranco-la-pelea-en-el-peronismo-por-pba-todos-los-candidatos-para-suceder-a-kicillof-y-a-quien-responden/",
-     "fecha": "2026-12-26T11:18-03:00",
-     "dominio": "cronista.com"
+     "medio": "InfoPlatense",
+     "titulo": "A qué sector responde cada uno de los 18 precandidatos a gobernador del peronismo bonaerense",
+     "url": "https://www.infoplatense.com.ar/a-que-sector-responde-cada-uno-de-los-18-precandidatos-a-gobernador-del-peronismo-bonaerense/",
+     "fecha": "2026-12-26T17:48-03:00",
+     "dominio": "infoplatense.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://www.mdzol.com/politica/2026/12/26/re-reelecciones-freezadas-kicillof-prometio-sin-votos-y-el-fallo-contra-insfran-pone-en-crisis-a-los-barones-2004772.html",
+     "dominio": "mdzol.com"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/arranco-la-pelea-en-el-peronismo-por-pba-todos-los-candidatos-para-suceder-a-kicillof-y-a-quien-responden/",
+     "dominio": "cronista.com"
+    },
     {
      "medio": "La Nación",
      "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
@@ -109,9 +124,9 @@
      "dominio": "esposta.com.ar"
     }
    ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-26T14:09-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 11,
+   "vigente_desde": "2026-12-26T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-24T06:10-03:00"
   },
   {
@@ -145,6 +160,11 @@
    ],
    "otras": [
     {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/pj-cumbre-cristina-kirchner-kicillof-elecciones-2027/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
      "medio": "Punto Capital Noticias",
      "url": "https://www.puntocapitalnoticias.com/el-peronismo-busca-reunirse-con-cristina-kirchner-mientras-kicillof-define-la-estrategia-electoral-para-2027/",
      "dominio": "puntocapitalnoticias.com"
@@ -155,9 +175,9 @@
      "dominio": "holasalta.com"
     }
    ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-26T14:09-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-26T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-26T14:09-03:00"
   },
   {
@@ -187,17 +207,22 @@
      "medio": "www.examedia.com.ar",
      "url": "https://www.examedia.com.ar/portada/post/88499081",
      "dominio": "examedia.com.ar"
+    },
+    {
+     "medio": "El Miércoles Digital",
+     "url": "https://www.elmiercolesdigital.com.ar/elecciones-nacionales-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion/",
+     "dominio": "elmiercolesdigital.com.ar"
     }
    ],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-26T14:09-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-26T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-26T14:09-03:00"
   },
   {
    "id": "encuestas-fin-de-ano",
    "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
-   "resumen": "Diario Neuquino difundió una encuesta de Haime que registra un 38,4% de intención de voto para el peronismo y un 34,1% para el oficialismo libertario; El Norte la tituló como un liderazgo peronista con desgaste de Milei. Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable, y Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen en otra medición nacional.",
+   "resumen": "Diario Neuquino difundió una encuesta de Haime que registra un 38,4% de intención de voto para el peronismo y un 34,1% para el oficialismo libertario; El Norte la tituló como un liderazgo peronista con desgaste de Milei. Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable, y Qué Pasa Jujuy destacó que Sergio Massa, Máximo Kirchner y Karina Milei figuran entre los de peor imagen en otra medición nacional. La Nueva Provincia publicó que, según una encuesta, el peronismo busca avanzar a partir del descontento con el Gobierno, y Aries informó que otra medición lo ubica por encima de Milei.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -226,6 +251,16 @@
     }
    ],
    "otras": [
+    {
+     "medio": "La Nueva Provincia",
+     "url": "https://www.lanueva.com/nota/2026-12-26-17-0-0-encuesta-el-peronismo-busca-avanzar-a-partir-del-descontento-con-el-gobierno",
+     "dominio": "lanueva.com"
+    },
+    {
+     "medio": "Aries On Line",
+     "url": "https://ariesonline.com.ar/contenido/220115/una-encuesta-ubica-al-peronismo-por-encima-de-milei-de-cara-a-2027",
+     "dominio": "ariesonline.com.ar"
+    },
     {
      "medio": "Diario El Norte - San Nicolás",
      "url": "https://diarioelnorte.com.ar/encuesta-el-peronismo-lidera-y-crece-el-desgaste-de-milei/",
@@ -272,9 +307,9 @@
      "dominio": "diarioneuquino.com.ar"
     }
    ],
-   "cantidad_notas": 12,
-   "vigente_desde": "2026-12-26T14:09-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 14,
+   "vigente_desde": "2026-12-26T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-25T06:15-03:00"
   },
   {
@@ -533,57 +568,6 @@
    "vigente_desde": "2026-12-26T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-24T21:39-03:00"
-  },
-  {
-   "id": "ranking-diputados-bonaerenses",
-   "titulo": "Ranking de actividad de los diputados bonaerenses en 2026",
-   "resumen": "Cronos Noticias publicó un ranking de los diputados bonaerenses más activos de 2026 y de quienes casi no presentaron proyectos. DataTrenque informó que el diputado Valentín Miranda, de Trenque Lauquen, quedó entre los diez que más trabajaron, con 57 proyectos presentados.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Cronos noticias",
-     "titulo": "Ranking 2026: qué diputados bonaerenses fueron los más activos y quiénes casi no presentaron proyectos",
-     "url": "https://infocronos.com.ar/nota/59549/ranking-2026-que-diputados-bonaerenses-fueron-los-mas-activos-y-quienes-casi-no-presentaron-proyectos/",
-     "fecha": "2026-12-25T10:00-03:00",
-     "dominio": "infocronos.com.ar"
-    },
-    {
-     "medio": "DataTrenque",
-     "titulo": "EL TRENQUELAUQUENSE VALENTÍN MIRANDA QUEDÓ EN EL TOP TEN DE LOS DIPUTADOS QUE MÁS TRABAJARON EN 2026: PRESENTÓ 57 PROYECTOS",
-     "url": "https://datatrenque.com.ar/el-trenquelauquense-valentin-miranda-quedo-en-el-top-ten-de-los-diputados-que-mas-trabajaron-en-2026-presento-57-proyectos/",
-     "fecha": "2026-12-25T18:13-03:00",
-     "dominio": "datatrenque.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
-  },
-  {
-   "id": "narcotest-proyecto-peronismo",
-   "titulo": "Proyecto de narcotest para funcionarios, jueces y diputados",
-   "resumen": "NewsDigitales informó sobre un proyecto del peronismo que propone realizar narcotest al presidente, a jueces y a diputados, en una nota que menciona a Cecilia Moreau.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "NewsDigitales",
-     "titulo": "¿Narcotest para Milei, jueces y diputados? El polémico proyecto del peronismo",
-     "url": "https://www.newsdigitales.com/politica/353387-narcotest-para-milei-jueces-y-diputados-el-polemico-proyecto-del-peronismo/",
-     "fecha": "2026-12-25T13:00-03:00",
-     "dominio": "newsdigitales.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
   }
  ],
  "redes": [
@@ -604,65 +588,18 @@
    "sumado": "2026-12-26T14:09-03:00"
   },
   {
-   "url": "https://twitter.com/Letra_P/status/2134348068569190701",
-   "autor": "@Letra_P",
-   "nota": "Citado por Letra P en la nota sobre la encuesta acerca de la unidad del peronismo.",
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
-  },
-  {
-   "url": "https://twitter.com/MyFconsultora/status/2133591106206028108",
-   "autor": "@MyFconsultora",
-   "nota": "Publicación de la consultora citada por Letra P en la nota sobre la unidad del peronismo.",
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
-  },
-  {
    "url": "https://twitter.com/aStreamFighter/status/2131502876925055267",
    "autor": "@aStreamFighter",
    "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa.",
    "vigente_desde": "2026-12-26T14:09-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-26T14:09-03:00"
-  },
-  {
-   "url": "https://twitter.com/aStreamFighter/status/2131499208821874835",
-   "autor": "@aStreamFighter",
-   "nota": "Cuenta del videojuego que enfrenta a dirigentes, entre ellos Sergio Massa.",
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
   }
  ],
- "entrevistas": [
-  {
-   "youtube": "FzqCUS35ayY",
-   "titulo": "\"ENCUENTRO PARALELISMOS ENTRE MASSA Y BULLRICH\" | Marcelo Cavarozzi en Modo Fontevecchia ⚖️",
-   "canal": "Perfil",
-   "fecha_txt": "hace 51 min",
-   "duracion": "30:13",
-   "url": "https://www.youtube.com/watch?v=FzqCUS35ayY",
-   "vigente_desde": "2026-12-25T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-25T21:33-03:00"
-  },
-  {
-   "youtube": "jS7Z1sYrgBU",
-   "titulo": "Secretario de Asuntos Municipales y Enlace, Hugo Moro. Visita de Sergio Massa a Chacabuco",
-   "canal": "Lider Chacabuco",
-   "fecha_txt": "",
-   "duracion": "27:23",
-   "url": "https://www.youtube.com/watch?v=jS7Z1sYrgBU",
-   "vigente_desde": "2026-12-25T14:14-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-25T14:14-03:00"
-  }
- ],
+ "entrevistas": [],
  "metricas": {
-  "notas_analizadas": 30,
-  "medios": 27,
-  "temas": 11
+  "notas_analizadas": 28,
+  "medios": 23,
+  "temas": 9
  }
 }
