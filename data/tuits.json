@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-26T18:00-03:00",
- "total": 117,
+ "generado": "2026-12-26T21:58-03:00",
+ "total": 113,
  "tuits": [
+  {
+   "id": "2136950471814259035",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-12-26T21:58-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2136950471814259035",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cuestionó a Javier Milei por la respuesta ante las inundaciones",
+     "nota_id": "9818c6d0150e"
+    }
+   ]
+  },
   {
    "id": "2134348068569190701",
    "usuario": "Letra_P",
@@ -1940,86 +1953,6 @@
      "medio": "Noticias Urbanas",
      "titulo": "La guerra de Milei contra la prensa suma un nuevo capítulo con IA",
      "nota_id": "fcf2b7eb0ec0"
-    }
-   ]
-  },
-  {
-   "id": "2133300296700850440",
-   "usuario": "KarinaMileiOk",
-   "visto": "2026-12-16T19:54-03:00",
-   "url": "https://twitter.com/KarinaMileiOk/status/2133300296700850440",
-   "citado_en": [
-    {
-     "medio": "El Universal",
-     "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
-     "nota_id": "ba792ba96001"
-    },
-    {
-     "medio": "El Universal",
-     "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
-     "nota_id": "ba792ba96001"
-    },
-    {
-     "medio": "El Universal",
-     "titulo": "Argentina suspende elecciones primarias de 2027; Javier Milei busca reelección directa",
-     "nota_id": "ba792ba96001"
-    },
-    {
-     "medio": "El Mundo CR",
-     "titulo": "Argentina cambia las reglas electorales para las presidenciales de 2027",
-     "nota_id": "5045a8d218c6"
-    }
-   ]
-  },
-  {
-   "id": "2133259325317824960",
-   "usuario": "porquetendencia",
-   "visto": "2026-12-16T19:54-03:00",
-   "url": "https://twitter.com/porquetendencia/status/2133259325317824960",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Cecilia Moreau apuntó contra La Libertad Avanza por las denuncias de corrupción en el PAMI: \"Levanten la cabeza y expliquenlo\"",
-     "nota_id": "bf8eee4615e1"
-    }
-   ]
-  },
-  {
-   "id": "2132951551056765150",
-   "usuario": "Letra_P",
-   "visto": "2026-12-16T19:54-03:00",
-   "url": "https://twitter.com/Letra_P/status/2132951551056765150",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sin PASO, el acuerdo del PJ de Chubut dibuja un camino de unidad para la interna grande del peronismo",
-     "nota_id": "9cff5c675272"
-    }
-   ]
-  },
-  {
-   "id": "2131124292117266860",
-   "usuario": "Letra_P",
-   "visto": "2026-12-16T19:54-03:00",
-   "url": "https://twitter.com/Letra_P/status/2131124292117266860",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Sin PASO, el acuerdo del PJ de Chubut dibuja un camino de unidad para la interna grande del peronismo",
-     "nota_id": "9cff5c675272"
-    }
-   ]
-  },
-  {
-   "id": "2132829589931983106",
-   "usuario": "Letra_P",
-   "visto": "2026-12-16T18:58-03:00",
-   "url": "https://twitter.com/Letra_P/status/2132829589931983106",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Santa Cruz: La Libertad Avanza bloqueó una comisión investigadora sobre las denuncias de Jairo Guzmán",
-     "nota_id": "6b2ade8a40ec"
     }
    ]
   }
