@@ -1,9 +1,528 @@
 {
- "generado": "2026-12-28T05:24-03:00",
- "total": 594,
- "nuevas_ultima_corrida": 10,
+ "generado": "2026-12-28T16:19-03:00",
+ "total": 578,
+ "nuevas_ultima_corrida": 47,
  "errores": [],
  "notas": [
+  {
+   "id": "cd7af27b45a1",
+   "titulo": "Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei",
+   "medio": "Infocielo",
+   "medio_url": "https://www.infocielo.com",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmI1OGotNzVINTFLX1VjWXR4VG83bWRpekZwNzVuZm84QWtuTElLOTZLTEExQWlzVXVQOFh5RnA5RjVKakI2NU4zVGYyd0pNd0N6UWp0cE5vTF9GVHo4NkU4WlN5WmRLdDdqZ3p1dGRJZFFVTmdFYU5DeG5ZbEVmOGFrWUlBSHMtRl9Qa2NJVE05OVV0U1FjaTFrN2VmWXNKTEFLTFRTRnJYeXA5T0ZEYXhSak1NOFIwVXFzVzZxU2NocUlUalJlSkRPU3Jpdw?oc=5",
+   "fecha": "2026-12-28T15:41-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.infocielo.com/politica-y-economia/una-encuesta-muestra-que-el-peronismo-ya-le-ganaria-un-eventual-balotaje-a-javier-milei",
+   "revisada": true
+  },
+  {
+   "id": "7e45d7aa66a1",
+   "titulo": "Nuevos operativos de seguridad y saturación en San Fernando: cómo se llevaron a cabo y qué detenciones hubo",
+   "medio": "Zonales",
+   "medio_url": "https://zonales.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ281Uks5enc4SjJBbmFXVlg5U1VxbU12eEh4cDZudTFHUkJKQXJGck9Jclp5M0tJMmdfQ1ZabkR4LWM4dV9nOHB0M3FwLTFhUjFJLVh1eVJRYmE4N1ZMZGFUZ1d5cmFURV8xUC12Q2RCdGpkNkdqZ1ZSUGxnZU1Ob014SVhYTzMzNlVRMQ?oc=5",
+   "fecha": "2026-12-28T15:35-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://zonales.com/nuevos-operativos-seguridad-saturacion-san-fernando-detenciones/",
+   "revisada": true
+  },
+  {
+   "id": "e3e4568ec8c0",
+   "titulo": "Encuesta UBA: cómo llegan los argentinos a la presidencial 2027",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXpJTlg0R2FVSnVZSHVZaFZIQmp0S2xEZlQ0SHU0TlEyU3pLTXZxdG1wTHpmLTFHVUhUUTBiUVhyU1htQjlEVlpNMExfbDJjdlV3YXlGaWpUREg3U01qZi1IdmxRSGl3MnZsZ1lvWkpuYlRGVXcyT0ZoX2Fsdk9BNk9NY0EwWVBWZVdKZTZaZGhJX0o3d2QzSFRldGxpdGZMaDdrdFhpd2p4Zw?oc=5",
+   "fecha": "2026-12-28T15:30-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://impactocastex.com.ar/politica/23766/encuesta-uba-como-llegan-los-argentinos-a-la-presidencial-2027",
+   "revisada": true
+  },
+  {
+   "id": "ee7f6a2f9fe2",
+   "titulo": "“Reunión cerrada y temario privado”: Reina el hermetismo tras el encuentro entre Axel Kicillof y Máximo Kirchner",
+   "medio": "mdphoy.com",
+   "medio_url": "https://www.mdphoy.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWhlRFBnUkFrX2cwSmIyeFRMU3B1c3IzZ21aLVI5TGltcHlRZ19qNldnT0lpV3kzalBUZGs2TS0xTUFFakIySGQ5OHg3S0pYNW8zdm9PeU92aU1IUFZPbW9vdDJXVVZzLVRNMFNDZXJHZTBKQ2t2V1h1eGJvYjdDWHZCMVNsMEpDMmhEb0xYVk9GVi1tb3FYazRERmxOcXluWTl3RC1hbUFrdVhjODhJU2JUcGdIbGpUdFpZcXFyazc5NjNyMU80eDg5YWpNMTFuNENlQXBzVQ?oc=5",
+   "fecha": "2026-12-28T14:56-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.mdphoy.com/reunion-cerrada-y-temario-privado-reina-el-hermetismo-tras-el-encuentro-entre-axel-kicillof-y-maximo-kirchner-405804/",
+   "revisada": true
+  },
+  {
+   "id": "b7c8af1616d5",
+   "titulo": "Reelecciones indefinidas: Axel Kicillof busca los votos para salvar a sus intendentes, los más golpeados",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWcwYnAtTEZBRkJacE12d0U1MllGaTJOQ0lIcUlYN0Z5VzhjUy1JU1h1N2o1UWpfTlN3cWwwNmVlbUVXdmFWUXVpNjBNUFBITHVWaFlDLWhBMENfWFozVGFLWVdSUVVmMW1fN2ZXXzc2WWxuTjZQWDZyYzlxNFFrUlZXMTdxTjVoQ2QtSzhhT0dVZGo0S2ZjWjY5VTQteldGYndjaDg4U0c5VDdEcW8xaGZmZm1TdTRrTElpMzhMQTR6LUg3VVdaSHYwN0x6b2FscllXZGNn0gHbAUFVX3lxTE1OZjRjVEYyOE1WVTRWMXM1N0U0amU5bFlCdXFlTG0zWVpsWFEwYzhOTjJxOGZZd09IbmVId3hYUUM1N09aa25raGNkMVJMZTd3b2FjX1JxUTY5eEVpRlJCRDFjNEY4ZTluM0IyRF83ZFZTUHR1NnhVamJsbklpbW1OT0RkTUlHQ3ROc1ZIMWV0cTgzYWhvNjNFNzdrYXpiemVwRlFvUnhSRWVOazVhYnowOVJzUmoxS3dsSVBHNnRmYW5sd1lHLTk2WERzS184SHh6eGpxU3JhOU0wWQ?oc=5",
+   "fecha": "2026-12-28T14:51-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/reelecciones-indefinidas-axel-kicillof-busca-los-votos-salvar-sus-intendentes-los-mas-golpeados-n5429216",
+   "revisada": true
+  },
+  {
+   "id": "d469a1aab9fc",
+   "titulo": "Pablo Garate, en el centro de los cuestionamientos por el déficit, las deudas y los conflictos en Tres Arroyos",
+   "medio": "NOVA Bonaerense",
+   "medio_url": "https://www.novabonaerense.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3VFYm80bnV1ZDRZVVVhSllGNm5FcDRQdndkLTM0X0ZhSncwUVdEY1lBTEJlNkFMRGVPRTBfZTU3eVpXZk1OZWFxUXJjeFVIUW8wendEMkJyRDNSekZNMV9EdU1HMkw5ZlJZRkViS3hIMTJLRWZQeTZtSWo2TXRaNWEtdw?oc=5",
+   "fecha": "2026-12-28T14:22-03:00",
+   "busquedas": [
+    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://www.novabonaerense.com/nota.asp?n=2026_12_28&id=93047&id_tiponota=120",
+   "revisada": true
+  },
+  {
+   "id": "d3aa2870b56b",
+   "titulo": "Kicillof y Máximo traban la reelección: 80 intendentes ensayan un plan de supervivencia",
+   "medio": "Primera Página",
+   "medio_url": "https://primerapagina.info",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaWZHQWl6QmQwdHN3c2o0NFUyT2xvMDJVZS13d1dhdS1IbjYzd2toREdUTWNKb3doTzl5SU9VWU5ISjNzOWljYmFuTUZOV252cERiWWJ2S3p4YmpuSk91bGp4TzcwLWpmdkFfbHUzU0d6ZnUzbzVqQXE0cTB5cExjeWMzb2xxNnBIVWtaTk84S2E4QV84UElqdGY1eUVvb2xCQVF1Vk9IcHJYLWFCNG16X01nN1VBbXphWThIVWRRWk9wR2hiU2ctdC03eW5KTXRoRWRsdWpjd1J3LW9mVHRTTmNKTdIB8gFBVV95cUxOWWt6ZTI1NWJ3N3JUM0ZEbGVOOWxIYWxCWUZTaVoxYUl2TjQxT2JNdFdXcnEwUjdINnYwRFpXckZzUTNhVlVQQl9oUmppTE9jX2FFVU9vM0VsTmczdE10eGlnOVJMY1VRUjUxVEpZalhwd0xkeWFGRTYzdjhxWnJjdzZqbElUWXVNb0RKdzV3dUVTa0tlR3JJTVIzWDdyeUZPeEFtVkJ5UldoaVFUYjVZSGEyR0tCNXItcmNUX0xnekZkaUxSMG5RODF6MFVhaHg0MDg4ZUUtWmtWU2JHLWI1T1d4QzJpS3JRMjRwdEJaMmhCZw?oc=5",
+   "fecha": "2026-12-28T13:52-03:00",
+   "busquedas": [
+    "massismo"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://primerapagina.info/politica/kicillof-y-maximo-traban-la-reeleccion--80-intendentes-ensayan-un-plan-de-supervivencia_a6b2fd8d381a76202174144e3",
+   "revisada": true
+  },
+  {
+   "id": "3fd4062de816",
+   "titulo": "¡Chorros impunes!",
+   "medio": "OPI Santa Cruz",
+   "medio_url": "https://www.opisantacruz.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jLWxDc0tMQlMxZEp1UVdHbzlRamxOVXB1THRzVzAtSjdrQlcweFpDRnhxbEVaRjlKSjIzVFM4a01jLTFLd29SYzhPVkF5SFQ4eWJuZ2FCRkl6UGF2OVB0VmtQMzhqcGFzNHdJ0gFzQVVfeXFMT1lVNDBMR1d6M3RXVFFkTWtha3AxR0gwOGh1YWZQeVc0RW1VODQyQTlKa3FJZ1Q5Y3d3akVMbzRMZUhCMlpjTGtxc3plNTdjeEk4UVpVYlNOT25udmtGV2ZaVHFsSmM4MWo3N21tU1BwRTNwVQ?oc=5",
+   "fecha": "2026-12-28T13:45-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.opisantacruz.com.ar/2026/12/28/chorros-impunes/",
+   "revisada": true
+  },
+  {
+   "id": "418ed0c59d8d",
+   "titulo": "Encuesta 2027: el peronismo unido le ganaría a Milei en un balotaje",
+   "medio": "El Argentino Diario",
+   "medio_url": "https://elargentino.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWltai02YUpkeFpab2p3cXBNcHJMTWVRMUVuQU9FUXkxcVNHb0wzdF9ndEhhMnMwSUk5RWFEMnR3R2F3VWRPbC1uNHNyVEJCUXdOeE40bmNySEdfMEdUS20wd09DMF93ZjdDYWQzdWxocU9zRmpiWHJCa0dxQ2ZaQ29PbjNRdFhnYUI2ZndneExaVDJ1VzVvRThDcTZqM25FZVdNZ2hVTFZaZDZ1LUxXM3JMNTE?oc=5",
+   "fecha": "2026-12-28T12:28-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://elargentino.com.ar/politica/28/12/2026/encuesta-2027-el-peronismo-unido-le-ganaria-a-milei-en-un-balotaje/",
+   "revisada": true
+  },
+  {
+   "id": "4b1c351f167f",
+   "titulo": "Pablo Garate, entre la obra pública y el desafío de sostener un municipio en tiempos de ajuste",
+   "medio": "Radio 10 Mar del Plata",
+   "medio_url": "https://radio10mardelplata.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeERqSzBkckhVSWg5WWVNX0RldXNtRk1yRE9RVllGWUFfcnYwUU1HU2RXMnRaU2RjakZodUhwY3haWDh0eWUzVERUVGhlRy02ZF9KN052Zk9QM1lCLTZ3bkxwSVRYelZRaldoWHJ0cGIzdEgtY0NJSS14Q0FsSHowYWtlTjdNUjcwSDlFOGROQ244NGM0bmtPTFVobFE5ZHJMdGlid05mOXZWdXFMSW0tSEtPQmxEWmZfSjh6bXNyQ1AtSWRHX3U0?oc=5",
+   "fecha": "2026-12-28T12:02-03:00",
+   "busquedas": [
+    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://radio10mardelplata.com.ar/pablo-garate-entre-la-obra-publica-y-el-desafio-de-sostener-un-municipio-en-tiempos-de-ajuste/",
+   "revisada": true
+  },
+  {
+   "id": "af939fe94a85",
+   "titulo": "La Legislatura bonaerense postergó el debate por las reelecciones indefinidas hasta febrero",
+   "medio": "Noticia Baires",
+   "medio_url": "https://noticiabaires.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMG8ycW1SNmkwWkJDcFNZdkdHeXNIXzU1VEZhVzA0T2ZWNlZZNE8xZXo4bFRHZVhaMU1IVFJsQjBrZGU2cTFKQkd1dnM5OFFoaDllcDQ5bWoyY2ZMOHRORWtCSlFTSk1velRZUEtwX0w1WFgxMDU1cVFQM3I4UzZCOFNnZlVQb3Q5NDdKdXl2MHZCVDNVQ0NxRG8yNHBKdUVKcHJSV0lVZ243NWloNjNHNU5ydEhHenEx?oc=5",
+   "fecha": "2026-12-28T11:52-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://noticiabaires.com.ar/nota/la-legislatura-bonaerense-postergo-el-debate-por-las-reelecciones-indefinidas-hasta",
+   "revisada": true
+  },
+  {
+   "id": "8b4fda4f18fe",
+   "titulo": "Giuliano y Martínez acuerdan una estrategia común en Santa Fe y apuran al resto del peronismo",
+   "medio": "La Política Online",
+   "medio_url": "https://www.lapoliticaonline.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2E1a08teUo0b3R5OXpScDAtb1FpVm8xdHFvRWJJVUVjdzE4c3dKaU9VVTFaNXB2dmtfSDYzRENaNkd4YkxKYVlkT0d6bGloU3JaYnE1bURfLWhXVkpmTF9fV2V5MDZ6QTRGYVhUUXBDUXNuSWMtSXhnYzlTMl9KQmstYnY0azhkWTFxYkdwMjg4QWQ2QnJxMVpScVhGdDczMEVldFo3YlF2TmM2Snc4TjJKWWZtZlFzbnJTZVpIRzBRRXRaamFRX19lZkpybWhja1E?oc=5",
+   "fecha": "2026-12-28T11:37-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.lapoliticaonline.com/santa-fe/giuliano-y-martinez-acuerdan-una-estrategia-comun-en-santa-fe-y-apuran-al-resto-del-peronismo/",
+   "revisada": true
+  },
+  {
+   "id": "100238c68260",
+   "titulo": "El MDF enfría la discusión por las candidaturas y estira las negociaciones",
+   "medio": "La Tecla",
+   "medio_url": "https://www.latecla.info",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcW5VV0swejVkV3YxN0M5VDhTQzJWc0RKRUZPWmxMWWJIdDhreUNFSEw3QTFXUjVTQTNHVDlFSXJGeEdscndnRjd3VHdmcXVaZ0hZakdYSm1UZUpiVHBfXy03X0VHNHdsZjNsdFpvelRURXlrc05vMVc3c1Y3dmJ4MG5UcWVfQzN0NExCWnFGYVFld1pMbkZ6di1BQVlWYS1lUlN0WmVQS2dCbzV5TjZfWXNYWktLb1BO?oc=5",
+   "fecha": "2026-12-28T10:59-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.latecla.info/172174-el-mdf-enfria-la-discusion-por-las-candidaturas-y-mantiene-abiertas-las-negociaciones",
+   "revisada": true
+  },
+  {
+   "id": "7c645bb5beb7",
+   "titulo": "El peronismo lidera en primera vuelta y Kicillof y Massa empatan técnicamente con Milei en un balotaje",
+   "medio": "La Letra Chica",
+   "medio_url": "https://laletrachica.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYXJsSDFtRnlFNjlyZG0taEZ4cXVTcTlIeVAtSHVjZTdzdjB4clctREx6TmRTVkVmMlkxZERiNWRWQTd2MThlbC1nRUpvNEU5YUNGNHNwempLUUc3OE02S2lGTlR2Z0k1MloyS3FfSHV1ZmNVN2NzNHc3Q2F0bUluOXpZSjdqUmZGeVZxVzBWYk9ZTElhQ1JmUWR4YnRMZ1VDb0lqbDdqZGsycVR6ZjZQbDdJQS1WWlQweTBZZ2ItcDdDc29BcEFtWEhXbklEQjQ1TTdsQzBRRmJNZw?oc=5",
+   "fecha": "2026-12-28T10:33-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/",
+   "revisada": true
+  },
+  {
+   "id": "1cc29f87c971",
+   "titulo": "Entre la esperanza y el agotamiento: qué esperan los argentinos de 2027",
+   "medio": "Identidad Correntina",
+   "medio_url": "https://www.identidadcorrentina.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFpoRmtoZVd6ZXhmQm1NUmxvSFl2dUZTT1h1ZzFISGtDbG1kQlU2MkxzampSTDhjNGZ4UGZfeFFISEVfbXFjX0RTMnVIZUFfb2ctWjNyS21zY0REblBxa29ReVlleFZRVXFBV2w4SGg1UXhxWkRoLThwM3Q0UzJ6VlhRXzNLRk5Uc01SR0VvSUNUQThReW5kN1RBc1BFRHZod1FnRTlxQkRmVUJ3dW5rOFhtVnZxMjRoSzRYempmcHJXUVBs?oc=5",
+   "fecha": "2026-12-28T10:33-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.identidadcorrentina.com.ar/noticia/50354_entre-la-esperanza-y-el-agotamiento-qu-esperan-los-argentinos-de-2027.htm",
+   "revisada": true
+  },
+  {
+   "id": "da45b1587a11",
+   "titulo": "Encuesta 2027: el contraste en los números entre Kicillof y Milei",
+   "medio": "Grupo La Provincia",
+   "medio_url": "https://grupolaprovincia.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzR3S21yM0V2N1h4SktKVUFSZFVfeHlkaG9CNV9IdWF3NUk2VlhjNVJFaTQzY1l6YVpsUGdYNUZmcDZmNG1TT2pqRHF3dUhWdURoVnNRSHZwUW1hNnBpMjFfa20xZUd4M1NaeHBaUV9HQW1KTUdvbDZSNTg0c0libnhZZ05zT3JzbjNCQWIwTWlvb3lTYzVUWEdn0gGSAUFVX3lxTE44UlhxME5pQ3FmZkZ0d0NmM0hZSkl0WHZzODlFelNRcEFqYjJzcUlMa09mLTZEOVkxYXpiV1lFeDR4YnphT2p5OEtSeXU3ZFl2bnJGdmJLd3dXeTktUno5Y01POU9BaFoxUC03UmEwZE92TmMzbU9rRTJzSTUtQmtERHh5ZVVJS1V1Ukttb3IzVnh3?oc=5",
+   "fecha": "2026-12-28T10:19-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://grupolaprovincia.com/contenido/604707/encuesta-elecciones-2027-kicillof-milei-santilli",
+   "revisada": true
+  },
+  {
+   "id": "9b20a483c2c7",
+   "titulo": "Sin PASO y con el reloj en contra: el peronismo busca evitar una fractura en su pelea por la candidatura presidencial",
+   "medio": "Identidad Correntina",
+   "medio_url": "https://www.identidadcorrentina.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYWY4Z3R4aTNldUlqNGxITUp5MUl1M3lack92TEYtSHFmZ0NLM0tGTlQ3R1RzZ2dMRklKVk9hYm9oTlp1eWlUVEpFbXdsQi14UjVvVDNrbVhPODd6R0xtNWhBQXVBTDNZZlA2N1U3N0tzVmZ0RVVYeUkweERWOVNUX0NjbDdLbmwxM3FWV0EycUdNZjdzQUtWdV9fXzFTcTZWa0V6elNwaEJJQldmZG1fRkpXQ2FFYVZIN3pCNDNxeThXOXlQQXVONGVFM1ZYZXdnRzJaa2dXQmVEbjZTTHNId0lDbkNqZGhDZjhKR2lBMnZydUUxbnlrYTEyLVVieTdZVTZr?oc=5",
+   "fecha": "2026-12-28T10:05-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.identidadcorrentina.com.ar/noticia/50346_sin-paso-y-con-el-reloj-en-contra-el-peronismo-busca-evitar-una-fractura-en-su-pelea-por-la-candidatura-presidencial.htm",
+   "revisada": true
+  },
+  {
+   "id": "43d06cc9d7c8",
+   "titulo": "Massa tiene la llave de Kicillof y el PRO teme quedar enterrado con Milei",
+   "medio": "Primera Página",
+   "medio_url": "https://primerapagina.info",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenJ3eHdGcV9TLUVvZzV3a2JqTGJ5MFNWc3l5Si1GaERQd3RiN3R0VHI1MlptVVRBb0tLY0lscUpQd2tmd3hmZVhjdGhRR0h0TlFmdVZPajFfRTA0dGVrU0NMaUZzMWloV01hM2N2MjI4WTdibkV0ZEttTW5mbUZtSnRFVlowR283cndaSkU5VlhLeUE0aml2cHZsbFF4OFNEY242TEZ3NW9JeG12RkZtdFVUcXJZT3UzWmFhUzRsbTAwS0RhVVExMDBHT3d2WkJX0gHfAUFVX3lxTE1UcGVEWDVKMzVhaTl6ZFpySEgxWEVJNUh1R05WWmk5SnRreVBuTVZfQ0ppZlY1SmtORWU4cjVIOUtHYjhtNTlubUxYN1cyZUlmc0hzMVZTNDlpOVRYTVZYaURHTjJoR01pZlh1OFBtV094bmZuWDYwX2lWWC1sak1XTlV1WnBFR2s5a25FLXRKYkthRWFneDBsRlhiYmQwZlVxUnVXRTd3NHREaTBHWW4zYnB4Znd0b3BILW9EZl9iakhOWVRZU2IzbF9hTmQyandwc29RWnlUTXAyM243NUk?oc=5",
+   "fecha": "2026-12-28T09:42-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://primerapagina.info/politica/massa-tiene-la-llave-de-kicillof-y-el-pro-teme-quedar-enterrado-con-milei_a6b2fc9fd81a76202173f69cc",
+   "revisada": true
+  },
+  {
+   "id": "dca09fabab13",
+   "titulo": "DIEGO GIULIANO REAFIRMÓ EL COMPROMISO DE TRABAJAR JUNTO A GERMÁN MARTÍNEZ POR EL FUTURO DE SANTA FE",
+   "medio": "FM Renacer",
+   "medio_url": "https://renacerfm.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHkyWVFPWGRjanNobnpGb2dhamVyODVjVzNjbVhReDlkb1kxczlaRnV5NmhyOFg2cTBjalpIY3FrTkRGSWlTV242amJLMHhtUWx0X0NqTmNsTVIxUDl4TWJ3ek01TWRucFVrTUV3Mkc3N3JYRnM5SFdPVlI2NHpYN1RabmRxTWF4NVZ3UG04TXgyMy1YUlhERzhBa0xBbWg4NVBuQ3BaSnRObV9vb1FaVGxqZ2t6YkVtaGc4SFh3?oc=5",
+   "fecha": "2026-12-28T09:41-03:00",
+   "busquedas": [
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://renacerfm.com.ar/contenido/24971/diego-giuliano-reafirmo-el-compromiso-de-trabajar-junto-a-german-martinez-por-el",
+   "revisada": true
+  },
+  {
+   "id": "a6678c631d79",
+   "titulo": "¿Gana o pierde Milei en 2027? las últimas encuestas de Opinaia, Zuban Córdoba y la UBA",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWNxdXVGOGZYcG1PU1kzQ3dGZGI1cy1jdmxQZGFXUy0yV1RxVVVUMWJ1R2NYeFZJZXdHZ2M4NVlkMDV5S2tJX2JaaFlBQkp1Q0tSWF83ZUo2LXZFVjdOZDMtUS00cnBuN2FYOUZqRHNtS19IU2l3VWh3V2xsV0paMTE3bV9aUE4zOHE4UTBZU0E0T181MUFYM0JsYmxqdU96RjBoMUpNX3I1elBCa1RWbUF1XzlMeDhRS1hN0gHPAUFVX3lxTE1tNTJUNUVOaThhcm5vaV9WRkpDWTI4MkFnSkJrSUJtSFhKYlRyVFdlZWoyRTBoa09BWkt2S1ppU1NnN1VpVnVubGRObXF4S3JGcDlSQnNibGRqRFE4UE5Jek5aZHJ2ZEtKRGtDektBVmRIVXlBN0FnYndtM0oxS3hZTWpweVZiSlVnN0lmRHhZVi1qUk9HWndVZ2t0V3Q3aW5iQ0ZXYmtxSG1sTmVKQnJMb0l3SzZNTjU3cjlXU1otemw4aEw3Z2pYRnFwV2RiRQ?oc=5",
+   "fecha": "2026-12-28T09:29-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
+   "revisada": true
+  },
+  {
+   "id": "da14d2856822",
+   "titulo": "El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bonaerense multitudinaria",
+   "medio": "La Nación",
+   "medio_url": "https://www.lanacion.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcDFtRERLQjJSRVhMN3BqTVJLMGt0ZmtqQjdQbE9LdUlXdFhuRWpZLWN5QmNmSVB4clFnV0xoazhaMkg0UnhoMkJrY2RyQ1Rpc05JS2pDOTZZZFlwZ1RJZDlqd1ZvRWx5cEpVcTRPMjRmdm9oN1pDakFaT1dHY3Fhb29SM0FEcU95RVozN180U1JRcGxIbkpvN2lEbEpaUlF2cDRZbFBWV2VmWlJpX2xCLU5uRWprZGNUa182eEtHaEZ5ZTlxR3NyRFBpU3IxX3k4dzUzRjM5X2dUUl9GdHRMME16NA?oc=5",
+   "fecha": "2026-12-28T09:27-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/",
+   "revisada": true
+  },
+  {
+   "id": "9ded0f2dfcee",
+   "titulo": "Sin importarle los miles de evacuados en el Litoral, Milei viaja por segunda vez en 15 días para ver a Trump",
+   "medio": "Big Bang! News",
+   "medio_url": "https://www.bigbangnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTROVl9fbHBGWTNIZy04dE82d3lPVENYbG9YczdiSWc1a1l4NzJfb2hlUXpnUFc4UHpfcUFieDBVUUtqRDlkLXk4RGxUU1lnamp0ekJSZm9SVkZXRTM0clJXdnBaZ0ZhWFR3MDE2WllVQThBVmZ5V2RjQXFJWnA0TGVqT2dHUmY2TTFfNHBrVWUyLVVMZWZqSDNFOVBQT0FTZlhJM3h3M0R0d3pRc0lWM1RFWXZHZ1JTMU8tSFkxWnZaTjQ?oc=5",
+   "fecha": "2026-12-28T09:26-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.bigbangnews.com/politica/sin-importarle-miles-evacuados-litoral-milei-viaja-segunda-vez-15-dias-ver-trump-n104340",
+   "revisada": true
+  },
+  {
+   "id": "822349210d22",
+   "titulo": "Se inauguró la Peatonal Alsina en Chacabuco",
+   "medio": "Diario Democracia",
+   "medio_url": "https://www.diariodemocracia.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDVwUm0wVFlUMGhGWTdkQWtfZWZvdXhpd2l3TV9nQy0yUDN1ZlM3eTlWYVg3UVU4Rk5HdXJXZ2pseENfNHhzT3JqZ29uLVdjMGxPYjVSWTNlZ2FjMG9nVWZTNWlSa0daOTNZSEFwYTRRZ3RGNGE2TDQzMmo4c1h2eHZDWGltRUlvZWhFcUw4M00tbEo5MnpIZGVUWkJPYWNRbGFN?oc=5",
+   "fecha": "2026-12-28T09:24-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://www.diariodemocracia.com/ciudad/chacabuco/350009-se-inauguro-la-peatonal-alsina-en-chacabuco/",
+   "revisada": true
+  },
+  {
+   "id": "06d78b2eb65b",
+   "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1lOVFpzSzY3cmEySTVKNDcyX0c4TGVSMG1Hd3JvT0J3QjlSeEFDRXhUUXBoSi1tTEExZE03RzJMV2JBOTBBRlFTejQwLU5NblpNMWIwcEJ1eTYxT3dQNmFOYWNMY2RpM3BMMXFlVTh1eFd6cExTdjF0R0NvTlZKUlFCazJwR2VqOXgwRmVheHExMXFOVTVRcXhmTG8tZzFONXVzZkdqeHU2UmdURk1XZWtEWjZnc0JjTzhERmNfYjltd9IBxwFBVV95cUxQVjFBc3BXeko0RFd5VWozNWgwcHRqN1BJdDRsQjlmai1iamw1bGFUcGRNUnRoemZPUEhibUJwSEdVcDNfaE02V2syRG9SNmY4b2M1RnFibXI5eHQ1NkxRVENKNlBVNnp0LVNLV0RqV2NmajVfS0xKYU1ZQWtHQjNWVEJ2ZDVrSm5VUHp5eE9sdEVBUlZ5aERJODdoOGx4dWRUTm5WRFlsZGN0SVVtN3BkNmREaDBPa05CN05wbEpmWFR1dmk2d2pJ?oc=5",
+   "fecha": "2026-12-28T09:14-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/santa-fe-giuliano-y-martinez-acuerdan-una-estrategia-comun-rumbo-las-paso-del-pj-n5429298",
+   "revisada": true
+  },
+  {
+   "id": "be66c22bb1da",
+   "titulo": "Chacabuco aprobó la Fiscal e Impositiva 2027 con empate y voto doble del presidente del Concejo",
+   "medio": "Infonoroeste",
+   "medio_url": "https://infonoroeste.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUg4VE4tb0o4VjNmS25tVTJfaGlTbWVGUDE5LWxDN1p0anlSR0w5QnBaX1BST1Y2WDNJWUhyNno1QUJ4ZzhSQXFqaXF2aE9VWnFRXzE5aXVWNmFtdWNXY3IyUkxELVNUdVZZRHFfa19rSlotSXFJa25Ca1ZhcmRSbzctcFlqS2RyQXpPMTF0QlZhMi1FdndYaG1DN1h4cUYtZ0h5NHljeGd4MDlvMDVLdGZWa0VDRU1mdVItRUVXZ3VaVjJuU016ZUx5VE5qTVp1?oc=5",
+   "fecha": "2026-12-28T09:09-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://infonoroeste.com.ar/nota/56017/chacabuco-aprobo-la-fiscal-e-impositiva-2027-con-empate-y-voto-doble-del-presidente-del-concejo/",
+   "revisada": true
+  },
+  {
+   "id": "214e35ae1fe3",
+   "titulo": "Wado de Pedro: el nombre que podría emerger del desorden peronista rumbo a 2027",
+   "medio": "MercedesYA",
+   "medio_url": "https://mercedesya.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTkxOHVuYlZzU1lwZjhIT2N1Smx3YUFFZWd6czQ0ZURTVmF1ZGNOTVFlUUhvZjVvcTgwR1U0RmY0bEUxaDFEWHpRdVJrMzVYSGtYT3IyRVZwT1RlMlNTdXR5Uzk5d19fRi1lWl9fbjdOcVNDSU91d2p2Y0paX3FUeFVMSWQ2NW52RTB2UGJENGNJMTVDcmhVdzlILWU1RFhnYWM1RlpQb2lfV2JfYTNDNHBSS2kxMUVveVE?oc=5",
+   "fecha": "2026-12-28T08:59-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://mercedesya.com/noticias/wado-de-pedro-el-nombre-que-podria-emerger-del-desorden-peronista-rumbo-a-2027-uxtcoas",
+   "revisada": true
+  },
+  {
+   "id": "7581f059f24a",
+   "titulo": "Luca Bertolotto: “El rol de Sergio Massa es clave para articular la unidad del peronismo”",
+   "medio": "Avellaneda Hoy",
+   "medio_url": "https://avellanedahoy.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFlBQjFVdUNCYWN0dmZQeGlWTFZpZ1lkZjk3TlFsUl9uVHhuWFNScnlYbU9rUDVlUG13eF9USjFZTkZodDhWU2ZnN3lFSWVycWVBamFvbTdRcWVzbnI5N20wbHhOS24zQ1dVbUFUVFJLRlMzeEFfSmwtcDVHODR3a2NsajEzdU9FS3IwbEotaXE3X2N1YjE3UnFKVTBNU2lBVUxOUHJMX0pPLTlMeHd1N1lZRDctMFlXek9jbkZEY056MWFsX0E?oc=5",
+   "fecha": "2026-12-28T08:33-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://avellanedahoy.com.ar/nota/24922/luca-bertolotto-el-rol-de-sergio-massa-es-clave-para-articular-la-unidad-del-peronismo/",
+   "revisada": true
+  },
+  {
+   "id": "1a3c878c72c1",
+   "titulo": "Con música en vivo, Golía abrió el verano en la Peatonal de Chacabuco",
+   "medio": "Grupo La Provincia",
+   "medio_url": "https://grupolaprovincia.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeW1hS2F4RjliWmN0T0VkVFlFb0ZQcmcxS09nWGNoTVNOMjBpeXJCckxtMHZpcVRieVczcXVyZERYeDV3S3lveWZIZ1ZzMWY2Z3ppeXVKNjE4RXdVaEQtOXEyQVNkYWIwQkNZQVpPdnZQcjV1T2I3MGsyenU5ZXJjN0VOREVvT0tmd2Ftc0tNTkNWOHExSWFHQzg2UnlpdTNNMzg5Y2NEc2pqNDEzbGVhWUIxVHDSAawBQVVfeXFMTlBsa1R4eTF5MEhYS0Z4dFlrWmtaXzY3YWxnLUxWYmZzVzIwZDJoMDhnVVVmejZpUFNaak5XaGVKeEFHT3p6dXNPQ0owU2dOQzI2UF9YNjRTUURUNXdnUHBMQzRBUjliaTF6SUlneVowanhadm5kU19RTWVKQUdQRDU5ZlpKWHU2TWJVWVFacTRRbWlHY3kwUkNBWHh4UWw1eHlqMHhtSlc0NGtiNg?oc=5",
+   "fecha": "2026-12-28T08:08-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://grupolaprovincia.com/contenido/604689/con-musica-en-vivo-golia-abrio-el-verano-en-la-peatonal-de-chacabuco",
+   "revisada": true
+  },
+  {
+   "id": "77d0189ce400",
+   "titulo": "Horóscopo político 2027",
+   "medio": "La Tecla",
+   "medio_url": "https://www.latecla.info",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fU0xMcjZYVW9YVHQ1YUVzWFdFOU5PMUE3OURiTHE2cnBqUkVNcTVkQ1lQZC1oTXhDdkc0aHZ5ampvck5DMzdxZ1ZfZnlnSTluenUwMldDYXl5MThzdmNSSjR3WFN1QQ?oc=5",
+   "fecha": "2026-12-28T07:29-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.latecla.info/172149-horoscopo-politico-2027",
+   "revisada": true
+  },
+  {
+   "id": "1780bea657d0",
+   "titulo": "Nueva encuesta sobre la aprobación presidencial: qué piensan los argentinos sobre la gestión de Javier Milei",
+   "medio": "Radio Mitre",
+   "medio_url": "https://radiomitre.cienradios.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLUFBRkpzamlvOTlUa3VYa1B3dVR6XzYwdkJ5d1QtbXprVUg2eE5xazFaQWxhLS1KQXFYOEM3ZWxSRFdpNzMxQmo5Zl9FUmZRTlluNUhKMjh1RzVncEhtQ0hodWZmLWpXczRsMVk2SE5BSERXay04ZGdXTF9rT3hobmM1OWZraTNZdmpkQ3pGX0wweGxaRVMxcWVhTFJUS21wS045eHBPRFNNUVFIUXZlMVJFSmljd1VMcGo0UmQ3ZWpQS01pQ2ROai1XVDNZR183b2d6Vk5ULURlMDNha1BXb1FlVWo5QQ?oc=5",
+   "fecha": "2026-12-28T07:00-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-aprobacion-presidencial-que-piensan-los-argentinos-sobre-la-gestion-de-javier-milei/",
+   "revisada": true
+  },
+  {
+   "id": "96d99e3eef02",
+   "titulo": "Una encuesta midió a 8 dirigentes polìticos: todos registran más del 50% de imagen negativa",
+   "medio": "www.actualidadparana.com.ar",
+   "medio_url": "https://www.actualidadparana.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyek10a3FQR2tVT2xldjlPcDlvY3owS3BYQUN5aEFPQ1h5QktpeHpHYjBvRU9IQTl1bEdEdEtrd3FTN0tUNEdRR2tXT3lfRTZuc3hYY2NhMm9KODg?oc=5",
+   "fecha": "2026-12-28T06:32-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.actualidadparana.com.ar/posts/50836",
+   "revisada": true
+  },
+  {
+   "id": "de1e4ea47a7d",
+   "titulo": "Los Gobernadores adelantan la batalla electoral: seis provincias ya tienen fecha y Entre Ríos se perfila para votar en junio",
+   "medio": "elheraldo.com.ar",
+   "medio_url": "https://www.elheraldo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQa2tzV01nU0haRGZTRkZZSWlXdHB6ekNtcWxKYTBqaDdiYUs3RTg1bHZXTVcza1VqbVZ3djJqTzA1dUhWa3VYX18wYjVmVGRER19Ob1ZGcmNoTzM3T29ZRnFEYU1BclRreEJBeGdfdjdkekhTQ0QyNUlMNGNWOEpmd1J5bXJwYzloTnQ5WEIwMjlOOXl4Znphb0xjdElfZmI5bzBWdU9sbWx0YnNtcnRfTHliUWVCX3o4d0JMQWRiLTU4amFiRmdsVjIxcnlXNHZMSnVQVnp5aDlJRE9SRTdRVFgtSVJubGZydW9jWHB1bWtva3hPUXVlc1hXUENldUU?oc=5",
+   "fecha": "2026-12-28T06:30-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.elheraldo.com.ar/noticias/politica/los-gobernadores-adelantan-la-batalla-electoral-seis-provincias-ya-tienen-fecha-y-entre-rios-se-perfila-para-votar-en-junio",
+   "revisada": true
+  },
+  {
+   "id": "d470904be1cf",
+   "titulo": "El peronismo cierra el año sin resolver cómo definirá el liderazgo y las candidaturas",
+   "medio": "Clarin.com",
+   "medio_url": "https://www.clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnV0eER2bnBqR0dwTkpQWklPMkQ3UG1ibGVhR2VXUVZEbkJUcnM3WmlEX1YyMGxMVURmZW5zVE1mcnNnZ0tULVFXWlIzTGRZVGNPYzdaWDhqTkpudXZEMmUzcVBqYVZsbzBWbUxYR3h1MHBEWUdqOWpOSTY5clFpTWlncFloWFlwa2JNRVl1T1ZSWVRLdVZweV83TFBhT0lDXzhleWNrYlVPNFhnWndyNw?oc=5",
+   "fecha": "2026-12-28T06:01-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.clarin.com/politica/peronismo-cierra-ano-resolver-definira-liderazgo-candidaturas_0_4O8n7w9wex.html",
+   "revisada": true
+  },
+  {
+   "id": "3afb6b31314c",
+   "titulo": "Sin PASO nacionales, el peronismo traslada la pelea por el poder al territorio bonaerense",
+   "medio": "elDiarioAR.com",
+   "medio_url": "https://www.eldiarioar.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1pFTXBvR3pjNUxsbld3S0RSdTdrWVozRkJoZ1V0SEd6LUd6RzRCNkxzQzNOTnk4QjlpbktrV21NUTVyd3ozVUJ1WnhqMlRLcDdNRTNRc2YwYTJUSlVZOU90blAwV1M5ZTAzWG9jREE0Q3hsaGZucVVMN1VES0JaZXRiNFVLeDVfN2JHM1V6eEZXYzY5UmNlV2RrNWpzNHJvUjlXRURpc19MYlotMlVVV0ktZ3bSAboBQVVfeXFMTlZBVFJ1LTRvUHozc3I0am91N2YyVVJmY0VqZWN1Z09TcF9rQ2NpQU1oc0MwbmdvcHFvWFZFT0QzM1FGT0JVV2JobndUdEZwbTBnT1lVSGI4ZzUwRVNjU01tTEk4YVRyc1lLX1NCRjJWZ01EUDBPT19ZcGZiVWlLelBLLVJxbEd0OFBINFRLeDFYaEMzcHNyVnE0OXVVZlNXRmpwbEw4UlVTMGFBaTIyQi1XbzE4S2gzTzhn?oc=5",
+   "fecha": "2026-12-28T05:22-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.eldiarioar.com/politica/paso-nacionales-peronismo-traslada-pelea-territorio-bonaerense_1_13757493.html",
+   "revisada": true
+  },
+  {
+   "id": "7a30e2f8a412",
+   "titulo": "Golía inauguró la temporada de verano de la Peatonal en avenida Alsina",
+   "medio": "Municipalidad de Chacabuco",
+   "medio_url": "https://chacabuco.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVh2S1czLUNYNFc1dWw5c0EtRDh1TVRoM0MycnpkVlJIaXdwcGRXT2wwWHZ1VVprUUcwZm9SMjdEVS03emhqOFRzeG90c3FxeW5jSGdseElPX1pIczQ1X2ZVR21QckNKM3oza1FiT1A5X0dROGlGc3d6aFp1QVJMdm5KQmNva04wTkd4UDE3RGJPZE1ZVFBhOUF3WTE?oc=5",
+   "fecha": "2026-12-28T02:45-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-28T16:17-03:00",
+   "url_original": "https://chacabuco.gob.ar/golia-inauguro-la-temporada-de-verano-de-la-peatonal-en-avenida-alsina/",
+   "revisada": true
+  },
+  {
+   "id": "457c1bdeec68",
+   "titulo": "Las redes del PJ ya adelantan la campaña",
+   "medio": "Alfil",
+   "medio_url": "https://diarioalfil.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQejhlY3gzSllKQWhuLWpXYktrTzhrRDRobTN4aW1qUE42TmZCOVUwb0o0bXU5c2VFX0t5OVB1TFdlWjlZRUU4NkJJTi1jS2dZeUJuTG5oNmN3dXZfUnVpT1p6aU83LVRudGN2RUdQdFhfaFBUbGFNbzBkU1hyUmZxUWJ6azBLWjJDakxn0gGDAUFVX3lxTE9XQ2RVd29zWWpIQzhkcmNLaDBEQTY2UEFFR2pPWTgwTEhpVDlibzljWFJkSTdhemJEd0RJRjgtNWJWYkVoNmxIM29jOVZhVzRMdlNTd21xNGw4M3lwV1k0QzNDSUlQa0x3MnRQeDFhaGhCaFZZYUh4eHhNVERJN2VUTXRZ?oc=5",
+   "fecha": "2026-12-28T00:50-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://diarioalfil.com.ar/contenido/24606/las-redes-del-pj-ya-adelantan-la-campana",
+   "revisada": true
+  },
   {
    "id": "12ec496a8e8b",
    "titulo": "El Frente Amplio Trelewense cerró el año con un multitudinario encuentro en el Club Huracán",
@@ -74,6 +593,20 @@
    ],
    "visto": "2026-12-27T22:22-03:00",
    "url_original": "https://politicadesantafe.com/una-foto-dos-mensajes-y-varias-lecturas-electorales-dentro-del-peronismo-santafesino/",
+   "revisada": true
+  },
+  {
+   "id": "2377d0f082bf",
+   "titulo": "Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027 - Sin Mordaza",
+   "medio": "www.examedia.com.ar",
+   "medio_url": "https://www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYVVidC1Ddzk2OEhDZWVSVzR5ZFZ2emZJYVNMaDFNVnNmZnZzWUhBOXlOMWowUzl5d05oRE9TdE9YMktiWTlsVnhZZUN2bklHVFJSV29vMWVMQTBNbmc?oc=5",
+   "fecha": "2026-12-27T19:08-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-28T16:16-03:00",
+   "url_original": "https://www.examedia.com.ar/portada/post/88505528",
    "revisada": true
   },
   {
@@ -7773,771 +8306,6 @@
    ],
    "visto": "2026-12-18T17:55-03:00",
    "url_original": "https://www.letrap.com.ar/politica/hugo-passalacqua-anuncio-que-misiones-elegira-gobernador-el-4-abril-n5429131",
-   "revisada": true
-  },
-  {
-   "id": "47f59c4e780c",
-   "titulo": "El Frente Renovador de Tandil despidió el año con un brindis junto a compañeros y amigos",
-   "medio": "La Voz de Tandil",
-   "medio_url": "https://www.lavozdetandil.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMmY0V0pPLS1GMl9ySUdsMTZ4b3luQmhPYjRvUWdCOHBqaWtoUmFYb0RNbGNZTlN3cC1oVU9PSkFBRFc5OXdGWHNBVUF3ZlZjaElIamRPbER0SkhWc0JBTWYwck96emVoTDN0SXJUMHNjQnc4ZkR2RHBjc2NQeF83LTl4N29OczZUYXVtUURrX0tQamNBaUdxSmlmc1ExMk9DbHNwaUVCNXJhSUtmN3JnNHJ5VGNmdVl4UHhlcFdpTjdBMTRJTnI1dkxjakVJZw?oc=5",
-   "fecha": "2026-12-18T16:08-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T17:55-03:00",
-   "url_original": "https://www.lavozdetandil.com.ar/nota-el-frente-renovador-de-tandil-despidio-el-ano-con-un-brindis-junto-a-companeros-y-amigos-127271",
-   "revisada": true
-  },
-  {
-   "id": "89de5fd37c4e",
-   "titulo": "Chascomús incorporará la Licenciatura en Enfermería en 2027: cómo será la cursada y cuáles son los requisitos para inscribirse",
-   "medio": "El Cronista | Chascomús",
-   "medio_url": "https://www.elcronista.ar",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaG9iR3JFaXgxTW9XOWJHVW85QUxJMzMwLW1KZ1F0b25lTDFTellBd2VwMk9heWdqLVUwMVRaeHdEMi1HWVZjZHctRW0wN3BFTjFGb2lZQmcwQWJDNE9wcFY2a2hkVFM1MGdtLUdITW5QTlQ1akR6aUNuMldDVHU2eFdrV3VJNlZKWjhVeFljMHBXRXB6SDFYLXlOUkx0NnZIcmplbVl6LUc2RFBUeEFKX0dkZkdjMDEwMElvRGhrXzlCYTV2WmczOXctWlg4dlNQMUYybW9nSG8xZmZZZUNUNjlRUzh1UQ?oc=5",
-   "fecha": "2026-12-18T15:57-03:00",
-   "busquedas": [
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T17:56-03:00",
-   "url_original": "https://www.elcronista.ar/chascomus-incorporara-la-licenciatura-en-enfermeria-en-2027-como-sera-la-cursada-y-cuales-son-los-requisitos-para-inscribirse",
-   "revisada": true
-  },
-  {
-   "id": "b902623077f1",
-   "titulo": "Pesatti habló de una posible candidatura y no descartó un armado con Massa y Martín Soria",
-   "medio": "Bariloche2000",
-   "medio_url": "https://www.bariloche2000.com",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNzR3QjhyZFp0YTlUWDBpQ2NHTUlkTTdIRHlNVGlHTmVxQ0VEbEtVQ05VM29qVXhDQWs4WVZRZHE5MTdPWHQtQWlrb1B6cjBSQ2VVSTM2cVoyMnhrSWtsVk5Nd2NvSGpnRXJ6N1Vid3pwQnlXbG5QSU9aTFFFSi1XbUhJVzd1VG9TSkFHM1VpeDFPeDF2ZmV6VmtmZWtldHQxTXJEbU5fRlkyZlNEaVBlbTlGbnM4NHFXMXZEV0tNMmxMd0wwRzVWcHk1M014V3VWVlFhS0J3eE9Hc1RZVTZGU9IB5gFBVV95cUxQeVdRMWtsWlhvZjYwUmI4eGVFWFQ3VGZ4YlhDWTY5ekd1N0VmRTVVd3owX2dBNVNEYXFEUXJOeHY1Tnl4dVlFVHlKR1pkLXVDZVNpS3Q5UG1DTkgzYjlYNE5GblJtdXIwMmZDZjMtWTVzMHBocXlmSDFTem1qVzlmdVBjeGl3RTRzRTh1cHV0YXB1OTM2bHBjUGlZbC1TNjYtN0xnNE5uVzh0SklNY0RHOTVyQTg4TnVZbUc3akNqWWVaMElRRkZoOVlEUHN4MG01U2xLZW9JVGNod2tlVFdILUQwanB6UQ?oc=5",
-   "fecha": "2026-12-18T15:44-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T18:53-03:00",
-   "url_original": "https://www.bariloche2000.com/politica/pesatti-hablo-de-una-posible-candidatura-y-no-descarto-un-armado-con-massa-y-martin-soria-20261218-0014.html",
-   "revisada": true
-  },
-  {
-   "id": "0e30e1eb7bda",
-   "titulo": "El Presupuesto 2027 consiguió luz verde en el Concejo, entre protestas y fuertes cuestionamientos",
-   "medio": "La Tecla Mar del Plata",
-   "medio_url": "https://www.lateclamardelplata.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGVhRzd1NmxoNDVldkk5TFFCTWYxQmVkeENVZUpWRWQtUTdDX0pqNVVTNFJwM0NrNzBmdXRjdGZBWl9xZnV4VUdEblR5d0V5c1lZT252Tk5rXzhrTnRQeF9LdXhfbGJoTzEyYlFZenRobFFaM0J5ZlhTbHdQa2Z3VzJxQVR3Q0tqa0F0Ymp2YUxRMURXZGF1Z3V3WFZVek03eVQ1WG1mUkZxX3drczdQMXg0VkllS1dBQ21halhJaEhKWklEMEhzYUt6WDhYWTFDUDRnNnBYTQ?oc=5",
-   "fecha": "2026-12-18T15:31-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.lateclamardelplata.com.ar/68137-el-presupuesto-2027-consiguio-luz-verde-en-el-concejo-entre-protestas-y-fuertes-cuestionamientos",
-   "revisada": true
-  },
-  {
-   "id": "ab04f5fea175",
-   "titulo": "Kicillof recibió el reclamo del PJ de Entre Ríos y respondió con un desafío: \"Le vamos a ganar a Milei\"",
-   "medio": "Letra P",
-   "medio_url": "https://www.letrap.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDR1alpYbU8zZmV6YUItcWdXeU1HRXc0V2ZjYjZKLXFjbDBITTRRZDNudzJMcVB0cVNGVTZ0MHZMWV9iYUc5X2tpU0dCcXU1bmVocUFWS1ZDbG5RRDI2b2JFU0NWYUFfUmNFN3YtcTAwd0Y1dWdCYk1aOTJnakJTS0pzTFV1V3p2TDFYMVZLSTlTNE1DeFhmQXhZZzF1dFdkOHBVZlRKc2U2bkMwOVlPOFlqSlJJZ0pXRXfSAb8BQVVfeXFMTUlSRzNrUEt4SjlUNUJCaGFtYnRzSTQtZV93ZDVScDFzWU5fTWNTMTcxOGxMZFlfdm9wbEVORTRWeGQ4V1YyY0RRUmZKZHQ2MzRNUFF0N2FrUjN4MlhheENrR094ekMxc1FGRm1OR2dBSHQyalRLUlVVOTVfQjFWa2lhYjFhcld6T3dDV3R3SjA1UWxpbE5udGVTRlpGdjJQcVNxXzRsWjBmUmpPN2xsNVJLZmxlODFyeEc5b1FWTjg?oc=5",
-   "fecha": "2026-12-18T15:20-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://www.letrap.com.ar/kicillof-recibio-el-reclamo-del-pj-rios-y-respondio-un-desafio-le-vamos-ganar-milei-n5429124",
-   "revisada": true
-  },
-  {
-   "id": "78f0cc2a53dc",
-   "titulo": "Sin PASO nacional, el peronismo acelera su pelea por 2027: cómo elegirá candidatos y qué mira en la Provincia",
-   "medio": "Infocielo",
-   "medio_url": "https://www.infocielo.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa09HM21sYlppcEVSVTBJdGlFY0h6dGkxUHlMdjg0NWZZR2JkcWNuREpFeGNGaXZQQWRWR2lIVUVSZFFlY191WVJDdlducTVVZ3dvVldNWnBuTzQtSGRhcmFlSHFJdGs5Y1hvZzRsWFFJUVNiSTdELWpzTHhXd1RRYVBmMU9DaWhvYW1Hb293QzNnYlRXWkNuLXdhYUdRaVBuS2ZBYkNWTE5yTnF4UFZtMlNuS0FpRXYzZEk0R3RGU3JXb1ZaTEowMTN6Tmx0dS1qOTYwdTBGbUJtdm84?oc=5",
-   "fecha": "2026-12-18T15:10-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.infocielo.com/politica-y-economia/sin-paso-el-peronismo-acelera-su-pelea-por-2027-como-elegira-candidatos-y-que-mira-en-la-provincia",
-   "revisada": true
-  },
-  {
-   "id": "ecdb836f2451",
-   "titulo": "Con la presencia de Fernando Moreira, el MRP y Somos San Martín despidieron el 2026",
-   "medio": "2Urbanos",
-   "medio_url": "https://2urbanos.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmJCNmVWYV9aWWY1Y2IwdUZIOVhjdEkyYnRUQlBWM2xrRU1NR1hqUXhBN3RYSTBab294VkNuc0Z0al9fa2JYYXBkaFJaRGVOUXFqWW5YcWtBTHo2MGdpWHVBalk3MGl6YkFhalFySHRITWJxMVlXY0JDZ1hQMmNmLXlNbmExb2FlSnd3RElYdGZJckFSaU1iZDNab043VXdKTUhtSjRuemxkNnh2M2FmZ0E3NXNBdw?oc=5",
-   "fecha": "2026-12-18T15:07-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T00:59-03:00",
-   "url_original": "https://2urbanos.com/nota/50799/con-la-presencia-de-fernando-moreira-el-mrp-y-somos-san-martin-despidieron-el-2026/",
-   "revisada": true
-  },
-  {
-   "id": "216e3b29df88",
-   "titulo": "El Concejo Deliberante aprobó el presupuesto municipal 2027",
-   "medio": "Diario La Capital de Mar del Plata",
-   "medio_url": "https://www.lacapitalmdp.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2lpVkthM2h1clRSa3c4MENLWmowNnZVbnRsQWk3a3F1TVg1MXJPekdmS183dTRnaU1wSjBneFU5ODNfa00zV3NKdldONFE5WUduUEIyN3NQTWo0dXp2cDgyWGpWUUxDajhMRjZuQ200U0R4S3FjTVI2akphXzM3MTUzRlFDZU5TRkxDd0VHRXdhSTQ?oc=5",
-   "fecha": "2026-12-18T15:06-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.lacapitalmdp.com/el-concejo-deliberante-aprobo-el-presupuesto-municipal-2027/",
-   "revisada": true
-  },
-  {
-   "id": "6eda8597049c",
-   "titulo": "Kicillof y Massa quieren prohibir las franquicias inmobiliarias en la Provincia y amenazan 30.000 empleos",
-   "medio": "https://www.diariovoces.com.ar/",
-   "medio_url": "https://www.diariovoces.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXy1BQV9sald4UkYtQk9lMGlyYV83X21YdHQzWVhFeXM3TEV6V2lfUER6Nm5MQ0NFOTJNSkd0cVdOeW55UzU1Z0pxU2ZKQzg5NUM1SUVaOF8wdkt4TTUxeTJtYl9YczdTcEU1dkhaSDU0M3EzUU1jc3lhTTlIUjJPSGhvd0ZNNVNUN3p6TU5qdzlLU3NnRkdVWVhSbTlQbU45Zmg2bXJIa3Bjdno5ZUVITzBtd2dHTUZKLXdRS0l4cU1TSDFuSE9KbW0xb2ZXYzJOVWFKcGtxcElNTnBFNERJ?oc=5",
-   "fecha": "2026-12-18T15:01-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Rubén Eslaiman\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.diariovoces.com.ar/politica/kicillof-y-massa-quieren-prohibir-las-franquicias-inmobiliarias-en-la-provincia-y-amenazan-30-000-empleos/",
-   "revisada": true
-  },
-  {
-   "id": "aaff1b0077e6",
-   "titulo": "San Fernando: El HCD aprobó el Presupuesto 2027 y las Ordenanzas Fiscal e Impositiva",
-   "medio": "a1noticias.com.ar",
-   "medio_url": "https://a1noticias.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLWJ6VUxtQ1JjcHBPQU5PVUs3WkhIZjJqVWZuR1JLS0Q5WkNveEllc1ptZG9tdzNlNmd0RlZrRTFwOU5NNXhwd3QwTWc4WURmQnRWVHFJak16S0xsZl9WZ25iNHFwdmk4MFpZMEtGZjVWaVo5eVlGTTVJYmRxbDNSZHUwMkdtMXZIMUpZT3dxR0hYVDd0LXNDdWpEYWhVSy1wUzVscmY3RjJnOXZWVE5oeVpuZDZ1WVJpZWlVYw?oc=5",
-   "fecha": "2026-12-18T15:00-03:00",
-   "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-19T14:47-03:00",
-   "url_original": "https://a1noticias.com.ar/nota/17283/san-fernando-el-hcd-aprobo-el-presupuesto-2027-y-las-ordenanzas-fiscal-e-impositiva",
-   "revisada": true
-  },
-  {
-   "id": "2e8bf9f46566",
-   "titulo": "Legislatura: Pese a la aprobación del Presupuesto y la Impositiva, se postergó el pedido de endeudamiento de Kicillof",
-   "medio": "La Noticia 1",
-   "medio_url": "https://www.lanoticia1.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkxPRl9yNGZESUt0MHByYWNHcTNjYlE3a2RfZHhSdkhaVHJCTkYtLTRoNmRnOGNyd3lxVHB2Q2xiQmdXYXJWMHp0SEJnMnd3T0pkeGkyQnI1Zlp3d3plZ2ppb2t3b1N1b3N2NlhiVWpQZHk4YTJKSm50ZllHRjFKZFhJUnFyS0RULU4tLW1UQUJnZGREZ293d00zNlpTbndVa1l0MkZNUkF6bWF2a1cybktnakthaklFVjJtTUNtZEFUVHVmTm1naDFBaEtLWGNiWnJCUQ?oc=5",
-   "fecha": "2026-12-18T14:45-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T14:51-03:00",
-   "url_original": "https://www.lanoticia1.com/noticia/legislatura-pese-a-la-aprobacion-del-presupuesto-y-la-impositiva-se-postergo-el-pedido-de-endeudamiento",
-   "revisada": true
-  },
-  {
-   "id": "7c98230a6fa8",
-   "titulo": "Kicillof no logra consensos: críticas al modelo electoral por la imposición de las \"re re\"",
-   "medio": "NOVA Bonaerense",
-   "medio_url": "https://www.novabonaerense.com",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFMxeTUzS2w4OGJMSkJvSzlRdllZdWZnaVgtQ2ZtS2NzX1p1endFSWZDbHNlNUtyOFV1VFNNX092SjZWOVlHdjFzYTh2aFFZcE92bGtSUC1YTXo3Rk5JX1Q3aWJPeUhkVHFyVFpSLVQxOXBSQW8wWDNuOHIxU2JwcXJwaWhVM29uOU1sUjZOMm1kR2Ntb21udEZ1VTZibzJXRlFOQ0ltNVY3aTlwbnJhRmNXeTktZ0VNMUl1XzdiWV9hOHItT295MFF4ZXIzN3dBZnU3cHZqMWYtOVlBNWxRZzhhOGtScG1V?oc=5",
-   "fecha": "2026-12-18T14:16-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Sergio Massa\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://www.novabonaerense.com/nota.asp?t=Kicillof-no-logra-consensos-criticas-al-modelo-electoral-por-la-imposicion-de-las-re-re&id=92987&id_tiponota=51",
-   "revisada": true
-  },
-  {
-   "id": "0ecf79b461a5",
-   "titulo": "El gobernador bonaerense Kicillof no logra consensos: críticas al modelo electoral por la imposición de las \"re re\"",
-   "medio": "Agencia NOVA",
-   "medio_url": "https://www.agencianova.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hVVpNZnBkUkZ6cElTNGd2dWl5LXViVFZoQ0lHbHFaWEhvVXVXeG16Yl84eG9IWXhhaHBsc1FiZ2JrQWxDbnpocGlCYUlBbzJGMGdTMzZKYmJlZEE5c3hWYlkzR1ZaazdHQ0pseHNxdTk0N3dfblNMQUprVGlpVUE?oc=5",
-   "fecha": "2026-12-18T14:13-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Cecilia Moreau\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.agencianova.com/nota.asp?n=2026_12_18&id=176805&id_tiponota=30",
-   "revisada": true
-  },
-  {
-   "id": "5c5c8e97da3c",
-   "titulo": "Entrega de diplomas en Escuela de Oficios del Frente Renovador",
-   "medio": "elmundodeberisso",
-   "medio_url": "https://elmundodeberisso.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ3lBazBnTUVXcFdXQWd6S0laYTZqNmVjbGNmcnVPQktmSVg3VnNXQVROOFktWDBBb2FXNE5McDJmam9ZaWJ3X3M1b21QdXRLNFlhMjJJTFEyZWFzcnBrNFhKc0x3ZlB0b0hXRWZKczY1WjNaSl8tVVFocG1uaENtaXRSbTZvRlpyOFpEcFFvendzRmxxN1FJWnlhYUxVYXlHNXB0Z3dYRXVqdw?oc=5",
-   "fecha": "2026-12-18T13:44-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T13:55-03:00",
-   "url_original": "https://elmundodeberisso.com.ar/2026/12/18/entrega-de-diplomas-en-escuela-de-oficios-del-frente-renovador/",
-   "revisada": true
-  },
-  {
-   "id": "ad45ea1549c9",
-   "titulo": "Diego Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios en Rosario",
-   "medio": "Sin Mordaza",
-   "medio_url": "https://sinmordaza.com",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV3ZaUFc0RmdIaUk1THpmdi1IdzNjeXBfMGNjelJFMXprN00wNzBrZVd2Wk1uTFpUVmdTODBqY0VfdWpHQjltekVTWl9jWERkSnVWU0h5U0M5OEw4RS0tNTFMVWJRT2pwUjJaRVFMYVROSUdnYms5azc1bjdlazVyRmNZb1BkSjF3UFQ2YU1jbTdHalJaN2ZNc1dWQlZ1cUxKakNDNUhBb3VoazRQTXFWNTk2S2NRX1k5alJCclZGdnB3VWx2OEppdFRfOHgzSG9QczVTXzJPOUl6TlFMMm15MXEyaEc?oc=5",
-   "fecha": "2026-12-18T13:09-03:00",
-   "busquedas": [
-    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T13:56-03:00",
-   "url_original": "https://sinmordaza.com/noticia/529193-diego-giuliano-entrego-1-170-diplomas-y-200-certificados-universitarios-de-la-escuela-de-oficios-en-rosario.html",
-   "revisada": true
-  },
-  {
-   "id": "b15ec90e5e87",
-   "titulo": "Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios en Rosario",
-   "medio": "El Litoral",
-   "medio_url": "https://www.ellitoral.com",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSlhtRnAxM3N5Vk1BaHFfMDBuYl80OXdvSVJLMmg1Y1ZUMk9VNlhURGM1blM0T0piVWZvZDVmOXRDUTQxMmlaTVh6U2NsTmpaZ05ReWkxSFRSODIzYlpnS1dMWGtRLXhpaUJJb0hJZDlfMUdqVUVicGtlZF9kWndZVGxZZ3dyeldOZmpIWHdHOHVDcTFXOTM0ZHlhQ0Z1RjgwRlNRb0dSMmxjVjdHNl84cUNsakpCWDlacmYtczZMOXg3YlAzWlJJMkFJWW9iRnNMTXlWQ1NvbVRKaGdDUWw3dXBsblJVeTRtR2twZzlJXzJmcm9pM0hXY1g3ZG1HOWF5M2hB?oc=5",
-   "fecha": "2026-12-18T13:08-03:00",
-   "busquedas": [
-    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.ellitoral.com/politica/diegogiuliano-escueladeoficios-rosario-luzyfuerza-santafe-lasantafequeviene-capacitacionlaboral-mujeres-insercionlaboral_0_kRcLRREjNH.html",
-   "revisada": true
-  },
-  {
-   "id": "f6a33dadbd54",
-   "titulo": "De Loredo apuntó contra Llaryora: “Lo veo muy apurado al gobernador con un plan platita”",
-   "medio": "Imperio Television Canal 13",
-   "medio_url": "https://www.telediariodigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1BDd25wWXlMSFFIUk9CWWRMT0IwTGE4bUFNejB3bkVWOGZzVEg1Z2FIdzVYUUxzSTVFaDJ6b2NlVXFrVHp6QTBiWkZqclZXeUZzZXYtcTVKR25mYmhYUnlkN2x5cF9JUlBCVDhlZXRQbTlnTE1vOG4wNlNPRV91ajFTbXVWT0JCS0lncXlJanV6ODhGbmhCcEVYLUV0MURvaDZpOTd2QTAxekZ1VDJxM3lvaHo3Mzh1RnBKUWtLLURoTlQyVElvbzhmbFQ?oc=5",
-   "fecha": "2026-12-18T12:56-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-19T07:50-03:00",
-   "url_original": "https://www.telediariodigital.com.ar/post/de-loredo-apunt%C3%B3-contra-llaryora-lo-veo-muy-apurado-al-gobernador-con-un-plan-platita",
-   "revisada": true
-  },
-  {
-   "id": "b0e71e44c035",
-   "titulo": "El Frente Renovador de Tandil realizó un brindis y balance del año",
-   "medio": "El Eco",
-   "medio_url": "https://www.eleco.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTYyczBwOGJDV0w5d0E1dDhYWk1rNi1RM1VUZWVwczFDbXJzdngyazhJWEI3Z0lEYXNuQk1sbzZURHo0QjF6SlFabmp3UUR1QVkwSHJBY3FzTHRiUThWVDlBenIzUURENXZ0dHJjcVhRRjhfc3J4OUxGZHhNMWpaQVM3YW9VcTFMcWo2UUl3VmNDQjRWLVRrOVdRNE1rQ3RLWGc?oc=5",
-   "fecha": "2026-12-18T12:55-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T13:55-03:00",
-   "url_original": "https://www.eleco.com.ar/politica/el-frente-renovador-de-tandil-realizo-un-brindis-y-balance-del-ano",
-   "revisada": true
-  },
-  {
-   "id": "9fc3e4c4e063",
-   "titulo": "Con \"Apuntes para reconstruir el camino\", Pesatti hace escala en Bariloche rumbo a 2027",
-   "medio": "Bache3000",
-   "medio_url": "https://baribache3000.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSldVN05TUTJ4NFNNbmZleWlQQU10c01FNUpYLVd1UmZJOGt1bENUZWRBVjhRMnlhSkxCN1NlR0VLZ2RkUmFHU2hsUUV5cmhKSkNsQzJacWxfZ0NfS1ptZ0tHRkFFSEZfajVJZ0tzYUk3TzRYOTJ3bTVGYVhUTHJjTmJpTDhJcjZoblpwd3BpVFZhVmd6RjJhelF2YS1wLWdoQUgzZ1hpNU9MUnpsYVN0QWxqdWR0S1QwUzIzQ2VrS3A4Zw?oc=5",
-   "fecha": "2026-12-18T12:53-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T12:55-03:00",
-   "url_original": "https://baribache3000.com.ar/nota/7412/con-apuntes-para-reconstruir-el-camino-pesatti-hace-escala-en-bariloche-rumbo-a-2027/",
-   "revisada": true
-  },
-  {
-   "id": "6c50d510bd63",
-   "titulo": "Victoria Tolosa Paz va por la gobernación bonaerense: arranca en Chascomús",
-   "medio": "Bardeo.news",
-   "medio_url": "https://bardeo.news",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUXJzMzlWWnltRE01cThrcDVYTTdzaHJ3N09DN0F2cXVQYTlsTS1wS0Q3MndMLUxSODNldW41WHVjVi10dnB0UG5IY1J0M0tSV3kyYXVqY09PM0RQTVJoR0hKRzZob2VIRFpiZmRXQkVGaXBrMGlXZWtYaDdOWEVxbnRySkpWb1BodlNNNXo5OWRsWU5pc0JQaVcwYnViQ2tWTnF0Vk9xTlEtSjEzVGUwT2hpSElRZnY5a2NzaGNnRTdWcFdReUlhdtIB1wFBVV95cUxOVEZzZVYySFVIdk5jaE9XdFRvVTdQN2thNlVXYXFnY1RuMTlzUENiLV9vTDg0bTFkVnRydGJmQ29PY1JpaEFSYS1jTVZ4V0VYay1WWkN0ZzJGTElZdEs4Y2VLUEc4bzBJRGZ0MmRlbVVtdWtwQ05ybGxLbTRsMzJqZWJ0bGRpQU42ZHI1aV83dFM1ZW1ZWU53YUdOMHkzSXdkdDNfNlFjc0JRUGQ5czg2bjFya09WYkN6UVVQbFBjZTBTZkpXQkNMNklQTGRUemxkZ3YzaEhZZw?oc=5",
-   "fecha": "2026-12-18T12:34-03:00",
-   "busquedas": [
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T16:11-03:00",
-   "url_original": "https://bardeo.news/politica/victoria-tolosa-paz-va-por-la-gobernacion-bonaerense--arranca-en-chascomus_a6b254edf1aa56c5981efa5de",
-   "revisada": true
-  },
-  {
-   "id": "41e7c7d129e6",
-   "titulo": "Victoria Tolosa Paz se lanza a la carrera por la Gobernación bonaerense de la mano del Peronismo Federal",
-   "medio": "La Plata 1",
-   "medio_url": "https://www.laplata1.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT2Z6eUpRcWNacmVtd2V4YTZqTzFaRkpXSUxzaVRRdVhYMUptQklmMEFBVnB5bTh5V3UxWDdnUE5ucFl5TGJHWmJjRHlEUHg0aGR5TnFGZGpIUnNTeUZ0QVlaLURpMmpTNGYzWmgxZ0dRR2EzX2ZBcnhQNzBaS3pZeVd6eVZjeVcwcDFEYk1GRE9YTVl0MXIwNzJsX2YyUE9jYlhIb1RyUkpRYUNiYnVBcWRucWpPTXRhVVRfUUlHZ09kaDFSbllFQnotb1JJRk8zSnVsYmFmbE95aDBKc282aWN3?oc=5",
-   "fecha": "2026-12-18T12:25-03:00",
-   "busquedas": [
-    "massismo",
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)",
-    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T12:55-03:00",
-   "url_original": "https://www.laplata1.com/2026-12-18/victoria-tolosa-paz-se-lanza-a-la-carrera-por-la-gobernacion-bonaerense-de-la-mano-del-peronismo-federal-127649/",
-   "revisada": true
-  },
-  {
-   "id": "b722828b7738",
-   "titulo": "Tras la suspensión de las PASO, el peronismo busca salida para definir candidato",
-   "medio": "Identidad Correntina",
-   "medio_url": "https://www.identidadcorrentina.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUXhJeEcxU1pRUlpLZlBPaTVmeDZ3dmVjSHBUM2RxNmRiR1ZHUjVQckxaQmZ5aGc4Y0JsWktsT0RpWWFGVWdsUnc0UDhXQTdBTDZKUnYxdnVfU3h5NzB2NE9jN3gyMlIyaElxMFNKbjRqODIzUWFUQ1hhSjBnZ3FJbFhZT3kwcGtodEI0a0JJTmp2TXRKdXdvQ1BFbkhaNEdrSmxmS2NUSFNzTURnOWVlcTdjTWJzMmRSNllYVkVnMXVFVFlpOHV3cmtFbnd6QllJ?oc=5",
-   "fecha": "2026-12-18T12:08-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T12:55-03:00",
-   "url_original": "https://www.identidadcorrentina.com.ar/noticia/49420_tras-la-suspensin-de-las-paso-el-peronismo-busca-salida-para-definir-candidato.htm",
-   "revisada": true
-  },
-  {
-   "id": "0b6512ad13de",
-   "titulo": "Sin PASO, Kicillof propone una interna abierta y el peronismo debate cómo elegir a su candidato presidencial",
-   "medio": "La Plata 1",
-   "medio_url": "https://www.laplata1.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOazNTRVMtTEVucTYyOFMwLUdCM3haSjRQOVlVMmwwbC1XWWJJTnFYSDVKLVZ2bUw5bVRiZlkxbEM3bjBMOEhNWmJ1T0tnb2Y0eXJEWW9OQm4zcldqZVBtZHM4cFJ2Z3NQcHZNMVVwdkJ0YkxhTy1tTU1MRDkyLUczRVB2eUVNTVU1aU12T0pLZGQ2WXNhY2ZGS2JzQ056ZnpSOWpieUh1VXE1d2pWYWlUNWZLVzhjSGFoMUtTcWJTN0hzd2NpZEJwUHFpU0N3SlUwRnhJSllwdkJjN2NSV0xnQ2hzY1hfZw?oc=5",
-   "fecha": "2026-12-18T11:44-03:00",
-   "busquedas": [
-    "massismo"
-   ],
-   "visto": "2026-12-18T12:00-03:00",
-   "url_original": "https://www.laplata1.com/2026-12-18/sin-paso-kicillof-propone-una-interna-abierta-y-el-peronismo-debate-como-elegir-a-su-candidato-presidencial-127648/",
-   "revisada": true
-  },
-  {
-   "id": "a1d834ef5955",
-   "titulo": "Ordenado, el peronismo de Santa Fe se encamina a su nuevo congreso provincial",
-   "medio": "El Litoral",
-   "medio_url": "https://www.ellitoral.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOdlNvOGFjRFlxbTg4NmhCMUFKTmFkbm8ydW5nTXJWNnBkNGRpck11V2loMl9FT0JwbDZJUjBZY3Z2M2NhWlZQUkJFTlgwNzY0Z2kwV0F1amJyZnFRY190X3Rqal9BUTdxc0h3c09zM2pGSFdvVUhlYUxfQzZvSGo3UXp1M01wQTN0OG1MbmlCUUE0ZnBBNlo1Y1lCeGVKdGVQUlF5YkhwWW1kWlNteG05a19vNTdZak1aMWkyZkctSFRiNG9ibWMwcVZaeEg1ZENmcHhoaVpXcEt1QVBVYmFZMU54QVJia3pic3pNVVVhUzUxLW1PbmNsYmx1V0J6VnAxNEFvQUNhSURiZkhWTlZreVBoWUR2SklLdmNtclZrdERBVmthTmxLU2VYeUN5YndDM1B2OFlSdTA5YjllVE1fd19ZRlo0Z3pLS1dpWWR1a25WQk8wQXV4ZldTeEZoWjdLU0RSZE9FRQ?oc=5",
-   "fecha": "2026-12-18T11:42-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T12:00-03:00",
-   "url_original": "https://www.ellitoral.com/politica/partidojusticialista-santafe-congresoprovincial-omarperotti-marcelolewandowski-frenterenovador-ciudadfutura-peronismo-mesadeaccionpolitica-javiermilei-maximilianopullaro-movimientoevita-activemos_0_0qJN6YyAaE.html",
-   "revisada": true
-  },
-  {
-   "id": "1c97ee5394ea",
-   "titulo": "Combustibles: la nueva ley bonaerense sanciona a las empresas, pero no anticipa los aumentos",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzdGbHd0NTBnQzV0OTlzUjNhdlVZazYwX3FXOG9Tc1I3SEoxYk84aUgyM3JURUVLT2RVSi1XY2htUGk3YkctVWtYb0stazdjWUJra0V5Z1JpUS1QZzg2bVVRNGFhejJic2RyLTRxdk9BdDNqdHQtYUN4dnVxaEFuay1oX19kWUQyUjFEMGN4Mk5OVTFNTnlnNWlJTGduOGo5dG4wWW9iMVBXOWd1dEhJejVJQ2dPZ3dfZnJLY0RoRlBvZWJW0gG8AUFVX3lxTE9DQ2o5ODRqaTFFZ0xYMDVIdGVBbHVvMldycThxQk85REhEUTB0X0hjcWhmVFA2YlNUZXpqdFJ4bi0xWEJ3U1d4QmFlR3Z3VjhPYldRSTZKVXNidzJudkh1LXg2X0dfZFYzLXZ3U21GZ1RnWWRMalJabTd5clpzYnNIc3NfeUU4TlgyTHo2TTM3azAwa05MdGt2ZkN0SklvdGtwUlJtNHFMT0JqaU9raG9nVkJzRU51TGVDQ3Ay?oc=5",
-   "fecha": "2026-12-18T11:38-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604473/combustibles-la-nueva-ley-bonaerense-sanciona-a-las-empresas-pero-no-anticipa-lo",
-   "revisada": true
-  },
-  {
-   "id": "3d40fa7dd609",
-   "titulo": "Es ley el proyecto para penar el negacionismo de la dictadura",
-   "medio": "Diputados Bonaerenses",
-   "medio_url": "https://diputadosbsas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95dU9pN0pFc0NtQVozMXBvcG13Z2g2Yk1UWGpiWTZsdkVPMVU5d1FCRUVBcU9BV2JtUDNja1U4MEh6LVZkUVlBVC1wckUtY0xUZWdzTHViYVNQZGRicDRRb01xZS1NaXVodmhvMWppY0FVLVdpbVUwRHZKYk9oZw?oc=5",
-   "fecha": "2026-12-18T11:35-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T12:01-03:00",
-   "url_original": "https://diputadosbsas.com.ar/diputados-ley-penar-negacionismo-terrorismo/",
-   "revisada": true
-  },
-  {
-   "id": "a404177ccc8e",
-   "titulo": "Avellaneda sorteó 326 viviendas entre más de 2.400 vecinos: cómo consultar los resultados",
-   "medio": "InfoBAN",
-   "medio_url": "https://www.infoban.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGRjUjRfZ2REbHZVYUNFeGkzUUFtdU5FR1hvU2pSdnBFbkhfTVNKVWZWM3hFSnVYSWRIS0E1VXk2cXRzNVdySHVCOEdkaVJqOUo2TGcxQXM5SjdxVmFDRzhIYjIzQm1RYzhFaDd6NlJXOXJNMFR6aGotV3FQX2lXc1ZjaFJleHVtUVV5SW5GSnFTRnhrMUZrM2RoZE9EU2lOdXFQTzVQZG85dFlDdnJRWGJ6dnRnZVBqSGtuZWxMbW55OTBDUEE?oc=5",
-   "fecha": "2026-12-18T11:22-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T16:10-03:00",
-   "url_original": "https://www.infoban.com.ar/18/12/2026/avellaneda-sorteo-326-viviendas-entre-mas-de-2-400-vecinos-como-consultar-los-resultados/",
-   "revisada": true
-  },
-  {
-   "id": "ebb709a16024",
-   "titulo": "Cómo queda el mapa para la Gobernación Bonaerense con la candidatura de Grabois",
-   "medio": "La Noticia Web",
-   "medio_url": "https://www.lanoticiaweb.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeldtWXk0RGhJUkpwOUpacmdXdTV4VENGQVhoc0xaQU9iVkVoWU91Y2hzd0JSRk1hcERoOVlvQmNSdnE2WGQ0Tlh1bzZoaFBQdUJFQURLZk44dmxRV2NKQTdlbzlzQlNmcXNrQjhzSkZoZFVYQVZaOWhaN0VFbTgyWmNLRllid0VsNkJ5eWpEOXBucU9XR2NKUGd2VENqbkwyS1U0djBFd2VULW91ZklrcmJR?oc=5",
-   "fecha": "2026-12-18T11:12-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T17:55-03:00",
-   "url_original": "https://www.lanoticiaweb.com.ar/como-queda-el-mapa-para-la-gobernacion-bonaerense-con-la-candidatura-de-grabois/",
-   "revisada": true
-  },
-  {
-   "id": "535bffcc01ae",
-   "titulo": "El Concejo aprobó las ordenanzas fiscal e impositiva con un aumento de tasas por encima de la inflación",
-   "medio": "Diario La Capital de Mar del Plata",
-   "medio_url": "https://www.lacapitalmdp.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakZyMU00Q20wV0pIR1dzc2J0X2xZUGFkNVZvU2V5dG9lTl9uM240U2pCSDBEMHhfVFVQb1Jqa3RyLWNjOUpobHpwcC1SX3JKTVdoNlFXRFBjemJ2R1dhOHdfT1lJYS1UbEhEMDBaWWo0aXVNZHNzNXBSRjFtbEZXclh6cTJIMVJ1bGtDbWREV0hCUFlwM0wyZDJXTmZldjdIZHdud0k5YmI3V2l2Y3QzNi1hMl9XaXVnaHpZb3BmdU5MMFRPSnhZX2ZCLXFKQQ?oc=5",
-   "fecha": "2026-12-18T11:01-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T11:07-03:00",
-   "url_original": "https://www.lacapitalmdp.com/el-concejo-aprobo-las-ordenanzas-fiscal-e-impositiva-con-un-aumento-de-tasas-por-encima-de-la-inflacion/",
-   "revisada": true
-  },
-  {
-   "id": "20a97f23fa3f",
-   "titulo": "Sin PASO, el plan de Kicillof enfrenta resistencias dentro del peronismo bonaerense",
-   "medio": "Medios Rioja",
-   "medio_url": "https://mediosrioja.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYy1mS2VZRW9yaDV2dHdQTDAtSG4wejVTRjhMbUpPU2g2Z3NCTjcyYUs0TTBZZHkzWDhWUk5TZ08yOWJZY2dMeUZCNFR2b2Jfb1lJeVdyLV9ocnJfWERNaVdRMmhra041VkZxeHlMZlpYR0pUdVE5T2ZGLUlLaFFRREJsbkxja0FycGlTQkZ5RWt4ekdxR28xaUJNcE93SWpDTFU1OENfR3Y0cDF6MkhF?oc=5",
-   "fecha": "2026-12-18T10:44-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T11:07-03:00",
-   "url_original": "https://mediosrioja.com.ar/sin-paso-el-plan-de-kicillof-enfrenta-resistencias-dentro-del-peronismo-bonaerense/",
-   "revisada": true
-  },
-  {
-   "id": "feae4008d973",
-   "titulo": "Ataques al local de Kicillof en Entre Ríos: la interna peronista que tensiona su armado nacional",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0t4VVhUcTliQ1hDT2JKelRUSG91aDJoMy1PSS04SXJ1WlBab3lYbDJGZlViR1FtVXNHMmU5eUNJUFZoY0xHM09lOUZIVE93VmtMVEpCV3hMQ3h2OG1oX2VxRkZyT2tZUFNTV1BLU3dWVjRoUjJPSW41VzN0eDFxOVZZSUxCcnJQbkwzY1RsOWY5VFZ2LWNEaUhzVkllaE5nVXBUcGU1UUFWUy1wUUFaM3A5YkZ2Zjc0Nzc3dnAtcVFkcDYw0gG8AUFVX3lxTE91RXd4bjJBUkZoWDlGWjhVX0NldWQ5Y2ZMVXBoREpaaUJZNXRCbDlOUVctdWRCSTF4dmNTWjlMb2d6N1BzM0JPSjlUUGxJbTR1VHo4WExIR05zRGZYODZPRHVla3g2bEV1VTJGc1ZmdTl1ZWRuclNFTzRkNkVzcDlrRGNJOGF3VkVQaGtGd3N2dUI4emtmYThFQUZuMVlvS2tFM01pbTZNWWZOak1Ecjh1ZHRqR2F5NlF5NHg4?oc=5",
-   "fecha": "2026-12-18T10:37-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "massismo"
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604470/ataques-al-local-de-kicillof-en-entre-rios-la-interna-peronista-que-tensiona-su-",
-   "revisada": true
-  },
-  {
-   "id": "d20a0cdda2e9",
-   "titulo": "El Senado bonaerense convirtió en ley la obligación para las petroleras de informar los aumentos de combustibles en 24 horas",
-   "medio": "HOY ROJAS",
-   "medio_url": "https://hoyrojas.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWMzFib29takdxb0otek5BdHByZ19uWFRZRGhETDZyYWZaUXlfaWJqdG8yWFhlZ0xKYUxWUDV5bi1NNXRydTlUcm81MmljeGZDTE42LWFHU3I0bEtqOEhxVzJMODdXUHM?oc=5",
-   "fecha": "2026-12-18T10:23-03:00",
-   "busquedas": [
-    "massismo"
-   ],
-   "visto": "2026-12-18T11:07-03:00",
-   "url_original": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52670",
-   "revisada": true
-  },
-  {
-   "id": "0a919978431f",
-   "titulo": "Avanza el desarrollo del Código Urbano y Zonificación de Chacabuco",
-   "medio": "Diario Democracia",
-   "medio_url": "https://www.diariodemocracia.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkU3SDBRV05fTzFWTXpRZjN0NkpSQjJQVldEaGRNVWpxbkpibVp1ZkgwMHpvU1VUU2pwWWpfUWVESkZNUzhTejN0SEJ4VG9FN19jM1huM2p1Ymgyc3R1Z1A3VDJlcUl2U3dCSGpmeW5kMUJOV2wwNzUzOVFlUVZ3RFQ1a2FVZ1RJOG9USTdhaHlwSFd2OTNLU2NXNjBBR1p0X2l5d3VSejA4WnhD?oc=5",
-   "fecha": "2026-12-18T10:16-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T16:11-03:00",
-   "url_original": "https://www.diariodemocracia.com/ciudad/chacabuco/349570-avanza-el-desarrollo-del-codigo-urbano-y-zonificac/",
-   "revisada": true
-  },
-  {
-   "id": "221b11a97fa9",
-   "titulo": "Sergio Berni sobre la suspensión de las PASO: “A este gobierno ya le picaron el boleto”",
-   "medio": "REALPOLITIK",
-   "medio_url": "https://realpolitik.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQi1DcFl6ekNvY3ZaWVpWZmRQb3M1dzBlbWRRTjJ1d0R2bnZGRkN3TzlsQ3ZqRlN0UFhjTGJpRGVHRk85QUk1N0lXQ2x2OG9mY05sd1Z4TXk4YTFMQzVQbkR5WENndVplcThuOTl0cFdTMHIxam4wU3B6TXNJamo2V1h2NXNwcjNrUDBtS0Y3ckVFZ3FpSkppQXU5b2REVXFlNFlkYTdnUzZYejRVaXBwQWs0MWVmaHhLeV9ZQUxBZ3c?oc=5",
-   "fecha": "2026-12-18T10:00-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T10:18-03:00",
-   "url_original": "https://realpolitik.com.ar/nota/75773/sergio-berni-sobre-la-suspension-de-las-paso-a-este-gobierno-ya-le-picaron-el-boleto/",
-   "revisada": true
-  },
-  {
-   "id": "d758bc89dd67",
-   "titulo": "Sin PASO nacionales, el plan de Kicillof enfrenta resistencias dentro del peronismo bonaerense",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFE5Z2hYZnFmellMWmVmMTJ1cGdRQUdXRENyaUM3MkdFMmhMeU5nbFZoUUVudG5DT1ZXcE5vRno2OVhEMWY4UTRaeXI4UFRHNG84OEhkTXZ6UWw5aHp4aHhEQmEwWEdJZzRBem5TNG9ySlpFR29GUnpqYTNGd1drX1hNQnktbGhZaGV3ektFR2h3QklZc1poVEg5TlpLV1NHbGJMemxucGZHaXJFZ3JzdzlERmc0UGIzWkQzaTJEaC1qLVBM0gG8AUFVX3lxTE40MFJEUmZCQ0lLc3JiUVhtbE5JdXlSQVdmbUdXdE1SVXBTcXhENFp1MDhETE9xVmdTam0tdDI0MjlueDVMREF3VmltTG1uZWNzU3BkR2Jib0hIdnk2RkJwcExjOU5CN2JsU0QyS2JOZ1dOalFTWGFiT240bHh3U3drTWdvajdFSG5Pd1FJTDE4UmxrSl9ZRmNCYkxGdHY1STE2S2RGUFZqQ3F2YUVCNG52TFZidUtjRG0tZ0hz?oc=5",
-   "fecha": "2026-12-18T09:58-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "massismo",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604469/sin-paso-nacionales-el-plan-de-kicillof-enfrenta-resistencias-dentro-del-peronis",
-   "revisada": true
-  },
-  {
-   "id": "ddb035d31c05",
-   "titulo": "Fernando Espinoza sigue su recorrida por el conurbano y la provincia",
-   "medio": "InfoBAN",
-   "medio_url": "https://www.infoban.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTDVxTUZHaXFxa0xfdkxjZVBtbFFHUkxEY2RhU2VBR2N5aDYtYmo1ZEpfSUlkZmh1bVc4dUtoN0lwbmhyRXh0Tk5GeFh3OUpucHo5ZkthODZzcDUtQmlRd0dVb1FZQUxDTGdRb3RWdWRXVVM5bHN1ZW5sMUJYZ1hwcUpKWVVjTk4yeDQwdmtSOFNJeFZ1YlFyajk5TUcxRlRhcnUyb2ZOdGlxRU0?oc=5",
-   "fecha": "2026-12-18T09:20-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T10:17-03:00",
-   "url_original": "https://www.infoban.com.ar/18/12/2026/fernando-espinoza-sigue-su-recorrida-por-el-conurbano-y-la-provincia/",
-   "revisada": true
-  },
-  {
-   "id": "adabaaaa8b94",
-   "titulo": "Chacabuco avanza en la elaboración del Código Urbano y la zonificación del distrito",
-   "medio": "Infonoroeste",
-   "medio_url": "https://infonoroeste.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0o1MjFrZkVIT0h0SWF0ZENtR2ZtUWdVWDUycFFfb3YtVnNrREt4QzJkZVN1ZVhqTFhvWmFqeU1HU2wwNmVoMzNuTjR0ajNzTmY0dXN4WnVSZmUxWldKbGNjWGtWckc5MnhQRldKN2FpZjd5OGJNeFA3dHhDTnZNTjhkMkRBeHdYbklYWDU5V25DamdCM3VPTXZuQU1Ud0VPcUtEb3BUcENRUjlpLV9GMmRSN0czTnhjZHR4bG1lVng?oc=5",
-   "fecha": "2026-12-18T09:17-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T10:17-03:00",
-   "url_original": "https://infonoroeste.com.ar/nota/55941/chacabuco-avanza-en-la-elaboracion-del-codigo-urbano-y-la-zonificacion-del-distrito/",
-   "revisada": true
-  },
-  {
-   "id": "1ea1c7eb383e",
-   "titulo": "“Me parece terrible que le saquen el celular a un pibe”: Bregman encendió la polémica y el PRO pidió endurecer los controles en las cárceles bonaerenses",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYl9FeVZQUGdqbW5vcGxvRHRuYi1BcUhpejVueVNZZF9Ec0VXUEU3ZXJlcm1OeVBkaHNSV1k0R2tEaGRuLXlhbERBdkZlc2pWWVpnYS04OFR1ekRGUm91ZlgxZkJSSnNUaE9mQUpaYm9yRTZ3UlpONGlTOGJIUnlIYV9LRXZuOGZjRzJ1RWZlZXlGa2h0Q0xoMmprYk80ZDNpUVoteUhOb1h0bWdPVVpVRXV0UUpUSFBTM0FFZEQ3SldkZFI10gG8AUFVX3lxTE9yNTF6SXVDbGF5eTBZRTBXZGl5Rlh3MUFjdTdVR3JNdjR6aFJYWDBCX250OHIzR0dHQWM5SDZCZ1NHNDVQNVZURVNmU3dmaU13NTQxU3k3VnR6TnZ4SUJpczFPMzcxSE9QNnE4VGtQSnBMWXlaOTRIb3oyeGxOaGptdUxYdjkxNkRYZm5CUUhrems1M3hEcmJxTzVxWXE4X2JwMnp1WGlqcWU1ZkdMN0tvSlVtWHV2QWFIblJR?oc=5",
-   "fecha": "2026-12-18T09:16-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T12:55-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604464/me-parece-terrible-que-le-saquen-el-celular-a-un-pibe-bregman-encendio-la-polemi",
-   "revisada": true
-  },
-  {
-   "id": "18ed7e4f76c4",
-   "titulo": "Juan Grabois lanza su candidatura a gobernador bonaerense con un spot centrado en la seguridad",
-   "medio": "LA17",
-   "medio_url": "https://lu17.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUmZNS3ZfNk9iTHFkS0xJdUlXNk93NjVLWHZKQTNiLUwtWThuVW1FZUY5aVNLaHhGal9JZUV6QXB6N3FPN29samo2c0lZcDdnS3MxZTlpRjN2Mk81NlJ4UVYxOFp2RERRa3pHTV9lOWxXcFk3c1FFVVdCa2x6VFd2UUt5NDFzak9pQUVlWVVpVElrQUF3dk0zdkVGaV9TQkFMaTVLMGlmOHd6c0ZOMXBWdGt1c2JhdTdYSklJekpDcmtJTlZ6bVNv?oc=5",
-   "fecha": "2026-12-18T09:15-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Sergio Massa\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T10:16-03:00",
-   "url_original": "https://lu17.com/contenido/162225/juan-grabois-lanza-su-candidatura-a-gobernador-bonaerense-con-un-spot-centrado-en-la-seguridad",
-   "revisada": true
-  },
-  {
-   "id": "c82d744ab902",
-   "titulo": "Sergio Berni: “Kicillof hizo rancho aparte”",
-   "medio": "Radio del Plata",
-   "medio_url": "https://amdelplata.com",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rOFIxcUJSWTFpcEFJSTEwRExHNTFZMlBkMEUyV3NwV0NkYW10WS16Q2U5VUxDVGQyUjZWR3l4Z21ZNXJCdFh3djJLZUF2NDhudUFiYk5yWXh5SEFwN0lSZGpkaGtTa1A3eHlRN2RINnN1QQ?oc=5",
-   "fecha": "2026-12-18T08:52-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://amdelplata.com/sergio-berni-kicillof-hizo-rancho-aparte/",
-   "revisada": true
-  },
-  {
-   "id": "fa76648a5d55",
-   "titulo": "Sergio Berni: “Yo me imagino a Cristina asumiendo el 10 de diciembre”",
-   "medio": "Radio del Plata",
-   "medio_url": "https://amdelplata.com",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rOFIxcUJSWTFpcEFJSTEwRExHNTFZMlBkMEUyV3NwV0NkYW10WS16Q2U5VUxDVGQyUjZWR3l4Z21ZNXJCdFh3djJLZUF2NDhudUFiYk5yWXh5SEFwN0lSZGpkaGtTa1A3eHlRN2RINnN1QQ?oc=5",
-   "fecha": "2026-12-18T08:52-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T10:18-03:00",
-   "url_original": "https://amdelplata.com/sergio-berni-kicillof-hizo-rancho-aparte/",
-   "revisada": true
-  },
-  {
-   "id": "3810b19e51d3",
-   "titulo": "Suicidios en el Schestakow: Quieren citar a la directora y al ministro de Salud",
-   "medio": "InfoYa",
-   "medio_url": "https://www.diarioinfoya.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQemZUT18xWVpObWl1SkQ2NGlucUVZckFBdmw0VFdjbG5KLVBYcmZua203Vy1Dd1RNSGpBUnVKX1Bfd3hxOXNoVE5wcnhwejAwNHV6cDJTMllPWHhDaUpFaUgzNHR0d1dNbExoMjBfQ3VKZ3VrV3VKWENNWnJqazZCazFPTUhsc191Q01fUWZDSVVQUm1zYnRMcVFPMGpsd2ptb3RjYzRHMERlZmhsLU1rbXlNV2tGUV9LU0JFdtIBtgFBVV95cUxNSGNIWm5hMmNfaVVSMVJFaWRLWEl0MEtWQWZVaS1qZEhxMWhyRl9NU0tFQ1dWcEVhM1A4ZjRfeTNVNlFfTFlrb2RUeDlBdDZyelFpLXMxeDlaUEhPU2RzR0kydlg4S1o5cE52OTljaDNfRHBvVU1OdmRYdFBVenA5Q3ZwUVROOWNTM3JJdFhpTS14dHFkd19VWS1FZGhpSXhVUUhhMmlwenY4b2tDaUtJZ1p0bTVjdw?oc=5",
-   "fecha": "2026-12-18T08:50-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T18:53-03:00",
-   "url_original": "https://www.diarioinfoya.com.ar/politica/suicidios-en-el-schestakow-quieren-citar-a-la-directora-y-al-ministro-de-salud/",
-   "revisada": true
-  },
-  {
-   "id": "33df7b0f633d",
-   "titulo": "Kicillof, a ocho puntos de Milei en una encuesta que pone el empleo en primer plano",
-   "medio": "Capital24",
-   "medio_url": "https://capital24.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmJ4ZFh1ajlETWw3VmFVamUtNERqUk5EcnpGSlV0bUt0M1B1SmszMHcwU0lUNndrenpsd2pLUk96cFU2Z2pES1kzeWw3eEhWS09HNER3QURvTGwtQ2RsZnhMSEpId3pqQ2hvOHNXTkFDUVlweTR6cEt3bm5NVkNINkozTkM5b1IybEg1VkhUaXJSSzR4Qm5veW05S2N3eW5ZeElXRTJlREJNazJ6Y3hXemZId0lwcjJnZ1ZtclBR?oc=5",
-   "fecha": "2026-12-18T08:41-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://capital24.com.ar/contenido/16487/kicillof-a-ocho-puntos-de-milei-en-una-encuesta-que-pone-el-empleo-en-primer-pla",
-   "revisada": true
-  },
-  {
-   "id": "0eb68f3d437d",
-   "titulo": "Crisis en el PJ de Río Negro: Hernández acusó a Soria de abandonar el proyecto electoral y abrió la puerta a Pesatti",
-   "medio": "Diario Neuquino",
-   "medio_url": "https://diarioneuquino.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTFyREZRN3Qzb3o0NF9uYmI4SUdvdTJIWmltUTI4Yk9CalpycVUyS3FYcmRLeE1lSDlnX21GNGxJNFlPLVZ0VHdzUWQwWHc2U2FIVWJCZ1JuTUxhQjhDU3d1azZjX01JM0s2eUhuanMtU2luRF9Hd28wOUt6WWtBYkRQQjNIWHQzbjdDVzZxRWRsOHoydHM1NHNrcUNlYkhVTlZBWFgwOHdHQUIwLWhrc0gwaGFyY2UzYlRIWDBaY0xHYzVRQjBwYmU0Y2tVOVNSTE90NWY0d2RaZFg2SmQ0?oc=5",
-   "fecha": "2026-12-18T08:34-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://diarioneuquino.com.ar/crisis-en-el-pj-de-rio-negro-hernandez-acuso-a-soria-de-abandonar-el-proyecto-electoral-y-abrio-la-puerta-a-pesatti/",
-   "revisada": true
-  },
-  {
-   "id": "1ece0b3f75cc",
-   "titulo": "Buenos Aires: Diputados aprobó el Presupuesto 2027, la Fiscal Impositiva y la creación de una farmacéutica estatal",
-   "medio": "Zona Norte Hoy",
-   "medio_url": "https://www.zonanortehoy.com",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU1R0clZYYzg4dmdpeHVwTk1xRURuVU5XN2pSY3RNWnN3R204OGpHdG00N3ItR0ladnpsVUl0ZEVDQzNjNTR3LUxMUVN4RDJxU25nX2ZQTV9lX3pDSnRQU2tIVVVjSUFhUzZxN25VYjhEMEpEdUN2b3NZY000cmxTckdMLU1nQVZGTGN2eHFJUWVWb2lKamNJYl80RXdaZFRMQXNOUWJKM2NzdVNoZjdBVFY2MHZlTmZFQnRudzRUdGFyOE1SQTJOaU81NHQyamNwakhneEF3SzFMdEd2bFppcVM0SkJNUEExN3ljMFByelk?oc=5",
-   "fecha": "2026-12-18T08:32-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://www.zonanortehoy.com/provincia/diputados-aprobo-el-presupuesto-la-fiscal-impositiva-2027-y-la-creacion-del-centro-de-industria-farmaceutica-bonaerense/",
-   "revisada": true
-  },
-  {
-   "id": "899c03e67035",
-   "titulo": "Quien es el precandidato peronista más competitivo, según las últimas encuestas nacionales",
-   "medio": "Cba24n",
-   "medio_url": "https://www.cba24n.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSUJyRTJ5eFBWZVk3ZWd2eEJjdXBuMVo1aTFHVWFfTkEzVW9JSkJzd19ZQXRFLTFUTzVWY0oxZUhQc1VnZHZrOUdyWFEtRlF4TUdudmpuNWwydkRsUDJjTGdiTnVCTXRFQ2ZvcDJlOXlaQkd1Z2RsOWhjYkRWbE5aLVRfMXNOb0U5d1BfclZWUGZRakJ2TEVDYmRzR1NoaEN0UGItOXozeGdqVjFmcnJvb1BsakkxZC0yVF92SzBsWDJUclZfSHdsc3VzWFpzNV9QOHF3YUROV2hwVHYtMEZvTTBHVm5Idw?oc=5",
-   "fecha": "2026-12-18T08:30-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://www.cba24n.com.ar/opinion/quien-es-el-precandidato-peronista-mas-competitivo--segun-las-ultimas-encuestas-nacionales-_a6b250842eee8364ce9315845",
-   "revisada": true
-  },
-  {
-   "id": "93dad4f9cf1c",
-   "titulo": "“Ni kirchnerista ni axelista”: la sucesión de Kicillof suma aspirantes y profundiza la interna peronista",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWxwbHduTVBLWjdsbGhkUDN6VE1XMk9PNjN3Mzl0ZTFtMVE0YUR0SEd3ZmZfQUxDWDV6SnNSX0tnWkR4V1dyOXlLVWZDTmdvdW1WbXJOZ2cyTkkzU0VvODB6ZGlzLU5FMUotZHZqeUFOQkJYU0E3cXZ0UWtDVWpNWUtrMEtWUEJWamd2YWZWZlBLLWhuTllqcTQ0Mnhxeml2N3d1Z0JqczV2V2VhUlByeWZidmxHNm1XLXNwek41Q1dPTmst0gG8AUFVX3lxTE9rOXRMUjl1QXozdW4telRTU0kxTUpGVHRtZXFKTkd6R3Q3VnJUWWswSnV1RGxJVHhOWlZNODNzakFfVThMX3d6bzZFRkctMkV5OVZfSnBDWFNrUXJhR092OVJGbmhfNHozb1N0cFJOdnZ4V3czOFE4RGdObGNlcGc2N3NpN3VJcWRhTkJLYWdBRWYxYlhzU3hWVTlPd1FoS2Rab1dqbVZyQWZfbVhsa19uanFrNlhsNndmaWdB?oc=5",
-   "fecha": "2026-12-18T08:22-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "massismo",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T19:52-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604455/ni-kirchnerista-ni-axelista-la-sucesion-de-kicillof-suma-aspirantes-y-profundiza",
-   "revisada": true
-  },
-  {
-   "id": "5e2f849676e6",
-   "titulo": "Golía destinó $121 millones a una nueva ambulancia para Rawson",
-   "medio": "Grupo La Provincia",
-   "medio_url": "https://grupolaprovincia.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzFVbEZpM3NvdjlrbW9iY2dUb1pIZl9IazZrUlE5bnh5ZjhhRUxuNGRLNThvUlBMTjBiSUhCcHVkTFVfTGhTNVBFd0RWN0pLQzhSaFFWX3JkLWxBMDZIYmluMjV5aVRnYVNNbHJxT2tlWm9zMUh6YXpTV3pybjVGN0ZhaHd2YUZMRzlGZlNFU19vc2hmLXp0YWFzZ3BfYm1fTGNkUjk0VmdzU2fSAaMBQVVfeXFMTnF5OVA1OWFZMmJKQ1hCcVl4ajRwZ2FNTEd0RjIzSDFVdlllc1VleG85bm5YNnE3TUlSY3lmc3RwWWV5WTdnbG5lc0pVUHRGRFB5a1NRY3NPR0xyTkloS284YUNwTXZTTGRWNXhhN2psTkpjeklfNUxnV2dnZFZtNUdwQXJvT3owSkZwYlFMVXkwSktydlhXcERuQk1zSWMzYUVEWQ?oc=5",
-   "fecha": "2026-12-18T08:09-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T14:52-03:00",
-   "url_original": "https://grupolaprovincia.com/contenido/604451/golia-destino-121-millones-a-una-nueva-ambulancia-para-rawson",
-   "revisada": true
-  },
-  {
-   "id": "b9cf56a5bb70",
-   "titulo": "Sin PASO nacionales, el PJ mantiene las primarias en la provincia y Grabois anuncia su candidatura a gobernador",
-   "medio": "Tribuna de Periodistas",
-   "medio_url": "https://periodicotribuna.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX01PczAwWHBxUENpelpLSk1OSWo3WVU1aFRwUHpseWFCUUlqaXVVVlEyV3R6N2ZWbkJWQlVSMXI4S3ZFVlRUWDJrWDc3eUs4ZFNLSEgxZS03aXB0ZXVmTTZYM0FMWjJDekctM2RkODBxZzlfa2hHcEZzUXZSUTFUTlVISkxUcTY1Y3k3R3ItbTd0cnhJb3o4SWZwVGM2cEJlV2ZieWJERU9obmU4azFTeEZkekVZYVJYbmJ1WFdrNkVkcUFSSy1vbnFjck1xV196SkdueTNHeGVvTnM?oc=5",
-   "fecha": "2026-12-18T08:08-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://periodicotribuna.com.ar/sin-paso-nacionales-el-pj-mantiene-las-primarias-en-la-provincia-y-grabois-anuncia-su-candidatura-a-gobernador/",
-   "revisada": true
-  },
-  {
-   "id": "94f3bc9f6983",
-   "titulo": "Del festejo por la suspensión de las PASO a los tironeos por la SIDE y la próxima foto del peronismo en Brasil",
-   "medio": "Enterate Noticias",
-   "medio_url": "https://www.enteratenoticias.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZzZTS2N3Xzg2VEswa0gyU2FKcjVaczJmS2FBbDQtbEJ0aU1OQnNldVlNb0dfc0gxbnJobEpYUzg2akd6Nk53UEVOZkpkN1lMdVFZbFJ0N2hBYVJQLVhZRW15NHpkRWFjLTJDWURLZjg3bnJmX1J0NG00cjctVndMZ0xUdzRQYlBQLW84UGEwZ2NudGoyMUVGTVladnF6cldPeHFiUkltNWh2UTRLbFV3S2ppSUpJVUR6MjZsNjZVOVhXTWN2Wk9TbXp4WlpXNTljVWc2NFNrWTdPZlhlWVNtd1hibG8telVqZXlVQg?oc=5",
-   "fecha": "2026-12-18T07:40-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-18T08:57-03:00",
-   "url_original": "https://www.enteratenoticias.com.ar/politica/del-festejo-por-la-suspension-de-las-paso-a-los-tironeos-por-la-side-y-la-proxima-foto-del-peronismo-en-brasil/",
-   "revisada": true
-  },
-  {
-   "id": "fc9a90f3ec0c",
-   "titulo": "Kicillof mantendría las PASO bonaerenses en 2027",
-   "medio": "Prensa Libre SN",
-   "medio_url": "https://www.prensalibresn.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnNSTXVQeVRMOF9QZVZXdHhoWGFzMFNVY1ljUzN6SHBITEpGZlVlRGdYY0RkS3g3cHBrcjdmYUg5VlNaSllXc0ZWQ0h2cVllemw2WlY5VjBMMEduMDhGLTFCenlEOHZ0VU9QeFRKS2VCVXRQOGNGOTF6aVlMWDZWZmxOdFhCcWlWamNLZ1JLc3VLQQ?oc=5",
-   "fecha": "2026-12-18T06:06-03:00",
-   "busquedas": [
-    "massismo"
-   ],
-   "visto": "2026-12-18T06:08-03:00",
-   "url_original": "https://www.prensalibresn.com/noticias/kicillof-mantendria-las-paso-bonaerenses-en-2027/",
-   "revisada": true
-  },
-  {
-   "id": "ce2e046ce7c8",
-   "titulo": "El festejo de Karina Milei, las dudas sobre las vacaciones del gabinete y los próximos pasos de Cristina Kirchner sin tobillera",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQV3FYeVNKQTZBbEgybk92VkF4MUdxcW9IeTRKVk1PYVFMMWhLMzlTcmpJU1lRMGFUSW5Td19fNUNBMEYwQVg3cl8wYkcxbV9wa0FEVng5bUFBczlkUWJuVUNMOGJ5ZmdSZnVPT1NENDFTMlVIb2hPMG01LTY0dllrRkJNYWwwV0xaSDBRb1VKdVBNaTE1RXc0X0ktUGNMQk1rVTBKMWhDZzktekNwZUhuaXEwb2pPbWZ5eGF4MF9HN3g2clBUdlZ4bzgzdWExc3ZiOEdpNWtLbzlJUEx1SUlyeWhQbXo5MVlCVm5MTjFoeGlIcVBmQTBaSNIBjAJBVV95cUxPTTVBRms2Ri12OW5Jb1NzS0sybGRIcUlLeVlRQloxakhiTUhFUTBQLVlhNE5WQm9hV2ZycU5HZ2loWmUyNWVWYkZnUExVaUw2Y3BmWkg3ZFpwekR1WEJnQjNtNERreGhhWmktbVNWNmlleldFTGc3bFdyd3A4WGNEbV9Pa3ZoUjQyZjh4YWpjelhTYlBHREZvSFpxT2lIZTNSVUlfZ09EUUhTS2lpaUZKRlAya0diYXYzLVJ5WHYyVmZDV3NXbjF5NXJROVVsMktBeTJuTTBVUFluRGIzWlNEbTRNMDY2VHlpSjhGRnd1ejJzNkRBX0xxSVdEazIwbWJ4UjZFMjEtdlhtS0hV?oc=5",
-   "fecha": "2026-12-18T05:41-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T06:08-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/12/18/el-festejo-de-karina-milei-las-dudas-sobre-las-vacaciones-del-gabinete-y-los-proximos-pasos-de-cristina-kirchner-sin-tobillera/",
-   "revisada": true
-  },
-  {
-   "id": "357853d79a1e",
-   "titulo": "El encierro peronista",
-   "medio": "Perfil",
-   "medio_url": "https://www.perfil.com",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zRVdNeDdTZkJHVTBqcVkwRWIxcS1fYm9zRFNwMVNrS05DLTM2Q28tVDhJUE16MF96bFB4S3hlcENSbGFmNGRYWXVuSVBJMk1NcTJhTElPQVl5X05YcTFONU53UTFkbVo2d1pOVHBnUlBXRi1B?oc=5",
-   "fecha": "2026-12-18T05:35-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-18T06:08-03:00",
    "revisada": true
   }
  ]
