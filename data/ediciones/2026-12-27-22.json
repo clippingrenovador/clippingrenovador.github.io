@@ -1,0 +1,478 @@
+{
+ "id": "2026-12-27-22",
+ "generado": "2026-12-27T21:35-03:00",
+ "hora": "22",
+ "claves": [
+  {
+   "texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
+   "fuentes": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/"
+    }
+   ]
+  },
+  {
+   "texto": "Letra P y MDZ publicaron análisis sobre la estrategia electoral de Sergio Massa para 2027. Según Letra P, el año se plantea en dos etapas, con una apuesta por las provincias.",
+   "fuentes": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/sergio-massa-2027-el-ano-dos-etapas-y-la-apuesta-las-provincias-n5429287"
+    },
+    {
+     "medio": "MDZ Online",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNi1LMlA0eEJjdkNvVU0wM3ZQamhQVnpkVGsyaWJZTGtCemJ2RkhBT2dxZ0tRTXdEclI5cTlsanNVb2RBU0I4RFJlYnhfd1A1NXh1ekZjVzRYWHAtMW9uSmV4UkNJMl9HMGM5REhfVWdOdlhqOUtjZU9wLWkyMTVleGhUWlJsVmlMeXpLSWExV3JsN2YwSHYwdjA0QkY2ejJtOEpvODFXR2NjdFpYOHVBZEJR?oc=5"
+    }
+   ]
+  },
+  {
+   "texto": "Clarín difundió una encuesta que midió tres escenarios de balotaje, entre ellos Javier Milei frente a Sergio Massa. Según Impacto Castex, el presidente se impondría en los tres.",
+   "fuentes": [
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/23634/encuesta-milei-ganaria-los-tres-escenarios-de-balotaje"
+    }
+   ]
+  },
+  {
+   "texto": "Perfil informó que el gobernador Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, entre ellos las PASO y el endeudamiento. En Agenda señaló que no define sucesor en la provincia de Buenos Aires.",
+   "fuentes": [
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6"
+    },
+    {
+     "medio": "En Agenda",
+     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "galmarini-inundaciones",
+   "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias",
+   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta del Gobierno ante las inundaciones. En una nueva nota, el medio recogió sus críticas sobre la situación de las provincias, que definió como de supervivencia.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cruzó a de Javier Milei en las provincias: “Es supervivencia”",
+     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/",
+     "fecha": "2026-12-27T13:11-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cuestionó a Javier Milei por la respuesta ante las inundaciones",
+     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
+     "fecha": "2026-12-26T19:51-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-27T06:08-03:00"
+  },
+  {
+   "id": "massa-estrategia-2027",
+   "titulo": "La estrategia electoral de Sergio Massa para 2027",
+   "resumen": "Letra P publicó un análisis según el cual Sergio Massa plantea 2027 en dos etapas, con una apuesta por las provincias. MDZ también analizó cuál es la estrategia electoral de Massa de cara al año próximo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sergio Massa 2027: el año en dos etapas y la apuesta por las provincias",
+     "url": "https://www.letrap.com.ar/sergio-massa-2027-el-ano-dos-etapas-y-la-apuesta-las-provincias-n5429287",
+     "fecha": "2026-12-27T08:45-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "MDZ Online",
+     "titulo": "Cuál es la estrategia electoral de Sergio Massa para 2027",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNi1LMlA0eEJjdkNvVU0wM3ZQamhQVnpkVGsyaWJZTGtCemJ2RkhBT2dxZ0tRTXdEclI5cTlsanNVb2RBU0I4RFJlYnhfd1A1NXh1ekZjVzRYWHAtMW9uSmV4UkNJMl9HMGM5REhfVWdOdlhqOUtjZU9wLWkyMTVleGhUWlJsVmlMeXpLSWExV3JsN2YwSHYwdjA0QkY2ejJtOEpvODFXR2NjdFpYOHVBZEJR?oc=5",
+     "fecha": "2026-12-27T08:09-03:00",
+     "dominio": "mdzol.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-27T14:08-03:00"
+  },
+  {
+   "id": "encuesta-balotajes-2027",
+   "titulo": "Nueva encuesta: tres escenarios de balotaje, entre ellos Milei frente a Massa",
+   "resumen": "Clarín informó que una nueva encuesta midió tres balotajes: Milei frente a Kicillof, Milei frente a Massa y Bullrich frente a Kicillof. Según Impacto Castex, Milei ganaría los tres escenarios; TN la presentó como la encuesta que sacude la interna del PJ.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. Kicillof",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
+     "fecha": "2026-12-27T06:00-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "TN",
+     "titulo": "La urgencia económica de Milei en 2027, la encuesta que sacude la interna del PJ y el dilema electoral de Santilli",
+     "url": "https://tn.com.ar/politica/2026/12/27/la-urgencia-economica-de-milei-en-2027-la-encuesta-que-sacude-la-interna-del-pj-y-el-dilema-electoral-de-santilli/",
+     "fecha": "2026-12-27T05:12-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "titulo": "Encuesta: Milei ganaría los tres escenarios de balotaje",
+     "url": "https://impactocastex.com.ar/politica/23634/encuesta-milei-ganaria-los-tres-escenarios-de-balotaje",
+     "fecha": "2026-12-27T07:30-03:00",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Contexto Tucumán",
+     "url": "https://www.contextotucuman.com/nota/432572/una-nueva-encuesta-midio-tres-posibles-balotajes-para-2027.html",
+     "dominio": "contextotucuman.com"
+    },
+    {
+     "medio": "Bardeo.news",
+     "url": "https://bardeo.news/politica/midieron-3-escenarios-de-balotaje-entre-milei--massa--kicillof-y-bullrich_a6b31223781a7620217556bc7",
+     "dominio": "bardeo.news"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-27T14:08-03:00"
+  },
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: Kicillof, la Legislatura y la reelección de intendentes",
+   "resumen": "Perfil informó que Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, de las PASO al endeudamiento para 2027. Diario Popular informó que el gobernador y Máximo Kirchner volvieron a reunirse; según InfoPlatense, sin acuerdo, la reelección de los intendentes queda para febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura: de las PASO al endeudamiento 2027",
+     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6",
+     "fecha": "2026-12-27T13:22-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "En medio de la interna, Kicillof y Máximo volvieron a reunirse",
+     "url": "https://www.diariopopular.com.ar/politica/en-medio-la-interna-kicillof-y-maximo-volvieron-reunirse-n935784",
+     "fecha": "2026-12-26T20:59-03:00",
+     "dominio": "diariopopular.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Sin acuerdo entre Kicillof y Máximo, la reelección de los intendentes queda para febrero",
+     "url": "https://www.infoplatense.com.ar/reeleccion-intendentes-febrero-kicillof-maximo-corte/",
+     "fecha": "2026-12-26T10:01-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/actualidad/el-peronismo-quiere-cambiar-la-ley-para-salvar-a-80-intendentes-bonaerenses-que-no-pueden-reelegir-en-2027/",
+     "dominio": "borderperiodismo.com"
+    },
+    {
+     "medio": "Diario Anticipos",
+     "url": "https://diarioanticipos.com/2026/12/26/frenazo-a-la-re-reeleccion-de-intendentes-80-jefes-comunales-preparan-planes-b/",
+     "dominio": "diarioanticipos.com"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "CONFIRMADO NECOCHEA",
+     "url": "https://www.confirmadonecochea.com/kicillof-abrio-con-maximo-kirchner-la-negociacion-por-las-reelecciones",
+     "dominio": "confirmadonecochea.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin jefe ni reglas de competencia interna",
+   "resumen": "En Agenda analizó la encrucijada del peronismo, con tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires. Diario Neuquino publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Axel Kicillof, Cristina Kirchner y Sergio Massa; Perfil analizó dos reuniones, la suspensión de las PASO y un mensaje que, según el medio, el PJ no logra construir.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "En Agenda",
+     "titulo": "El peronismo en su encrucijada: tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires",
+     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/",
+     "fecha": "2026-12-27T17:23-03:00",
+     "dominio": "enagenda.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "El peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Kicillof, Cristina Kirchner y Massa",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-negocia-las-reglas-electorales-de-2027-sin-resolver-las-diferencias-entre-kicillof-cristina-kirchner-y-massa/",
+     "fecha": "2026-12-26T19:12-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Perfil",
+     "titulo": "Dos reuniones, una PASO suspendida y un mensaje que el PJ no llega a construir",
+     "url": "https://www.perfil.com/politica/dos-reuniones-una-paso-suspendida-y-un-mensaje-que-el-pj-no-llega-a-construir-avi4Y4d20Qdc",
+     "fecha": "2026-12-27T02:20-03:00",
+     "dominio": "perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/25/decision-de-cupula-o-interna-abierta-en-el-pj-crece-la-necesidad-de-un-acuerdo-para-construir-una-alternativa-electoral/",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-cierra-2026-sin-candidato-sin-reglas-de-competencia-interna-y-con-la-necesidad-de-alcanzar-un-acuerdo-electoral/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "La Voz del Interior",
+     "url": "https://www.lavoz.com.ar/politica/milei-ordena-tropa-peronismo-sigue-buscando-jefe_0_WWjnO7jeyI.html",
+     "dominio": "lavoz.com.ar"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/50192_milei-redefine-su-estrategia-electoral-mientras-el-peronismo-sigue-atrapado-en-sus-internas.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "Tiempo Argentino",
+     "url": "https://www.tiempoar.com.ar/ta_article/kicillof-se-consolido-en-2026-como-rival-de-milei-y-expandio-sus-fronteras/",
+     "dominio": "tiempoar.com.ar"
+    },
+    {
+     "medio": "patagonianexo",
+     "url": "https://patagonianexo.com.ar/contenido/11929/el-peronismo-cierra-el-ano-dividido-y-sin-un-liderazgo-definido-rumbo-a-2027",
+     "dominio": "patagonianexo.com.ar"
+    },
+    {
+     "medio": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/las-tres-certezas-del-peronismo-y-los-fantasmas-que-agitan-al-pro/",
+     "dominio": "cronista.com"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/el-peronismo-sin-plan-awW0O9P80v8H",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/opinion/2026/12/23/y-si-prueban-con-pedro-sin-lideres-ni-rumbo-el-peronismo-esta-obligado-a-buscar-caras-nuevas/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Los Andes",
+     "url": "https://www.losandes.com.ar/opinion/los-pactos-espurios-enemigos-supuestos-n6018864",
+     "dominio": "losandes.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/milei-conserva-la-centralidad-politica-pese-al-deterioro-economico-y-la-oposicion-llega-a-2027-sin-una-candidatura-definida/",
+     "dominio": "diarioneuquino.com.ar"
+    }
+   ],
+   "cantidad_notas": 15,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "encuestas-fin-de-ano",
+   "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
+   "resumen": "Impacto Castex informó que una encuesta reveló un fuerte rechazo a los políticos argentinos y que Myriam Bregman fue la única con imagen negativa inferior al 50%. Diario Neuquino difundió una encuesta de Haime con 38,4% de intención de voto para el peronismo y 34,1% para el oficialismo libertario; Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Impacto Castex",
+     "titulo": "Una encuesta reveló un fuerte rechazo a los políticos argentinos: Myriam Bregman, referente de la izquierda, fue la única con una imagen negativa inferior al 50%",
+     "url": "https://impactocastex.com.ar/politica/23655/una-encuesta-revelo-un-fuerte-rechazo-a-los-politicos-argentinos-myriam-bregman",
+     "fecha": "2026-12-27T13:22-03:00",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "titulo": "Encuesta Haime: el peronismo registra un 38,4% de intención de voto frente al 34,1% libertario",
+     "url": "https://diarioneuquino.com.ar/encuesta-haime-el-peronismo-registra-un-384-de-intencion-de-voto-frente-al-341-libertario/",
+     "fecha": "2026-12-26T13:22-03:00",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Inforafaela",
+     "titulo": "Desgaste generalizado: ningún dirigente argentino cierra 2026 con saldo de imagen favorable",
+     "url": "https://inforafaela.com.ar/contenido/47278/desgaste-generalizado-ningun-dirigente-argentino-cierra-2026-con-saldo-de-imagen",
+     "fecha": "2026-12-26T10:08-03:00",
+     "dominio": "inforafaela.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Data Diario",
+     "url": "https://www.datadiario.com/politica/encuesta-de-haime-el-peronismo-aventaja-a-lla-y-la-reeleccion-de-milei-genera-mas-emociones-negativas-que-positivas-20261226211400",
+     "dominio": "datadiario.com"
+    },
+    {
+     "medio": "Que Pasa Web",
+     "url": "https://www.quepasaweb.com.ar/imagen-de-milei-en-2026-y-que-dicen-las-encuestas-de-cara-al-ano-electoral/",
+     "dominio": "quepasaweb.com.ar"
+    },
+    {
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/nota/23252/encuesta-de-haime-el-peronismo-lidera-hacia-2027-y-milei-enfrenta-un-fuerte-rechazo-emocional/",
+     "dominio": "provincianoticias.com.ar"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/473352-encuesta-revela-politicos-con-mejor-y-peor-imagen-como-quedan-milei-y-kicillof",
+     "dominio": "iprofesional.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-25T06:15-03:00"
+  },
+  {
+   "id": "sin-paso-mas-candidatos",
+   "titulo": "Elecciones 2027 sin PASO: se prevé una oferta más amplia de candidatos",
+   "resumen": "El Día analizó que la eliminación de las PASO podría ampliar la oferta de candidatos a presidente y a quién le conviene. Según EntreMedios, los especialistas advierten que habrá voto útil desde la primera vuelta; Examedia informó que se prevén más candidatos, pero no menos polarización.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Diario El Día de La Plata",
+     "titulo": "Sin las PASO podría ampliarse la oferta de candidatos a presidente: ¿a quién le conviene más?",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUk5qOVFPdmMwM1RzNG96SUh4cGtXREl1NjBjalo1X0dLYnM4VVhCVVBxY2NfX2JxdWJZamVXUzZQMnJXdHJCSE84NGpmelRlbkJSd284LVJMeE5WdXVzNlVrWDRrRmtpOGNJbl9TeXEtdl8zVDdEanh3ZGJTX2FKMy13eV9oRk4xNzVocFJabEdpc0FTYmN6Z1ZhYS1yZHQxOHNVZE1QOXQzYTE3czdFWUVJaWZFVzcxVVQ1Z28zVkJwT2Q4TVRfSzdXWXExcWRIVkNxYmlodTd3T2ZZdVhIanN5UWZLazQ0NEJVd1YwR1NiU05MUlE?oc=5",
+     "fecha": "2026-12-26T12:10-03:00",
+     "dominio": "eldia.com"
+    },
+    {
+     "medio": "EntreMedios",
+     "titulo": "Sin PASO en 2027: especialistas prevén más candidatos y advierten que habrá voto útil desde la primera vuelta",
+     "url": "https://entremediosweb.com/sin-paso-en-2027-especialistas-preven-mas-candidatos-y-advierten-que-habra-voto-util-desde-la-primera-vuelta/",
+     "fecha": "2026-12-26T12:16-03:00",
+     "dominio": "entremediosweb.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/50183_sin-paso-y-con-boleta-nica-cmo-puede-cambiar-el-voto-en-2027.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88499081",
+     "dominio": "examedia.com.ar"
+    },
+    {
+     "medio": "El Miércoles Digital",
+     "url": "https://www.elmiercolesdigital.com.ar/elecciones-nacionales-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion/",
+     "dominio": "elmiercolesdigital.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-27T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-26T14:09-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://twitter.com/SebasGalmarini/status/2137176155270570349",
+   "autor": "@SebasGalmarini",
+   "nota": "Citado por El Intransigente: Sebastián Galmarini sobre la situación de las provincias.",
+   "vigente_desde": "2026-12-27T21:35-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-27T21:35-03:00"
+  },
+  {
+   "url": "https://twitter.com/SebasGalmarini/status/2136950471814259035",
+   "autor": "@SebasGalmarini",
+   "nota": "Citado por El Intransigente: Sebastián Galmarini sobre la respuesta del Gobierno ante las inundaciones.",
+   "vigente_desde": "2026-12-27T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-27T06:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/Letra_P/status/2136069392228045015",
+   "autor": "@Letra_P",
+   "nota": "Letra P sobre el plan de Sergio Massa para 2027.",
+   "vigente_desde": "2026-12-27T14:08-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-27T14:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/RossiAgustinOk/status/2135494335072272832",
+   "autor": "@RossiAgustinOk",
+   "nota": "Citado por Parlamentario en la nota sobre la última sesión del año en Diputados, con la presencia de Milei.",
+   "vigente_desde": "2026-12-27T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-27T06:08-03:00"
+  },
+  {
+   "url": "https://twitter.com/MonicaFradeok/status/2135488176235888880",
+   "autor": "@MonicaFradeok",
+   "nota": "Citado por Parlamentario en la nota sobre la última sesión del año en Diputados, con la presencia de Milei.",
+   "vigente_desde": "2026-12-27T06:08-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-27T06:08-03:00"
+  }
+ ],
+ "entrevistas": [],
+ "metricas": {
+  "notas_analizadas": 24,
+  "medios": 18,
+  "temas": 7
+ }
+}
