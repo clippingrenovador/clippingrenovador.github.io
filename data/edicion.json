@@ -1,18 +1,18 @@
 {
- "id": "2026-12-27-22",
- "generado": "2026-12-27T21:35-03:00",
- "hora": "22",
+ "id": "2026-12-28-06",
+ "generado": "2026-12-28T05:34-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
+   "texto": "El diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo interpretó como una señal de una posible alianza electoral en Santa Fe.",
    "fuentes": [
     {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/"
+     "medio": "Sin Mordaza",
+     "url": "https://sinmordaza.com/noticia/530069-diego-giuliano-y-german-martinez-anticiparon-que-trabajaran-juntos-de-cara-a-2027.html"
     },
     {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/"
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/12/27/german-martinez-y-diego-giuliano-dieron-senales-de-una-posible-alianza-electoral-en-santa-fe-para-2027/"
     }
    ]
   },
@@ -30,6 +30,15 @@
    ]
   },
   {
+   "texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
+   "fuentes": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/"
+    }
+   ]
+  },
+  {
    "texto": "Clarín difundió una encuesta que midió tres escenarios de balotaje, entre ellos Javier Milei frente a Sergio Massa. Según Impacto Castex, el presidente se impondría en los tres.",
    "fuentes": [
     {
@@ -41,22 +50,46 @@
      "url": "https://impactocastex.com.ar/politica/23634/encuesta-milei-ganaria-los-tres-escenarios-de-balotaje"
     }
    ]
-  },
-  {
-   "texto": "Perfil informó que el gobernador Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, entre ellos las PASO y el endeudamiento. En Agenda señaló que no define sucesor en la provincia de Buenos Aires.",
-   "fuentes": [
-    {
-     "medio": "Perfil",
-     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6"
-    },
-    {
-     "medio": "En Agenda",
-     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "giuliano-martinez-santa-fe",
+   "titulo": "Santa Fe: Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos hacia 2027",
+   "resumen": "Sin Mordaza informó que el diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo leyó como una señal de una posible alianza electoral en Santa Fe, y Política de Santa Fe analizó las lecturas electorales de ese encuentro dentro del peronismo santafesino.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "Sin Mordaza",
+     "titulo": "Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027",
+     "url": "https://sinmordaza.com/noticia/530069-diego-giuliano-y-german-martinez-anticiparon-que-trabajaran-juntos-de-cara-a-2027.html",
+     "fecha": "2026-12-27T18:09-03:00",
+     "dominio": "sinmordaza.com"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "Germán Martínez y Diego Giuliano dieron señales de una posible alianza electoral en Santa Fe para 2027",
+     "url": "https://www.parlamentario.com/2026/12/27/german-martinez-y-diego-giuliano-dieron-senales-de-una-posible-alianza-electoral-en-santa-fe-para-2027/",
+     "fecha": "2026-12-27T22:39-03:00",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "Politicadesantafe",
+     "titulo": "Una foto, dos mensajes y varias lecturas electorales dentro del peronismo santafesino",
+     "url": "https://politicadesantafe.com/una-foto-dos-mensajes-y-varias-lecturas-electorales-dentro-del-peronismo-santafesino/",
+     "fecha": "2026-12-27T20:26-03:00",
+     "dominio": "politicadesantafe.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-28T05:34-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-28T05:34-03:00"
+  },
   {
    "id": "galmarini-inundaciones",
    "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias",
@@ -471,8 +504,8 @@
  ],
  "entrevistas": [],
  "metricas": {
-  "notas_analizadas": 24,
-  "medios": 18,
-  "temas": 7
+  "notas_analizadas": 32,
+  "medios": 21,
+  "temas": 8
  }
 }

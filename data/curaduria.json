@@ -1,156 +1,18 @@
 {
- "hora": "22",
- "claves": [
-  {
-   "texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
-   "fuentes": [
-    "6828166f1121",
-    "9818c6d0150e"
-   ]
-  },
-  {
-   "texto": "Letra P y MDZ publicaron análisis sobre la estrategia electoral de Sergio Massa para 2027. Según Letra P, el año se plantea en dos etapas, con una apuesta por las provincias.",
-   "fuentes": [
-    "3d5f045e1447",
-    "cd1f660938c8"
-   ]
-  },
-  {
-   "texto": "Clarín difundió una encuesta que midió tres escenarios de balotaje, entre ellos Javier Milei frente a Sergio Massa. Según Impacto Castex, el presidente se impondría en los tres.",
-   "fuentes": [
-    "5b4dd2e6ddb4",
-    "cc5629d80d7f"
-   ]
-  },
-  {
-   "texto": "Perfil informó que el gobernador Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, entre ellos las PASO y el endeudamiento. En Agenda señaló que no define sucesor en la provincia de Buenos Aires.",
-   "fuentes": [
-    "4e119488b459",
-    "bc94baad3466"
-   ]
-  }
- ],
- "retirar": [],
- "temas": [
-  {
-   "id": "galmarini-inundaciones",
-   "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias",
-   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta del Gobierno ante las inundaciones. En una nueva nota, el medio recogió sus críticas sobre la situación de las provincias, que definió como de supervivencia.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    "6828166f1121",
-    "9818c6d0150e"
-   ],
-   "otras": []
-  },
-  {
-   "id": "massa-estrategia-2027",
-   "titulo": "La estrategia electoral de Sergio Massa para 2027",
-   "resumen": "Letra P publicó un análisis según el cual Sergio Massa plantea 2027 en dos etapas, con una apuesta por las provincias. MDZ también analizó cuál es la estrategia electoral de Massa de cara al año próximo.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "3d5f045e1447",
-    "cd1f660938c8"
-   ],
-   "otras": []
-  },
-  {
-   "id": "encuesta-balotajes-2027",
-   "titulo": "Nueva encuesta: tres escenarios de balotaje, entre ellos Milei frente a Massa",
-   "resumen": "Clarín informó que una nueva encuesta midió tres balotajes: Milei frente a Kicillof, Milei frente a Massa y Bullrich frente a Kicillof. Según Impacto Castex, Milei ganaría los tres escenarios; TN la presentó como la encuesta que sacude la interna del PJ.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "5b4dd2e6ddb4",
-    "1aa413166c14",
-    "cc5629d80d7f"
-   ],
-   "otras": [
-    "5ec30da4d8aa",
-    "3a119e9698ec"
-   ]
-  },
-  {
-   "id": "sucesion-kicillof-paso-reeleccion",
-   "titulo": "Provincia de Buenos Aires: Kicillof, la Legislatura y la reelección de intendentes",
-   "resumen": "Perfil informó que Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, de las PASO al endeudamiento para 2027. Diario Popular informó que el gobernador y Máximo Kirchner volvieron a reunirse; según InfoPlatense, sin acuerdo, la reelección de los intendentes queda para febrero.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "4e119488b459",
-    "b3fe19457177",
-    "e24e92aaff19"
-   ],
-   "otras": [
-    "ffea18eb4669",
-    "6ae5cd2186fa",
-    "fa9ead7ce01a",
-    "f1d094875446",
-    "ec989594643b"
-   ]
-  },
-  {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "El peronismo cierra el año sin jefe ni reglas de competencia interna",
-   "resumen": "En Agenda analizó la encrucijada del peronismo, con tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires. Diario Neuquino publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Axel Kicillof, Cristina Kirchner y Sergio Massa; Perfil analizó dos reuniones, la suspensión de las PASO y un mensaje que, según el medio, el PJ no logra construir.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "bc94baad3466",
-    "14a455d136f4",
-    "f01efd25396c"
-   ],
-   "otras": [
-    "4e5ba8d6bcc6",
-    "0ae8799826a5",
-    "6e4b1ac7e593",
-    "f7ef990f3726",
-    "67756c19c15a",
-    "b5a93301f741",
-    "6ff1e583a92b",
-    "e323eefceda3",
-    "9649ee3404e3",
-    "10433b0b60f0",
-    "da6ed5101d06",
-    "f8f7a828bd2a"
-   ]
-  },
-  {
-   "id": "encuestas-fin-de-ano",
-   "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
-   "resumen": "Impacto Castex informó que una encuesta reveló un fuerte rechazo a los políticos argentinos y que Myriam Bregman fue la única con imagen negativa inferior al 50%. Diario Neuquino difundió una encuesta de Haime con 38,4% de intención de voto para el peronismo y 34,1% para el oficialismo libertario; Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "3972398421dc",
-    "1394616700f3",
-    "6f58b1e57912"
-   ],
-   "otras": [
-    "58cd7216ae11",
-    "60d3d77aea0a",
-    "8840b0961674",
-    "edf7ada73bad"
-   ]
-  }
- ],
- "redes": [
-  {
-   "tuit_id": "2137176155270570349",
-   "nota": "Citado por El Intransigente: Sebastián Galmarini sobre la situación de las provincias."
-  }
- ],
- "entrevistas": []
+  "hora": "06",
+  "claves": [
+    {"texto": "El diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo interpretó como una señal de una posible alianza electoral en Santa Fe.", "fuentes": ["29a5b1021ff6", "6ad73ad657ba"]},
+    {"texto": "Letra P y MDZ publicaron análisis sobre la estrategia electoral de Sergio Massa para 2027. Según Letra P, el año se plantea en dos etapas, con una apuesta por las provincias.", "fuentes": ["3d5f045e1447", "cd1f660938c8"]},
+    {"texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.", "fuentes": ["6828166f1121"]},
+    {"texto": "Clarín difundió una encuesta que midió tres escenarios de balotaje, entre ellos Javier Milei frente a Sergio Massa. Según Impacto Castex, el presidente se impondría en los tres.", "fuentes": ["5b4dd2e6ddb4", "cc5629d80d7f"]}
+  ],
+  "retirar": [],
+  "temas": [
+    {"id": "giuliano-martinez-santa-fe", "titulo": "Santa Fe: Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos hacia 2027",
+     "resumen": "Sin Mordaza informó que el diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo leyó como una señal de una posible alianza electoral en Santa Fe, y Política de Santa Fe analizó las lecturas electorales de ese encuentro dentro del peronismo santafesino.",
+     "tono": "positivo", "dirigentes": ["Diego Giuliano"],
+     "principales": ["29a5b1021ff6", "6ad73ad657ba", "d30138547de0"], "otras": []}
+  ],
+  "redes": [],
+  "entrevistas": []
 }
