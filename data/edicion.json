@@ -1,7 +1,7 @@
 {
- "id": "2026-12-28-06",
- "generado": "2026-12-28T05:34-03:00",
- "hora": "06",
+ "id": "2026-12-28-14",
+ "generado": "2026-12-28T14:09-03:00",
+ "hora": "14",
  "claves": [
   {
    "texto": "El diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo interpretó como una señal de una posible alianza electoral en Santa Fe.",
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "texto": "El Intransigente informó que Sebastián Galmarini volvió a cuestionar al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
+   "texto": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.",
    "fuentes": [
     {
      "medio": "El Intransigente",
@@ -86,39 +86,9 @@
    ],
    "otras": [],
    "cantidad_notas": 3,
-   "vigente_desde": "2026-12-28T05:34-03:00",
-   "desde_hora": "06",
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-28T05:34-03:00"
-  },
-  {
-   "id": "galmarini-inundaciones",
-   "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias",
-   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta del Gobierno ante las inundaciones. En una nueva nota, el medio recogió sus críticas sobre la situación de las provincias, que definió como de supervivencia.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastián Galmarini cruzó a de Javier Milei en las provincias: “Es supervivencia”",
-     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/",
-     "fecha": "2026-12-27T13:11-03:00",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastián Galmarini cuestionó a Javier Milei por la respuesta ante las inundaciones",
-     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
-     "fecha": "2026-12-26T19:51-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-27T06:08-03:00"
   },
   {
    "id": "massa-estrategia-2027",
@@ -146,9 +116,39 @@
    ],
    "otras": [],
    "cantidad_notas": 2,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-27T14:08-03:00"
+  },
+  {
+   "id": "galmarini-inundaciones",
+   "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias",
+   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta del Gobierno ante las inundaciones. En una nueva nota, el medio recogió sus críticas sobre la situación de las provincias, que definió como de supervivencia.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cruzó a Javier Milei por la estrategia electoral en las provincias: “Es supervivencia”",
+     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/",
+     "fecha": "2026-12-27T13:11-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cuestionó a Javier Milei por la respuesta ante las inundaciones",
+     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
+     "fecha": "2026-12-26T19:51-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-27T06:08-03:00"
   },
   {
    "id": "encuesta-balotajes-2027",
@@ -194,75 +194,14 @@
     }
    ],
    "cantidad_notas": 5,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-27T14:08-03:00"
-  },
-  {
-   "id": "sucesion-kicillof-paso-reeleccion",
-   "titulo": "Provincia de Buenos Aires: Kicillof, la Legislatura y la reelección de intendentes",
-   "resumen": "Perfil informó que Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, de las PASO al endeudamiento para 2027. Diario Popular informó que el gobernador y Máximo Kirchner volvieron a reunirse; según InfoPlatense, sin acuerdo, la reelección de los intendentes queda para febrero.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Perfil",
-     "titulo": "Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura: de las PASO al endeudamiento 2027",
-     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6",
-     "fecha": "2026-12-27T13:22-03:00",
-     "dominio": "perfil.com"
-    },
-    {
-     "medio": "Diario Popular",
-     "titulo": "En medio de la interna, Kicillof y Máximo volvieron a reunirse",
-     "url": "https://www.diariopopular.com.ar/politica/en-medio-la-interna-kicillof-y-maximo-volvieron-reunirse-n935784",
-     "fecha": "2026-12-26T20:59-03:00",
-     "dominio": "diariopopular.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "Sin acuerdo entre Kicillof y Máximo, la reelección de los intendentes queda para febrero",
-     "url": "https://www.infoplatense.com.ar/reeleccion-intendentes-febrero-kicillof-maximo-corte/",
-     "fecha": "2026-12-26T10:01-03:00",
-     "dominio": "infoplatense.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Border Periodismo",
-     "url": "https://borderperiodismo.com/actualidad/el-peronismo-quiere-cambiar-la-ley-para-salvar-a-80-intendentes-bonaerenses-que-no-pueden-reelegir-en-2027/",
-     "dominio": "borderperiodismo.com"
-    },
-    {
-     "medio": "Diario Anticipos",
-     "url": "https://diarioanticipos.com/2026/12/26/frenazo-a-la-re-reeleccion-de-intendentes-80-jefes-comunales-preparan-planes-b/",
-     "dominio": "diarioanticipos.com"
-    },
-    {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "CONFIRMADO NECOCHEA",
-     "url": "https://www.confirmadonecochea.com/kicillof-abrio-con-maximo-kirchner-la-negociacion-por-las-reelecciones",
-     "dominio": "confirmadonecochea.com"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
-     "dominio": "lanacion.com.ar"
-    }
-   ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-24T06:10-03:00"
   },
   {
    "id": "peronismo-sin-liderazgo-columnas",
    "titulo": "El peronismo cierra el año sin jefe ni reglas de competencia interna",
-   "resumen": "En Agenda analizó la encrucijada del peronismo, con tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires. Diario Neuquino publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Axel Kicillof, Cristina Kirchner y Sergio Massa; Perfil analizó dos reuniones, la suspensión de las PASO y un mensaje que, según el medio, el PJ no logra construir.",
+   "resumen": "En Agenda analizó la encrucijada del peronismo, con tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires. Diario Neuquino publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Axel Kicillof, Cristina Kirchner y Sergio Massa; según Diario Democracia, la decepción con Milei da oportunidades al peronismo.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
@@ -283,14 +222,19 @@
      "dominio": "diarioneuquino.com.ar"
     },
     {
-     "medio": "Perfil",
-     "titulo": "Dos reuniones, una PASO suspendida y un mensaje que el PJ no llega a construir",
-     "url": "https://www.perfil.com/politica/dos-reuniones-una-paso-suspendida-y-un-mensaje-que-el-pj-no-llega-a-construir-avi4Y4d20Qdc",
-     "fecha": "2026-12-27T02:20-03:00",
-     "dominio": "perfil.com"
+     "medio": "Diario Democracia",
+     "titulo": "La decepción con Milei da oportunidades al peronismo",
+     "url": "https://www.diariodemocracia.com/nacionales/349993-la-decepcion-con-milei-da-oportunidades-al-peronis/",
+     "fecha": "2026-12-27T15:33-03:00",
+     "dominio": "diariodemocracia.com"
     }
    ],
    "otras": [
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/dos-reuniones-una-paso-suspendida-y-un-mensaje-que-el-pj-no-llega-a-construir-avi4Y4d20Qdc",
+     "dominio": "perfil.com"
+    },
     {
      "medio": "Infobae",
      "url": "https://www.infobae.com/politica/2026/12/25/milei-llego-al-final-del-2026-fortalecido-con-un-peronismo-desarticulado-y-una-sociedad-fatigada-en-lo-economico/",
@@ -352,15 +296,76 @@
      "dominio": "diarioneuquino.com.ar"
     }
    ],
-   "cantidad_notas": 15,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 16,
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: Kicillof, la Legislatura y la reelección de intendentes",
+   "resumen": "Perfil informó que Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, de las PASO al endeudamiento para 2027. Diario Popular informó que el gobernador y Máximo Kirchner volvieron a reunirse; según InfoPlatense, sin acuerdo, la reelección de los intendentes queda para febrero.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Perfil",
+     "titulo": "Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura: de las PASO al endeudamiento 2027",
+     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6",
+     "fecha": "2026-12-27T13:22-03:00",
+     "dominio": "perfil.com"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "En medio de la interna, Kicillof y Máximo volvieron a reunirse",
+     "url": "https://www.diariopopular.com.ar/politica/en-medio-la-interna-kicillof-y-maximo-volvieron-reunirse-n935784",
+     "fecha": "2026-12-26T20:59-03:00",
+     "dominio": "diariopopular.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Sin acuerdo entre Kicillof y Máximo, la reelección de los intendentes queda para febrero",
+     "url": "https://www.infoplatense.com.ar/reeleccion-intendentes-febrero-kicillof-maximo-corte/",
+     "fecha": "2026-12-26T10:01-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Border Periodismo",
+     "url": "https://borderperiodismo.com/actualidad/el-peronismo-quiere-cambiar-la-ley-para-salvar-a-80-intendentes-bonaerenses-que-no-pueden-reelegir-en-2027/",
+     "dominio": "borderperiodismo.com"
+    },
+    {
+     "medio": "Diario Anticipos",
+     "url": "https://diarioanticipos.com/2026/12/26/frenazo-a-la-re-reeleccion-de-intendentes-80-jefes-comunales-preparan-planes-b/",
+     "dominio": "diarioanticipos.com"
+    },
+    {
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/provincia/kicillof-se-reunio-con-maximo-y-abrio-una-negociacion-por-las-reelecciones-de-los-intendentes/",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "CONFIRMADO NECOCHEA",
+     "url": "https://www.confirmadonecochea.com/kicillof-abrio-con-maximo-kirchner-la-negociacion-por-las-reelecciones",
+     "dominio": "confirmadonecochea.com"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/quienes-son-los-80-intendentes-bonaerenses-que-hoy-no-pueden-ir-por-otro-mandato-nid26122026/",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-24T06:10-03:00"
   },
   {
    "id": "encuestas-fin-de-ano",
    "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes",
-   "resumen": "Impacto Castex informó que una encuesta reveló un fuerte rechazo a los políticos argentinos y que Myriam Bregman fue la única con imagen negativa inferior al 50%. Diario Neuquino difundió una encuesta de Haime con 38,4% de intención de voto para el peronismo y 34,1% para el oficialismo libertario; Inforafaela informó que ningún dirigente cierra 2026 con saldo de imagen favorable.",
+   "resumen": "Impacto Castex informó que una encuesta reveló un fuerte rechazo a los políticos argentinos y que Myriam Bregman fue la única con imagen negativa inferior al 50%. Diario Neuquino difundió una encuesta de Haime con 38,4% de intención de voto para el peronismo y 34,1% para el oficialismo libertario; Clarín publicó qué piden los argentinos para 2027.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
@@ -381,14 +386,19 @@
      "dominio": "diarioneuquino.com.ar"
     },
     {
-     "medio": "Inforafaela",
-     "titulo": "Desgaste generalizado: ningún dirigente argentino cierra 2026 con saldo de imagen favorable",
-     "url": "https://inforafaela.com.ar/contenido/47278/desgaste-generalizado-ningun-dirigente-argentino-cierra-2026-con-saldo-de-imagen",
-     "fecha": "2026-12-26T10:08-03:00",
-     "dominio": "inforafaela.com.ar"
+     "medio": "Clarin.com",
+     "titulo": "Qué piden los argentinos para 2027",
+     "url": "https://www.clarin.com/opinion/piden-argentinos-2027_0_iNvuxnsf4q.html",
+     "fecha": "2026-12-27T21:11-03:00",
+     "dominio": "clarin.com"
     }
    ],
    "otras": [
+    {
+     "medio": "Inforafaela",
+     "url": "https://inforafaela.com.ar/contenido/47278/desgaste-generalizado-ningun-dirigente-argentino-cierra-2026-con-saldo-de-imagen",
+     "dominio": "inforafaela.com.ar"
+    },
     {
      "medio": "Data Diario",
      "url": "https://www.datadiario.com/politica/encuesta-de-haime-el-peronismo-aventaja-a-lla-y-la-reeleccion-de-milei-genera-mas-emociones-negativas-que-positivas-20261226211400",
@@ -410,54 +420,10 @@
      "dominio": "iprofesional.com"
     }
    ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-27T21:35-03:00",
-   "desde_hora": "22",
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-28T14:09-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-25T06:15-03:00"
-  },
-  {
-   "id": "sin-paso-mas-candidatos",
-   "titulo": "Elecciones 2027 sin PASO: se prevé una oferta más amplia de candidatos",
-   "resumen": "El Día analizó que la eliminación de las PASO podría ampliar la oferta de candidatos a presidente y a quién le conviene. Según EntreMedios, los especialistas advierten que habrá voto útil desde la primera vuelta; Examedia informó que se prevén más candidatos, pero no menos polarización.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Diario El Día de La Plata",
-     "titulo": "Sin las PASO podría ampliarse la oferta de candidatos a presidente: ¿a quién le conviene más?",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUk5qOVFPdmMwM1RzNG96SUh4cGtXREl1NjBjalo1X0dLYnM4VVhCVVBxY2NfX2JxdWJZamVXUzZQMnJXdHJCSE84NGpmelRlbkJSd284LVJMeE5WdXVzNlVrWDRrRmtpOGNJbl9TeXEtdl8zVDdEanh3ZGJTX2FKMy13eV9oRk4xNzVocFJabEdpc0FTYmN6Z1ZhYS1yZHQxOHNVZE1QOXQzYTE3czdFWUVJaWZFVzcxVVQ1Z28zVkJwT2Q4TVRfSzdXWXExcWRIVkNxYmlodTd3T2ZZdVhIanN5UWZLazQ0NEJVd1YwR1NiU05MUlE?oc=5",
-     "fecha": "2026-12-26T12:10-03:00",
-     "dominio": "eldia.com"
-    },
-    {
-     "medio": "EntreMedios",
-     "titulo": "Sin PASO en 2027: especialistas prevén más candidatos y advierten que habrá voto útil desde la primera vuelta",
-     "url": "https://entremediosweb.com/sin-paso-en-2027-especialistas-preven-mas-candidatos-y-advierten-que-habra-voto-util-desde-la-primera-vuelta/",
-     "fecha": "2026-12-26T12:16-03:00",
-     "dominio": "entremediosweb.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Identidad Correntina",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/50183_sin-paso-y-con-boleta-nica-cmo-puede-cambiar-el-voto-en-2027.htm",
-     "dominio": "identidadcorrentina.com.ar"
-    },
-    {
-     "medio": "www.examedia.com.ar",
-     "url": "https://www.examedia.com.ar/portada/post/88499081",
-     "dominio": "examedia.com.ar"
-    },
-    {
-     "medio": "El Miércoles Digital",
-     "url": "https://www.elmiercolesdigital.com.ar/elecciones-nacionales-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion/",
-     "dominio": "elmiercolesdigital.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-27T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-26T14:09-03:00"
   }
  ],
  "redes": [
@@ -468,44 +434,12 @@
    "vigente_desde": "2026-12-27T21:35-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-27T21:35-03:00"
-  },
-  {
-   "url": "https://twitter.com/SebasGalmarini/status/2136950471814259035",
-   "autor": "@SebasGalmarini",
-   "nota": "Citado por El Intransigente: Sebastián Galmarini sobre la respuesta del Gobierno ante las inundaciones.",
-   "vigente_desde": "2026-12-27T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-27T06:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/Letra_P/status/2136069392228045015",
-   "autor": "@Letra_P",
-   "nota": "Letra P sobre el plan de Sergio Massa para 2027.",
-   "vigente_desde": "2026-12-27T14:08-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-27T14:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/RossiAgustinOk/status/2135494335072272832",
-   "autor": "@RossiAgustinOk",
-   "nota": "Citado por Parlamentario en la nota sobre la última sesión del año en Diputados, con la presencia de Milei.",
-   "vigente_desde": "2026-12-27T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-27T06:08-03:00"
-  },
-  {
-   "url": "https://twitter.com/MonicaFradeok/status/2135488176235888880",
-   "autor": "@MonicaFradeok",
-   "nota": "Citado por Parlamentario en la nota sobre la última sesión del año en Diputados, con la presencia de Milei.",
-   "vigente_desde": "2026-12-27T06:08-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-27T06:08-03:00"
   }
  ],
  "entrevistas": [],
  "metricas": {
-  "notas_analizadas": 32,
-  "medios": 21,
-  "temas": 8
+  "notas_analizadas": 11,
+  "medios": 10,
+  "temas": 7
  }
 }
