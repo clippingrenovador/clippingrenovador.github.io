@@ -1,0 +1,705 @@
+{
+ "id": "2026-12-29-06",
+ "generado": "2026-12-29T06:09-03:00",
+ "hora": "06",
+ "claves": [
+  {
+   "texto": "Según Código Baires y Noticia Baires, el gobernador Axel Kicillof reunió a intendentes, ratificó las PASO y fijó febrero para avanzar con el debate por las reelecciones indefinidas.",
+   "fuentes": [
+    {
+     "medio": "Codigo Baires",
+     "url": "https://www.codigobaires.com.ar/2026-12-28/kicillof-reunio-a-sus-intendentes-ratifico-las-paso-y-defendio-las-reelecciones-indefinidas-252588/"
+    },
+    {
+     "medio": "Noticia Baires",
+     "url": "https://noticiabaires.com.ar/nota/kicillof-fijo-febrero-para-avanzar-con-las-reelecciones-y-ratifico-su-respaldo-a-las-paso"
+    }
+   ]
+  },
+  {
+   "texto": "La diputada Cecilia Moreau se refirió a las elecciones de 2027 y afirmó, según El Destape: \"Vamos a ir juntos\".",
+   "fuentes": [
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016"
+    }
+   ]
+  },
+  {
+   "texto": "El diputado nacional Diego Giuliano cuestionó el rumbo del Congreso en 2026 y pidió más firmeza frente al Gobierno de Javier Milei, según El Litoral y Aire de Santa Fe.",
+   "fuentes": [
+    {
+     "medio": "El Litoral",
+     "url": "https://www.ellitoral.com/politica/diego-giuliano-congreso-nacion-santa-fe-maximiliano-pullaro-balance-legislativo-2026-tarifas-electricas_0_YmdwKGgZuM.html"
+    },
+    {
+     "medio": "Aire de Santa Fe",
+     "url": "https://www.airedesantafe.com.ar/politica/rutas-nacionales-diego-giuliano-pidio-mas-firmeza-frente-al-gobierno-javier-milei-n681577"
+    }
+   ]
+  },
+  {
+   "texto": "Las encuestas difundidas muestran resultados dispares: según La Letra Chica, Kicillof y Massa empatan técnicamente con Milei en un balotaje; según qpasó, Opinaia ubica a Milei como favorito para 2027.",
+   "fuentes": [
+    {
+     "medio": "La Letra Chica",
+     "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/"
+    },
+    {
+     "medio": "qpasó",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/encuesta-opinaia-muestra-milei-como-favorito-2027-ganador-eventual-balotaje-kicillof"
+    }
+   ]
+  }
+ ],
+ "temas": [
+  {
+   "id": "sucesion-kicillof-paso-reeleccion",
+   "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y dejó para febrero la reelección de intendentes",
+   "resumen": "Código Baires e InfoPlatense informaron que el gobernador Axel Kicillof reunió a intendentes, sostuvo que el candidato a gobernador tiene que surgir de las PASO y defendió las reelecciones indefinidas. Según Noticia Baires y Zona Norte Hoy, fijó febrero para avanzar con ese debate en la Legislatura. Infocielo informó que no hubo acuerdos antes de fin de año y que la Provincia se quedó sin Letras del Tesoro.",
+   "tono": "neutro",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Codigo Baires",
+     "titulo": "Kicillof reunió a sus intendentes, ratificó las PASO y defendió las reelecciones indefinidas",
+     "url": "https://www.codigobaires.com.ar/2026-12-28/kicillof-reunio-a-sus-intendentes-ratifico-las-paso-y-defendio-las-reelecciones-indefinidas-252588/",
+     "fecha": "2026-12-28T18:33-03:00",
+     "dominio": "codigobaires.com.ar"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof les dijo a 40 intendentes que el candidato a gobernador tiene que salir de las PASO y que la reelección queda para febrero",
+     "url": "https://www.infoplatense.com.ar/kicillof-les-dijo-a-40-intendentes-que-el-candidato-a-gobernador-tiene-que-salir-de-las-paso-y-que-la-reeleccion-queda-para-febrero/",
+     "fecha": "2026-12-28T18:25-03:00",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Noticia Baires",
+     "titulo": "Kicillof fijó febrero para avanzar con las reelecciones y ratificó su respaldo a las PASO",
+     "url": "https://noticiabaires.com.ar/nota/kicillof-fijo-febrero-para-avanzar-con-las-reelecciones-y-ratifico-su-respaldo-a-las-paso",
+     "fecha": "2026-12-28T16:52-03:00",
+     "dominio": "noticiabaires.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Zona Norte Hoy",
+     "url": "https://www.zonanortehoy.com/provincia/kicillof-ratifico-las-paso-y-dejo-para-febrero-el-debate-por-la-reeleccion-de-intendentes/",
+     "dominio": "zonanortehoy.com"
+    },
+    {
+     "medio": "Infocielo",
+     "url": "https://www.infocielo.com/politica-y-economia/sin-acuerdos-antes-de-fin-de-ano-kicillof-se-queda-sin-letras-del-tesoro-y-80-intendentes-arrancan-2027-sin-saber-si-pueden-reelegir",
+     "dominio": "infocielo.com"
+    },
+    {
+     "medio": "Noticia Baires",
+     "url": "https://noticiabaires.com.ar/nota/la-legislatura-bonaerense-postergo-el-debate-por-las-reelecciones-indefinidas-hasta",
+     "dominio": "noticiabaires.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/reelecciones-indefinidas-axel-kicillof-busca-los-votos-salvar-sus-intendentes-los-mas-golpeados-n5429216",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "mdphoy.com",
+     "url": "https://www.mdphoy.com/reunion-cerrada-y-temario-privado-reina-el-hermetismo-tras-el-encuentro-entre-axel-kicillof-y-maximo-kirchner-405804/",
+     "dominio": "mdphoy.com"
+    },
+    {
+     "medio": "Primera Página",
+     "url": "https://primerapagina.info/politica/kicillof-y-maximo-traban-la-reeleccion--80-intendentes-ensayan-un-plan-de-supervivencia_a6b2fd8d381a76202174144e3",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "Perfil",
+     "url": "https://www.perfil.com/politica/desde-paso-bonaerenses-endeudamiento-2027-axel-kicillof-arranca-carrera-presidencial-pendientes-legislatura-a3l784q8HDv6",
+     "dominio": "perfil.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "moreau-2027-juntos",
+   "titulo": "Cecilia Moreau, sobre 2027: \"Vamos a ir juntos\"",
+   "resumen": "El Destape publicó declaraciones de la diputada Cecilia Moreau sobre las elecciones de 2027, en las que afirmó: \"Vamos a ir juntos\".",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "Cecilia Moreau, sobre las elecciones de 2027: \"Vamos a ir juntos\"",
+     "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016",
+     "fecha": "2026-12-28T22:53-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "giuliano-congreso-milei",
+   "titulo": "Diego Giuliano cuestionó el rumbo del Congreso y pidió más firmeza frente a Milei",
+   "resumen": "El Litoral informó que el diputado nacional Diego Giuliano cuestionó el rumbo del Congreso durante 2026 y pidió no achicarse ante el presidente Javier Milei. Según Aire de Santa Fe, reclamó más firmeza frente al Gobierno nacional por la situación de las rutas nacionales.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "El Litoral",
+     "titulo": "Diego Giuliano cuestionó el rumbo del Congreso en 2026 y pidió no achicarse ante Milei",
+     "url": "https://www.ellitoral.com/politica/diego-giuliano-congreso-nacion-santa-fe-maximiliano-pullaro-balance-legislativo-2026-tarifas-electricas_0_YmdwKGgZuM.html",
+     "fecha": "2026-12-28T22:31-03:00",
+     "dominio": "ellitoral.com"
+    },
+    {
+     "medio": "Aire de Santa Fe",
+     "titulo": "Rutas nacionales: Diego Giuliano pidió más firmeza frente al gobierno de Javier Milei",
+     "url": "https://www.airedesantafe.com.ar/politica/rutas-nacionales-diego-giuliano-pidio-mas-firmeza-frente-al-gobierno-javier-milei-n681577",
+     "fecha": "2026-12-28T18:19-03:00",
+     "dominio": "airedesantafe.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "massa-estrategia-2027",
+   "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
+   "resumen": "Letra P publicó un análisis según el cual Sergio Massa plantea 2027 en dos etapas, con una apuesta por las provincias, y MDZ también analizó su estrategia electoral. Primera Página publicó que Massa tiene la llave de Kicillof; en Avellaneda Hoy, Luca Bertolotto afirmó que el rol de Massa es clave para articular la unidad del peronismo. Según Agencia NOVA, Adrián Pérez retomó el diálogo con Massa.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Sergio Massa 2027: el año en dos etapas y la apuesta por las provincias",
+     "url": "https://www.letrap.com.ar/sergio-massa-2027-el-ano-dos-etapas-y-la-apuesta-las-provincias-n5429287",
+     "fecha": "2026-12-27T08:45-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Primera Página",
+     "titulo": "Massa tiene la llave de Kicillof y el PRO teme quedar enterrado con Milei",
+     "url": "https://primerapagina.info/politica/massa-tiene-la-llave-de-kicillof-y-el-pro-teme-quedar-enterrado-con-milei_a6b2fc9fd81a76202173f69cc",
+     "fecha": "2026-12-28T09:42-03:00",
+     "dominio": "primerapagina.info"
+    },
+    {
+     "medio": "MDZ Online",
+     "titulo": "Cuál es la estrategia electoral de Sergio Massa para 2027",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNi1LMlA0eEJjdkNvVU0wM3ZQamhQVnpkVGsyaWJZTGtCemJ2RkhBT2dxZ0tRTXdEclI5cTlsanNVb2RBU0I4RFJlYnhfd1A1NXh1ekZjVzRYWHAtMW9uSmV4UkNJMl9HMGM5REhfVWdOdlhqOUtjZU9wLWkyMTVleGhUWlJsVmlMeXpLSWExV3JsN2YwSHYwdjA0QkY2ejJtOEpvODFXR2NjdFpYOHVBZEJR?oc=5",
+     "fecha": "2026-12-27T08:09-03:00",
+     "dominio": "mdzol.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Avellaneda Hoy",
+     "url": "https://avellanedahoy.com.ar/nota/24922/luca-bertolotto-el-rol-de-sergio-massa-es-clave-para-articular-la-unidad-del-peronismo/",
+     "dominio": "avellanedahoy.com.ar"
+    },
+    {
+     "medio": "Agencia NOVA",
+     "url": "https://www.agencianova.com/nota.asp?n=2026_12_28&id=177167&id_tiponota=4",
+     "dominio": "agencianova.com"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-27T14:08-03:00"
+  },
+  {
+   "id": "tucuman-unidad-manzur",
+   "titulo": "Tucumán: versiones sobre una unidad del peronismo detrás de Manzur",
+   "resumen": "Según Enterate Noticias, Cristina Kirchner y Sergio Massa impulsan la unidad del peronismo tucumano detrás de Juan Manzur, mientras el gobernador Osvaldo Jaldo se resiste a negociar.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Enterate Noticias",
+     "titulo": "Cristina y Massa impulsan la unidad detrás de Manzur, pero Jaldo se resiste a negociar",
+     "url": "https://www.enteratenoticias.com.ar/politica/cristina-y-massa-impulsan-la-unidad-detras-de-manzur-pero-jaldo-se-resiste-a-negociar/",
+     "fecha": "2026-12-28T20:02-03:00",
+     "dominio": "enteratenoticias.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "massa-cuba-trump",
+   "titulo": "Letra P analizó el silencio de Massa ante la ofensiva de Trump sobre Cuba",
+   "resumen": "Letra P publicó un análisis sobre las razones por las que Sergio Massa no se pronunció ante la ofensiva de Donald Trump sobre Cuba.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Donald Trump ataca Cuba: las razones del silencio de Sergio Massa",
+     "url": "https://www.letrap.com.ar/politica/donald-trump-ataca-cuba-las-razones-del-silencio-sergio-massa-n5429327",
+     "fecha": "2026-12-28T19:10-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "causa-rulo-dolar",
+   "titulo": "Causa por el \"rulo\" del dólar oficial: piden indagar a banqueros y personas conocidas",
+   "resumen": "Tribuna de Periodistas publicó que un fiscal pidió indagar a banqueros y personas conocidas en la causa por el \"rulo\" del dólar oficial, y vinculó el caso a Sergio Massa en su título.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Tribuna de Periodistas",
+     "titulo": "Tiembla Massa: fiscal pide indagar a banqueros y famosos por la causa del “rulo” del dólar oficial",
+     "url": "https://periodicotribuna.com.ar/tiembla-massa-fiscal-pide-indagar-a-banqueros-y-famosos-por-la-causa-del-rulo-del-dolar-oficial/",
+     "fecha": "2026-12-28T20:58-03:00",
+     "dominio": "periodicotribuna.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "galmarini-inundaciones",
+   "titulo": "Sebastián Galmarini cuestionó a Milei por las provincias y por el armado electoral libertario",
+   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta ante las inundaciones y por la situación de las provincias, que definió como de supervivencia. Según La Noticia Web y elconurbano.com.ar, también criticó el armado electoral libertario.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia Web",
+     "titulo": "Sebastián Galmarini apuntó contra el armado electoral libertario: “De pintar el país de violeta a fusilar a sus propios candidatos”",
+     "url": "https://www.lanoticiaweb.com.ar/sebastian-galmarini-apunto-contra-el-armado-electoral-libertario-de-pintar-el-pais-de-violeta-a-fusilar-a-sus-propios-candidatos/",
+     "fecha": "2026-12-28T17:01-03:00",
+     "dominio": "lanoticiaweb.com.ar"
+    },
+    {
+     "medio": "elconurbano.com.ar",
+     "titulo": "Galmarini critica el armado electoral libertario",
+     "url": "https://elconurbano.com.ar/sebastian-galmarini-apunto-contra-el-armado-electoral-libertario-de-pintar-el-pais-de-violeta-a-fusilar-a-sus-propios-candidatos/91188/",
+     "fecha": "2026-12-28T16:48-03:00",
+     "dominio": "elconurbano.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini cruzó a Javier Milei por la estrategia electoral en las provincias: “Es supervivencia”",
+     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/",
+     "fecha": "2026-12-27T13:11-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "cantidad_notas": 4,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-27T06:08-03:00"
+  },
+  {
+   "id": "encuestas-peronismo-balotaje",
+   "titulo": "Encuestas de cierre de año: resultados dispares para el peronismo y Milei",
+   "resumen": "La Letra Chica informó que, según una encuesta, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje; Infocielo y El Argentino publicaron que el peronismo le ganaría un eventual balotaje al presidente. En cambio, según qpasó, una encuesta de Opinaia muestra a Milei como favorito para 2027 y ganador de un eventual balotaje frente a Kicillof. Agencia DIB difundió un sondeo nacional según el cual el desencanto con Milei aumenta las chances del peronismo.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Letra Chica",
+     "titulo": "El peronismo lidera en primera vuelta y Kicillof y Massa empatan técnicamente con Milei en un balotaje",
+     "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/",
+     "fecha": "2026-12-28T10:33-03:00",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "qpasó",
+     "titulo": "Una encuesta de Opinaia muestra a Milei como favorito para 2027 y ganador de un eventual balotaje contra Kicillof",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/encuesta-opinaia-muestra-milei-como-favorito-2027-ganador-eventual-balotaje-kicillof",
+     "fecha": "2026-12-28T15:47-03:00",
+     "dominio": "qpaso.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei",
+     "url": "https://www.infocielo.com/politica-y-economia/una-encuesta-muestra-que-el-peronismo-ya-le-ganaria-un-eventual-balotaje-a-javier-milei",
+     "fecha": "2026-12-28T15:41-03:00",
+     "dominio": "infocielo.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Agencia DIB",
+     "url": "https://dib.com.ar/politica/segun-una-encuesta-nacional-el-desencanto-milei-aumenta-las-chances-del-peronismo-n58298",
+     "dominio": "dib.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/28/12/2026/encuesta-2027-el-peronismo-unido-le-ganaria-a-milei-en-un-balotaje/",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/23766/encuesta-uba-como-llegan-los-argentinos-a-la-presidencial-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604707/encuesta-elecciones-2027-kicillof-milei-santilli",
+     "dominio": "grupolaprovincia.com"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "id": "golia-peatonal-chacabuco",
+   "titulo": "Chacabuco: Golía abrió la Peatonal de verano y avanza con el pavimento de calle Paso",
+   "resumen": "Grupo La Provincia informó que el intendente Darío Golía abrió el verano en la Peatonal de Chacabuco, sobre la avenida Alsina, con música en vivo. La Municipalidad informó que cierra el año con la pavimentación de la tercera cuadra del aliviador vehicular de calle Paso; Infonoroeste informó que el Concejo Deliberante aprobó la Fiscal e Impositiva 2027 con empate y voto doble de su presidente.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Grupo La Provincia",
+     "titulo": "Con música en vivo, Golía abrió el verano en la Peatonal de Chacabuco",
+     "url": "https://grupolaprovincia.com/contenido/604689/con-musica-en-vivo-golia-abrio-el-verano-en-la-peatonal-de-chacabuco",
+     "fecha": "2026-12-28T08:08-03:00",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "titulo": "Golía cierra el 2026 pavimentando la tercera cuadra del aliviador vehicular de calle Paso",
+     "url": "https://chacabuco.gob.ar/golia-cierra-el-2026-pavimentando-la-tercera-cuadra-del-aliviador-vehicular-de-calle-paso/",
+     "fecha": "2026-12-28T20:41-03:00",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Infonoroeste",
+     "titulo": "Chacabuco aprobó la Fiscal e Impositiva 2027 con empate y voto doble del presidente del Concejo",
+     "url": "https://infonoroeste.com.ar/nota/56017/chacabuco-aprobo-la-fiscal-e-impositiva-2027-con-empate-y-voto-doble-del-presidente-del-concejo/",
+     "fecha": "2026-12-28T09:09-03:00",
+     "dominio": "infonoroeste.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/golia-inauguro-la-temporada-de-verano-de-la-peatonal-en-avenida-alsina/",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350009-se-inauguro-la-peatonal-alsina-en-chacabuco/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Chacabuquero",
+     "url": "https://www.chacabuquero.com.ar/2026/12/arranco-la-peatonal-de-chacabuco.html",
+     "dominio": "chacabuquero.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin candidato definido y sin PASO",
+   "resumen": "La Nación informó que el PJ cierra el año sin candidato definido, sin PASO para decidirlo y con una carrera bonaerense con muchos aspirantes. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas; según elDiarioAR, sin PASO nacionales la disputa se traslada al territorio bonaerense. Letra P publicó una columna que describe al peronismo como una maquinaria opositora inútil.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bonaerense multitudinaria",
+     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/",
+     "fecha": "2026-12-28T09:27-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "El peronismo cierra el año sin resolver cómo definirá el liderazgo y las candidaturas",
+     "url": "https://www.clarin.com/politica/peronismo-cierra-ano-resolver-definira-liderazgo-candidaturas_0_4O8n7w9wex.html",
+     "fecha": "2026-12-28T06:01-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "elDiarioAR.com",
+     "titulo": "Sin PASO nacionales, el peronismo traslada la pelea por el poder al territorio bonaerense",
+     "url": "https://www.eldiarioar.com/politica/paso-nacionales-peronismo-traslada-pelea-territorio-bonaerense_1_13757493.html",
+     "fecha": "2026-12-28T05:22-03:00",
+     "dominio": "eldiarioar.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-una-maquinaria-opositora-inutil-n5429313",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/50346_sin-paso-y-con-el-reloj-en-contra-el-peronismo-busca-evitar-una-fractura-en-su-pelea-por-la-candidatura-presidencial.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "En Agenda",
+     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/",
+     "dominio": "enagenda.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-negocia-las-reglas-electorales-de-2027-sin-resolver-las-diferencias-entre-kicillof-cristina-kirchner-y-massa/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/nacionales/349993-la-decepcion-con-milei-da-oportunidades-al-peronis/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "MercedesYA",
+     "url": "https://mercedesya.com/noticias/wado-de-pedro-el-nombre-que-podria-emerger-del-desorden-peronista-rumbo-a-2027-uxtcoas",
+     "dominio": "mercedesya.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172174-el-mdf-enfria-la-discusion-por-las-candidaturas-y-mantiene-abiertas-las-negociaciones",
+     "dominio": "latecla.info"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "giuliano-martinez-santa-fe",
+   "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
+   "resumen": "Letra P y La Política Online informaron que el diputado nacional Diego Giuliano y Germán Martínez acuerdan una estrategia común en Santa Fe rumbo a las PASO del PJ. Según La Política Online, el acuerdo apura al resto del peronismo santafesino; FM Renacer informó que Giuliano reafirmó el compromiso de trabajar junto a Martínez por el futuro de la provincia.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Diego Giuliano"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
+     "url": "https://www.letrap.com.ar/politica/santa-fe-giuliano-y-martinez-acuerdan-una-estrategia-comun-rumbo-las-paso-del-pj-n5429298",
+     "fecha": "2026-12-28T09:14-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Política Online",
+     "titulo": "Giuliano y Martínez acuerdan una estrategia común en Santa Fe y apuran al resto del peronismo",
+     "url": "https://www.lapoliticaonline.com/santa-fe/giuliano-y-martinez-acuerdan-una-estrategia-comun-en-santa-fe-y-apuran-al-resto-del-peronismo/",
+     "fecha": "2026-12-28T11:37-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "Parlamentario",
+     "titulo": "Germán Martínez y Diego Giuliano dieron señales de una posible alianza electoral en Santa Fe para 2027",
+     "url": "https://www.parlamentario.com/2026/12/27/german-martinez-y-diego-giuliano-dieron-senales-de-una-posible-alianza-electoral-en-santa-fe-para-2027/",
+     "fecha": "2026-12-27T22:39-03:00",
+     "dominio": "parlamentario.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Sin Mordaza",
+     "url": "https://sinmordaza.com/noticia/530069-diego-giuliano-y-german-martinez-anticiparon-que-trabajaran-juntos-de-cara-a-2027.html",
+     "dominio": "sinmordaza.com"
+    },
+    {
+     "medio": "Politicadesantafe",
+     "url": "https://politicadesantafe.com/una-foto-dos-mensajes-y-varias-lecturas-electorales-dentro-del-peronismo-santafesino/",
+     "dominio": "politicadesantafe.com"
+    },
+    {
+     "medio": "FM Renacer",
+     "url": "https://renacerfm.com.ar/contenido/24971/diego-giuliano-reafirmo-el-compromiso-de-trabajar-junto-a-german-martinez-por-el",
+     "dominio": "renacerfm.com.ar"
+    },
+    {
+     "medio": "www.examedia.com.ar",
+     "url": "https://www.examedia.com.ar/portada/post/88505528",
+     "dominio": "examedia.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-28T21:40-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-28T05:34-03:00"
+  }
+ ],
+ "redes": [
+  {
+   "url": "https://twitter.com/Kicillofok/status/2137576765044253177",
+   "autor": "@Kicillofok",
+   "nota": "Citado por Letra P en su nota sobre Massa y Cuba.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "url": "https://twitter.com/Diputados_UxP/status/2137564193557516643",
+   "autor": "@Diputados_UxP",
+   "nota": "Citado por Letra P en su columna sobre el peronismo opositor.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "url": "https://twitter.com/CFKArgentina/status/2137538312722088033",
+   "autor": "@CFKArgentina",
+   "nota": "Citado por Letra P en su columna sobre el peronismo opositor.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "url": "https://twitter.com/DiegoGiuliano/status/2137292585404104997",
+   "autor": "@DiegoGiuliano",
+   "nota": "Citado por Letra P en su nota sobre la estrategia de Giuliano y Martínez en Santa Fe.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "url": "https://twitter.com/gerpmartinez/status/2137292470379778125",
+   "autor": "@gerpmartinez",
+   "nota": "Germán Martínez, sobre el trabajo conjunto con Diego Giuliano.",
+   "vigente_desde": "2026-12-28T21:40-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "url": "https://twitter.com/SebasGalmarini/status/2137176155270570349",
+   "autor": "@SebasGalmarini",
+   "nota": "Citado por El Intransigente en su nota sobre Galmarini y las provincias.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "url": "https://twitter.com/p_justicialista/status/2136983480693101044",
+   "autor": "@p_justicialista",
+   "nota": "Citado por Letra P en su columna sobre el peronismo opositor.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "url": "https://twitter.com/SebasGalmarini/status/2136950471814259035",
+   "autor": "@SebasGalmarini",
+   "nota": "Citado por El Intransigente en su nota sobre Galmarini y las inundaciones.",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  }
+ ],
+ "entrevistas": [
+  {
+   "youtube": "ZLMDLJjaHKU",
+   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+   "canal": "Radio LT10",
+   "fecha_txt": "hace 3 h",
+   "duracion": "16:33",
+   "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "youtube": "fXsiMyJ8Or8",
+   "titulo": " ( 1° Parte ) FEDERICO GUIBAUD: Concejal por el Frente Renovador de Luján ",
+   "canal": "Fenix Audiovisual",
+   "fecha_txt": "hace 4 h",
+   "duracion": "10:19",
+   "url": "https://www.youtube.com/watch?v=fXsiMyJ8Or8",
+   "vigente_desde": "2026-12-29T06:09-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "youtube": "czTqpTkfvbk",
+   "titulo": "Sebastián Galmarini: La política entre la lógica y el corazón | CRUCES",
+   "canal": "NT | No Temas ",
+   "fecha_txt": "hace 2 h",
+   "duracion": "45:22",
+   "url": "https://www.youtube.com/watch?v=czTqpTkfvbk",
+   "vigente_desde": "2026-12-28T21:40-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "youtube": "-7txCiHqzWc",
+   "titulo": "QUORUM B1 DIEGO GIULIANO Y ARCE",
+   "canal": "Canal 1 ok",
+   "fecha_txt": "hace 1 h",
+   "duracion": "16:11",
+   "url": "https://www.youtube.com/watch?v=-7txCiHqzWc",
+   "vigente_desde": "2026-12-28T21:40-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-28T21:40-03:00"
+  }
+ ],
+ "metricas": {
+  "notas_analizadas": 52,
+  "medios": 42,
+  "temas": 12
+ }
+}
