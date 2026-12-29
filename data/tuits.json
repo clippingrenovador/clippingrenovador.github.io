@@ -1,7 +1,103 @@
 {
- "generado": "2026-12-28T16:18-03:00",
- "total": 107,
+ "generado": "2026-12-28T23:32-03:00",
+ "total": 110,
  "tuits": [
+  {
+   "id": "2137554327229157479",
+   "usuario": "PNACIONAL",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/PNACIONAL/status/2137554327229157479",
+   "citado_en": [
+    {
+     "medio": "ICN Diario",
+     "titulo": "Uruguay: Diferencias en la coalición republicana por la intervención militar de Estados Unidos en Cuba",
+     "nota_id": "d16d380736ba"
+    }
+   ]
+  },
+  {
+   "id": "2137573752837669063",
+   "usuario": "PartidoColorado",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/PartidoColorado/status/2137573752837669063",
+   "citado_en": [
+    {
+     "medio": "ICN Diario",
+     "titulo": "Uruguay: Diferencias en la coalición republicana por la intervención militar de Estados Unidos en Cuba",
+     "nota_id": "d16d380736ba"
+    }
+   ]
+  },
+  {
+   "id": "2137576765044253177",
+   "usuario": "Kicillofok",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/Kicillofok/status/2137576765044253177",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "Donald Trump ataca Cuba: las razones del silencio de Sergio Massa",
+     "nota_id": "b9b22e519649"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo, una maquinaria opositora inútil",
+     "nota_id": "c98ca0ce1707"
+    }
+   ]
+  },
+  {
+   "id": "2137564193557516643",
+   "usuario": "Diputados_UxP",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/Diputados_UxP/status/2137564193557516643",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo, una maquinaria opositora inútil",
+     "nota_id": "c98ca0ce1707"
+    }
+   ]
+  },
+  {
+   "id": "2136983480693101044",
+   "usuario": "p_justicialista",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/p_justicialista/status/2136983480693101044",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo, una maquinaria opositora inútil",
+     "nota_id": "c98ca0ce1707"
+    }
+   ]
+  },
+  {
+   "id": "2137538312722088033",
+   "usuario": "CFKArgentina",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/CFKArgentina/status/2137538312722088033",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo, una maquinaria opositora inútil",
+     "nota_id": "c98ca0ce1707"
+    }
+   ]
+  },
+  {
+   "id": "2128605995404312647",
+   "usuario": "SergioMassa",
+   "visto": "2026-12-28T23:32-03:00",
+   "url": "https://twitter.com/SergioMassa/status/2128605995404312647",
+   "citado_en": [
+    {
+     "medio": "Letra P",
+     "titulo": "El peronismo, una maquinaria opositora inútil",
+     "nota_id": "c98ca0ce1707"
+    }
+   ]
+  },
   {
    "id": "2136824351659905198",
    "usuario": "InfoPlatensetw",
@@ -1608,63 +1704,6 @@
      "medio": "La Nación",
      "titulo": "El precio que paga Milei por su fin de año feliz",
      "nota_id": "ed44a0c6c36c"
-    }
-   ]
-  },
-  {
-   "id": "2133917197646836035",
-   "usuario": "belurob_",
-   "visto": "2026-12-18T17:56-03:00",
-   "url": "https://twitter.com/belurob_/status/2133917197646836035",
-   "citado_en": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Un diputado de LLA defendió a Andreotti durante el debate por el Presupuesto bonaerense y Eslaiman lo aplaudió",
-     "nota_id": "9a8d84a698af"
-    }
-   ]
-  },
-  {
-   "id": "2132256754717327410",
-   "usuario": "vtolosapaz",
-   "visto": "2026-12-18T17:56-03:00",
-   "url": "https://twitter.com/vtolosapaz/status/2132256754717327410",
-   "citado_en": [
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "Tolosa Paz se pone en modo campaña y recorrerá la PBA",
-     "nota_id": "5e0461e7ae34"
-    }
-   ]
-  },
-  {
-   "id": "2133973265064317011",
-   "usuario": "passalacquaok",
-   "visto": "2026-12-18T17:56-03:00",
-   "url": "https://twitter.com/passalacquaok/status/2133973265064317011",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
-     "nota_id": "e79ca6041fd2"
-    },
-    {
-     "medio": "Noticias Urbanas",
-     "titulo": "Misiones mueve el tablero electoral: votará en abril y se despega de Nación",
-     "nota_id": "fc0600039d6e"
-    }
-   ]
-  },
-  {
-   "id": "2126258644987543825",
-   "usuario": "passalacquaok",
-   "visto": "2026-12-18T17:56-03:00",
-   "url": "https://twitter.com/passalacquaok/status/2126258644987543825",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Hugo Passalacqua anunció que Misiones elegirá gobernador el 4 de abril",
-     "nota_id": "e79ca6041fd2"
     }
    ]
   }
