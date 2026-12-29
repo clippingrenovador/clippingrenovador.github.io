@@ -1,7 +1,20 @@
 {
- "generado": "2026-12-29T08:20-03:00",
- "total": 109,
+ "generado": "2026-12-29T15:57-03:00",
+ "total": 107,
  "tuits": [
+  {
+   "id": "2137711229414117380",
+   "usuario": "eldestape_radio",
+   "visto": "2026-12-29T15:57-03:00",
+   "url": "https://twitter.com/eldestape_radio/status/2137711229414117380",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cecilia Moreau apuntó contra Javier Milei por las inundaciones: “Frenaron 15 obras”",
+     "nota_id": "7242f2314013"
+    }
+   ]
+  },
   {
    "id": "2137554327229157479",
    "usuario": "PNACIONAL",
@@ -1617,80 +1630,6 @@
      "medio": "El Cronista",
      "titulo": "Midieron a Milei rumbo a 2027: el inesperado distrito donde cosecha menos votos que en territorio bonaerense",
      "nota_id": "4fd71017343c"
-    }
-   ]
-  },
-  {
-   "id": "2133693378411765946",
-   "usuario": "JuanGrabois",
-   "visto": "2026-12-19T10:55-03:00",
-   "url": "https://twitter.com/JuanGrabois/status/2133693378411765946",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Buenos Aires: peronismo a los codazos",
-     "nota_id": "937dad81d490"
-    }
-   ]
-  },
-  {
-   "id": "2123869301689962698",
-   "usuario": "Letra_P",
-   "visto": "2026-12-19T10:55-03:00",
-   "url": "https://twitter.com/Letra_P/status/2123869301689962698",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Buenos Aires: peronismo a los codazos",
-     "nota_id": "937dad81d490"
-    }
-   ]
-  },
-  {
-   "id": "2134094402549158056",
-   "usuario": "vtolosapaz",
-   "visto": "2026-12-19T10:55-03:00",
-   "url": "https://twitter.com/vtolosapaz/status/2134094402549158056",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "Buenos Aires: peronismo a los codazos",
-     "nota_id": "937dad81d490"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "¿Victoria Tolosa Paz se anota para la Provincia?: el sugerente mensaje en redes",
-     "nota_id": "537e03213d8d"
     }
    ]
   }
