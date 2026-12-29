@@ -1,21 +1,52 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "El diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo interpretó como una señal de una posible alianza electoral en Santa Fe.", "fuentes": ["29a5b1021ff6", "6ad73ad657ba"]},
-    {"texto": "Letra P y MDZ publicaron análisis sobre la estrategia electoral de Sergio Massa para 2027. Según Letra P, el año se plantea en dos etapas, con una apuesta por las provincias.", "fuentes": ["3d5f045e1447", "cd1f660938c8"]},
-    {"texto": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la situación de las provincias, a la que definió como de supervivencia.", "fuentes": ["367e48ae2f96"]},
-    {"texto": "Clarín difundió una encuesta que midió tres escenarios de balotaje, entre ellos Javier Milei frente a Sergio Massa. Según Impacto Castex, el presidente se impondría en los tres.", "fuentes": ["5b4dd2e6ddb4", "cc5629d80d7f"]}
+    {"texto": "Letra P y La Política Online informaron que el diputado nacional Diego Giuliano y Germán Martínez acuerdan una estrategia común en Santa Fe rumbo a las PASO del PJ.", "fuentes": ["06d78b2eb65b", "8b4fda4f18fe"]},
+    {"texto": "Según una encuesta difundida por La Letra Chica, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje. Infocielo publicó una encuesta según la cual el peronismo le ganaría un eventual balotaje al presidente.", "fuentes": ["7c645bb5beb7", "cd7af27b45a1"]},
+    {"texto": "Según Noticia Baires, la Legislatura bonaerense postergó hasta febrero el debate por las reelecciones indefinidas de los intendentes. Letra P informó que el gobernador Axel Kicillof busca los votos para esa reforma.", "fuentes": ["af939fe94a85", "b7c8af1616d5"]},
+    {"texto": "La Nación informó que el PJ cierra el año sin candidato definido y sin PASO para decidirlo. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas.", "fuentes": ["da14d2856822", "d470904be1cf"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "giuliano-martinez-santa-fe", "titulo": "Santa Fe: Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos hacia 2027", "resumen": "Sin Mordaza informó que el diputado nacional Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027. Parlamentario lo leyó como una señal de una posible alianza electoral en Santa Fe, y Política de Santa Fe analizó las lecturas electorales de ese encuentro dentro del peronismo santafesino.", "tono": "positivo", "dirigentes": ["Diego Giuliano"], "principales": ["29a5b1021ff6", "6ad73ad657ba", "d30138547de0"], "otras": []},
-    {"id": "massa-estrategia-2027", "titulo": "La estrategia electoral de Sergio Massa para 2027", "resumen": "Letra P publicó un análisis según el cual Sergio Massa plantea 2027 en dos etapas, con una apuesta por las provincias. MDZ también analizó cuál es la estrategia electoral de Massa de cara al año próximo.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["3d5f045e1447", "cd1f660938c8"], "otras": []},
-    {"id": "galmarini-inundaciones", "titulo": "Sebastián Galmarini cuestionó a Milei por las inundaciones y la situación de las provincias", "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta del Gobierno ante las inundaciones. En una nueva nota, el medio recogió sus críticas sobre la situación de las provincias, que definió como de supervivencia.", "tono": "neutro", "dirigentes": ["Sebastián Galmarini"], "principales": ["367e48ae2f96", "9818c6d0150e"], "otras": []},
-    {"id": "encuesta-balotajes-2027", "titulo": "Nueva encuesta: tres escenarios de balotaje, entre ellos Milei frente a Massa", "resumen": "Clarín informó que una nueva encuesta midió tres balotajes: Milei frente a Kicillof, Milei frente a Massa y Bullrich frente a Kicillof. Según Impacto Castex, Milei ganaría los tres escenarios; TN la presentó como la encuesta que sacude la interna del PJ.", "tono": "negativo", "dirigentes": ["Sergio Massa"], "principales": ["5b4dd2e6ddb4", "1aa413166c14", "cc5629d80d7f"], "otras": ["5ec30da4d8aa", "3a119e9698ec"]},
-    {"id": "peronismo-sin-liderazgo-columnas", "titulo": "El peronismo cierra el año sin jefe ni reglas de competencia interna", "resumen": "En Agenda analizó la encrucijada del peronismo, con tres gobernadores sin reelección y un Kicillof que no define sucesor en Buenos Aires. Diario Neuquino publicó que el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Axel Kicillof, Cristina Kirchner y Sergio Massa; según Diario Democracia, la decepción con Milei da oportunidades al peronismo.", "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["bc94baad3466", "14a455d136f4", "96289b70120e"], "otras": ["f01efd25396c", "4e5ba8d6bcc6", "0ae8799826a5", "6e4b1ac7e593", "f7ef990f3726", "67756c19c15a", "b5a93301f741", "6ff1e583a92b", "e323eefceda3", "9649ee3404e3", "10433b0b60f0", "da6ed5101d06", "f8f7a828bd2a"]},
-    {"id": "sucesion-kicillof-paso-reeleccion", "titulo": "Provincia de Buenos Aires: Kicillof, la Legislatura y la reelección de intendentes", "resumen": "Perfil informó que Axel Kicillof llega al año electoral con cinco frentes abiertos en la Legislatura, de las PASO al endeudamiento para 2027. Diario Popular informó que el gobernador y Máximo Kirchner volvieron a reunirse; según InfoPlatense, sin acuerdo, la reelección de los intendentes queda para febrero.", "tono": "neutro", "dirigentes": [], "principales": ["4e119488b459", "b3fe19457177", "e24e92aaff19"], "otras": ["ffea18eb4669", "6ae5cd2186fa", "fa9ead7ce01a", "f1d094875446", "ec989594643b"]},
-    {"id": "encuestas-fin-de-ano", "titulo": "Encuestas de fin de año: intención de voto e imagen de dirigentes", "resumen": "Impacto Castex informó que una encuesta reveló un fuerte rechazo a los políticos argentinos y que Myriam Bregman fue la única con imagen negativa inferior al 50%. Diario Neuquino difundió una encuesta de Haime con 38,4% de intención de voto para el peronismo y 34,1% para el oficialismo libertario; Clarín publicó qué piden los argentinos para 2027.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["3972398421dc", "1394616700f3", "cfbc97a8d566"], "otras": ["6f58b1e57912", "58cd7216ae11", "60d3d77aea0a", "8840b0961674", "edf7ada73bad"]}
+    {"id": "giuliano-martinez-santa-fe", "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
+     "resumen": "Letra P y La Política Online informaron que el diputado nacional Diego Giuliano y Germán Martínez acuerdan una estrategia común en Santa Fe rumbo a las PASO del PJ. Según La Política Online, el acuerdo apura al resto del peronismo santafesino; FM Renacer informó que Giuliano reafirmó el compromiso de trabajar junto a Martínez por el futuro de la provincia.",
+     "tono": "positivo", "dirigentes": ["Diego Giuliano"],
+     "principales": ["06d78b2eb65b", "8b4fda4f18fe", "6ad73ad657ba"], "otras": ["29a5b1021ff6", "d30138547de0", "dca09fabab13", "2377d0f082bf"]},
+    {"id": "encuestas-peronismo-balotaje", "titulo": "Nuevas encuestas: el peronismo, adelante en primera vuelta y en un eventual balotaje",
+     "resumen": "La Letra Chica informó que, según una encuesta, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje. Infocielo y El Argentino publicaron que el peronismo le ganaría un eventual balotaje al presidente; El Destape repasó los últimos sondeos de Opinaia, Zuban Córdoba y la UBA.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"],
+     "principales": ["7c645bb5beb7", "cd7af27b45a1", "a6678c631d79"], "otras": ["418ed0c59d8d", "e3e4568ec8c0", "da45b1587a11"]},
+    {"id": "massa-estrategia-2027", "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
+     "resumen": "Letra P publicó un análisis según el cual Sergio Massa plantea 2027 en dos etapas, con una apuesta por las provincias, y MDZ también analizó su estrategia electoral. Primera Página publicó que Massa tiene la llave de Kicillof; en Avellaneda Hoy, Luca Bertolotto afirmó que el rol de Massa es clave para articular la unidad del peronismo.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["3d5f045e1447", "43d06cc9d7c8", "cd1f660938c8"], "otras": ["7581f059f24a"]},
+    {"id": "peronismo-sin-liderazgo-columnas", "titulo": "El peronismo cierra el año sin candidato definido y sin PASO",
+     "resumen": "La Nación informó que el PJ cierra el año sin candidato definido, sin PASO para decidirlo y con una carrera bonaerense con muchos aspirantes. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas; según elDiarioAR, sin PASO nacionales la disputa se traslada al territorio bonaerense.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["da14d2856822", "d470904be1cf", "3afb6b31314c"], "otras": ["9b20a483c2c7", "bc94baad3466", "14a455d136f4", "96289b70120e", "214e35ae1fe3", "100238c68260"]},
+    {"id": "sucesion-kicillof-paso-reeleccion", "titulo": "Provincia de Buenos Aires: la reelección de intendentes, postergada hasta febrero",
+     "resumen": "Noticia Baires informó que la Legislatura bonaerense postergó hasta febrero el debate por las reelecciones indefinidas de los intendentes. Según Letra P, el gobernador Axel Kicillof busca los votos para esa reforma; mdphoy informó que hubo hermetismo tras su reunión con Máximo Kirchner.",
+     "tono": "neutro", "dirigentes": [],
+     "principales": ["af939fe94a85", "b7c8af1616d5", "ee7f6a2f9fe2"], "otras": ["d3aa2870b56b", "4e119488b459", "b3fe19457177", "e24e92aaff19"]},
+    {"id": "golia-peatonal-chacabuco", "titulo": "Chacabuco: Golía inauguró la temporada de verano de la Peatonal Alsina",
+     "resumen": "Grupo La Provincia informó que el intendente Darío Golía abrió el verano en la Peatonal de Chacabuco, sobre la avenida Alsina, con música en vivo. Infonoroeste informó que el Concejo Deliberante aprobó la Fiscal e Impositiva 2027 con empate y voto doble de su presidente.",
+     "tono": "positivo", "dirigentes": ["Darío Golía"],
+     "principales": ["1a3c878c72c1", "7a30e2f8a412", "be66c22bb1da"], "otras": ["822349210d22", "ad85b8620fc4"]},
+    {"id": "garate-tres-arroyos", "titulo": "Tres Arroyos: Pablo Garate, entre la obra pública y los cuestionamientos por el déficit",
+     "resumen": "NOVA Bonaerense publicó que el intendente Pablo Garate está en el centro de cuestionamientos por el déficit, las deudas y los conflictos en Tres Arroyos. Radio 10 Mar del Plata abordó su gestión entre la obra pública y el desafío de sostener el municipio en tiempos de ajuste.",
+     "tono": "mixto", "dirigentes": ["Pablo Garate"],
+     "principales": ["d469a1aab9fc", "4b1c351f167f"], "otras": []},
+    {"id": "san-fernando-operativos", "titulo": "San Fernando: nuevos operativos de seguridad y saturación",
+     "resumen": "Zonales informó sobre nuevos operativos de seguridad y saturación en San Fernando, el distrito que gobierna Juan Andreotti, y detalló las detenciones realizadas.",
+     "tono": "neutro", "dirigentes": ["Juan Andreotti"],
+     "principales": ["7e45d7aa66a1"], "otras": []}
   ],
-  "redes": [],
-  "entrevistas": []
+  "redes": [
+    {"tuit_id": "2137292585404104997", "nota": "Diego Giuliano, sobre el acuerdo con Germán Martínez en Santa Fe."},
+    {"tuit_id": "2137292470379778125", "nota": "Germán Martínez, sobre el trabajo conjunto con Diego Giuliano."}
+  ],
+  "entrevistas": [
+    {"video_id": "czTqpTkfvbk"},
+    {"video_id": "-7txCiHqzWc"}
+  ]
 }
