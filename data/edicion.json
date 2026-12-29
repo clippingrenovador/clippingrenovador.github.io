@@ -1,18 +1,31 @@
 {
- "id": "2026-12-29-06",
- "generado": "2026-12-29T06:09-03:00",
- "hora": "06",
+ "id": "2026-12-29-14",
+ "generado": "2026-12-29T13:39-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Según Código Baires y Noticia Baires, el gobernador Axel Kicillof reunió a intendentes, ratificó las PASO y fijó febrero para avanzar con el debate por las reelecciones indefinidas.",
+   "texto": "Según InfoPlatense y Pinamar 24, el gobernador Axel Kicillof confirmó a los intendentes que habrá PASO y postergó para febrero la discusión por las reelecciones indefinidas.",
    "fuentes": [
     {
-     "medio": "Codigo Baires",
-     "url": "https://www.codigobaires.com.ar/2026-12-28/kicillof-reunio-a-sus-intendentes-ratifico-las-paso-y-defendio-las-reelecciones-indefinidas-252588/"
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-les-dijo-a-40-intendentes-que-el-candidato-a-gobernador-tiene-que-salir-de-las-paso-y-que-la-reeleccion-queda-para-febrero/"
     },
     {
-     "medio": "Noticia Baires",
-     "url": "https://noticiabaires.com.ar/nota/kicillof-fijo-febrero-para-avanzar-con-las-reelecciones-y-ratifico-su-respaldo-a-las-paso"
+     "medio": "PINAMAR 24",
+     "url": "https://pinamar24.com.ar/nota/2912202600383930/kicillof-confirm-a-sus-intendentes-que-habr-paso-y-posterg-para-febrero-la-discusi-n-por-las-reelecciones-indefinidas"
+    }
+   ]
+  },
+  {
+   "texto": "Infobae informó que el PJ pospuso para 2027 su tercera cumbre; La Nación publicó que el partido cierra el año sin candidato definido.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/29/el-pj-pospuso-su-tercera-cumbre-para-2027-el-optimismo-de-las-encuestas-que-se-eclipsa-por-el-desorden-interno/"
+    },
+    {
+     "medio": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/"
     }
    ]
   },
@@ -26,20 +39,7 @@
    ]
   },
   {
-   "texto": "El diputado nacional Diego Giuliano cuestionó el rumbo del Congreso en 2026 y pidió más firmeza frente al Gobierno de Javier Milei, según El Litoral y Aire de Santa Fe.",
-   "fuentes": [
-    {
-     "medio": "El Litoral",
-     "url": "https://www.ellitoral.com/politica/diego-giuliano-congreso-nacion-santa-fe-maximiliano-pullaro-balance-legislativo-2026-tarifas-electricas_0_YmdwKGgZuM.html"
-    },
-    {
-     "medio": "Aire de Santa Fe",
-     "url": "https://www.airedesantafe.com.ar/politica/rutas-nacionales-diego-giuliano-pidio-mas-firmeza-frente-al-gobierno-javier-milei-n681577"
-    }
-   ]
-  },
-  {
-   "texto": "Las encuestas difundidas muestran resultados dispares: según La Letra Chica, Kicillof y Massa empatan técnicamente con Milei en un balotaje; según qpasó, Opinaia ubica a Milei como favorito para 2027.",
+   "texto": "Las encuestas difundidas muestran resultados dispares: según La Letra Chica, Kicillof y Massa empatan técnicamente con Milei en un balotaje; según qpasó, una encuesta de Opinaia ubica a Milei como favorito para 2027.",
    "fuentes": [
     {
      "medio": "La Letra Chica",
@@ -56,7 +56,7 @@
   {
    "id": "sucesion-kicillof-paso-reeleccion",
    "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y dejó para febrero la reelección de intendentes",
-   "resumen": "Código Baires e InfoPlatense informaron que el gobernador Axel Kicillof reunió a intendentes, sostuvo que el candidato a gobernador tiene que surgir de las PASO y defendió las reelecciones indefinidas. Según Noticia Baires y Zona Norte Hoy, fijó febrero para avanzar con ese debate en la Legislatura. Infocielo informó que no hubo acuerdos antes de fin de año y que la Provincia se quedó sin Letras del Tesoro.",
+   "resumen": "Código Baires e InfoPlatense informaron que el gobernador Axel Kicillof reunió a intendentes, sostuvo que el candidato a gobernador tiene que surgir de las PASO y defendió las reelecciones indefinidas. Según Noticia Baires y Pinamar 24, postergó para febrero la discusión por las reelecciones indefinidas. NewsDigitales informó que, tras la reunión con 40 intendentes, el MDF endureció su postura para 2027.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
@@ -83,6 +83,21 @@
     }
    ],
    "otras": [
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://pinamar24.com.ar/nota/2912202600383930/kicillof-confirm-a-sus-intendentes-que-habr-paso-y-posterg-para-febrero-la-discusi-n-por-las-reelecciones-indefinidas",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/353674-kicillof-reunio-a-40-intendentes-y-el-mdf-endurecio-su-postura-para-2027/",
+     "dominio": "newsdigitales.com"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/kicillof-prepara-raid-2027/",
+     "dominio": "diputadosbsas.com.ar"
+    },
     {
      "medio": "Zona Norte Hoy",
      "url": "https://www.zonanortehoy.com/provincia/kicillof-ratifico-las-paso-y-dejo-para-febrero-el-debate-por-la-reeleccion-de-intendentes/",
@@ -119,10 +134,166 @@
      "dominio": "perfil.com"
     }
    ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
+   "cantidad_notas": 13,
+   "vigente_desde": "2026-12-29T13:39-03:00",
+   "desde_hora": "14",
    "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "peronismo-sin-liderazgo-columnas",
+   "titulo": "El peronismo cierra el año sin candidato definido y posterga su cumbre para 2027",
+   "resumen": "La Nación informó que el PJ cierra el año sin candidato definido, sin PASO para decidirlo y con una carrera bonaerense con muchos aspirantes. Infobae publicó que el PJ pospuso su tercera cumbre para 2027 y que, según el medio, el optimismo de las encuestas se ve eclipsado por el desorden interno. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Nación",
+     "titulo": "El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bonaerense multitudinaria",
+     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/",
+     "fecha": "2026-12-28T09:27-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "El PJ pospuso su tercera cumbre para 2027: el optimismo de las encuestas que se eclipsa por el desorden interno",
+     "url": "https://www.infobae.com/politica/2026/12/29/el-pj-pospuso-su-tercera-cumbre-para-2027-el-optimismo-de-las-encuestas-que-se-eclipsa-por-el-desorden-interno/",
+     "fecha": "2026-12-29T03:57-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "titulo": "El peronismo cierra el año sin resolver cómo definirá el liderazgo y las candidaturas",
+     "url": "https://www.clarin.com/politica/peronismo-cierra-ano-resolver-definira-liderazgo-candidaturas_0_4O8n7w9wex.html",
+     "fecha": "2026-12-28T06:01-03:00",
+     "dominio": "clarin.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "elDiarioAR.com",
+     "url": "https://www.eldiarioar.com/politica/paso-nacionales-peronismo-traslada-pelea-territorio-bonaerense_1_13757493.html",
+     "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "ICN Diario",
+     "url": "https://icndiario.com/2026/12/el-peronismo-sin-renovacion",
+     "dominio": "icndiario.com"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-una-maquinaria-opositora-inutil-n5429313",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/50346_sin-paso-y-con-el-reloj-en-contra-el-peronismo-busca-evitar-una-fractura-en-su-pelea-por-la-candidatura-presidencial.htm",
+     "dominio": "identidadcorrentina.com.ar"
+    },
+    {
+     "medio": "En Agenda",
+     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/",
+     "dominio": "enagenda.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-peronismo-negocia-las-reglas-electorales-de-2027-sin-resolver-las-diferencias-entre-kicillof-cristina-kirchner-y-massa/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Diario Democracia",
+     "url": "https://www.diariodemocracia.com/nacionales/349993-la-decepcion-con-milei-da-oportunidades-al-peronis/",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "MercedesYA",
+     "url": "https://mercedesya.com/noticias/wado-de-pedro-el-nombre-que-podria-emerger-del-desorden-peronista-rumbo-a-2027-uxtcoas",
+     "dominio": "mercedesya.com"
+    },
+    {
+     "medio": "La Tecla",
+     "url": "https://www.latecla.info/172174-el-mdf-enfria-la-discusion-por-las-candidaturas-y-mantiene-abiertas-las-negociaciones",
+     "dominio": "latecla.info"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2026-12-29T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-24T13:33-03:00"
+  },
+  {
+   "id": "encuestas-peronismo-balotaje",
+   "titulo": "Encuestas de cierre de año: resultados dispares para el peronismo y Milei",
+   "resumen": "La Letra Chica informó que, según una encuesta, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje. En cambio, según qpasó, una encuesta de Opinaia muestra a Milei como favorito para 2027. Radio Mitre difundió una nueva encuesta de imagen de los principales dirigentes y Clarín publicó un sondeo que, según el diario, registra tres mejoras de Milei.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Letra Chica",
+     "titulo": "El peronismo lidera en primera vuelta y Kicillof y Massa empatan técnicamente con Milei en un balotaje",
+     "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/",
+     "fecha": "2026-12-28T10:33-03:00",
+     "dominio": "laletrachica.com.ar"
+    },
+    {
+     "medio": "qpasó",
+     "titulo": "Una encuesta de Opinaia muestra a Milei como favorito para 2027 y ganador de un eventual balotaje contra Kicillof",
+     "url": "https://qpaso.ar/noticias/derechadiario/politica/encuesta-opinaia-muestra-milei-como-favorito-2027-ganador-eventual-balotaje-kicillof",
+     "fecha": "2026-12-28T15:47-03:00",
+     "dominio": "qpaso.ar"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei",
+     "url": "https://www.infocielo.com/politica-y-economia/una-encuesta-muestra-que-el-peronismo-ya-le-ganaria-un-eventual-balotaje-a-javier-milei",
+     "fecha": "2026-12-28T15:41-03:00",
+     "dominio": "infocielo.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Radio Mitre",
+     "url": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-imagen-de-los-principales-dirigentes-politicos-en-que-puesto-quedaron-javier-milei-axel-kicillof-y-patricia-bullrich/",
+     "dominio": "radiomitre.cienradios.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-llego-cristina-mejoras-clave-milei-dato-importante_0_vOvzT4ahqE.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Agencia DIB",
+     "url": "https://dib.com.ar/politica/segun-una-encuesta-nacional-el-desencanto-milei-aumenta-las-chances-del-peronismo-n58298",
+     "dominio": "dib.com.ar"
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/28/12/2026/encuesta-2027-el-peronismo-unido-le-ganaria-a-milei-en-un-balotaje/",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/23766/encuesta-uba-como-llegan-los-argentinos-a-la-presidencial-2027",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604707/encuesta-elecciones-2027-kicillof-milei-santilli",
+     "dominio": "grupolaprovincia.com"
+    }
+   ],
+   "cantidad_notas": 10,
+   "vigente_desde": "2026-12-29T13:39-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-28T21:40-03:00"
   },
   {
    "id": "moreau-2027-juntos",
@@ -338,69 +509,6 @@
    "sumado": "2026-12-27T06:08-03:00"
   },
   {
-   "id": "encuestas-peronismo-balotaje",
-   "titulo": "Encuestas de cierre de año: resultados dispares para el peronismo y Milei",
-   "resumen": "La Letra Chica informó que, según una encuesta, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje; Infocielo y El Argentino publicaron que el peronismo le ganaría un eventual balotaje al presidente. En cambio, según qpasó, una encuesta de Opinaia muestra a Milei como favorito para 2027 y ganador de un eventual balotaje frente a Kicillof. Agencia DIB difundió un sondeo nacional según el cual el desencanto con Milei aumenta las chances del peronismo.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Letra Chica",
-     "titulo": "El peronismo lidera en primera vuelta y Kicillof y Massa empatan técnicamente con Milei en un balotaje",
-     "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/",
-     "fecha": "2026-12-28T10:33-03:00",
-     "dominio": "laletrachica.com.ar"
-    },
-    {
-     "medio": "qpasó",
-     "titulo": "Una encuesta de Opinaia muestra a Milei como favorito para 2027 y ganador de un eventual balotaje contra Kicillof",
-     "url": "https://qpaso.ar/noticias/derechadiario/politica/encuesta-opinaia-muestra-milei-como-favorito-2027-ganador-eventual-balotaje-kicillof",
-     "fecha": "2026-12-28T15:47-03:00",
-     "dominio": "qpaso.ar"
-    },
-    {
-     "medio": "Infocielo",
-     "titulo": "Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei",
-     "url": "https://www.infocielo.com/politica-y-economia/una-encuesta-muestra-que-el-peronismo-ya-le-ganaria-un-eventual-balotaje-a-javier-milei",
-     "fecha": "2026-12-28T15:41-03:00",
-     "dominio": "infocielo.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Agencia DIB",
-     "url": "https://dib.com.ar/politica/segun-una-encuesta-nacional-el-desencanto-milei-aumenta-las-chances-del-peronismo-n58298",
-     "dominio": "dib.com.ar"
-    },
-    {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentino.com.ar/politica/28/12/2026/encuesta-2027-el-peronismo-unido-le-ganaria-a-milei-en-un-balotaje/",
-     "dominio": "elargentino.com.ar"
-    },
-    {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/23766/encuesta-uba-como-llegan-los-argentinos-a-la-presidencial-2027",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604707/encuesta-elecciones-2027-kicillof-milei-santilli",
-     "dominio": "grupolaprovincia.com"
-    }
-   ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-28T21:40-03:00"
-  },
-  {
    "id": "golia-peatonal-chacabuco",
    "titulo": "Chacabuco: Golía abrió la Peatonal de verano y avanza con el pavimento de calle Paso",
    "resumen": "Grupo La Provincia informó que el intendente Darío Golía abrió el verano en la Peatonal de Chacabuco, sobre la avenida Alsina, con música en vivo. La Municipalidad informó que cierra el año con la pavimentación de la tercera cuadra del aliviador vehicular de calle Paso; Infonoroeste informó que el Concejo Deliberante aprobó la Fiscal e Impositiva 2027 con empate y voto doble de su presidente.",
@@ -452,79 +560,6 @@
    "vigente_desde": "2026-12-29T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-28T21:40-03:00"
-  },
-  {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "El peronismo cierra el año sin candidato definido y sin PASO",
-   "resumen": "La Nación informó que el PJ cierra el año sin candidato definido, sin PASO para decidirlo y con una carrera bonaerense con muchos aspirantes. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas; según elDiarioAR, sin PASO nacionales la disputa se traslada al territorio bonaerense. Letra P publicó una columna que describe al peronismo como una maquinaria opositora inútil.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Nación",
-     "titulo": "El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bonaerense multitudinaria",
-     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/",
-     "fecha": "2026-12-28T09:27-03:00",
-     "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Clarin.com",
-     "titulo": "El peronismo cierra el año sin resolver cómo definirá el liderazgo y las candidaturas",
-     "url": "https://www.clarin.com/politica/peronismo-cierra-ano-resolver-definira-liderazgo-candidaturas_0_4O8n7w9wex.html",
-     "fecha": "2026-12-28T06:01-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "elDiarioAR.com",
-     "titulo": "Sin PASO nacionales, el peronismo traslada la pelea por el poder al territorio bonaerense",
-     "url": "https://www.eldiarioar.com/politica/paso-nacionales-peronismo-traslada-pelea-territorio-bonaerense_1_13757493.html",
-     "fecha": "2026-12-28T05:22-03:00",
-     "dominio": "eldiarioar.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/el-peronismo-una-maquinaria-opositora-inutil-n5429313",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Identidad Correntina",
-     "url": "https://www.identidadcorrentina.com.ar/noticia/50346_sin-paso-y-con-el-reloj-en-contra-el-peronismo-busca-evitar-una-fractura-en-su-pelea-por-la-candidatura-presidencial.htm",
-     "dominio": "identidadcorrentina.com.ar"
-    },
-    {
-     "medio": "En Agenda",
-     "url": "https://enagenda.com.ar/nota/35477/el-peronismo-en-su-encrucijada-tres-gobernadores-sin-reeleccion-y-un-kicillof-que-no-define-sucesor-en-buenos-aires/",
-     "dominio": "enagenda.com.ar"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/el-peronismo-negocia-las-reglas-electorales-de-2027-sin-resolver-las-diferencias-entre-kicillof-cristina-kirchner-y-massa/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Diario Democracia",
-     "url": "https://www.diariodemocracia.com/nacionales/349993-la-decepcion-con-milei-da-oportunidades-al-peronis/",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "MercedesYA",
-     "url": "https://mercedesya.com/noticias/wado-de-pedro-el-nombre-que-podria-emerger-del-desorden-peronista-rumbo-a-2027-uxtcoas",
-     "dominio": "mercedesya.com"
-    },
-    {
-     "medio": "La Tecla",
-     "url": "https://www.latecla.info/172174-el-mdf-enfria-la-discusion-por-las-candidaturas-y-mantiene-abiertas-las-negociaciones",
-     "dominio": "latecla.info"
-    }
-   ],
-   "cantidad_notas": 10,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-24T13:33-03:00"
   },
   {
    "id": "giuliano-martinez-santa-fe",
@@ -698,8 +733,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 52,
-  "medios": 42,
+  "notas_analizadas": 37,
+  "medios": 32,
   "temas": 12
  }
 }
