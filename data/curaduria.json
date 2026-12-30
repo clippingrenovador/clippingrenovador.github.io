@@ -1,128 +1,194 @@
 {
- "hora": "22",
- "retirar": [],
- "claves": [
-  {
-   "texto": "Según Política y Medios, el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes.",
-   "fuentes": [
-    "b703921e5f78",
-    "02691d4c9b23"
-   ]
-  },
-  {
-   "texto": "La diputada Cecilia Moreau afirmó, según El Destape, que el peronismo irá unido en 2027. El Intransigente informó que cuestionó al presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
-   "fuentes": [
-    "d886226bf884",
-    "7242f2314013"
-   ]
-  },
-  {
-   "texto": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo.",
-   "fuentes": [
-    "9086f635470d",
-    "9bbb93a3c316"
-   ]
-  },
-  {
-   "texto": "Según LU24, José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves y llamó a la unidad del peronismo.",
-   "fuentes": [
-    "1ce4d5a3c13a"
-   ]
-  }
- ],
- "temas": [
-  {
-   "id": "sucesion-kicillof-paso-reeleccion",
-   "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y dejó para febrero la reelección de intendentes",
-   "resumen": "Política y Medios informó que el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes. Código Baires e InfoPlatense informaron que reunió a intendentes y sostuvo que el candidato a gobernador tiene que surgir de las PASO. Según Diario Compromiso y NewsDigitales, tras la reunión con 40 intendentes el MDF avisó que no va a \"regalar las listas\" en 2027.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    "b703921e5f78",
-    "b77fcd6dcc04",
-    "5babf203559c"
-   ],
-   "otras": [
-    "447b2540f6d7",
-    "0cae013014be",
-    "e9913f4c3ac5",
-    "9118a81ac2bb",
-    "dd4d761afc5a",
-    "a9c272d3b80e",
-    "d91c8227945f",
-    "02691d4c9b23",
-    "1026c3967f23",
-    "56757ca3a571",
-    "893aa9c3e93e",
-    "5a3e377fc497",
-    "af939fe94a85",
-    "b7c8af1616d5",
-    "ee7f6a2f9fe2",
-    "d3aa2870b56b",
-    "4e119488b459"
-   ]
-  },
-  {
-   "id": "moreau-2027-juntos",
-   "titulo": "Cecilia Moreau: \"El peronismo va a ir unido en 2027\" y críticas a Milei por las inundaciones",
-   "resumen": "El Destape publicó declaraciones de la diputada Cecilia Moreau sobre las elecciones de 2027, en las que afirmó que el peronismo va a ir unido. El Intransigente informó que Moreau apuntó contra el presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    "d886226bf884",
-    "7242f2314013",
-    "067cc0b602cf"
-   ],
-   "otras": []
-  },
-  {
-   "id": "rij-massa-unidad",
-   "titulo": "Ricardo Rij se reunió con Sergio Massa para construir la unidad del peronismo",
-   "resumen": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa, con el objetivo de construir la unidad del peronismo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "9bbb93a3c316",
-    "9086f635470d"
-   ],
-   "otras": []
-  },
-  {
-   "id": "garibotti-chaves-fr",
-   "titulo": "Adolfo Gonzales Chaves: Garibotti encabezó un encuentro del Frente Renovador",
-   "resumen": "LU24 informó que José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves, en el que llamó a la unidad del peronismo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "José Garibotti"
-   ],
-   "principales": [
-    "1ce4d5a3c13a"
-   ],
-   "otras": []
-  },
-  {
-   "id": "zamora-tigre-perfil",
-   "titulo": "Tigre: Julio Zamora se acerca a Kicillof con críticas elípticas a Massa",
-   "resumen": "Que Pasa Web publicó que Julio Zamora profundiza su perfil peronista, con gestos hacia el gobernador Axel Kicillof y, según el medio, críticas elípticas a Sergio Massa.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    "de5884c36567"
-   ],
-   "otras": []
-  }
- ],
- "redes": [
-  {
-   "tuit_id": "2137711229414117380",
-   "nota": "Citado por El Intransigente en su nota sobre Moreau y las inundaciones."
-  }
- ],
- "entrevistas": []
+  "hora": "06",
+  "claves": [
+    {
+      "texto": "El Foro Olavarría del Frente Renovador inauguró la nueva sede de la Casa Eduardo \"Chino\" Correa con un mensaje de Sergio Massa y un llamado a la unidad del peronismo de cara a 2027.",
+      "fuentes": [
+        "3fc1b2acf21a",
+        "5537f6450852",
+        "3817a03d9645"
+      ]
+    },
+    {
+      "texto": "El diputado nacional Diego Giuliano cuestionó al ministro de Economía, Luis Caputo, por el manejo de los fondos hídricos en plena emergencia en Santa Fe, según ImpulsoBaires y C5N.",
+      "fuentes": [
+        "86996954db33",
+        "3a4ccf178410"
+      ]
+    },
+    {
+      "texto": "Según La Política Online e InfoPlatense, una encuesta indica que Javier Milei perdería un balotaje contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido.",
+      "fuentes": [
+        "8e16346c16f2",
+        "5528ccadc19e"
+      ]
+    },
+    {
+      "texto": "Malena Galmarini destacó la llegada de la Universidad Nacional del Delta a Escobar, que presentó su oferta académica para 2027.",
+      "fuentes": [
+        "b6e4997e5f9e",
+        "d2be56387b8f"
+      ]
+    }
+  ],
+  "retirar": [],
+  "temas": [
+    {
+      "id": "olavarria-casa-correa",
+      "titulo": "Olavarría: el Frente Renovador inauguró la Casa \"Chino\" Correa con un mensaje de Massa",
+      "resumen": "En Línea Noticias y Conexión 7400 informaron que el Foro Olavarría del Frente Renovador inauguró la nueva sede de la Casa Eduardo \"Chino\" Correa con un mensaje de Sergio Massa. Según Central de Noticias, la apertura incluyó un llamado a la unidad del peronismo de cara a 2027.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "3fc1b2acf21a",
+        "5537f6450852",
+        "3817a03d9645"
+      ],
+      "otras": []
+    },
+    {
+      "id": "giuliano-caputo-fondo-hidrico",
+      "titulo": "Diego Giuliano cuestionó a Caputo por el Fondo Hídrico en la emergencia de Santa Fe",
+      "resumen": "Según ImpulsoBaires, Diego Giuliano apuntó contra el ministro Luis Caputo por el Fondo Hídrico en plena emergencia en Santa Fe. C5N recogió su afirmación de que los fondos hídricos de la provincia \"fueron timbeados por el Ministro de Finanzas\". El Intransigente informó además que advirtió que maltratar a los servidores públicos arruina la gestión.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Diego Giuliano"
+      ],
+      "principales": [
+        "3a4ccf178410",
+        "86996954db33",
+        "0730109a3a1d"
+      ],
+      "otras": []
+    },
+    {
+      "id": "encuestas-peronismo-balotaje",
+      "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
+      "resumen": "La Política Online e InfoPlatense difundieron una encuesta según la cual Javier Milei perdería un balotaje contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido. Se suma a otros sondeos de fin de año con resultados dispares para el peronismo.",
+      "tono": "mixto",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "8e16346c16f2",
+        "5528ccadc19e"
+      ],
+      "otras": []
+    },
+    {
+      "id": "massa-estrategia-2027",
+      "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
+      "resumen": "Letra P analizó el factor Massa-Kirchner como un elemento que puede alterar el tablero electoral del peronismo bonaerense. Página/12 y El Debate describieron a un peronismo que prepara la campaña de verano sin candidatos definidos y con la interna sin resolver hacia 2027.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "d8bae4bd8422",
+        "3062dff6a039",
+        "bd57b76d469c"
+      ],
+      "otras": []
+    },
+    {
+      "id": "moreno-contreras",
+      "titulo": "Moreno: el Frente Renovador posiciona a Damián Contreras para la intendencia",
+      "resumen": "Desalambrar publicó declaraciones según las cuales Sergio Massa pide \"armar en los territorios\" y Damián Contreras es la figura del Frente Renovador para la intendencia de Moreno.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa",
+        "Damián Contreras"
+      ],
+      "principales": [
+        "c4bb3edf4e6c"
+      ],
+      "otras": []
+    },
+    {
+      "id": "rij-massa-unidad",
+      "titulo": "Ricardo Rij se reunió con Sergio Massa para construir la unidad del peronismo",
+      "resumen": "El Termómetro, Info Quilmes y El Suburbano informaron que el concejal quilmeño Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Sergio Massa",
+        "Ricardo Rij"
+      ],
+      "principales": [
+        "e447890ce125"
+      ],
+      "otras": []
+    },
+    {
+      "id": "galmarini-undelta-escobar",
+      "titulo": "Malena Galmarini destacó la llegada de la Universidad del Delta a Escobar",
+      "resumen": "Según Alternativa en Papel, Malena Galmarini destacó la llegada de la Universidad Nacional del Delta a Escobar como una forma de \"crear comunidad\". El Destape, InfoBAN y NorteOnline informaron que la UNDelta presentó su oferta académica y comenzará a funcionar en 2027.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Malena Galmarini"
+      ],
+      "principales": [
+        "b6e4997e5f9e",
+        "d2be56387b8f",
+        "124a5d4e1555"
+      ],
+      "otras": [
+        "4e04219717bc",
+        "8062039e204c",
+        "872f1c263dbf",
+        "437592bb6ba4",
+        "be8d57ecac83"
+      ]
+    },
+    {
+      "id": "san-fernando-patrullas",
+      "titulo": "San Fernando: Andreotti anunció una nueva base para las Patrullas Municipales",
+      "resumen": "NorteOnline informó que el intendente Juan Andreotti anunció una nueva base para las Patrullas Municipales. Según InfoBAN y Zona Norte Diario, San Fernando comenzó la construcción de una nueva Central de Protección Ciudadana que amplía su sistema de seguridad.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "9e4e4d3fca00",
+        "9283b2e86162",
+        "b030da14c7b3"
+      ],
+      "otras": [
+        "0965f1581a58",
+        "5f60e0ea6f92"
+      ]
+    },
+    {
+      "id": "garate-tres-arroyos-presupuesto",
+      "titulo": "Tres Arroyos: Pablo Garate se quedó sin Presupuesto 2027",
+      "resumen": "Letra P informó que el intendente de Tres Arroyos, Pablo Garate, se quedó sin Presupuesto 2027 tras el rechazo de la oposición en el Concejo Deliberante.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Pablo Garate"
+      ],
+      "principales": [
+        "e40af23fe72b"
+      ],
+      "otras": []
+    }
+  ],
+  "redes": [
+    {
+      "tuit_id": "2138010933653917981",
+      "nota": "Citado por El Intransigente en su nota sobre las críticas de Michel al modelo económico."
+    },
+    {
+      "tuit_id": "2137896431805517923",
+      "nota": "Citado por El Intransigente en su nota sobre Giuliano y los servidores públicos."
+    }
+  ],
+  "entrevistas": [
+    {
+      "video_id": "qBNO4ZDdV2A"
+    },
+    {
+      "video_id": "o2kI3UJwRkE"
+    }
+  ]
 }
