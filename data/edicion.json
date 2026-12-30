@@ -1,14 +1,14 @@
 {
- "id": "2026-12-29-14",
- "generado": "2026-12-29T13:39-03:00",
- "hora": "14",
+ "id": "2026-12-29-22",
+ "generado": "2026-12-29T21:34-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Según InfoPlatense y Pinamar 24, el gobernador Axel Kicillof confirmó a los intendentes que habrá PASO y postergó para febrero la discusión por las reelecciones indefinidas.",
+   "texto": "Según Política y Medios, el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes.",
    "fuentes": [
     {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/kicillof-les-dijo-a-40-intendentes-que-el-candidato-a-gobernador-tiene-que-salir-de-las-paso-y-que-la-reeleccion-queda-para-febrero/"
+     "medio": "Política y Medios",
+     "url": "http://politicaymedios.com.ar/nota/25264/kicillof-blindo-las-primarias-provinciales-ante-su-tropa-y-paso-a-febrero-el-debate-por-las-reelecciones/"
     },
     {
      "medio": "PINAMAR 24",
@@ -17,37 +17,37 @@
    ]
   },
   {
-   "texto": "Infobae informó que el PJ pospuso para 2027 su tercera cumbre; La Nación publicó que el partido cierra el año sin candidato definido.",
-   "fuentes": [
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/29/el-pj-pospuso-su-tercera-cumbre-para-2027-el-optimismo-de-las-encuestas-que-se-eclipsa-por-el-desorden-interno/"
-    },
-    {
-     "medio": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/"
-    }
-   ]
-  },
-  {
-   "texto": "La diputada Cecilia Moreau se refirió a las elecciones de 2027 y afirmó, según El Destape: \"Vamos a ir juntos\".",
+   "texto": "La diputada Cecilia Moreau afirmó, según El Destape, que el peronismo irá unido en 2027. El Intransigente informó que cuestionó al presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
    "fuentes": [
     {
      "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016"
+     "url": "https://www.eldestapeweb.com/multimedia/9vGDi95ITnU/cecilia-moreau-el-peronismo-va-a-ir-unido-en-2027"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/29/cecilia-moreau-apunto-contra-javier-milei-inundaciones-frenaron-15-obras/"
     }
    ]
   },
   {
-   "texto": "Las encuestas difundidas muestran resultados dispares: según La Letra Chica, Kicillof y Massa empatan técnicamente con Milei en un balotaje; según qpasó, una encuesta de Opinaia ubica a Milei como favorito para 2027.",
+   "texto": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo.",
    "fuentes": [
     {
-     "medio": "La Letra Chica",
-     "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/"
+     "medio": "El Termometro",
+     "url": "https://eltermometroweb.com/2026/12/ricardo-rij-se-reunio-con-sergio-massa/"
     },
     {
-     "medio": "qpasó",
-     "url": "https://qpaso.ar/noticias/derechadiario/politica/encuesta-opinaia-muestra-milei-como-favorito-2027-ganador-eventual-balotaje-kicillof"
+     "medio": "Info Quilmes",
+     "url": "https://www.infoquilmes.com.ar/noticias/57535-ricardo-rij-se-reunio-con-sergio-massa-con-el-objetivo-de-construir-la-unidad-del-peronismo/"
+    }
+   ]
+  },
+  {
+   "texto": "Según LU24, José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves y llamó a la unidad del peronismo.",
+   "fuentes": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "url": "https://www.lu24.com.ar/regionales/audio-jose-garibotti-encabezo-un-encuentro-del-frente-renovador-en-chaves-y-llam"
     }
    ]
   }
@@ -56,10 +56,17 @@
   {
    "id": "sucesion-kicillof-paso-reeleccion",
    "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y dejó para febrero la reelección de intendentes",
-   "resumen": "Código Baires e InfoPlatense informaron que el gobernador Axel Kicillof reunió a intendentes, sostuvo que el candidato a gobernador tiene que surgir de las PASO y defendió las reelecciones indefinidas. Según Noticia Baires y Pinamar 24, postergó para febrero la discusión por las reelecciones indefinidas. NewsDigitales informó que, tras la reunión con 40 intendentes, el MDF endureció su postura para 2027.",
+   "resumen": "Política y Medios informó que el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes. Código Baires e InfoPlatense informaron que reunió a intendentes y sostuvo que el candidato a gobernador tiene que surgir de las PASO. Según Diario Compromiso y NewsDigitales, tras la reunión con 40 intendentes el MDF avisó que no va a \"regalar las listas\" en 2027.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
+    {
+     "medio": "Política y Medios",
+     "titulo": "Kicillof blindó las primarias provinciales ante su tropa y pasó a febrero el debate por las reelecciones",
+     "url": "http://politicaymedios.com.ar/nota/25264/kicillof-blindo-las-primarias-provinciales-ante-su-tropa-y-paso-a-febrero-el-debate-por-las-reelecciones/",
+     "fecha": "2026-12-29T14:31-03:00",
+     "dominio": "politicaymedios.com.ar"
+    },
     {
      "medio": "Codigo Baires",
      "titulo": "Kicillof reunió a sus intendentes, ratificó las PASO y defendió las reelecciones indefinidas",
@@ -73,16 +80,44 @@
      "url": "https://www.infoplatense.com.ar/kicillof-les-dijo-a-40-intendentes-que-el-candidato-a-gobernador-tiene-que-salir-de-las-paso-y-que-la-reeleccion-queda-para-febrero/",
      "fecha": "2026-12-28T18:25-03:00",
      "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Noticia Baires",
-     "titulo": "Kicillof fijó febrero para avanzar con las reelecciones y ratificó su respaldo a las PASO",
-     "url": "https://noticiabaires.com.ar/nota/kicillof-fijo-febrero-para-avanzar-con-las-reelecciones-y-ratifico-su-respaldo-a-las-paso",
-     "fecha": "2026-12-28T16:52-03:00",
-     "dominio": "noticiabaires.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "Noticia Baires",
+     "url": "https://noticiabaires.com.ar/nota/kicillof-fijo-febrero-para-avanzar-con-las-reelecciones-y-ratifico-su-respaldo-a-las-paso",
+     "dominio": "noticiabaires.com.ar"
+    },
+    {
+     "medio": "Diario Compromiso",
+     "url": "https://www.compromisodiario.com.ar/noticia/6b3394c219e586d5b4bcf371",
+     "dominio": "compromisodiario.com.ar"
+    },
+    {
+     "medio": "diariolapluma.com.ar",
+     "url": "https://diariolapluma.com.ar/axel-kicillof-reunio-a-dirigentes-e-intendentes-bonaerenses-y-confirmo-su-postura-sobre-las-paso-y-las-reelecciones/",
+     "dominio": "diariolapluma.com.ar"
+    },
+    {
+     "medio": "elcomercioonline.com.ar",
+     "url": "https://www.elcomercioonline.com.ar/articulos/60109423-Axel-Kicillof-confirmo-que-mantendra-las-PASO-y-reabrira-el-debate-por-las-reelecciones-de-intendentes.html",
+     "dominio": "elcomercioonline.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/kicillof-reunio-a-40-intendentes--defendio-las-paso-bonaerenses-y-prometio-impulsar-las-reelecciones_a6b33979299ba6b32901ff6a9",
+     "dominio": "noticiasargentinas.com"
+    },
+    {
+     "medio": "El Ágora Digital",
+     "url": "https://elagora.digital/buenos-aires/axel-kicillof-reunion-intendentes-paso-bonaerenses-2027/",
+     "dominio": "elagora.digital"
+    },
+    {
+     "medio": "CONFIRMADO NECOCHEA",
+     "url": "https://www.confirmadonecochea.com/rojas-participo-de-una-cumbre-con-kicillof-para-delinear-la-estrategia-electoral-y-ratificar-las-paso-bonaerenses",
+     "dominio": "confirmadonecochea.com"
+    },
     {
      "medio": "PINAMAR 24",
      "url": "https://pinamar24.com.ar/nota/2912202600383930/kicillof-confirm-a-sus-intendentes-que-habr-paso-y-posterg-para-febrero-la-discusi-n-por-las-reelecciones-indefinidas",
@@ -134,10 +169,123 @@
      "dominio": "perfil.com"
     }
    ],
-   "cantidad_notas": 13,
-   "vigente_desde": "2026-12-29T13:39-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 20,
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-24T06:10-03:00"
+  },
+  {
+   "id": "moreau-2027-juntos",
+   "titulo": "Cecilia Moreau: \"El peronismo va a ir unido en 2027\" y críticas a Milei por las inundaciones",
+   "resumen": "El Destape publicó declaraciones de la diputada Cecilia Moreau sobre las elecciones de 2027, en las que afirmó que el peronismo va a ir unido. El Intransigente informó que Moreau apuntó contra el presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "Cecilia Moreau: “El peronismo va a ir unido en 2027”",
+     "url": "https://www.eldestapeweb.com/multimedia/9vGDi95ITnU/cecilia-moreau-el-peronismo-va-a-ir-unido-en-2027",
+     "fecha": "2026-12-29T14:30-03:00",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Cecilia Moreau apuntó contra Javier Milei por las inundaciones: “Frenaron 15 obras”",
+     "url": "https://elintransigente.com/2026/12/29/cecilia-moreau-apunto-contra-javier-milei-inundaciones-frenaron-15-obras/",
+     "fecha": "2026-12-29T11:43-03:00",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "El Destape",
+     "titulo": "Cecilia Moreau, sobre las elecciones de 2027: \"Vamos a ir juntos\"",
+     "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016",
+     "fecha": "2026-12-28T22:53-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3,
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-29T06:09-03:00"
+  },
+  {
+   "id": "rij-massa-unidad",
+   "titulo": "Ricardo Rij se reunió con Sergio Massa para construir la unidad del peronismo",
+   "resumen": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa, con el objetivo de construir la unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Info Quilmes",
+     "titulo": "Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo",
+     "url": "https://www.infoquilmes.com.ar/noticias/57535-ricardo-rij-se-reunio-con-sergio-massa-con-el-objetivo-de-construir-la-unidad-del-peronismo/",
+     "fecha": "2026-12-29T09:30-03:00",
+     "dominio": "infoquilmes.com.ar"
+    },
+    {
+     "medio": "El Termometro",
+     "titulo": "Ricardo Rij se reunió con Sergio Massa",
+     "url": "https://eltermometroweb.com/2026/12/ricardo-rij-se-reunio-con-sergio-massa/",
+     "fecha": "2026-12-29T09:35-03:00",
+     "dominio": "eltermometroweb.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-29T21:34-03:00"
+  },
+  {
+   "id": "garibotti-chaves-fr",
+   "titulo": "Adolfo Gonzales Chaves: Garibotti encabezó un encuentro del Frente Renovador",
+   "resumen": "LU24 informó que José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves, en el que llamó a la unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "José Garibotti"
+   ],
+   "principales": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "titulo": "(audio) José Garibotti encabezó un encuentro del Frente Renovador en Chaves y llamó a la unidad del peronismo",
+     "url": "https://www.lu24.com.ar/regionales/audio-jose-garibotti-encabezo-un-encuentro-del-frente-renovador-en-chaves-y-llam",
+     "fecha": "2026-12-29T11:05-03:00",
+     "dominio": "lu24.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-29T21:34-03:00"
+  },
+  {
+   "id": "zamora-tigre-perfil",
+   "titulo": "Tigre: Julio Zamora se acerca a Kicillof con críticas elípticas a Massa",
+   "resumen": "Que Pasa Web publicó que Julio Zamora profundiza su perfil peronista, con gestos hacia el gobernador Axel Kicillof y, según el medio, críticas elípticas a Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Que Pasa Web",
+     "titulo": "Julio Zamora profundiza su perfil peronista: gestos hacia Kicillof y críticas elípticas a Massa",
+     "url": "https://www.quepasaweb.com.ar/julio-zamora-profundiza-su-perfil-peronista-gestos-hacia-kicillof-y-criticas-elipticas-a-massa-szn1/",
+     "fecha": "2026-12-29T09:34-03:00",
+     "dominio": "quepasaweb.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-29T21:34-03:00"
   },
   {
    "id": "peronismo-sin-liderazgo-columnas",
@@ -296,29 +444,6 @@
    "sumado": "2026-12-28T21:40-03:00"
   },
   {
-   "id": "moreau-2027-juntos",
-   "titulo": "Cecilia Moreau, sobre 2027: \"Vamos a ir juntos\"",
-   "resumen": "El Destape publicó declaraciones de la diputada Cecilia Moreau sobre las elecciones de 2027, en las que afirmó: \"Vamos a ir juntos\".",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "El Destape",
-     "titulo": "Cecilia Moreau, sobre las elecciones de 2027: \"Vamos a ir juntos\"",
-     "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016",
-     "fecha": "2026-12-28T22:53-03:00",
-     "dominio": "eldestapeweb.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-29T06:09-03:00"
-  },
-  {
    "id": "giuliano-congreso-milei",
    "titulo": "Diego Giuliano cuestionó el rumbo del Congreso y pidió más firmeza frente a Milei",
    "resumen": "El Litoral informó que el diputado nacional Diego Giuliano cuestionó el rumbo del Congreso durante 2026 y pidió no achicarse ante el presidente Javier Milei. Según Aire de Santa Fe, reclamó más firmeza frente al Gobierno nacional por la situación de las rutas nacionales.",
@@ -464,163 +589,17 @@
    "vigente_desde": "2026-12-29T06:09-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-29T06:09-03:00"
-  },
-  {
-   "id": "galmarini-inundaciones",
-   "titulo": "Sebastián Galmarini cuestionó a Milei por las provincias y por el armado electoral libertario",
-   "resumen": "El Intransigente informó que Sebastián Galmarini cuestionó al presidente Javier Milei por la respuesta ante las inundaciones y por la situación de las provincias, que definió como de supervivencia. Según La Noticia Web y elconurbano.com.ar, también criticó el armado electoral libertario.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Sebastián Galmarini apuntó contra el armado electoral libertario: “De pintar el país de violeta a fusilar a sus propios candidatos”",
-     "url": "https://www.lanoticiaweb.com.ar/sebastian-galmarini-apunto-contra-el-armado-electoral-libertario-de-pintar-el-pais-de-violeta-a-fusilar-a-sus-propios-candidatos/",
-     "fecha": "2026-12-28T17:01-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    },
-    {
-     "medio": "elconurbano.com.ar",
-     "titulo": "Galmarini critica el armado electoral libertario",
-     "url": "https://elconurbano.com.ar/sebastian-galmarini-apunto-contra-el-armado-electoral-libertario-de-pintar-el-pais-de-violeta-a-fusilar-a-sus-propios-candidatos/91188/",
-     "fecha": "2026-12-28T16:48-03:00",
-     "dominio": "elconurbano.com.ar"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastián Galmarini cruzó a Javier Milei por la estrategia electoral en las provincias: “Es supervivencia”",
-     "url": "https://elintransigente.com/2026/12/27/sebastian-galmarini-cruzo-javier-milei-provincias-es-supervivencia/",
-     "fecha": "2026-12-27T13:11-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-27T06:08-03:00"
-  },
-  {
-   "id": "golia-peatonal-chacabuco",
-   "titulo": "Chacabuco: Golía abrió la Peatonal de verano y avanza con el pavimento de calle Paso",
-   "resumen": "Grupo La Provincia informó que el intendente Darío Golía abrió el verano en la Peatonal de Chacabuco, sobre la avenida Alsina, con música en vivo. La Municipalidad informó que cierra el año con la pavimentación de la tercera cuadra del aliviador vehicular de calle Paso; Infonoroeste informó que el Concejo Deliberante aprobó la Fiscal e Impositiva 2027 con empate y voto doble de su presidente.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Con música en vivo, Golía abrió el verano en la Peatonal de Chacabuco",
-     "url": "https://grupolaprovincia.com/contenido/604689/con-musica-en-vivo-golia-abrio-el-verano-en-la-peatonal-de-chacabuco",
-     "fecha": "2026-12-28T08:08-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "titulo": "Golía cierra el 2026 pavimentando la tercera cuadra del aliviador vehicular de calle Paso",
-     "url": "https://chacabuco.gob.ar/golia-cierra-el-2026-pavimentando-la-tercera-cuadra-del-aliviador-vehicular-de-calle-paso/",
-     "fecha": "2026-12-28T20:41-03:00",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "Infonoroeste",
-     "titulo": "Chacabuco aprobó la Fiscal e Impositiva 2027 con empate y voto doble del presidente del Concejo",
-     "url": "https://infonoroeste.com.ar/nota/56017/chacabuco-aprobo-la-fiscal-e-impositiva-2027-con-empate-y-voto-doble-del-presidente-del-concejo/",
-     "fecha": "2026-12-28T09:09-03:00",
-     "dominio": "infonoroeste.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-inauguro-la-temporada-de-verano-de-la-peatonal-en-avenida-alsina/",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "Diario Democracia",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350009-se-inauguro-la-peatonal-alsina-en-chacabuco/",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Chacabuquero",
-     "url": "https://www.chacabuquero.com.ar/2026/12/arranco-la-peatonal-de-chacabuco.html",
-     "dominio": "chacabuquero.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-29T06:09-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-28T21:40-03:00"
-  },
-  {
-   "id": "giuliano-martinez-santa-fe",
-   "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
-   "resumen": "Letra P y La Política Online informaron que el diputado nacional Diego Giuliano y Germán Martínez acuerdan una estrategia común en Santa Fe rumbo a las PASO del PJ. Según La Política Online, el acuerdo apura al resto del peronismo santafesino; FM Renacer informó que Giuliano reafirmó el compromiso de trabajar junto a Martínez por el futuro de la provincia.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Diego Giuliano"
-   ],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Santa Fe: Giuliano y Martínez acuerdan una estrategia común rumbo a las PASO del PJ",
-     "url": "https://www.letrap.com.ar/politica/santa-fe-giuliano-y-martinez-acuerdan-una-estrategia-comun-rumbo-las-paso-del-pj-n5429298",
-     "fecha": "2026-12-28T09:14-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "Giuliano y Martínez acuerdan una estrategia común en Santa Fe y apuran al resto del peronismo",
-     "url": "https://www.lapoliticaonline.com/santa-fe/giuliano-y-martinez-acuerdan-una-estrategia-comun-en-santa-fe-y-apuran-al-resto-del-peronismo/",
-     "fecha": "2026-12-28T11:37-03:00",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "Parlamentario",
-     "titulo": "Germán Martínez y Diego Giuliano dieron señales de una posible alianza electoral en Santa Fe para 2027",
-     "url": "https://www.parlamentario.com/2026/12/27/german-martinez-y-diego-giuliano-dieron-senales-de-una-posible-alianza-electoral-en-santa-fe-para-2027/",
-     "fecha": "2026-12-27T22:39-03:00",
-     "dominio": "parlamentario.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Sin Mordaza",
-     "url": "https://sinmordaza.com/noticia/530069-diego-giuliano-y-german-martinez-anticiparon-que-trabajaran-juntos-de-cara-a-2027.html",
-     "dominio": "sinmordaza.com"
-    },
-    {
-     "medio": "Politicadesantafe",
-     "url": "https://politicadesantafe.com/una-foto-dos-mensajes-y-varias-lecturas-electorales-dentro-del-peronismo-santafesino/",
-     "dominio": "politicadesantafe.com"
-    },
-    {
-     "medio": "FM Renacer",
-     "url": "https://renacerfm.com.ar/contenido/24971/diego-giuliano-reafirmo-el-compromiso-de-trabajar-junto-a-german-martinez-por-el",
-     "dominio": "renacerfm.com.ar"
-    },
-    {
-     "medio": "www.examedia.com.ar",
-     "url": "https://www.examedia.com.ar/portada/post/88505528",
-     "dominio": "examedia.com.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-28T21:40-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-28T05:34-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://twitter.com/eldestape_radio/status/2137711229414117380",
+   "autor": "@eldestape_radio",
+   "nota": "Citado por El Intransigente en su nota sobre Moreau y las inundaciones.",
+   "vigente_desde": "2026-12-29T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-29T21:34-03:00"
+  },
   {
    "url": "https://twitter.com/Kicillofok/status/2137576765044253177",
    "autor": "@Kicillofok",
@@ -733,8 +712,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 37,
-  "medios": 32,
+  "notas_analizadas": 41,
+  "medios": 35,
   "temas": 12
  }
 }

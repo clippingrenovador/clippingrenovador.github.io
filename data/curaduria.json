@@ -1,32 +1,32 @@
 {
- "hora": "14",
+ "hora": "22",
  "retirar": [],
  "claves": [
   {
-   "texto": "Según InfoPlatense y Pinamar 24, el gobernador Axel Kicillof confirmó a los intendentes que habrá PASO y postergó para febrero la discusión por las reelecciones indefinidas.",
+   "texto": "Según Política y Medios, el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes.",
    "fuentes": [
-    "5babf203559c",
+    "b703921e5f78",
     "02691d4c9b23"
    ]
   },
   {
-   "texto": "Infobae informó que el PJ pospuso para 2027 su tercera cumbre; La Nación publicó que el partido cierra el año sin candidato definido.",
+   "texto": "La diputada Cecilia Moreau afirmó, según El Destape, que el peronismo irá unido en 2027. El Intransigente informó que cuestionó al presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
    "fuentes": [
-    "6e87cdf5bfb1",
-    "da14d2856822"
+    "d886226bf884",
+    "7242f2314013"
    ]
   },
   {
-   "texto": "La diputada Cecilia Moreau se refirió a las elecciones de 2027 y afirmó, según El Destape: \"Vamos a ir juntos\".",
+   "texto": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo.",
    "fuentes": [
-    "067cc0b602cf"
+    "9086f635470d",
+    "9bbb93a3c316"
    ]
   },
   {
-   "texto": "Las encuestas difundidas muestran resultados dispares: según La Letra Chica, Kicillof y Massa empatan técnicamente con Milei en un balotaje; según qpasó, una encuesta de Opinaia ubica a Milei como favorito para 2027.",
+   "texto": "Según LU24, José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves y llamó a la unidad del peronismo.",
    "fuentes": [
-    "7c645bb5beb7",
-    "5932978cf9ab"
+    "1ce4d5a3c13a"
    ]
   }
  ],
@@ -34,15 +34,22 @@
   {
    "id": "sucesion-kicillof-paso-reeleccion",
    "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y dejó para febrero la reelección de intendentes",
-   "resumen": "Código Baires e InfoPlatense informaron que el gobernador Axel Kicillof reunió a intendentes, sostuvo que el candidato a gobernador tiene que surgir de las PASO y defendió las reelecciones indefinidas. Según Noticia Baires y Pinamar 24, postergó para febrero la discusión por las reelecciones indefinidas. NewsDigitales informó que, tras la reunión con 40 intendentes, el MDF endureció su postura para 2027.",
+   "resumen": "Política y Medios informó que el gobernador Axel Kicillof blindó ante su tropa las primarias provinciales y pasó a febrero el debate por las reelecciones de intendentes. Código Baires e InfoPlatense informaron que reunió a intendentes y sostuvo que el candidato a gobernador tiene que surgir de las PASO. Según Diario Compromiso y NewsDigitales, tras la reunión con 40 intendentes el MDF avisó que no va a \"regalar las listas\" en 2027.",
    "tono": "neutro",
    "dirigentes": [],
    "principales": [
+    "b703921e5f78",
     "b77fcd6dcc04",
-    "5babf203559c",
-    "447b2540f6d7"
+    "5babf203559c"
    ],
    "otras": [
+    "447b2540f6d7",
+    "0cae013014be",
+    "e9913f4c3ac5",
+    "9118a81ac2bb",
+    "dd4d761afc5a",
+    "a9c272d3b80e",
+    "d91c8227945f",
     "02691d4c9b23",
     "1026c3967f23",
     "56757ca3a571",
@@ -56,54 +63,66 @@
    ]
   },
   {
-   "id": "peronismo-sin-liderazgo-columnas",
-   "titulo": "El peronismo cierra el año sin candidato definido y posterga su cumbre para 2027",
-   "resumen": "La Nación informó que el PJ cierra el año sin candidato definido, sin PASO para decidirlo y con una carrera bonaerense con muchos aspirantes. Infobae publicó que el PJ pospuso su tercera cumbre para 2027 y que, según el medio, el optimismo de las encuestas se ve eclipsado por el desorden interno. Clarín publicó que el peronismo no resolvió cómo definirá el liderazgo y las candidaturas.",
-   "tono": "neutro",
+   "id": "moreau-2027-juntos",
+   "titulo": "Cecilia Moreau: \"El peronismo va a ir unido en 2027\" y críticas a Milei por las inundaciones",
+   "resumen": "El Destape publicó declaraciones de la diputada Cecilia Moreau sobre las elecciones de 2027, en las que afirmó que el peronismo va a ir unido. El Intransigente informó que Moreau apuntó contra el presidente Javier Milei por las inundaciones y sostuvo que el Gobierno frenó 15 obras.",
+   "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa"
+    "Cecilia Moreau"
    ],
    "principales": [
-    "da14d2856822",
-    "6e87cdf5bfb1",
-    "d470904be1cf"
+    "d886226bf884",
+    "7242f2314013",
+    "067cc0b602cf"
    ],
-   "otras": [
-    "3afb6b31314c",
-    "2aa7d01d413d",
-    "c98ca0ce1707",
-    "9b20a483c2c7",
-    "bc94baad3466",
-    "14a455d136f4",
-    "96289b70120e",
-    "214e35ae1fe3",
-    "100238c68260"
-   ]
+   "otras": []
   },
   {
-   "id": "encuestas-peronismo-balotaje",
-   "titulo": "Encuestas de cierre de año: resultados dispares para el peronismo y Milei",
-   "resumen": "La Letra Chica informó que, según una encuesta, el peronismo lidera en primera vuelta y Axel Kicillof y Sergio Massa empatan técnicamente con Javier Milei en un balotaje. En cambio, según qpasó, una encuesta de Opinaia muestra a Milei como favorito para 2027. Radio Mitre difundió una nueva encuesta de imagen de los principales dirigentes y Clarín publicó un sondeo que, según el diario, registra tres mejoras de Milei.",
-   "tono": "mixto",
+   "id": "rij-massa-unidad",
+   "titulo": "Ricardo Rij se reunió con Sergio Massa para construir la unidad del peronismo",
+   "resumen": "El Termómetro e Info Quilmes informaron que Ricardo Rij se reunió con Sergio Massa, con el objetivo de construir la unidad del peronismo.",
+   "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    "7c645bb5beb7",
-    "5932978cf9ab",
-    "cd7af27b45a1"
+    "9bbb93a3c316",
+    "9086f635470d"
    ],
-   "otras": [
-    "314cecc0b036",
-    "2ee2036374ca",
-    "a70a7533f4fa",
-    "a6678c631d79",
-    "418ed0c59d8d",
-    "e3e4568ec8c0",
-    "da45b1587a11"
-   ]
+   "otras": []
+  },
+  {
+   "id": "garibotti-chaves-fr",
+   "titulo": "Adolfo Gonzales Chaves: Garibotti encabezó un encuentro del Frente Renovador",
+   "resumen": "LU24 informó que José Garibotti encabezó un encuentro del Frente Renovador en Adolfo Gonzales Chaves, en el que llamó a la unidad del peronismo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "José Garibotti"
+   ],
+   "principales": [
+    "1ce4d5a3c13a"
+   ],
+   "otras": []
+  },
+  {
+   "id": "zamora-tigre-perfil",
+   "titulo": "Tigre: Julio Zamora se acerca a Kicillof con críticas elípticas a Massa",
+   "resumen": "Que Pasa Web publicó que Julio Zamora profundiza su perfil peronista, con gestos hacia el gobernador Axel Kicillof y, según el medio, críticas elípticas a Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    "de5884c36567"
+   ],
+   "otras": []
   }
  ],
- "redes": [],
+ "redes": [
+  {
+   "tuit_id": "2137711229414117380",
+   "nota": "Citado por El Intransigente en su nota sobre Moreau y las inundaciones."
+  }
+ ],
  "entrevistas": []
 }
