@@ -1,7 +1,46 @@
 {
- "generado": "2026-12-30T13:18-03:00",
- "total": 101,
+ "generado": "2026-12-30T19:15-03:00",
+ "total": 104,
  "tuits": [
+  {
+   "id": "2138114238522519626",
+   "usuario": "SebasGalmarini",
+   "visto": "2026-12-30T19:15-03:00",
+   "url": "https://twitter.com/SebasGalmarini/status/2138114238522519626",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Sebastián Galmarini ironizó sobre el avance de LLA en Chubut y otros distritos",
+     "nota_id": "076f7a58927e"
+    }
+   ]
+  },
+  {
+   "id": "2138330693264408581",
+   "usuario": "passalacquaok",
+   "visto": "2026-12-30T19:15-03:00",
+   "url": "https://twitter.com/passalacquaok/status/2138330693264408581",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Hugo Passalacqua reclamó medidas por los más de 300 camiones varados en Posadas",
+     "nota_id": "abf1baec1094"
+    }
+   ]
+  },
+  {
+   "id": "2138228019944739317",
+   "usuario": "MichelGuilleOK",
+   "visto": "2026-12-30T19:15-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2138228019944739317",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Guillermo Michel advirtió por desigualdades y juicios por la ciudadanía por inversión",
+     "nota_id": "f5506f5a62ec"
+    }
+   ]
+  },
   {
    "id": "2138012037649477684",
    "usuario": "maxiferraro",
