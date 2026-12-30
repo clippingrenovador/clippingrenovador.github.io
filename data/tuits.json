@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T21:50-03:00",
- "total": 110,
+ "generado": "2026-12-30T05:03-03:00",
+ "total": 109,
  "tuits": [
   {
    "id": "2138012037649477684",
@@ -51,6 +51,11 @@
      "medio": "El Intransigente",
      "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
      "nota_id": "0e755c7306db"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
+     "nota_id": "0e755c7306db"
     }
    ]
   },
@@ -60,6 +65,11 @@
    "visto": "2026-12-29T21:50-03:00",
    "url": "https://twitter.com/izquierdadiario/status/2137671362915492321",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
+     "nota_id": "0e755c7306db"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
@@ -1606,34 +1616,6 @@
      "medio": "Letra P",
      "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
      "nota_id": "18a957e6cf71"
-    }
-   ]
-  },
-  {
-   "id": "2134301992482935229",
-   "usuario": "PaoltroniF",
-   "visto": "2026-12-19T22:20-03:00",
-   "url": "https://twitter.com/PaoltroniF/status/2134301992482935229",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
-     "nota_id": "b6c4dabfc95b"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
-     "nota_id": "b6c4dabfc95b"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
-     "nota_id": "b6c4dabfc95b"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Paoltroni sobre Formosa: ‘Los dueños de las trampas han sido principalmente el PJ’",
-     "nota_id": "b6c4dabfc95b"
     }
    ]
   }
