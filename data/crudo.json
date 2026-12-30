@@ -1,9 +1,462 @@
 {
- "generado": "2026-12-29T15:59-03:00",
- "total": 571,
- "nuevas_ultima_corrida": 41,
+ "generado": "2026-12-29T21:52-03:00",
+ "total": 592,
+ "nuevas_ultima_corrida": 53,
  "errores": [],
  "notas": [
+  {
+   "id": "b2682968f84f",
+   "titulo": "Golía entregó reconocimientos a jubilados municipales y trabajadores con extensa trayectoria",
+   "medio": "municipalidad de Chacabuco",
+   "medio_url": "https://chacabuco.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeE56YUJJaFgxel9xMXAxY2l2czhOMFg0UGJsM1FoMldaRDRZWmtnMU9XQjRQWEFGeGpWcVM1ZVRNb2ZtcUN3c3VzWWVUVVJlQ1otUW52NUE4MGtUT09qMUJwdDFKN0lnZ2l2Z0RFalVTY0hvVHNFOXUtc1FuTGNZd0hUQk9aaEhGWmFzRlc4NmVuX05xMjFPaVplMlU5eXZSc1A1THZfNmdVZzdBVFd0Tk9PekRpcUZWVlE?oc=5",
+   "fecha": "2026-12-29T21:02-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://chacabuco.gob.ar/golia-entrego-reconocimientos-a-jubilados-municipales-y-trabajadores-con-extensa-trayectoria/",
+   "revisada": true
+  },
+  {
+   "id": "deb33bb6e0ff",
+   "titulo": "Chacabuco logró en 2026 su mejor puntaje en transparencia",
+   "medio": "municipalidad de Chacabuco",
+   "medio_url": "https://chacabuco.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPME0yWGZ2OGl2cWJBUEE4WTR2V0JlQ2hDNENNSnB2Tlh6dERqaTMya3lmLXJvYUZRM1FUaHFFLXg5c0RRLU14OEw2SmZ2bll3NDVQVzJaRDh4R1lPWjJubmktZEdoZmtDdG9ub2xNQk4tNGdqbmc2cHVQYjJWNTJ4NDc1aDl6Z21oU3Fr?oc=5",
+   "fecha": "2026-12-29T21:02-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "revisada": true
+  },
+  {
+   "id": "3a4ccf178410",
+   "titulo": "Diego Giuliano: \"Los fondos hídricos de la provincia fueron timbeados por el Ministro de Finanzas\"",
+   "medio": "C5N",
+   "medio_url": "https://www.c5n.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNak9KbWhOSDhtYzVXekpuSS0xWkk5ZnlHOHJ2dk80N2hVdTY0U3lzMmIwOFdKaU5MMWM0cl9qejlqRTRLYUpWQ3FmMmlCYmtvM0ZhUmFvT3JYeHZ4aVYtWjlfQkNXd1FsOU9jdTQyMUV0SGo3N2Vid2pHNjg0TUpXSU9LMzR6QWFoOE5GaVBTM1A3a1lMdkhZbGkxM2tYc3BQWmJ6dWt4dlhmOXZ6cXhtNFQyNGJrdXNoSXlwaUZJRdIBxAFBVV95cUxQc2prNzdUbmJBVG9teE9JaWhaSHFuSWJjYnFUX21JNHczYTAxT0ZfeVVBZE5uTVlSZlFTbFdOTE52dGp1Snc3bFREbU1uSDIwNHI2UGhjanpLYlNleDJZZEs4ZHdIbmFIMkJxREw5WTdIV08xVnctR1ZrcWJsRUtBcjJSMGFTVHJpcUFHaUNENFRDMnNOeVRDVndCTjhKcUw5TjZfeGppdzhmZGs3ZU10Tnkxa1VvTkJFX1ZocUZwOWNlbzFU?oc=5",
+   "fecha": "2026-12-29T20:40-03:00",
+   "busquedas": [
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.c5n.com/politica/diego-giuliano-los-fondos-hidricos-la-provincia-fueron-timbeados-el-ministro-finanzas-n258384",
+   "revisada": true
+  },
+  {
+   "id": "3817a03d9645",
+   "titulo": "El Frente Renovador inauguró la nueva sede de la “Casa Eduardo ‘Chino’ Correa”",
+   "medio": "Conexión 7400",
+   "medio_url": "https://lu32.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDJJbE1zRi1iM0YtbEx5MDNkZENyREpSWU5oLVJOcjQyenk5VEpPY1hGejBZa3ZJQmNucVV4bmdaZ2xEXzJyYl9yWTU3Tk5JeG53QTUzeHFqRW5aZzhDVi1uX3FrZGZMZjVpNGFGLTJ1bV9OTEQtdUhIbW0tRjlrMjlsOE53NmtSYzgzdTdqQVFmRHFUZjl5OUJEZ3pNbHNvUzZZVUI1N1BHd3VJRlkzaWpxWUt5WHpZR3FQSVowYlJvQ2dyc2VjbDF4eHg?oc=5",
+   "fecha": "2026-12-29T20:36-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "revisada": true
+  },
+  {
+   "id": "849e34833c02",
+   "titulo": "Lantos contundente: “Milei traicionó a los argentinos para entregarse a Trump”",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeloycTJqamtEbUtCdVhPaWdBTkVBWl9lVVFpeURBRTNLM3h5eG00eHFENDFJcjZCWXNHYUUxdUlTMGNselZEb3drQmJZQmpFS0ZuYWN5ZHktNmJNM2RsM2JfeTlQRHlTTTMxWW5RQm9oSnIzZTl4RmI5bmhRTFhpQXFXeUZKT1FLUVlYRVlFTzhiYWdES0N2WWZteW9ILWpmLWtBbS1hbFZhUUR2amRSdWVEV2l0OXJoWDRQSVBUeWNydGZKYkE?oc=5",
+   "fecha": "2026-12-29T20:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "revisada": true
+  },
+  {
+   "id": "c4bb3edf4e6c",
+   "titulo": "«Sergio Massa nos pide armar en los territorios, y en Moreno la figura a la Intendencia es Damián Contreras»",
+   "medio": "Desalambrar",
+   "medio_url": "https://desalambrar.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjVpaFlLTXNubWVEeXFZRGJFekRPOTVobTMzVWdMTVNvNDhYR2xjaHQxVGVrZFJ5M3hzeE9nUmdxdTRhOW9WV0I1a2JlZHF5d3NzMmF1MkpNcDNhbGpSaHVSWHNBb2c0dklKRmZUdkwzODU2YU1HYjA1OGRnN3JWeUU2dG11em9EcHZWbkdGSXpiaURZYTdKVDdpWGxhZkxvTGRxS05TMG1valdObFpqRG1FUXg5LU4zUWRnYUpHYy1PRnBFbElrY0REQ3BWdw?oc=5",
+   "fecha": "2026-12-29T20:04-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://desalambrar.com.ar/sergio-massa-nos-pide-armar-en-los-territorios-y-en-moreno-la-figura-a-la-intendencia-es-damian-contreras/",
+   "revisada": true
+  },
+  {
+   "id": "723a733ca90b",
+   "titulo": "Guillermo Michel cuestionó el modelo económico: «Llega el día 15 y es fin de mes»",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT1ByeVBIVXVyNlNNRld5ekh0ZW9Hall0aXRhcVloazh6UUw3TElDWXJJU0lZODRlWTJzbFJ2Nk5vOS1rTy1vOFBjRXJYdFZNVlB4QV9NOG1hWE0zcGdwOHBOTnlrcHVINWhKeHlWZVk2X2dPUUs0LURUX2dVcV95X0dMOFpkeHotRlJ6SE50M0xxeGdYMmJDeUQ2Q0xfUnNMT0QwR0VHbzZndnM?oc=5",
+   "fecha": "2026-12-29T19:20-03:00",
+   "busquedas": [
+    "\"Guillermo Michel\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://elintransigente.com/2026/12/29/guillermo-michel-cuestiono-modelo-economico-llega-dia-15-es-fin-mes/",
+   "revisada": true
+  },
+  {
+   "id": "0965f1581a58",
+   "titulo": "San Fernando comenzó la construcción de una nueva base para las Patrullas Municipales",
+   "medio": "elcomercioonline.com.ar",
+   "medio_url": "https://www.elcomercioonline.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY0tDaWJxbmZKalR4T0ExVjhHQTdKUFoxaUZmejNiQ0JKLXNFa1MwMTJkdVFlSmpBLXI3VjMwNzFNaDQxMGN6QXBpWGZHZlhKSElnVkZKYUxldmhjRTE4MzFhVVkxY1lwWDRYX3d0M3Z2YmxlYWRvUm9ENjhsb2JKQms1OWFoYTlXRDQ4endGWWY1R2hJSnJyVkNWM0d5bXlRTldCdnJJY2JORnkxaFp5UmFvdlV5UlIwRGVJS3o3ZVlJam1FRlhydUZSZEtGXzZnM1B0eU0yekxoWDQtOWc?oc=5",
+   "fecha": "2026-12-29T19:19-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.elcomercioonline.com.ar/articulos/60109433-San-Fernando-comenzo-la-construccion-de-una-nueva-base-para-las-Patrullas-Municipales.html",
+   "revisada": true
+  },
+  {
+   "id": "0730109a3a1d",
+   "titulo": "Diego Giuliano advirtió que maltratar a los servidores públicos arruina la gestión",
+   "medio": "El Intransigente",
+   "medio_url": "https://elintransigente.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0NsSlBXNTNPeTd0bGdxZTdXWk16cEUxWlJNVzRvRnhKOFREMlc3Ry1nUmpjdlVWSFlMS0lzaUpWcldycDg1dl9lbURwWEpuRnUtdW9GcHMzTDFoNjVBeXRDQmdvRl9oQnNrbUFjWmI3MDVqLWVXZUZRY2phdVFTXzc0RGMwbm1mWTVubWt3ZE5IWFNnOThxVFFaOWdLVTR6OG9fMFFjcnlsTHFPMHc?oc=5",
+   "fecha": "2026-12-29T19:14-03:00",
+   "busquedas": [
+    "\"Diego Giuliano\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://elintransigente.com/2026/12/29/diego-giuliano-advirtio-maltratar-servidores-publicos-arruina-gestion/",
+   "revisada": true
+  },
+  {
+   "id": "5528ccadc19e",
+   "titulo": "Milei perdería un balotaje contra Kicillof o contra Massa, pero ganaría en primera vuelta si el peronismo va dividido",
+   "medio": "InfoPlatense",
+   "medio_url": "https://www.infoplatense.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRzNhblljcHBKUlJtZG5EZ3llVDRFLUZZQ3laSTdCVWxHVGdnRnhNdE5xZHJoc2xxMzRCRGNOakFVSmRWZGtjUUVqTU5udmNaTnhVMkNTbEY3N2l5SndEX1lwRHJsVHlLUGNsWnpScUV5dndkMFpMTTVJT3JQV29wdnZxYXkzVkNyMDZrM3ZGb0NNRndUMEdWS19tckZPbk1VWkZjVWlnMTJvSGdvRWJoZFgweVQxNEFSS1laQUJ4UklNU2YzcTFmaUV4Rm9EcHhuTDl0b0FYWmdvVFpvSEJuVWFnVQ?oc=5",
+   "fecha": "2026-12-29T18:53-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
+   "revisada": true
+  },
+  {
+   "id": "9283b2e86162",
+   "titulo": "San Fernando amplía su sistema de seguridad con una nueva base de patrullas municipales",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFltMmlKdnZzUzJXN2VjV3h2SjE0NEJ4SmxzU3VuRThRU0xBb2F6TnhhZmhnZ3BLRjhIc2IzbFVuajllNzRGUXMzem1id3JsWDdzVUhVMWpDcURkRjA0WWtrTzF4X0J4VldWYlFyS0QtcTFZd0k2TG80czFYcGhLNEpXN0RqZEVjVHlYRUNjSGFsdmJBQ3NNenh6RDhURHhXeUxhN19TZ00zNTJHQ2F6azFibzdHNlpKbC1sQWN5UzN0Ni00?oc=5",
+   "fecha": "2026-12-29T18:48-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.infoban.com.ar/29/12/2026/san-fernando-amplia-su-sistema-de-seguridad-con-una-nueva-base-de-patrullas-municipales/",
+   "revisada": true
+  },
+  {
+   "id": "5f60e0ea6f92",
+   "titulo": "San Fernando anunció la construcción de una nueva Central de Protección Ciudadana",
+   "medio": "San Fernando Municipio",
+   "medio_url": "https://www.sanfernando.gob.ar",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUzM1YnE4N080UHJjaVQ5THY3bjBPNy1tV1JMX3hxM216MlRjejNQdUlVNXo0MmdrY2hsYWNfdEhIMGtlSXJPU2NmeWlMVXV1WEN2M0ptSTFlUDlBcU53eDludnIyamU1R0lVM0RfdVVUQ1llaE9lMHFFNzhlYXl2U0xPV25ReWh4YkRHQ1o2Ukktc2xVTG5oRFpvWDZrYzF1LUk3Mmg1UFh3VjJmR1piektMLWxSRHd1MnlIb0IxRzByYzMtdUZ0M1phOA?oc=5",
+   "fecha": "2026-12-29T18:44-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.sanfernando.gob.ar/noticias/seguridad/san-fernando-anuncio-la-construccion-de-una-nueva-central-de-proteccion-ciudadana",
+   "revisada": true
+  },
+  {
+   "id": "d2be56387b8f",
+   "titulo": "La UNDelta comenzará a funcionar en 2027: qué se podrá estudiar y cuándo inscribirse",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdTVXbXk5dTd0anRQLXRIY2M4VF9EN3VKRmpwX3B0TWtLSWo0RkdjdlRIeEpKWGNyOXR3eUh3V2NCSDUtY21NYk5ZTHFsUUlUSE83V0RZa0lQUHRxLTFkZnZHN1RfSGRCd0M4dllyanBiOEJLV1ZxSlh5WGJnMzNhQTVRTEJGNVRvY1NqQ3F6TE9XUkZtVEExcmRkak5WZ0Q0ZlVULTZjVXIxYkp0OWxYeEw2M0taYWhUa3dsemZxUkp0YmlEMFZmVU1n0gHeAUFVX3lxTE1NT0lZUnBTZkY3NDQzR0ZpQlV5ZlphTmxpWFBTN1pTZDFWNGc1a0R4NXRkOTZjdmFmUmxBODczbGJ5UGpQV08wdW41bVBRamNSZzRkQUkteXlDTTNYUThEbFBQRzEySWkzLWZZRmg3WUdNbklZLVljN2IxYUlOVGtJZlk2RDFab2RSdnBNOUxyU3JIWDA2VlRPZF95YVZ0ZHlpaFFZSUExNTZUVFBUemY0NDBaRl9sUTJCNWZzR3BKaVdYWFJiU0ZCc3BDeXc4YldKbnlLZmVhN3g3cnJJZw?oc=5",
+   "fecha": "2026-12-29T18:40-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.eldestapeweb.com/informacion-general/undelta-comenzara-funcionar-2027-podra-estudiar-cuando-inscribirse-20261229183456",
+   "revisada": true
+  },
+  {
+   "id": "b030da14c7b3",
+   "titulo": "San Fernando comenzó a construir una nueva Central de Protección Ciudadana",
+   "medio": "Zona Norte Diario Online",
+   "medio_url": "https://www.zonanortediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVldFaGNiSUY1TE1zbWRfanpfMVFRTU9XU211elMzb0RJM1pRMldBYnRtczl4R3Q0ZlpRQzZoZU5iM1J4cTRIYmEwTm9Jc2Y1LTBBVGplb2NPZEM4N1lJMjFPMTFDU0VjaTlxcXJxaFpwMEdVWjU2b1NiOGN3bTYzeGNCSmppTmtkTmJpZVphVjBpTjB2QW5rTGJOMGZMLXRDMHF2b0J0YTNlRUVqZUEwUWdpSzhEckVqVmIzSWtn?oc=5",
+   "fecha": "2026-12-29T18:40-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.zonanortediario.com.ar/29/12/2026/san-fernando-comenzo-a-construir-una-nueva-central-de-proteccion-ciudadana/",
+   "revisada": true
+  },
+  {
+   "id": "124a5d4e1555",
+   "titulo": "La Universidad Nacional del Delta desembarca en Escobar: qué se podrá estudiar desde 2027",
+   "medio": "InfoBAN",
+   "medio_url": "https://www.infoban.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTh6VGpnQWpGaEJQMDBkVWRadHVibG5DaHZoYlJ2OXNsM0pXU3lhbWZvOWNVOXU0aFJjUmFBc2VFbHh2Z1pubU9jdU96dG1ISkRMU0ZtQlhHRnRNQUp2cV9US3BwdXNta3g3VENIU3lsUDZOSzk2TDYxTnpCUW4yYV9XV2N3Q1lIaXBReWx6VzdWQjRBWWdvellnVlNDclFHQ3RuQWtYQkJEbzlyaWt2WkZCaHRUMlgxNDFmd29wVDN4cEtXNXc?oc=5",
+   "fecha": "2026-12-29T18:35-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.infoban.com.ar/29/12/2026/la-universidad-nacional-del-delta-desembarca-en-escobar-que-se-podra-estudiar-desde-2027/",
+   "revisada": true
+  },
+  {
+   "id": "bcae2a0310f5",
+   "titulo": "El recuerdo de Nelson Mandela sobre Cuba: \"Nos dio la ayuda que Estaods Unidos nos negó\"",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlQyNmVFbTlLMl83SDFkZkRMaTM3VXdzZW9JVU1MZWRiWHdMNldzZEhNd1FHQlZUa2xxaUdrN3hLc21JNVV6NFVsSUpQZ3F3aW95QTlsbjhNQWVwdUR3b0o2ZnV2ak42Z1lUWk53WndkaWYzem9KM1hPeVhMbE95RERndlMxRFpuNFEyWUEtcnNkLS1iSkkzc1Q0RHZXTzdFLThWR0FaeHd6NjFFX2lqUVRRYUFtNDFJRXhsSHZJMXZyTHJ1eHo4Zlk0SXluNXJ4UVVr?oc=5",
+   "fecha": "2026-12-29T18:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.eldestapeweb.com/multimedia/tANjeuoLG9E/el-recuerdo-de-nelson-mandela-sobre-cuba-nos-dio-la-ayuda-que-estaods-unidos-nos-nego",
+   "revisada": true
+  },
+  {
+   "id": "437592bb6ba4",
+   "titulo": "UNDelta abre una sede en Escobar: qué se podrá estudiar desde 2027",
+   "medio": "elcomercioonline.com.ar",
+   "medio_url": "https://www.elcomercioonline.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLU85STVsWFp1eGIyMks5WEVFZ3J6TUVuU0YyX0o2VXltbFlWV3l4SHZYSkRLMnI2dWFteHlNN1VXdkRUZVUzb1o1THpiUDE5Rkx1cDNzUnZ0ZUdkU1B4VU9pSkdMQWcyMVkzbnA3VE13TWo3Y3lSeHd2ajFfeEQ3VjNGNXp5WF9iNlFsX1ZLSE9YWXIyU0ZlVldJRzJWd2xIQ0V6MEtlUXI4bXZmMy1QWEhfblJNeWNXdjFBbTVFSXNDSlk?oc=5",
+   "fecha": "2026-12-29T18:20-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.elcomercioonline.com.ar/articulos/60109432-UNDelta-abre-una-sede-en-Escobar-que-se-podra-estudiar-desde-2027.html",
+   "revisada": true
+  },
+  {
+   "id": "8e16346c16f2",
+   "titulo": "Encuesta: Milei pierde el ballotage contra Kicillof o Massa",
+   "medio": "La Política Online",
+   "medio_url": "https://www.lapoliticaonline.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckg1T01SbzY4Si1jaWVKTnd3X2hsNXVwa19RRGhIbXVDRm1UZ0t1MmRzWDVEdGs2cFFrYmNXRkZOOEhaVC1wd2tKRTM5ZEk2aXF0OTdTT1lqaWk4MjNfQkx4Z1dQWGlDWGJmNHgtR2tWWTY2Y3J5UXk3T2hUc2FhdlIwUjE5cTJOYnVoaFppSlhpRWU5Vm9ZcjF0ekUyOUdqQTZN0gGmAUFVX3lxTE1lSmlwZVdJQnh5Z0tpUmhHekVucGxZWWtFMGVRQjFhdmFKYlE5VG9oaGZoMGRsVTJTLU9pZ1E3OVphNE1UWkJBb0pZNzRTYWlXN3VNeDd4OHhpdnd0UzE3dnFESzB5V2RMZWpja3dwc2JsQ2tadFgwQmtVR1NLS3BZczhCYmVHcXVqLS1hZzR5WEZUYUh6YU9Ic2JyMnFUUDVqUnN6ZGc?oc=5",
+   "fecha": "2026-12-29T18:18-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "encuesta \"Sergio Massa\"",
+    "encuesta \"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
+   "revisada": true
+  },
+  {
+   "id": "d8bae4bd8422",
+   "titulo": "Buenos Aires: el factor Massa-Kirchner que puede detonar el tablero electoral del peronismo",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnJsWWVMdnE2LUZ1eC1WM213T25fZGpPdXR5cXVkblNybS1kek5yMWdpOTdtNUcwWjhCTXBJVVlOSFI4cVljazV5Qk1Hd20tMnZ1bF90bEJuYTZ5Q2VIcmVxNjZ0c0xXY0FLTHBrZ1lfQ01OMkt0WG1nRldWM0RPMnVqSjc2U05nZlZTaEFXdTJ6THBQMC1EbG1IeXBPSjFOc3FwNy1rMHpjTnJtR3Zpc1lHY3JRUGZwLV9KV1lkR2ctdF9uZ3d1VGtUc2FqZWfSAdQBQVVfeXFMTmdBbktPR3VmYWllWWtsWW9wbElCSU5XRDJrSmZjNzZrZGZNSWh3ZHBueUpEVzN5SjlQaHVvYXFwWFl6dktuaVY3VDU1cERMMFRFT25XTTdyR3FfRWVJNUV6OUFQZG1aeWNwRXFzdGFOSlJ0R3VjU0trbE1tVkZUdkVpenItUElRYTBCX2NNSzRLUGVBLUY3S3YzYThWbVNSbmFOYlhiZDh5cnlmZ3dJbVdBeFlQRE0xODVuWVU5WEJEWkxqOFh0NFpLb3I2MWVYd0Y1dnY?oc=5",
+   "fecha": "2026-12-29T18:06-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/buenos-aires-el-factor-massa-kirchner-que-puede-detonar-el-tablero-electoral-del-peronismo-n5429351",
+   "revisada": true
+  },
+  {
+   "id": "e40af23fe72b",
+   "titulo": "Buenos Aires: Garate se quedó sin Presupuesto 2027 tras el rechazo opositor en Tres Arroyos",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1JPeHBCelFzN2IxZEtESjFaUk5KZXgwcUFtX1JyZExQQTVzWmNQaENheVRZdng4TERNd05RYmNxb3hLSmRsWXVHWGNPRnB1TnV3RzhMZ3QxMTVEZ1hrdGdxeDBrOWRiTmEyMWNpMHFnSDlTYWNtMG5jV3ZzVWp2NE9IYXZEWkYwQ0h3em5VY3ExZEpxcEJNemJmQUh5R0xYd3hSdkhweWxWc3pzT29DSk1jd1lBQkt3cWRSQXNmVQ?oc=5",
+   "fecha": "2026-12-29T18:05-03:00",
+   "busquedas": [
+    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/buenos-aires-garate-se-quedo-presupuesto-2027-el-rechazo-opositor-tres-arroyos-n5429361",
+   "revisada": true
+  },
+  {
+   "id": "be8d57ecac83",
+   "titulo": "La Universidad del Delta presentó la oferta académica para su sede de Escobar",
+   "medio": "El Día de Escobar",
+   "medio_url": "https://eldiadeescobar.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmE5Tm0wU0Q5YmRROGY1d3Zmb00yMXhIdGtpU0R4SW1FQkNMX1k3dW1Bb2daazZQdVZGVTNrWHEzSXR1bE1EckxIOEMwOEJSenFYQ2xOZ0l1ZEEtSnpYcm83MHZFNnFXOWtKLXB3Z2xOOWpCb3VkdXlQVzBRNEN0TGFIRU4wbDJOaEdFQ1BUMGtBVFcxbXk5NXdBUFJJOTN5TER2YUVSMWZBblpa?oc=5",
+   "fecha": "2026-12-29T18:03-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://eldiadeescobar.com.ar/la-universidad-del-delta-presento-la-oferta-academica-para-su-sede-de-escobar/",
+   "revisada": true
+  },
+  {
+   "id": "d9fb0b103a0d",
+   "titulo": "Mariano Pérez: Kicillof es un rival más sencillo que Massa",
+   "medio": "Crónica",
+   "medio_url": "https://www.cronica.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk1YV3YtZnVpcHBFSk9FcGpyajJBaDBfMHFNTTFEaHRTeV9yUmdoVUtPUXNOUU1XNUI0N3hOTUJTZ2EtYWVrLVVyNTJVVWF2b1lNV3JlZ0JBcncxRVlkUUxQWGpjZkpKRHFfeUNrX3FQcHBhRWhuNUtIUG5oX3FjbHhYekxRN0xLaEY4RWtseUxxZ1ZSdm11VFY3UWNSME9J0gGmAUFVX3lxTFAtcW1RMmJrYVYzZGpmTEM4Yk8zZG80UFhkMnBXZ0xMOHpJanI1YWtfZHFvMGxlWXhyVGZwc0FEWmdlZHlURTJ2NWl3b2l2WnlFc3JyM2xMOVBIQnNtaGtUODRxN2hlZnVCT3hvN1hfV2VaTDJGOVdXQ2FtMnZ5ajB6R0dSbllTajdveXdwbWc5dXJqMWVOOHNBMG1wMzNSRGFRZWJnaWc?oc=5",
+   "fecha": "2026-12-29T17:50-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.cronica.com.ar/politica/mariano-perez-kicillof-es-un-rival-mas-sencillo-que-massa-4557/",
+   "revisada": true
+  },
+  {
+   "id": "b37ee2eb90d3",
+   "titulo": "En marzo abre sus puertas la sede de Escobar de la Universidad del Delta: qué carreras se pueden cursar y cuándo inscribirse",
+   "medio": "Que Pasa Web",
+   "medio_url": "https://www.quepasaweb.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdVdobVQ2NlhVOTJsU1h5ZmJpVG4zVVVxNFBmV3NtVDBKcThnSlR6aUM4NzFjWDBOQzVpcnRGV1pYU0p6NjloSHRad0hQTy1ybmJSVGU2b1JKbmVtcnJnNnFKQ1JMcHN4NEhVNndlbUEzczY4SnpJbGRsQ1piYVppQ3dFWnJFNTJBTXhjcTh1TVp5VjdIWTM5UldiLS1NOWM3c09LT0Z4aUloVWI4b3U4alVERUJmZE16Zl9wd1Jyb20zY2RabWRwdXdab28xbEMxZTFIOGh3bF9WWlctUlBpT3l6b2pGemtqSVhBcmxzQmw?oc=5",
+   "fecha": "2026-12-29T17:47-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.quepasaweb.com.ar/en-marzo-abre-sus-puertas-la-sede-de-escobar-de-la-universidad-del-delta-que-carreras-se-pueden-cursar-y-cuando-inscribirse-szn2/",
+   "revisada": true
+  },
+  {
+   "id": "0a7269999979",
+   "titulo": "La Universidad Nacional del Delta abre sus puertas en marzo en Escobar: qué se podrá estudiar y cuándo inscribirse",
+   "medio": "Zona Norte Diario Online",
+   "medio_url": "https://www.zonanortediario.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOG1HUEZLZ0x1bDdKVHkwZWFHa1hlR0hoSm1SRkZPVDVPdUEtMlZYa21hRk14Ym56dERwR1FCYmVUYkJBVWNNS2sxeGM4WTlMZS1JVFdqUFdUZkNtdThWWTB4RjRBd2tIVGJhRG8yVV9wbUwtaXJDSU5OLVRnblAxcExNVWVCQnVuV0JFVTlPQlY0WFIzZnR1aFFMZG9fdDhXbFFqbC15bFhtNVZVamtMa2dRTjkwemdya3lIcmU0Q05VbXAtTzk3QWlpUGNUcEo1UklweUpDSmNGMDdPNHZZcE04YnBXUmkzbG1tbGk0VmNaQQ?oc=5",
+   "fecha": "2026-12-29T17:39-03:00",
+   "busquedas": [
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.zonanortediario.com.ar/29/12/2026/la-universidad-nacional-del-delta-abre-sus-puertas-en-marzo-en-escobar-que-se-podra-estudiar-y-cuando-inscribirse/",
+   "revisada": true
+  },
+  {
+   "id": "e1bc513ba787",
+   "titulo": "Una encuesta proyecta la derrota de Milei en un balotaje",
+   "medio": "Prensa Libre SN",
+   "medio_url": "https://www.prensalibresn.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNajlEbjEwdTlDaVQxZ01Ma0tyeDZPMk1ld3MyaU5TRGFyMHB3V3hPYV9yVUg1OVpPbWtEWWFSVmNNeTk4d0U3ZjVPWTVBeTdXcFZiNlItM1dKU3VodHc4MXdhcDRkRmwtMmxpRVJlOVpkckoyNHhyd3J1UEJyXzJValRZYkV0RUo3bW1sOHpBUmJ5bHo3TTl2Y3luX2I?oc=5",
+   "fecha": "2026-12-29T17:06-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.prensalibresn.com/noticias/una-encuesta-proyecta-la-derrota-de-milei-en-un-balotaje/",
+   "revisada": true
+  },
+  {
+   "id": "8181374ada5e",
+   "titulo": "🚨 EL PASE DE LA TARDE con Cande Botto EN VIVO | El Destape",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzZOR2FyZklvSDN0Y0xLVkpOR19PcnliNWNyblRZeFNPd1k3bFRvN2FsMWV4SzdwTUhKZlJjODd6eV83NGtDZklFaTRBTjlQYnJ6UHg4VzNUeHFsYnRvand4ZEJ0aENFYkFCOGlWY2lQOEY2SkRRUG1pbFZMUXV2dzFmMUNaR01WY01xZDdlUHB4TkVaR1VvQzdXN0IyN2kxZV9BVXFSdjZQNDA?oc=5",
+   "fecha": "2026-12-29T17:06-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.eldestapeweb.com/multimedia/J-S8F538KcU/-el-pase-de-la-tarde-con-cande-botto-en-vivo-el-destape",
+   "revisada": true
+  },
+  {
+   "id": "2821e35cff35",
+   "titulo": "Intendente de PBA volvió a respaldar a Kicillof como alternativa a Milei y cargó contra Massa",
+   "medio": "DataClave",
+   "medio_url": "https://www.dataclave.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFZFaklOYkVocHZTamlod3Q0N3RTbUN4cmVKNDNIVVQ0OVc0cFdFYjRNYm5iVEhuQXJhS1Vkc0I3c0xWYUxadWRpbm4zZDdfMEV3YTNMcDU1MVA2cGhVMk1fbXBrT3d5UkFETmlHcVB4X1BYUUlpRUZmcUZtdDdabXlka2JhTy1fc2RSWDB0M00yWTU3eW9sV0FZNlM2TWI4bUNBbnVKNkFqLVEzYlpSczd4OGx3SGVfVjhHYWlXZ0VxU09aOVE1dktDSDRhN3cxbzlvYlFpaXRhV21udzR2eVlaU0ktYVBSYmfSAfgBQVVfeXFMTmhnNnhxMDFSR1RYQ1JQMG1xNkE4aV9OSFdJRXJndHcyeUp4aVBBVHg2WWJFUV9CSU1NZ0pTVlNNdkxsZjFqNXk5Rm1DTll2dVFndFZmV05rejUzbllEZjRPT1RQRW9NdlZLY2xtOHhGMm9tZWRFNmlXeng5OHYyOGp3VFFlVFNPWlJpZmtZSXk5Y1J1bjhwSVFFbHVEUWRBUzdHSzFCVnpESHVvQUtIYXlENGVPQjRzbW5EZExFcmhzOG51RTZzZW1Id0huQW43bXE0NFM4aVhKcmhpaUNRMFlJNC14MG9aNmZsWWpCelI1bnU4YnRPVHk?oc=5",
+   "fecha": "2026-12-29T17:02-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.dataclave.com.ar/poder/intendente-de-pba-volvio-a-respaldar-a-kicillof-como-alternativa-a-milei-y-cargo-contra-massa_a6b34026b315898925825ac80",
+   "revisada": true
+  },
+  {
+   "id": "f5649ad777c9",
+   "titulo": "El editorial de Ari Lijalad: \"Milei: fenómeno barrial o chirolita global\"",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTNnVlhLck1QUWdpZW1xMl9pVFJwZ3hFYlRVSTZkdlU3Y2lLYWVxOVBrSllmeFd5VExaM2xTOGwtZ21UenEtbEpHUDREZ0MxaGVRTWhGeHZjOGRMTmEwbi1xTGJQZ3dwX0Q3Zlpxd0ZjNE13RkdRaS02d3U3QVBoY1VvcnJWaWFCNmNieUlOSXBxR0RreWhZSHBpTkhrVnphaldFc0drMTVYWmlTWk1wdTBoSlprcE9tY2llbmtB?oc=5",
+   "fecha": "2026-12-29T16:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.eldestapeweb.com/multimedia/vOs_id9QSWA/el-editorial-de-ari-lijalad-milei-fenomeno-barrial-o-chirolita-global",
+   "revisada": true
+  },
+  {
+   "id": "abea445a0309",
+   "titulo": "La Junta Electoral apura a Axel Kicillof para que defina y amplíe los plazos electorales",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUVRb2xYeWg2ZW55bGJvX2ZzQmM1MWR5enVBTUM3UEd1NXJWcGJFaTJ4SG42bHZRUWMxVm1fdWIzendhNklpRzBHZFJWcG0yUzBhMXl5bGdoYXJiVGVOTUgweWk4U1JqcV9RclNmaWtKdFlDQUNoNWRaZWpiV0tIWTYwY0NWX2hJTG5aaldEVmVIQnVEUHJoZXpzcTFUWm5kVGxrbjk4WmszXzlldU1aY0RVNUFQdEMyeW5ITndKWjZJYUHSAcgBQVVfeXFMTU5SM0syRi1aSy1UQmU5VDN2MHUtejFyRE1hNTFsZnJmWXBQMDQ0SjVOTi1icF8zazRVX1BVbTVWdzNiSm5tMnFTTHRvVU0zbnhQRFdqSVdFV19yTzNlU3diRWloR1hKQURHdEdYU0kxMV9QNjhXQkxUTTRBRUw2cE5NVjJUWFFkT29McFN1UGk3eEJxaFpMRmpKS0p1eUNmZGNoZEJGS0ZKeVlRNGdTRWV4RXVsLWRINXBGZHhFVGZJYzdNMUtKSmg?oc=5",
+   "fecha": "2026-12-29T16:25-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.letrap.com.ar/politica/la-junta-electoral-apura-axel-kicillof-que-defina-y-amplie-los-plazos-electorales-n5429356",
+   "revisada": true
+  },
+  {
+   "id": "06edf4761ee0",
+   "titulo": "Presupuesto: Garate convocó a una sesión extraordinaria para el 31",
+   "medio": "La Voz del Pueblo",
+   "medio_url": "https://www.lavozdelpueblo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWp1VEVaS2o2MGQ4b0xPd19tM1BPbm5HbGhYNVVjZDBWVktuVGVkZEtzZmhmeW1OMi03XzJ2eEFGM2dQS0Z5ZTBOVGoxUVNlWV9Na251MlBJdDJEZUEzWFUwVmd2MXBiaTRkOHhQWVBaS2RfYkRaZW9FUjktd2tCbExDdy1VN1RfY2xpS3NRcGtVUGNnOUhKT0UzYTk3SjMt?oc=5",
+   "fecha": "2026-12-29T16:15-03:00",
+   "busquedas": [
+    "\"Pablo Garate\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.lavozdelpueblo.com.ar/presupuesto-garate-convoco-a-una-sesion-extraordinaria-para-el-31",
+   "revisada": true
+  },
+  {
+   "id": "0c606dcbc16e",
+   "titulo": "Tras la baja de la inflación, midieron a Milei contra Kicillof y Massa",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFdvSk1nVWJudzgtVjJIdkVFOFZTWjAxSjlSbWVreF9QTjAtWXA5QV9TTVNYbjltQ0tkczN1T1RQV2trNUtUeGJXWmJjY01qMi1xTmVlazVYbExkNTU4Mm0tdk1rTVhDcE42VlVvNnFLbTBQM2UxWERIM0Jhb1lWTEMzYlprODJ5Tl8zbFhsV0pxYmdJVHVyeGc5TkcwcE5mYjJERmVJODVXNW5oNkRWV1A1Yw?oc=5",
+   "fecha": "2026-12-29T16:13-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.perfil.com/cordoba/tras-la-baja-de-la-inflacion-midieron-a-milei-contra-kicillof-y-massa-aayw86K0aHbU",
+   "revisada": true
+  },
+  {
+   "id": "7e42a5428b2f",
+   "titulo": "San Fernando construye una nueva Central de Protección Ciudadana para ampliar las patrullas municipales",
+   "medio": "Redacción Norte",
+   "medio_url": "https://www.redaccionnorte.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXBKNUtDZlQ3Z2k0VTRVY2RyaUdyOUs2dlFZTmswZUpJTzhsR3FlT2pIREhQVzNVU2owcEdKT3M4YlVEQmZQNTMxUUs4elMtVUU4WktkOHh6OWstdmc2aVNkTV9PVm1HVGhVU21Ed2pxbGNOODBnRDNfMEwtVUJhdmhjQkx2ZG9hMExrTEg2eFd5T1Fic012ci1GWXhqRndnN3BtQmd6bEZ5Zmt1Skd1dW5kOW02TkNDYlZRZVR2am5OSGo3a0x5UDZGTzlUYktQUDNNTg?oc=5",
+   "fecha": "2026-12-29T15:58-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.redaccionnorte.com.ar/san-fernando-construye-una-nueva-central-de-proteccion-ciudadana-para-ampliar-las-patrullas-municipales/",
+   "revisada": true
+  },
   {
    "id": "8e882268184a",
    "titulo": "Mariana Zuccarini continuará al frente del Concejo Deliberante de Malvinas Argentinas en 2027",
@@ -47,6 +500,33 @@
    "revisada": true
   },
   {
+   "id": "3c767938ed8c",
+   "titulo": "A llorar al campito: decepción de los intendentes por el panorama que brindó Kicillof sobre las elecciones",
+   "medio": "NOVA Bonaerense",
+   "medio_url": "https://www.novabonaerense.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOb3ZNbEJKNWRaQi1kVk81djZrcURZbVl3TW8wRWlWdzJlRE9QUlRpYjVpOElMMVd6elQ3dlZ5Ry1za09BRHBPY1kzbUkzNDdXUVdHUkpQZF8yQXUxNW9EM3VIQVZYVjhhSmV4NlVxXzlqSWZfc0RLXzVMZ0JmdGM5YUFIQ3hGbDM4eWZQdG1YM1VoaDItQ3d2T2hEcm9zWWs4TTNsNmVPVDJEZ2U1bmxPQTBIRi0zMlNGS3ZpQnpVZVFFc29uMDVYdlg3a3pCZTFDT29DWmxvajdWTGt6ZVYyQjRNTE9JbzBZcnV1bFBNTWFjRVQyOUtNbXJYZ3FuRjQ?oc=5",
+   "fecha": "2026-12-29T14:09-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.novabonaerense.com/nota.asp?t=A-llorar-al-campito-decepcion-de-los-intendentes-por-el-panorama-que-brindo-Kicillof-sobre-las-elecciones&id=93052&id_tiponota=4",
+   "revisada": true
+  },
+  {
+   "id": "330497a88228",
+   "titulo": "Kicillof reunió a 40 intendentes y defendió las PASO",
+   "medio": "Agenhoy",
+   "medio_url": "https://agenhoy.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDJsRklXMDRKeGRVQ0pHcHhKekJnZmJiTjAyYUhrWnJMYWNPZ193VEY2emlFWmhGVlk4RGtBSjZyNjJZdmsxZU81bFY4TlNsd1lDQ0N0VFhLVVlQSUR1LWhyR0l4dEg3T21MczAxcjVENWloMzhrdnFhTTNKUjhpdjl3?oc=5",
+   "fecha": "2026-12-29T12:52-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "revisada": true
+  },
+  {
    "id": "0a1fec40ee64",
    "titulo": "Balearon a un manifestante frente a la UATRE: hay tensión en el edificio",
    "medio": "El Destape",
@@ -73,6 +553,22 @@
    ],
    "visto": "2026-12-29T15:56-03:00",
    "url_original": "https://urgente24.com/actualidad/el-peronismo-tiene-numeros-pero-no-tiene-candidato-la-pelea-que-condiciona-su-futuro-electoral-n639392",
+   "revisada": true
+  },
+  {
+   "id": "db6b9af070aa",
+   "titulo": "Legislatura bonaerense: intendentes, los grandes perdedores de la interna tripartita del peronismo",
+   "medio": "Letra P",
+   "medio_url": "https://www.letrap.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3JjR00xd0xCRzA5bHJoei1pZ2prMGoyN0ZKcEJkU1pORG5wcXBLYXFGd21Yb0xSUkN3UHdFN09zbmFVa0VQZjZ4MnI5RHVJSkt3cGowTHJQSkpVRjVFMko5eVpfOU1NSWxkVzFXSlh1UWo0bzNpb1dBeWZISUJfd3BnOWJIN0RySEU1ZVhfcGN5a2ZGajh1c2JGbzVIVEdwQy1DS25UekROVVQzbzNreVgwWmdpT1RId2g0SXBST0gtd2haVDBSOGlFcl9tckNlbE40QdIB2gFBVV95cUxNdkxOVi1BMU83QnJYZjY1a3YwM1QzLU9aNE1VcERQTk5aTVY5WDZkRHZoY1F0ZEZoc2h0YXJMbVZWNUZyeUZ1REJnUXk5TUFfU2sxT19CT3RBSXhZempSWWxkSGlpeWg0amdHUzJqOTlDcXRCRlBZTnNSZ0VWa2h1LWpoUnNYeWRXZ2FCUGZLZUhiMWlUMEVnaTBjd0htWDA3cmpUMTJOVHZBbHNYVFk0amJJbHZ5azRpREJpT1lNZUttRzA1UExVUGUwOUh1WUFseEh3NWpYOVJpQQ?oc=5",
+   "fecha": "2026-12-29T12:44-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\"",
+    "\"Malena Galmarini\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.letrap.com.ar/conurbano/legislatura-bonaerense-intendentes-los-grandes-perdedores-la-interna-tripartita-del-peronismo-n5429311",
    "revisada": true
   },
   {
@@ -175,6 +671,20 @@
    "revisada": true
   },
   {
+   "id": "5da24a2459fa",
+   "titulo": "La Legislatura bonaerense dejó para febrero el futuro del Departamento Judicial de Necochea",
+   "medio": "CONFIRMADO NECOCHEA",
+   "medio_url": "https://www.confirmadonecochea.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGtwUkFPNlZIemtETVNCaGNCaXlHckRHNGEzWjk2dENJODhuVGJINnhRTURzNDNfWG5YaXY5SkEzaGZLU20tb0RjRVVKOTFaSmtwYlUzdlRQaTZzaXVKd3FZeXBqMlBRTVZySE9IWEpQUmozZVB5RFNEam5uZU5xNDdxeG9sem9VdmhKWENYREZuV0xPc3owQmJkWEV5VmkxT0lfelNVcXVzWnF6SlJsZ0NLMDgxZVVCTUJoU2V5b2t4Q2pK?oc=5",
+   "fecha": "2026-12-29T10:09-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://www.confirmadonecochea.com/la-legislatura-bonaerense-dejo-para-febrero-el-futuro-del-departamento-judicial-de-necochea",
+   "revisada": true
+  },
+  {
    "id": "0365749e22f2",
    "titulo": "Una encuesta de Haime ubica al peronismo al frente para 2027 y muestra un creciente desgaste de Milei",
    "medio": "LoQuePasa.net",
@@ -201,6 +711,20 @@
    ],
    "visto": "2026-12-29T15:57-03:00",
    "url_original": "https://impactocastex.com.ar/politica/23845/encuesta-de-analogias-mejora-milei-y-cristina-lidera-en-el-pj",
+   "revisada": true
+  },
+  {
+   "id": "136739056d8a",
+   "titulo": "Continúan los trabajos de pavimentación en Chacabuco",
+   "medio": "Diario Democracia",
+   "medio_url": "https://www.diariodemocracia.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWVjdF9XUjQzb2JIZFpwQnUzTmIxcm1MbUxLeU1FODBQaEdsdmpnYWJ4QW9fRmIwZ2RfX1oxQmt2UTZPb19TckgzeVp4WHdhX3l1THRYd2l3RVRNeENIXzFzOE5lbndjbV9xZGZxRERjMUdFX3piMUxCWWoxSnJPVjBiQzY5N0trel91b2hRM3VQSlRvMlhfbms5SGhUNDBhZjRoSU5TbEZuZFZT?oc=5",
+   "fecha": "2026-12-29T10:00-03:00",
+   "busquedas": [
+    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2026-12-29T21:50-03:00",
+   "url_original": "https://www.diariodemocracia.com/ciudad/chacabuco/350062-continuan-los-trabajos-de-pavimentacion-en-chacabu/",
    "revisada": true
   },
   {
@@ -290,6 +814,20 @@
    ],
    "visto": "2026-12-29T15:56-03:00",
    "url_original": "https://www.infoquilmes.com.ar/noticias/57535-ricardo-rij-se-reunio-con-sergio-massa-con-el-objetivo-de-construir-la-unidad-del-peronismo/",
+   "revisada": true
+  },
+  {
+   "id": "7bd60040d220",
+   "titulo": "Kicillof defendió las PASO ante 40 intendentes y buscará habilitar reelecciones en municipios bonaerenses",
+   "medio": "LA17",
+   "medio_url": "https://lu17.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnpCM19TUEZUbHZRRDVrODBOR0UydS1EZkxJR2FMUVZoWW80SEdBODJ4SHFFeXhhcWhGWkFkUW5nT084M2QzdkQzcms2QVZ2dUtDdTdmaUIwXzBTUnZub2hlTTRjeEdoc1pycFFqcm5zN2NTckNXNWVQWTZCLWNUU253cVpmQTQ4VTI3WVFLZkNRY1lJUDE1STAxZnJxN1BoUnJseU5QSWZhRTd2eFpvLUlHVjlfbEhuREc0THljSjJqXzVoM1dfbFc2d3E3TmM?oc=5",
+   "fecha": "2026-12-29T09:29-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2026-12-29T21:49-03:00",
+   "url_original": "https://lu17.com/contenido/163704/kicillof-defendio-las-paso-ante-40-intendentes-y-buscara-habilitar-reelecciones-en-municipios-bonaer",
    "revisada": true
   },
   {
@@ -7948,245 +8486,6 @@
    ],
    "visto": "2026-12-20T11:39-03:00",
    "url_original": "https://www.letrap.com.ar/la-quinta-pata/peronismo-al-poder-las-seis-claves-la-pesada-herencia-que-le-dejaria-javier-milei-n5429109",
-   "revisada": true
-  },
-  {
-   "id": "1e479148867b",
-   "titulo": "Sergio Massa visitó Misiones y marcó un fuerte respaldo a Passalacqua: \"lo que hay es un gobernador que quiere gobernar\"",
-   "medio": "Norte Misionero",
-   "medio_url": "https://nortemisionero.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2pWWWNpckdWbnh2ckRVYlRlWU9JMzVwSlR5ZlVXdTdYT0JrSWtBZ3REMy03OFVXZzljakZ5aHM5TTlpV3haOGdtVjQ4VjlFdzYxLVdId194aDZvaEp3WVNzU0xvd2o3SXJObWpRNGdVNHhTb0RqX2pvMnNwQ28yZS1oYlZEZVN5ZGIzWms5R29qMW1lMk04RkhHekp1YmM4SmRwdmZlcDN3M3lfUktzR3FheHRmMy15Qnl5MFF6QjUxMWZZYzNKWm5IRUFTOThBMFdBaWZQNWJFU0NkVnBOeDBHS1dVa0VxQzcwcWRXWmo?oc=5",
-   "fecha": "2026-12-19T20:54-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-20T00:59-03:00",
-   "url_original": "https://nortemisionero.com.ar/actualidad/sergio-massa-visito-misiones-y-marco-un-fuerte-respaldo-a-passalacqua-lo-que-hay-es-un-gobernador-que-quiere-gobernar/",
-   "revisada": true
-  },
-  {
-   "id": "39919cf0bfb9",
-   "titulo": "«Lo que más me preocupa es que los argentinos dejen de sufrir»",
-   "medio": "El Ciudadano",
-   "medio_url": "https://elciudadanoweb.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkhCNlNjU2RMaVdEN094bFN3Nzd2bDVtNWNFbnB2TU9jZHJYVi1CMm5fY1RLUWk4VldFTVk4X2NUU3E5dHJMLWYtRU0tUjVBRVhzcVZFU1BKMndBWkU1Sm9sd3Rhelp6TWVQMUFUUG1ybVBMUDJxOHpvbVcyeFdUdEt6NVdLUmFBbzZRdmE5OU1IQdIBlwFBVV95cUxPRWQ1SzZlY2lpcWExckFjMC1yUDBLNnpxVmZTNnlFVDROWW9QVjkxMGNoUlR1dUF4UWJkZHd4c3pzTWw3Z3dGQTJ5TEFRWVlsMmlXWUc4TTRJSjlBTUNuN2Z0SFFLYl9xcy1OLVAxMUV2WHlMbXdCTTRYeTl6TThwTVZKNG1XX2N3UzA4QjB1ZlJ6VHA1a0E4?oc=5",
-   "fecha": "2026-12-19T20:19-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-20T00:59-03:00",
-   "url_original": "https://elciudadanoweb.com/lo-que-mas-me-preocupa-es-que-los-argentinos-dejen-de-sufrir/",
-   "revisada": true
-  },
-  {
-   "id": "9efa7ca75059",
-   "titulo": "ALEXIS GUERRERA VISITÓ GONZALES CHAVES Y DEJÓ DEFINICIONES SOBRE LA OBRA PÚBLICA, LA ECONOMÍA Y LA UNIDAD POLÍTICA PARA 2027",
-   "medio": "Chaves Digital",
-   "medio_url": "https://chavesdigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZmt1TlVGZTF1Tm0yRTZvNUk1NjE1NF96VmVBLTRaWk01Z3BGNFNCbmRuUHhNaW94UTVzRGdNQU96OHJqYzVKX3NrZndwVGN5MEpST25ueWdXcG83Y3VOTWFxTUNVRUZWSkFJVjU4MEZITkxGVGNiUnFueUI3NnRaLXdqbXJORG9ObG12bUhVd2FtVEpBdGMtai1JVUZtSi1zRG9iVnJ5TUFoWUdFNWNOOERGdDVMTHI4VVhxUF9DRnpWZ1hXVTRUYm5NVW5YcU9HdmlWM3JNM0I1X01OWmVpZ1EwYXN3Q0xp?oc=5",
-   "fecha": "2026-12-19T20:11-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T20:45-03:00",
-   "url_original": "https://chavesdigital.com.ar/alexis-guerrera-visito-gonzales-chaves-y-dejo-definiciones-sobre-la-obra-publica-la-economia-y-la-unidad-politica-para-2027/",
-   "revisada": true
-  },
-  {
-   "id": "a9d281a3962e",
-   "titulo": "Las polémicas 2026 del Concejo: Nápoli faltó a la votación de las tasas y el año cerró con 14 proyectos de fondo",
-   "medio": "https://elpionero.com.ar/",
-   "medio_url": "https://elpionero.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmp4VVZ0VGwyYUtEOVdMZjNRTWNBWHA3cnZBX3ZrODVtZDdjVUlqZzNfMVBXT3FUTDZOY20xc0F0Y1Rwd283Sjl1Rjg3UWdPRXAxc0xYaGM0NFJIWUNoanRRLTZvVnVDTi1qZWdVMEZNTDhNR1BPLWtEc01uenpyVm16MlBkMzJpZ3g0b3U2aFhjUlo0VlFzTktVbUZyVW5LSW5OZnF0NUlhZw?oc=5",
-   "fecha": "2026-12-19T19:20-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T23:59-03:00",
-   "url_original": "https://elpionero.com.ar/nota/el-concejal-que-falto-a-la-votacion-de-las-tasas-y-el-concejo-que-trabajo-14",
-   "revisada": true
-  },
-  {
-   "id": "548d3b0e523d",
-   "titulo": "La legislatura bonaerense convirtió en ley el Presupuesto y la Impositiva 2027",
-   "medio": "Deuda Prometida",
-   "medio_url": "https://deudaprometida.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFo4Und2OTZUbmQxYUl1TjhTa1h0Y1B6Y3pPRmVVZHpVZFFDWk5LeVJIX0ZiQW04RlRaaUZQcjlzdnozajBMZ05JcmM2bVJWLVdfb3JwTmdXUGUyYkd0ZVJJZWc3YjhLRU1TcnNFeG5BTUlXeE9NRWpfeG5TWTBjVnBNWU1adWMxVERHZVlIdy12TzBfUWtwTjVaZW44dUpNUFlRUDVFSlp6dw?oc=5",
-   "fecha": "2026-12-19T18:45-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-19T18:50-03:00",
-   "url_original": "https://deudaprometida.com/la-legislatura-bonaerense-convirtio-en-ley-el-presupuesto-y-la-impositiva-2027/",
-   "revisada": true
-  },
-  {
-   "id": "ef18382eb328",
-   "titulo": "Rotary Club Chascomús cerró el año con reconocimientos a instituciones educativas y referentes de la cultura local",
-   "medio": "El Cronista | Chascomús",
-   "medio_url": "https://www.elcronista.ar",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFFVXzZLUHl0bTN5R3Jzckk2S1NSWkc4NXA2OFdNRGxFUjJOMHZOWGV6VUd4cmhuMm1Xb0k3enBvMmdTMDBiVXA4Y3dEblo1bjRjR2FtcE5uWFRGU2JvLXFNSW5RUUF1M050VUMzLTQ4UWFSUTVRTEd4VERJckdQa1c5TVRUVWRpYlVaYXd4NHhwZ2RBem96UW1Ib0dNVUxxZ2tncVVEXzVuUzFXc0lXaXRIOFFIQk1DSVF3ZW03b1JuSENFY1BjVnhwYWNnVzVjay00VGh2aw?oc=5",
-   "fecha": "2026-12-19T18:33-03:00",
-   "busquedas": [
-    "\"Javier Gastón\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-20T02:53-03:00",
-   "url_original": "https://www.elcronista.ar/rotary-club-chascomus-cerro-el-ano-con-reconocimientos-a-instituciones-educativas-y-referentes-de-la-cultura-local",
-   "revisada": true
-  },
-  {
-   "id": "55376bc1c934",
-   "titulo": "La conexión Córdoba - Buenos Aires",
-   "medio": "Página|12",
-   "medio_url": "https://www.pagina12.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zSkM1eENKN1l6UXdiZFlIMVhDb3RsZlpiQkl3ZTRMSFVxSTVvQWpuNGNHcGxUbHI0UVluajBXTjlJZnNRLXd0NjVyNWtIQWgwekxVT3RfVU10RDgxNnpITVg5QkFWWVhWZXB4UGdzOWwzWVFSNkFIMjVmc3Q?oc=5",
-   "fecha": "2026-12-19T18:24-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T18:49-03:00",
-   "url_original": "https://www.pagina12.com.ar/2026/12/19/la-conexion-cordoba-buenos-aires/",
-   "revisada": true
-  },
-  {
-   "id": "01a6914b2330",
-   "titulo": "Romero contra los datos del Indec: “Todos sabemos que el 1,5% es mentiroso”",
-   "medio": "Up San Francisco",
-   "medio_url": "https://upsanfrancisco.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOEw5OVZIc3pRM1RKd19JRnJ5Vi1WRGpkRGktOWFmSFZKLXZGbTd5VnlFOG5sVzlvd2NscEJWYlVlNnFnVktUdEZpM193ZWxabHFDRE5XalBHZXVxZmJWdi1sQlpRcDFvM2hyOWU0UXpkc3hWa1pJQzFqNzdhNFFCZ3hFa0lEcjdpVGdZNXJaM0xDUERkZklkVlJMV3d2NFI0QTJ0NkFlS1hKeE9VaFhOcnI0N1FNa3ZoaEdjbnpuLWs1cllFb2JiT25faw?oc=5",
-   "fecha": "2026-12-19T18:19-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T18:49-03:00",
-   "url_original": "https://upsanfrancisco.com.ar/noticia/romero-contra-los-datos-del-indec-%E2%80%9Ctodos-sabemos-que-el-15-es-mentiroso%E2%80%9D/5355",
-   "revisada": true
-  },
-  {
-   "id": "8f7199b6ff6d",
-   "titulo": "Crisis en el peronismo de Río Negro, el sector de Doñate respondió al senador Soria",
-   "medio": "Diario Río Negro",
-   "medio_url": "https://www.rionegro.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0x3dVlkeEotR0hWWFYtaGFOYVFlUHFOSjFURU5BMTN4eURLZ2NIeHBGdGs3X2hTZUhKcVBQcFF3ZVFHeWVlT2g4bjlsRDUzM2k3MG1NRjNacGlrUXVHSzQyMlFLUE5DZmU1UDFKN1VPZnVLNmxMRjhMMGF2aHJSZkNoakw3YVhZbnAza1hNLUtvY2dOZTczRDlEQnUyeUpZMWFFVEtvbFA5a3A3XzlHcUxoSTQxN1N5WmNTOEwydFNwbmxWMnhj0gHPAUFVX3lxTE9nQk90UUh2QksyeU5JclNCdl9HNUh6OEZvZlh4UVF5MU1JVnU4MkpUZGVGZFJCR29FcHhZMFI5dEI5NV9qbHp4VGprXzJWa1R0ZzlMb3BTMVBQUEFxazhiVnlHSHVtRjlHcE9zc0RMZ1hEU3N1MnFJeUNWMF82ZnIyeXpVSnQ2ZUc2S0NJY3poUWMwYVUtQmFSUFJ1SkpkQUhzUWVtd3ZpU21JV01zTkJ1MDBiM0w4akVfZ2VxYWEtUjFiOXZyQVNsY005UFFtaw?oc=5",
-   "fecha": "2026-12-19T18:13-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T18:49-03:00",
-   "url_original": "https://www.rionegro.com.ar/politica/crisis-en-el-peronismo-de-rio-negro-el-sector-de-donate-respondio-al-senador-soria-4842486/",
-   "revisada": true
-  },
-  {
-   "id": "678a130e3792",
-   "titulo": "Milei, Kicillof y Massa: qué muestra la encuesta para 2027",
-   "medio": "Impacto Castex",
-   "medio_url": "https://impactocastex.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1dBNVdxQ1laYmtwWV9yeW5CZFh1b0tlempvejJuWlpyMmpaaGVGWlFBcUY0SnFrSXdMMWNuLTZJbGtyaTQ5V2hrSjU4eVk2bkJIVnpFeUR5LVlwcUdOUlM4ZkxweHhWRVl5dm5vUVdhcmUwTjItTk9FNWxreng2TkJNci1COVVTM2xGWHBGWkx4azg0cDNKcmhPMVByMUVxWXc?oc=5",
-   "fecha": "2026-12-19T18:00-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-19T18:49-03:00",
-   "url_original": "https://impactocastex.com.ar/politica/22831/milei-kicillof-y-massa-que-muestra-la-encuesta-para-2027",
-   "revisada": true
-  },
-  {
-   "id": "fb7faad3b7d0",
-   "titulo": "Senadores recibieron dos nuevos Pliegos Judiciales para Dolores y la próxima semana se aprobarían todos",
-   "medio": "Diario Compromiso",
-   "medio_url": "https://www.compromisodiario.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ublM4N0ZZRmZnSG5qY2VXQThiMHZSRlY1NnlsSUZldGpja1daTFcxeFdXeElsRkh2TG5tY041UTZjQm1oV3BkeTR0bm03dmxwbW9oU3FsVURzb3BQc3hSQUprQWRTeDd1aUQ2cW8tNjhKY19RaEJz?oc=5",
-   "fecha": "2026-12-19T17:43-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-19T17:53-03:00",
-   "url_original": "https://www.compromisodiario.com.ar/noticia/6b26eb7f19e586d5b4bcf2f3",
-   "revisada": true
-  },
-  {
-   "id": "01405a48aff7",
-   "titulo": "El fallo que benefició a Cristina Kirchner reconfigura la interna peronista: el kirchnerismo busca recuperar centralidad y Kicillof evita confrontar",
-   "medio": "TN",
-   "medio_url": "https://tn.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWHhuMG0xOUs4ajZXWmRwT1pjSTk2MC1OOWhYcGhONU1md2dlZEdfaXFJd2FSbjRQa3N5YjlGYUlkcTc0RVhVNjFPYTUyZk5WTEJLcGxCRVJadUhPR0lrcEtlMXNQZUwxa2oycE42el8waXhzSk5XMmtQcWNEYkJkT0pXR0Z6djNxaXlFVEI0elhmOXpRRlQxSWdxaU52TkhMRDZyQVFidlgyQmpXb2RsV1ZOODE5WjZYbERVbnFSYmU4V0JWdGVsZklSdVNqQ3JmaEo0VVNISzRFQ0NOOXpCV0dLNFNEendzNkNqbmVYYTlnSXVEeGFyV3ZjcmXSAZACQVVfeXFMTXNhSjhQNHhFZFNYS1Y2X3RCcGJWRHFsakJxMlBTd0F3VWJwcHFRamxMTWZkdnJxZWxGS19HTWZXenpXbjJmOEp6MTR5NFpPUFFUN1JHWkFHWTJvMXphVUlSOG00Xy11bDNBN1BvTThMOHdnTWphQ0FqOW1id01nRzVjSURiT1BMc3NxUFlkbHZxQ1UtWXd5c3Mzb1ZTVm9QR3EySXVUaV9YZGFodkFQQk5acTF4eERaQ2ZpdXZ4MXllQVpzMXgzN2NqcmkxcUpUams1VjZjSlpqSE95bXJ0RXNXOXVrYmxsSUlJSVhSeGpmUTRUcW5NWndBc0FibHByUWN2M3hSbjNMYUhnSWZkWEQ?oc=5",
-   "fecha": "2026-12-19T17:35-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T17:52-03:00",
-   "url_original": "https://tn.com.ar/politica/2026/12/19/el-fallo-favorable-a-cfk-reconfigura-la-interna-peronista-el-kirchnerismo-busca-recuperar-centralidad-y-kicillof-evita-confrontar/",
-   "revisada": true
-  },
-  {
-   "id": "ab6b1570c3b3",
-   "titulo": "Alexis Guerrera pidió \"unidad\" pero a la vez advirtió que con el peronismo solo \"no alcanza\"",
-   "medio": "La Nueva Provincia",
-   "medio_url": "https://www.lanueva.com",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDlkWnp6QWdQenhsU050WjdjdHRPRGRVNnJ0djlxekNraWdzaTM3azhXOGM4ZVFGd1FRa3RoUWRQZ2NVdWhmbUIwLWk5Y1RnMWtxYVB1LVp1M3N3N3p2NklSeGhpS2lYNldERnZYaldYeHhGNkkxcHBhbjNTd0VVLUtxMlNQNVJsYWFqN1ZYaWg3MHBZRS1hT0VROW51M3lBMFdVVUUyeC1RWEZBdk55S1N0YUdyYU5JN1ZGSmRaWUtrS1B4eFJLYjdPSHNGSEo5elE?oc=5",
-   "fecha": "2026-12-19T16:46-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-19T16:50-03:00",
-   "url_original": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
-   "revisada": true
-  },
-  {
-   "id": "40697d69e3ec",
-   "titulo": "Interna peronista: Cristina Kirchner y Kicillof postergan el debate por la reelección de intendentes",
-   "medio": "HolaSalta Noticias",
-   "medio_url": "https://holasalta.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanVGNEQyV2pRUTZrdGdHb0FISTVEQ1RDYXBRYXB1dVJ1VnFZSi1sZTBELWlmMzZyd25CdjJwYWVRMldIRERmeS1SU0JvZXVNemtrYVR1X1dmcmdoenNvUVphTXZmSFVCQ0ROX3Bkd3dueXZCaTZLa20tYjJXMkh2OFltQWxiS1FxbG5EVU12VFNYWnBIb3pFUjdPb1NSQzUyaThNQjJiMFhnWTFXSndvWmk4Q0paMFdLWGJibllldUJCZ1djZmc?oc=5",
-   "fecha": "2026-12-19T16:23-03:00",
-   "busquedas": [
-    "massismo"
-   ],
-   "visto": "2026-12-19T16:50-03:00",
-   "url_original": "https://holasalta.com/post/interna-peronista-cristina-kirchner-y-kicillof-postergan-el-debate-por-la-reeleccion-de-intendentes/",
-   "revisada": true
-  },
-  {
-   "id": "91ca8de50d85",
-   "titulo": "La motosierra, en discusión: una encuesta revela qué piensan los argentinos del ajuste fiscal",
-   "medio": "El Cronista",
-   "medio_url": "https://www.cronista.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0hfRGRiNlNHamdmTFIzbjNwYktYSkZHbk9DeHZmS24yT3ZuRFdtM25iSjQ2X3hSVmpMZUZZVkJTYTZmMGdJbDV4anRCY21MblcxbkhESU5CdjRBQXZ5QnhGUHFJTERtbjB0NHpaRV82Qmoxbm8zZlhIblRrdDh1bzJqeDhVblc3VHlubENYNWo1YVZsaXdVVzhGamVPc2o5Q0E2LVdodEVwazJadHJ0aFF2eGZLeHozVHVNRVhqSWZqYVZrWUJMLXI3N3VDeDNa0gHrAUFVX3lxTE9EUmhTMi11eDkxNUtHNDYtd0d3cjRZaHFyZWZjMW5rWjBmMkVRZmlHQ0NnN0RQWHd1WkpTR21DRVRwZkZ5WlFFelZROXpheDNsd1dCd3haV3d6S3Z4VkhkaGlVd1FKeVV5RExKeVc5Ml9aU05YUFdNM3hlS0ZTeUY2ano2Q2JSMXFuWVgtME9hRGRsTXpVMDczRkZORlFXcmdOdjB4UWx5Ti13d3lXenp6YUxDRkZiQjhkSFUxeE5xa0U3cGxzTURXcXN6OHhtYzZXU1ZKS2hfdEdwZ3JqTm5wOVRwZERHZUtCSTQ?oc=5",
-   "fecha": "2026-12-19T16:18-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-19T16:50-03:00",
-   "url_original": "https://www.cronista.com/economia-politica/la-motosierra-en-discusion-una-encuesta-revela-que-piensan-los-argentinos-del-ajuste-fiscal/",
-   "revisada": true
-  },
-  {
-   "id": "f712be913db2",
-   "titulo": "La Corriente Nacional de la Militancia cerró el año en Chacabuco y expresó su respaldo a Kicillof para 2027",
-   "medio": "Infonoroeste",
-   "medio_url": "https://infonoroeste.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1lVcEVlQjNfRGpZLWFJV2diaGdoNWFMV2w5MVc4MUlBTS1MWGpTS2ViaFdzVXRkU2QyYURqQzRvTnpIOWpJMEZhWjhCQVRUb1p0NnJNaE5KczFlSmFHMWVsMmY0LWZ6VUpBSEdmcVlaZ2R3dXJiSFc3LXIzckNMTkhIZ1hBNTI2NGFKbDF1R05fOWRyMVYtNUdLZWxDUjR4WmMwVDBFZmVlN0tyb3R2MXVDejZwUkNvb1JOZThCV0RDMm5aSkJ0eTZJVVluaGxqZ0JKam1vUVRubWo2NkxaYQ?oc=5",
-   "fecha": "2026-12-19T16:12-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-19T16:51-03:00",
-   "url_original": "https://infonoroeste.com.ar/nota/55954/la-corriente-nacional-de-la-militancia-cerro-el-ano-en-chacabuco-y-expreso-su-respaldo-a-kicillof-para-2027/",
-   "revisada": true
-  },
-  {
-   "id": "4fd71017343c",
-   "titulo": "Midieron a Milei rumbo a 2027: el inesperado distrito donde cosecha menos votos que en territorio bonaerense",
-   "medio": "El Cronista",
-   "medio_url": "https://www.cronista.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb05xejVQU2pVUXBnMGxBQVpnSENVcEFDaXZiSy0yS3VpN3l5WVJVT0sySU8zanN2Ty1kRzRnM19kVDhLTVZkTFlrUXgtbjRnQmFGNVdIa20xMmpPSWNwT3NqOS1iUzJpcC1tVmxnbUJORC0xX0kxenIyM3l0NlR2M2cxWDh5OXYxS0JyZDNHaW5aQWpDTlhVR0d0VWF6dlFQdjZQTUNsOXplQ1NLQzViMndSQWFmdUtjMGFpck9uNVl5bi1LcjF2MkI4YXItWDNfc3JHLTR5VTZrNDhFemxBQXJ2aW9PUdIBgAJBVV95cUxPcnRuXzdzYTBPZFpnSURyLWw1Y2RKaTM4ekVsc201ZmJBNENzSE12T3JwT3FONjRVY3I3dkVrR0VqNU9TVGZxT3B1MkotVkpLb0NsaVp2cUVCUENIa1BuRld6SDRlbDhsWlVuVWdFWGVQd05QeE4wR1YwY04yVjFNUzJOY0kxb3NHTER2VDBjYVhISEZFMW42b21wZm9fcld5QmxVaTlIbG5DS2pfazk4ZlVCbUhIQ21TQm5hZHllOVJCZ3FHbEd0SmZwdTZWbVk2XzFtRXNucmdhSFhXUWRDNTJKdE03d19NajVpRzJYaXgxSHhTZVlWbUhZUm9QdG80?oc=5",
-   "fecha": "2026-12-19T16:07-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-19T16:50-03:00",
-   "url_original": "https://www.cronista.com/economia-politica/midieron-a-milei-rumbo-a-2027-el-inesperado-distrito-donde-cosecha-menos-votos-que-en-territorio-bonaerense/",
    "revisada": true
   }
  ]
