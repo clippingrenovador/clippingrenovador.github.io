@@ -1,194 +1,48 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {
-      "texto": "El Foro Olavarría del Frente Renovador inauguró la nueva sede de la Casa Eduardo \"Chino\" Correa con un mensaje de Sergio Massa y un llamado a la unidad del peronismo de cara a 2027.",
-      "fuentes": [
-        "3fc1b2acf21a",
-        "5537f6450852",
-        "3817a03d9645"
-      ]
-    },
-    {
-      "texto": "El diputado nacional Diego Giuliano cuestionó al ministro de Economía, Luis Caputo, por el manejo de los fondos hídricos en plena emergencia en Santa Fe, según ImpulsoBaires y C5N.",
-      "fuentes": [
-        "86996954db33",
-        "3a4ccf178410"
-      ]
-    },
-    {
-      "texto": "Según La Política Online e InfoPlatense, una encuesta indica que Javier Milei perdería un balotaje contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido.",
-      "fuentes": [
-        "8e16346c16f2",
-        "5528ccadc19e"
-      ]
-    },
-    {
-      "texto": "Malena Galmarini destacó la llegada de la Universidad Nacional del Delta a Escobar, que presentó su oferta académica para 2027.",
-      "fuentes": [
-        "b6e4997e5f9e",
-        "d2be56387b8f"
-      ]
-    }
+    {"texto": "Según La Noticia Web, el nombre de Sergio Massa condiciona las definiciones de los 16 precandidatos a gobernador bonaerense de cara a 2027.", "fuentes": ["bcd032593aca"]},
+    {"texto": "Revista Noticias difundió una encuesta según la cual el peronismo unido derrotaría a Javier Milei en un balotaje, en línea con los sondeos publicados por La Política Online e InfoPlatense.", "fuentes": ["145ed5e9d74b", "8e16346c16f2", "5528ccadc19e"]},
+    {"texto": "El intendente de Tres Arroyos, Pablo Garate, convocó a una sesión extraordinaria para el 31 de diciembre tras el rechazo del Presupuesto 2027 en el Concejo Deliberante.", "fuentes": ["663fdfc0aab3", "06edf4761ee0"]},
+    {"texto": "La Universidad Nacional del Delta abrirá en marzo su sede en Escobar, según SM Noticias y El Diario de Escobar.", "fuentes": ["f645e3509e4e", "b23385850467"]}
   ],
   "retirar": [],
   "temas": [
-    {
-      "id": "olavarria-casa-correa",
-      "titulo": "Olavarría: el Frente Renovador inauguró la Casa \"Chino\" Correa con un mensaje de Massa",
-      "resumen": "En Línea Noticias y Conexión 7400 informaron que el Foro Olavarría del Frente Renovador inauguró la nueva sede de la Casa Eduardo \"Chino\" Correa con un mensaje de Sergio Massa. Según Central de Noticias, la apertura incluyó un llamado a la unidad del peronismo de cara a 2027.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "3fc1b2acf21a",
-        "5537f6450852",
-        "3817a03d9645"
-      ],
-      "otras": []
-    },
-    {
-      "id": "giuliano-caputo-fondo-hidrico",
-      "titulo": "Diego Giuliano cuestionó a Caputo por el Fondo Hídrico en la emergencia de Santa Fe",
-      "resumen": "Según ImpulsoBaires, Diego Giuliano apuntó contra el ministro Luis Caputo por el Fondo Hídrico en plena emergencia en Santa Fe. C5N recogió su afirmación de que los fondos hídricos de la provincia \"fueron timbeados por el Ministro de Finanzas\". El Intransigente informó además que advirtió que maltratar a los servidores públicos arruina la gestión.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Diego Giuliano"
-      ],
-      "principales": [
-        "3a4ccf178410",
-        "86996954db33",
-        "0730109a3a1d"
-      ],
-      "otras": []
-    },
-    {
-      "id": "encuestas-peronismo-balotaje",
-      "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
-      "resumen": "La Política Online e InfoPlatense difundieron una encuesta según la cual Javier Milei perdería un balotaje contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido. Se suma a otros sondeos de fin de año con resultados dispares para el peronismo.",
-      "tono": "mixto",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "8e16346c16f2",
-        "5528ccadc19e"
-      ],
-      "otras": []
-    },
-    {
-      "id": "massa-estrategia-2027",
-      "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
-      "resumen": "Letra P analizó el factor Massa-Kirchner como un elemento que puede alterar el tablero electoral del peronismo bonaerense. Página/12 y El Debate describieron a un peronismo que prepara la campaña de verano sin candidatos definidos y con la interna sin resolver hacia 2027.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "d8bae4bd8422",
-        "3062dff6a039",
-        "bd57b76d469c"
-      ],
-      "otras": []
-    },
-    {
-      "id": "moreno-contreras",
-      "titulo": "Moreno: el Frente Renovador posiciona a Damián Contreras para la intendencia",
-      "resumen": "Desalambrar publicó declaraciones según las cuales Sergio Massa pide \"armar en los territorios\" y Damián Contreras es la figura del Frente Renovador para la intendencia de Moreno.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa",
-        "Damián Contreras"
-      ],
-      "principales": [
-        "c4bb3edf4e6c"
-      ],
-      "otras": []
-    },
-    {
-      "id": "rij-massa-unidad",
-      "titulo": "Ricardo Rij se reunió con Sergio Massa para construir la unidad del peronismo",
-      "resumen": "El Termómetro, Info Quilmes y El Suburbano informaron que el concejal quilmeño Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Sergio Massa",
-        "Ricardo Rij"
-      ],
-      "principales": [
-        "e447890ce125"
-      ],
-      "otras": []
-    },
-    {
-      "id": "galmarini-undelta-escobar",
-      "titulo": "Malena Galmarini destacó la llegada de la Universidad del Delta a Escobar",
-      "resumen": "Según Alternativa en Papel, Malena Galmarini destacó la llegada de la Universidad Nacional del Delta a Escobar como una forma de \"crear comunidad\". El Destape, InfoBAN y NorteOnline informaron que la UNDelta presentó su oferta académica y comenzará a funcionar en 2027.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Malena Galmarini"
-      ],
-      "principales": [
-        "b6e4997e5f9e",
-        "d2be56387b8f",
-        "124a5d4e1555"
-      ],
-      "otras": [
-        "4e04219717bc",
-        "8062039e204c",
-        "872f1c263dbf",
-        "437592bb6ba4",
-        "be8d57ecac83"
-      ]
-    },
-    {
-      "id": "san-fernando-patrullas",
-      "titulo": "San Fernando: Andreotti anunció una nueva base para las Patrullas Municipales",
-      "resumen": "NorteOnline informó que el intendente Juan Andreotti anunció una nueva base para las Patrullas Municipales. Según InfoBAN y Zona Norte Diario, San Fernando comenzó la construcción de una nueva Central de Protección Ciudadana que amplía su sistema de seguridad.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "9e4e4d3fca00",
-        "9283b2e86162",
-        "b030da14c7b3"
-      ],
-      "otras": [
-        "0965f1581a58",
-        "5f60e0ea6f92"
-      ]
-    },
-    {
-      "id": "garate-tres-arroyos-presupuesto",
-      "titulo": "Tres Arroyos: Pablo Garate se quedó sin Presupuesto 2027",
-      "resumen": "Letra P informó que el intendente de Tres Arroyos, Pablo Garate, se quedó sin Presupuesto 2027 tras el rechazo de la oposición en el Concejo Deliberante.",
-      "tono": "negativo",
-      "dirigentes": [
-        "Pablo Garate"
-      ],
-      "principales": [
-        "e40af23fe72b"
-      ],
-      "otras": []
-    }
+    {"id": "massa-estrategia-2027", "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
+     "resumen": "La Noticia Web informó que Sergio Massa es el nombre que mantiene en suspenso a los 16 precandidatos a gobernador bonaerense para 2027. Letra P analizó el factor Massa-Kirchner como un elemento que puede alterar el tablero electoral del peronismo, mientras Página/12 y El Debate describieron una interna todavía sin candidatos definidos.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"], "principales": ["bcd032593aca", "d8bae4bd8422", "3062dff6a039"], "otras": ["bd57b76d469c"]},
+    {"id": "encuestas-peronismo-balotaje", "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
+     "resumen": "Revista Noticias publicó una encuesta según la cual el peronismo unido derrotaría a Javier Milei en un balotaje. La Política Online e InfoPlatense difundieron un sondeo en el que Milei perdería la segunda vuelta contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido. iProfesional y Urgente24 publicaron otros relevamientos de fin de año.",
+     "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["145ed5e9d74b", "8e16346c16f2", "5528ccadc19e"], "otras": ["fcc209bb9042", "f0e2e38e2482"]},
+    {"id": "sucesion-kicillof-paso-reeleccion", "titulo": "Provincia de Buenos Aires: Kicillof ratificó las PASO y la reelección de intendentes sigue sin definirse",
+     "resumen": "MercedesYA informó que la discusión por la reelección de los intendentes se empantana y puede desordenar al peronismo. Política y Medios había señalado que el gobernador Axel Kicillof blindó las primarias provinciales y pasó a febrero ese debate. Según Diario Textual, Kicillof afirmó que será candidato a presidente y que lo anunciará en marzo.",
+     "tono": "neutro", "dirigentes": [], "principales": ["09b72cb9af57", "b703921e5f78", "58eae3277d4c"], "otras": ["abea445a0309", "330497a88228", "3c767938ed8c"]},
+    {"id": "lanacion-dolar-blue-exconcejal", "titulo": "La Nación vinculó a un exconcejal alineado con Massa con una investigación sobre el dólar blue",
+     "resumen": "La Nación publicó una nota sobre el denominado \"GS7\" del Banco Central y el rol de Migueles en el mercado del dólar blue, en la que menciona a un exconcejal que el diario describe como alineado con Sergio Massa.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"], "principales": ["f26a192ee3f2"], "otras": []},
+    {"id": "garate-tres-arroyos-presupuesto", "titulo": "Tres Arroyos: Garate convocó a una sesión extraordinaria por el Presupuesto 2027",
+     "resumen": "Tras el rechazo opositor al Presupuesto 2027 informado por Letra P, el intendente Pablo Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre. Según La Brújula 24, Garate sostuvo que no tener presupuesto genera incertidumbre.",
+     "tono": "mixto", "dirigentes": ["Pablo Garate"], "principales": ["663fdfc0aab3", "06edf4761ee0", "e40af23fe72b"], "otras": []},
+    {"id": "santa-fe-peronismo-unidad", "titulo": "Santa Fe: el peronismo suma señales de unidad rumbo a 2027",
+     "resumen": "Diario Neuquino informó que el PJ santafesino suma señales de unidad y diluye sus conflictos internos en un distrito electoral clave. Data Diario describió cómo el peronismo mueve sus fichas para competir contra el gobernador Maximiliano Pullaro, en un escenario en el que aparece el diputado nacional Diego Giuliano.",
+     "tono": "positivo", "dirigentes": ["Diego Giuliano"], "principales": ["c65dd408eeaa", "38013b601b04"], "otras": []},
+    {"id": "galmarini-undelta-escobar", "titulo": "Malena Galmarini destacó la llegada de la Universidad del Delta a Escobar",
+     "resumen": "Malena Galmarini destacó la llegada de la Universidad Nacional del Delta a Escobar como una forma de \"crear comunidad\". Según SM Noticias y El Diario de Escobar, la sede abrirá en marzo y proyecta ofrecer 24 carreras.",
+     "tono": "positivo", "dirigentes": ["Malena Galmarini"], "principales": ["b6e4997e5f9e", "f645e3509e4e", "b23385850467"], "otras": ["d2be56387b8f", "124a5d4e1555", "4e04219717bc", "872f1c263dbf", "be8d57ecac83"]},
+    {"id": "san-fernando-patrullas", "titulo": "San Fernando: nueva base de Patrullas Municipales y Central de Monitoreo",
+     "resumen": "El intendente Juan Andreotti anunció la construcción de una nueva base para las Patrullas Municipales y una Central de Protección Ciudadana. Diario Lo Nuestro informó que la nueva Central de Monitoreo contará con tecnología de última generación.",
+     "tono": "positivo", "dirigentes": ["Juan Andreotti"], "principales": ["9e4e4d3fca00", "2dea6d866d0a", "b030da14c7b3"], "otras": ["9283b2e86162", "0965f1581a58", "5f60e0ea6f92"]},
+    {"id": "olavarria-casa-correa", "titulo": "Olavarría: el Frente Renovador inauguró la Casa \"Chino\" Correa con un mensaje de Massa",
+     "resumen": "En Línea Noticias y Conexión 7400 informaron que el Foro Olavarría del Frente Renovador inauguró la nueva sede de la Casa Eduardo \"Chino\" Correa con un mensaje de Sergio Massa. Según Central de Noticias, la apertura incluyó un llamado a la unidad del peronismo de cara a 2027.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"], "principales": ["3fc1b2acf21a", "5537f6450852", "3817a03d9645"], "otras": ["d12ee1ea7f1c"]},
+    {"id": "katia-blanc-escuela-oficio", "titulo": "Katia Blanc destacó los talleres de la Escuela de Oficio",
+     "resumen": "Según Radio Natagalá, Katia Blanc resaltó el rol de los talleres de la Escuela de Oficio para la \"independencia económica\".",
+     "tono": "positivo", "dirigentes": ["Katia Blanc"], "principales": ["21897c85fd7b"], "otras": []}
   ],
   "redes": [
-    {
-      "tuit_id": "2138010933653917981",
-      "nota": "Citado por El Intransigente en su nota sobre las críticas de Michel al modelo económico."
-    },
-    {
-      "tuit_id": "2137896431805517923",
-      "nota": "Citado por El Intransigente en su nota sobre Giuliano y los servidores públicos."
-    }
+    {"tuit_id": "2137964365060157771", "nota": "Citado por Letra P en su nota sobre la Junta Electoral y los plazos electorales bonaerenses."},
+    {"tuit_id": "2137903970626498631", "nota": "Citado por NOVA Bonaerense sobre la reunión de Kicillof con los intendentes."},
+    {"tuit_id": "2137889450319368550", "nota": "Citado por El Intransigente sobre la marcha a la embajada de Estados Unidos por los ataques a Cuba."}
   ],
-  "entrevistas": [
-    {
-      "video_id": "qBNO4ZDdV2A"
-    },
-    {
-      "video_id": "o2kI3UJwRkE"
-    }
-  ]
+  "entrevistas": []
 }
