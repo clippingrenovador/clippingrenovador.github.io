@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T05:03-03:00",
- "total": 109,
+ "generado": "2026-12-30T13:18-03:00",
+ "total": 101,
  "tuits": [
   {
    "id": "2138012037649477684",
@@ -56,6 +56,11 @@
      "medio": "El Intransigente",
      "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
      "nota_id": "0e755c7306db"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
+     "nota_id": "0e755c7306db"
     }
    ]
   },
@@ -65,6 +70,11 @@
    "visto": "2026-12-29T21:50-03:00",
    "url": "https://twitter.com/izquierdadiario/status/2137671362915492321",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
+     "nota_id": "0e755c7306db"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Organizaciones sociales marcharon en la embajada de Estados Unidos contra los ataques a Cuba",
@@ -1512,110 +1522,6 @@
      "medio": "LT10",
      "titulo": "Poletti confirmó su candidatura a intendente de la ciudad de Santa Fe",
      "nota_id": "ab164a7bad39"
-    }
-   ]
-  },
-  {
-   "id": "2134635504134185042",
-   "usuario": "Zuban_Cordoba",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635504134185042",
-   "citado_en": [
-    {
-     "medio": "La Tecla",
-     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
-     "nota_id": "80cb327589cd"
-    }
-   ]
-  },
-  {
-   "id": "2134635509297373493",
-   "usuario": "Zuban_Cordoba",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635509297373493",
-   "citado_en": [
-    {
-     "medio": "La Tecla",
-     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
-     "nota_id": "80cb327589cd"
-    }
-   ]
-  },
-  {
-   "id": "2134635521431277779",
-   "usuario": "Zuban_Cordoba",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/Zuban_Cordoba/status/2134635521431277779",
-   "citado_en": [
-    {
-     "medio": "La Tecla",
-     "titulo": "Kicillof cierra 2026 con 50% de aprobación y el peronismo lidera en la Provincia",
-     "nota_id": "80cb327589cd"
-    }
-   ]
-  },
-  {
-   "id": "2128931457980940784",
-   "usuario": "MyFconsultora",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/MyFconsultora/status/2128931457980940784",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
-     "nota_id": "18a957e6cf71"
-    }
-   ]
-  },
-  {
-   "id": "2133197563545493983",
-   "usuario": "tomastagle_",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/tomastagle_/status/2133197563545493983",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
-     "nota_id": "18a957e6cf71"
-    }
-   ]
-  },
-  {
-   "id": "2133192171545104767",
-   "usuario": "cbuteler",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/cbuteler/status/2133192171545104767",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
-     "nota_id": "18a957e6cf71"
-    }
-   ]
-  },
-  {
-   "id": "2132817596831375712",
-   "usuario": "actis_esteban",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/actis_esteban/status/2132817596831375712",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
-     "nota_id": "18a957e6cf71"
-    }
-   ]
-  },
-  {
-   "id": "2133488992658022877",
-   "usuario": "clashreport",
-   "visto": "2026-12-20T11:41-03:00",
-   "url": "https://twitter.com/clashreport/status/2133488992658022877",
-   "citado_en": [
-    {
-     "medio": "Letra P",
-     "titulo": "¿Peronismo al poder? Las seis claves de la pesada herencia que le dejaría Javier Milei",
-     "nota_id": "18a957e6cf71"
     }
    ]
   }
