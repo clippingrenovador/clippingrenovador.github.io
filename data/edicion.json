@@ -1,7 +1,7 @@
 {
- "id": "2026-12-30-22",
- "generado": "2026-12-30T21:34-03:00",
- "hora": "22",
+ "id": "2026-12-31-06",
+ "generado": "2026-12-31T05:33-03:00",
+ "hora": "06",
  "claves": [
   {
    "texto": "Según Visión Política, Sergio Massa le pidió al gobernador de Córdoba, Martín Llaryora, unir al peronismo para competir con Javier Milei en 2027. InfoPlatense describió el inicio de un verano de campaña sin candidatos ni reglas electorales definidas.",
@@ -26,7 +26,7 @@
    ]
   },
   {
-   "texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos, en vísperas de la sesión extraordinaria convocada por el intendente Pablo Garate para el 31 de diciembre.",
+   "texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos. El intendente Pablo Garate convocó a una sesión extraordinaria del Concejo Deliberante para este 31 de diciembre.",
    "fuentes": [
     {
      "medio": "Letra P",
@@ -107,8 +107,8 @@
     }
    ],
    "cantidad_notas": 7,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
+   "vigente_desde": "2026-12-31T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-27T14:08-03:00"
   },
   {
@@ -148,8 +148,8 @@
     }
    ],
    "cantidad_notas": 4,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
+   "vigente_desde": "2026-12-31T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-30T05:39-03:00"
   },
   {
@@ -183,10 +183,21 @@
      "dominio": "grupolaprovincia.com"
     }
    ],
-   "otras": [],
-   "cantidad_notas": 3,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
+   "otras": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/30/12/2026/juan-andreotti-recorrio-el-inicio-de-las-obras-de-renovacion-de-cinco-escuelas-de-san-fernando/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "REALPOLITIK",
+     "url": "https://realpolitik.com.ar/nota/75962/san-fernando-renovara-cinco-escuelas-durante-el-verano-con-fondos-municipales/",
+     "dominio": "realpolitik.com.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2026-12-31T05:33-03:00",
+   "desde_hora": "06",
    "sumado": "2026-12-30T21:34-03:00"
   },
   {
@@ -620,8 +631,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 49,
-  "medios": 41,
+  "notas_analizadas": 46,
+  "medios": 38,
   "temas": 12
  }
 }

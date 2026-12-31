@@ -1,53 +1,92 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "Según Visión Política, Sergio Massa le pidió al gobernador de Córdoba, Martín Llaryora, unir al peronismo para competir con Javier Milei en 2027. InfoPlatense describió el inicio de un verano de campaña sin candidatos ni reglas electorales definidas.", "fuentes": ["76dd2de7761f", "6c3d599e1d1e"]},
-    {"texto": "Realpolitik publicó una opinión según la cual una candidatura de Sergio Massa resultaría más aceptable para el empresariado que una de Axel Kicillof.", "fuentes": ["097d5986ba39"]},
-    {"texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos, en vísperas de la sesión extraordinaria convocada por el intendente Pablo Garate para el 31 de diciembre.", "fuentes": ["c8c99f87ca92", "663fdfc0aab3"]},
-    {"texto": "El intendente de San Fernando, Juan Andreotti, recorrió el inicio de las obras de renovación de cinco escuelas que se realizarán durante las vacaciones de verano.", "fuentes": ["fe9a87654501", "731c52716a0b"]}
+    {
+      "texto": "Según Visión Política, Sergio Massa le pidió al gobernador de Córdoba, Martín Llaryora, unir al peronismo para competir con Javier Milei en 2027. InfoPlatense describió el inicio de un verano de campaña sin candidatos ni reglas electorales definidas.",
+      "fuentes": [
+        "76dd2de7761f",
+        "6c3d599e1d1e"
+      ]
+    },
+    {
+      "texto": "Realpolitik publicó una opinión según la cual una candidatura de Sergio Massa resultaría más aceptable para el empresariado que una de Axel Kicillof.",
+      "fuentes": [
+        "097d5986ba39"
+      ]
+    },
+    {
+      "texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos. El intendente Pablo Garate convocó a una sesión extraordinaria del Concejo Deliberante para este 31 de diciembre.",
+      "fuentes": [
+        "c8c99f87ca92",
+        "663fdfc0aab3"
+      ]
+    },
+    {
+      "texto": "El intendente de San Fernando, Juan Andreotti, recorrió el inicio de las obras de renovación de cinco escuelas que se realizarán durante las vacaciones de verano.",
+      "fuentes": [
+        "fe9a87654501",
+        "731c52716a0b"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "massa-estrategia-2027", "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
-     "resumen": "Según Visión Política, Sergio Massa le pidió al gobernador cordobés Martín Llaryora unir al peronismo para enfrentar a Javier Milei en 2027. InfoPlatense describió que Kicillof, Massa y Máximo Kirchner inician un verano de campaña sin candidatos ni reglas electorales definidas, y La Noticia Web señaló que el nombre de Massa mantiene en suspenso a los 16 precandidatos a gobernador bonaerense. Realpolitik publicó una opinión según la cual una candidatura de Massa sería más aceptable para el Círculo Rojo que una de Kicillof.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["76dd2de7761f", "6c3d599e1d1e", "bcd032593aca"], "otras": ["097d5986ba39", "d8bae4bd8422", "bd57b76d469c", "e447890ce125"]},
-    {"id": "garate-tres-arroyos-presupuesto", "titulo": "Tres Arroyos: el rechazo al Presupuesto 2027 y la sesión extraordinaria convocada por Garate",
-     "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027. Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre y, según La Brújula 24, sostuvo que no tener presupuesto genera incertidumbre.",
-     "tono": "negativo", "dirigentes": ["Pablo Garate"],
-     "principales": ["c8c99f87ca92", "663fdfc0aab3"], "otras": ["06edf4761ee0", "e40af23fe72b"]},
-    {"id": "san-fernando-escuelas", "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
-     "resumen": "El intendente Juan Andreotti visitó el inicio de las obras de renovación de escuelas en San Fernando. Según InfoBAN y Grupo La Provincia, se intervendrán cinco establecimientos durante las vacaciones de verano.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["fe9a87654501", "731c52716a0b", "215bde08c767"], "otras": []},
-    {"id": "san-fernando-patrullas", "titulo": "San Fernando: nueva base de Patrullas Municipales y Central de Protección Ciudadana",
-     "resumen": "El intendente Juan Andreotti anunció la construcción de una nueva base para las Patrullas Municipales y una Central de Protección Ciudadana. Realpolitik destacó la nueva central como una pieza clave del sistema de seguridad municipal, y Diario Lo Nuestro informó que contará con tecnología de última generación.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["3334a3680076", "9e4e4d3fca00", "2dea6d866d0a"], "otras": ["b030da14c7b3", "9283b2e86162", "0965f1581a58", "5f60e0ea6f92"]},
-    {"id": "michel-ciudadania-inversion", "titulo": "Guillermo Michel advirtió por la ciudadanía por inversión y cuestionó el modelo económico",
-     "resumen": "Según El Intransigente, el diputado Guillermo Michel advirtió que la ciudadanía por inversión puede generar desigualdades y juicios. El mismo medio había reflejado su crítica al modelo económico, con la frase \"llega el día 15 y es fin de mes\".",
-     "tono": "neutro", "dirigentes": ["Guillermo Michel"],
-     "principales": ["f5506f5a62ec", "723a733ca90b"], "otras": []},
-    {"id": "galmarini-lla-chubut", "titulo": "Sebastián Galmarini ironizó sobre el avance de La Libertad Avanza en las provincias",
-     "resumen": "Según El Intransigente, Sebastián Galmarini ironizó sobre el avance de La Libertad Avanza en Chubut y otros distritos.",
-     "tono": "neutro", "dirigentes": ["Sebastián Galmarini"],
-     "principales": ["076f7a58927e"], "otras": []},
-    {"id": "katia-blanc-escuela-oficio", "titulo": "Katia Blanc hizo un balance de su gestión y destacó la Escuela de Oficio",
-     "resumen": "En un balance publicado por Chaco Día por Día, Katia Blanc afirmó que hay proyectos guardados en las comisiones y que le queda mucho pendiente. Según Radio Natagalá, también resaltó el rol de los talleres de la Escuela de Oficio para la \"independencia económica\".",
-     "tono": "neutro", "dirigentes": ["Katia Blanc"],
-     "principales": ["bb714a028bd3", "21897c85fd7b"], "otras": []},
-    {"id": "sucesion-kicillof-paso-reeleccion", "titulo": "Provincia de Buenos Aires: presión por los plazos electorales y la reelección de intendentes sin definir",
-     "resumen": "Según Grupo La Provincia, la UCR se sumó al reclamo de la Junta Electoral para que el gobernador Axel Kicillof acelere los plazos de 2027. MercedesYA informó que la discusión por la reelección de los intendentes se empantana y puede desordenar al peronismo, y Diario Textual citó a Kicillof afirmando que será candidato a presidente y lo anunciará en marzo.",
-     "tono": "neutro", "dirigentes": [],
-     "principales": ["f1e9e0c25ccf", "09b72cb9af57", "58eae3277d4c"], "otras": ["940813ab3508", "2f360ecb6bdb", "b703921e5f78"]},
-    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía cerró el año con actividades de gestión",
-     "resumen": "El intendente Darío Golía compartió el brindis de fin de año con los trabajadores municipales y se reunió con estudiantes de Chacabuco en La Plata. La Municipalidad informó que obtuvo en 2026 su mejor puntaje en transparencia.",
-     "tono": "positivo", "dirigentes": ["Darío Golía"],
-     "principales": ["00ae16fcc2fd", "abbe0dff4bf2", "deb33bb6e0ff"], "otras": ["b2682968f84f"]}
+    {
+      "id": "massa-estrategia-2027",
+      "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
+      "resumen": "Según Visión Política, Sergio Massa le pidió al gobernador cordobés Martín Llaryora unir al peronismo para enfrentar a Javier Milei en 2027. InfoPlatense describió que Kicillof, Massa y Máximo Kirchner inician un verano de campaña sin candidatos ni reglas electorales definidas, y La Noticia Web señaló que el nombre de Massa mantiene en suspenso a los 16 precandidatos a gobernador bonaerense. Realpolitik publicó una opinión según la cual una candidatura de Massa sería más aceptable para el Círculo Rojo que una de Kicillof.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "76dd2de7761f",
+        "6c3d599e1d1e",
+        "bcd032593aca"
+      ],
+      "otras": [
+        "097d5986ba39",
+        "d8bae4bd8422",
+        "bd57b76d469c",
+        "e447890ce125"
+      ]
+    },
+    {
+      "id": "garate-tres-arroyos-presupuesto",
+      "titulo": "Tres Arroyos: el rechazo al Presupuesto 2027 y la sesión extraordinaria convocada por Garate",
+      "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027. Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre y, según La Brújula 24, sostuvo que no tener presupuesto genera incertidumbre.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Pablo Garate"
+      ],
+      "principales": [
+        "c8c99f87ca92",
+        "663fdfc0aab3"
+      ],
+      "otras": [
+        "06edf4761ee0",
+        "e40af23fe72b"
+      ]
+    },
+    {
+      "id": "san-fernando-escuelas",
+      "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
+      "resumen": "El intendente Juan Andreotti visitó el inicio de las obras de renovación de escuelas en San Fernando. Según InfoBAN y Grupo La Provincia, se intervendrán cinco establecimientos durante las vacaciones de verano.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "fe9a87654501",
+        "731c52716a0b",
+        "215bde08c767"
+      ],
+      "otras": [
+        "29f03fdff0f8",
+        "ce7a4c555fc3"
+      ]
+    }
   ],
-  "redes": [
-    {"tuit_id": "2138114238522519626", "nota": "Citado por El Intransigente sobre el avance de LLA en Chubut y otros distritos."},
-    {"tuit_id": "2138228019944739317", "nota": "Citado por El Intransigente sobre la ciudadanía por inversión."}
-  ],
-  "entrevistas": [{"video_id": "nzziJPotibE"}]
+  "redes": [],
+  "entrevistas": []
 }
