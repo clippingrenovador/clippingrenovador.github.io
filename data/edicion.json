@@ -1,58 +1,120 @@
 {
- "id": "2026-12-31-06",
- "generado": "2026-12-31T05:33-03:00",
- "hora": "06",
+ "id": "2026-12-31-14",
+ "generado": "2026-12-31T13:34-03:00",
+ "hora": "14",
  "claves": [
   {
-   "texto": "Según Visión Política, Sergio Massa le pidió al gobernador de Córdoba, Martín Llaryora, unir al peronismo para competir con Javier Milei en 2027. InfoPlatense describió el inicio de un verano de campaña sin candidatos ni reglas electorales definidas.",
+   "texto": "Clarín difundió una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, con diferencias de 5 y 8 puntos.",
    "fuentes": [
     {
-     "medio": "Visión Política",
-     "url": "https://visionpolitica.com.ar/nacionales/massa-le-pide-a-llaryora-unir-al-peronismo-para-voltear-a-milei-en-2027_a6b33fa4d81a7620217a0a538"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html"
     }
    ]
   },
   {
-   "texto": "Realpolitik publicó una opinión según la cual una candidatura de Sergio Massa resultaría más aceptable para el empresariado que una de Axel Kicillof.",
+   "texto": "Otros relevamientos de fin de año, publicados por La Política Online y Revista Noticias, coinciden en que Milei perdería la segunda vuelta frente al peronismo.",
    "fuentes": [
     {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75842/resultaria-mas-potable-para-el-circulo-rojo-una-candidatura-de-massa-que-una-de-kicillof/"
+     "medio": "La Política Online",
+     "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/"
+    },
+    {
+     "medio": "Revista Noticias",
+     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml"
     }
    ]
   },
   {
-   "texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos. El intendente Pablo Garate convocó a una sesión extraordinaria del Concejo Deliberante para este 31 de diciembre.",
+   "texto": "En Olavarría, el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.",
    "fuentes": [
     {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/impuestazo-frustrado-y-derrota-politica-pablo-garate-cierra-el-ano-contra-las-cuerdas-tres-arroyos-n5429361"
-    },
-    {
-     "medio": "La Brújula 24",
-     "url": "https://www.labrujula24.com/notas/2026/12/30/en-tres-arroyos-garate-convoco-a-una-sesion-extraordinaria-para-el-31-no-tener-presupuesto-genera-incertidumbre-n537714/"
-    }
-   ]
-  },
-  {
-   "texto": "El intendente de San Fernando, Juan Andreotti, recorrió el inicio de las obras de renovación de cinco escuelas que se realizarán durante las vacaciones de verano.",
-   "fuentes": [
-    {
-     "medio": "Zona Norte Hoy",
-     "url": "https://www.zonanortehoy.com/san-fernando/juan-andreotti-visito-el-inicio-de-la-renovacion-de-escuelas-de-san-fernando/"
-    },
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/30/12/2026/san-fernando-renovara-cinco-escuelas-durante-las-vacaciones-de-verano/"
+     "medio": "Vive Click",
+     "url": "https://vive.click/el-foro-olavarria-inauguro-su-nueva-sede-con-un-llamado-a-la-unidad-del-peronismo-de-cara-a-2027-central-de-noticias/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "encuestas-peronismo-balotaje",
+   "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
+   "resumen": "Clarín publicó una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos. La Política Online e InfoPlatense habían difundido un sondeo en el mismo sentido, aunque con Milei ganando en primera vuelta si el peronismo va dividido, y Revista Noticias publicó otro según el cual el peronismo unido lo derrotaría en segunda vuelta.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos",
+     "url": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html",
+     "fecha": "2026-12-31T06:01-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "La Política Online",
+     "titulo": "Encuesta: Milei pierde el ballotage contra Kicillof o Massa",
+     "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
+     "fecha": "2026-12-29T18:18-03:00",
+     "dominio": "lapoliticaonline.com"
+    },
+    {
+     "medio": "Revista Noticias",
+     "titulo": "Encuesta: el peronismo unido derrotaría a Milei en un ballotage",
+     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml",
+     "fecha": "2026-12-30T10:13-03:00",
+     "dominio": "noticias.perfil.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Tucuman24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTB5T0xNb3VrQk0yZUZqMUhWWXRzOGZVcVBGSUZGeG80cDRlQi0zdzVFNHJVRHBsSHFfZ0tXUC01Q0FranlYWXRuMG03SUd6WFBtV1NDWXZRN0JsdjE4Y1dkSnFReVhMeFJuOXlEY0pMaWRmdXMzM1FsNDBNUnRQLWMteFJVZk1OSFhwd21EUERfdw?oc=5",
+     "dominio": "tucuman24.com"
+    },
+    {
+     "medio": "iProfesional",
+     "url": "https://www.iprofesional.com/politica/473699-nueva-encuesta-mas-del-60-ya-decidio-su-voto-para-2027-y-milei-ve-una-ventaja-clave",
+     "dominio": "iprofesional.com"
+    },
+    {
+     "medio": "Urgente24",
+     "url": "https://urgente24.com/actualidad/javier-milei-termina-el-2026-perdiendo-votantes-bullrich-y-las-mujeres-y-jubilados-n639455",
+     "dominio": "urgente24.com"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2026-12-31T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "id": "olavarria-nueva-sede",
+   "titulo": "Olavarría: nueva sede con un llamado a la unidad del peronismo",
+   "resumen": "Vive Click informó que el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.",
+   "tono": "positivo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Vive Click",
+     "titulo": "El Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027 - Central de Noticias",
+     "url": "https://vive.click/el-foro-olavarria-inauguro-su-nueva-sede-con-un-llamado-a-la-unidad-del-peronismo-de-cara-a-2027-central-de-noticias/",
+     "fecha": "2026-12-30T05:02-03:00",
+     "dominio": "vive.click"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-31T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-31T13:34-03:00"
+  },
   {
    "id": "massa-estrategia-2027",
    "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
@@ -436,54 +498,6 @@
    "sumado": "2026-12-30T21:34-03:00"
   },
   {
-   "id": "encuestas-peronismo-balotaje",
-   "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
-   "resumen": "Revista Noticias publicó una encuesta según la cual el peronismo unido derrotaría a Javier Milei en un balotaje. La Política Online e InfoPlatense difundieron un sondeo en el que Milei perdería la segunda vuelta contra Axel Kicillof o contra Sergio Massa, aunque ganaría en primera vuelta si el peronismo va dividido. iProfesional y Urgente24 publicaron otros relevamientos de fin de año.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Revista Noticias",
-     "titulo": "Encuesta: el peronismo unido derrotaría a Milei en un ballotage",
-     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml",
-     "fecha": "2026-12-30T10:13-03:00",
-     "dominio": "noticias.perfil.com"
-    },
-    {
-     "medio": "La Política Online",
-     "titulo": "Encuesta: Milei pierde el ballotage contra Kicillof o Massa",
-     "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
-     "fecha": "2026-12-29T18:18-03:00",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "Milei perdería un balotaje contra Kicillof o contra Massa, pero ganaría en primera vuelta si el peronismo va dividido",
-     "url": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
-     "fecha": "2026-12-29T18:53-03:00",
-     "dominio": "infoplatense.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "iProfesional",
-     "url": "https://www.iprofesional.com/politica/473699-nueva-encuesta-mas-del-60-ya-decidio-su-voto-para-2027-y-milei-ve-una-ventaja-clave",
-     "dominio": "iprofesional.com"
-    },
-    {
-     "medio": "Urgente24",
-     "url": "https://urgente24.com/actualidad/javier-milei-termina-el-2026-perdiendo-votantes-bullrich-y-las-mujeres-y-jubilados-n639455",
-     "dominio": "urgente24.com"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-28T21:40-03:00"
-  },
-  {
    "id": "lanacion-dolar-blue-exconcejal",
    "titulo": "La Nación vinculó a un exconcejal alineado con Massa con una investigación sobre el dólar blue",
    "resumen": "La Nación publicó una nota sobre el denominado \"GS7\" del Banco Central y el rol de Migueles en el mercado del dólar blue, en la que menciona a un exconcejal que el diario describe como alineado con Sergio Massa.",
@@ -502,36 +516,6 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-30T14:09-03:00"
-  },
-  {
-   "id": "santa-fe-peronismo-unidad",
-   "titulo": "Santa Fe: el peronismo suma señales de unidad rumbo a 2027",
-   "resumen": "Diario Neuquino informó que el PJ santafesino suma señales de unidad y diluye sus conflictos internos en un distrito electoral clave. Data Diario describió cómo el peronismo mueve sus fichas para competir contra el gobernador Maximiliano Pullaro, en un escenario en el que aparece el diputado nacional Diego Giuliano.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Diego Giuliano"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Neuquino",
-     "titulo": "El PJ suma señales de unidad en Santa Fe y diluye los conflictos internos en un distrito electoral clave",
-     "url": "https://diarioneuquino.com.ar/el-pj-suma-senales-de-unidad-en-santa-fe-y-diluye-los-conflictos-internos-en-un-distrito-electoral-clave/",
-     "fecha": "2026-12-30T09:02-03:00",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Data Diario",
-     "titulo": "Santa Fe 2027: el peronismo mueve sus fichas contra Pullaro",
-     "url": "https://www.datadiario.com/santa-fe/politica-sf/elecciones-santa-fe-2027-el-peronismo-negocia-una-lista-unificada-para-enfrentar-a-pullaro-20261230110300",
-     "fecha": "2026-12-30T11:09-03:00",
-     "dominio": "datadiario.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
    "vigente_desde": "2026-12-30T14:09-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-30T14:09-03:00"
@@ -555,14 +539,6 @@
    "sumado": "2026-12-30T21:34-03:00"
   },
   {
-   "url": "https://twitter.com/MichelGuilleOK/status/2138010933653917981",
-   "autor": "@MichelGuilleOK",
-   "nota": "Citado por El Intransigente en su nota sobre las críticas de Michel al modelo económico.",
-   "vigente_desde": "2026-12-30T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T05:39-03:00"
-  },
-  {
    "url": "https://twitter.com/Letra_P/status/2137964365060157771",
    "autor": "@Letra_P",
    "nota": "Citado por Letra P en su nota sobre la Junta Electoral y los plazos electorales bonaerenses.",
@@ -579,14 +555,6 @@
    "sumado": "2026-12-30T14:09-03:00"
   },
   {
-   "url": "https://twitter.com/DiegoGiuliano/status/2137896431805517923",
-   "autor": "@DiegoGiuliano",
-   "nota": "Citado por El Intransigente en su nota sobre Giuliano y los servidores públicos.",
-   "vigente_desde": "2026-12-30T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T05:39-03:00"
-  },
-  {
    "url": "https://twitter.com/la_campora/status/2137889450319368550",
    "autor": "@la_campora",
    "nota": "Citado por El Intransigente sobre la marcha a la embajada de Estados Unidos por los ataques a Cuba.",
@@ -597,6 +565,39 @@
  ],
  "entrevistas": [
   {
+   "youtube": "S-KnLw2fGX0",
+   "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
+   "canal": "Radio10",
+   "fecha_txt": "hace 1 h",
+   "duracion": "8:41",
+   "url": "https://www.youtube.com/watch?v=S-KnLw2fGX0",
+   "vigente_desde": "2026-12-31T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-31T13:34-03:00"
+  },
+  {
+   "youtube": "czTqpTkfvbk",
+   "titulo": "Sebastián Galmarini: La política entre la lógica y el corazón | CRUCES",
+   "canal": "NT | No Temas ",
+   "fecha_txt": "hace 2 h",
+   "duracion": "45:22",
+   "url": "https://www.youtube.com/watch?v=czTqpTkfvbk",
+   "vigente_desde": "2026-12-31T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-31T13:34-03:00"
+  },
+  {
+   "youtube": "ZLMDLJjaHKU",
+   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
+   "canal": "Radio LT10",
+   "fecha_txt": "hace 3 h",
+   "duracion": "16:33",
+   "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
+   "vigente_desde": "2026-12-31T13:34-03:00",
+   "desde_hora": "14",
+   "sumado": "2026-12-31T13:34-03:00"
+  },
+  {
    "youtube": "nzziJPotibE",
    "titulo": "FRENTE RENOVADOR",
    "canal": "Noticias EPS",
@@ -606,33 +607,11 @@
    "vigente_desde": "2026-12-30T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "youtube": "qBNO4ZDdV2A",
-   "titulo": "«Massa nos pide armar en los territorios, en Moreno la figura a la Intendencia es Damián Contreras»",
-   "canal": "Desalambrar Noticias de Moreno",
-   "fecha_txt": "hace 1 h",
-   "duracion": "11:13",
-   "url": "https://www.youtube.com/watch?v=qBNO4ZDdV2A",
-   "vigente_desde": "2026-12-30T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T05:39-03:00"
-  },
-  {
-   "youtube": "o2kI3UJwRkE",
-   "titulo": "JULIO SCIASCIO BLOQUE FRENTE RENOVADOR",
-   "canal": "Noticias EPS",
-   "fecha_txt": "hace 2 h",
-   "duracion": "15:25",
-   "url": "https://www.youtube.com/watch?v=o2kI3UJwRkE",
-   "vigente_desde": "2026-12-30T05:39-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T05:39-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 46,
-  "medios": 38,
+  "notas_analizadas": 29,
+  "medios": 25,
   "temas": 12
  }
 }

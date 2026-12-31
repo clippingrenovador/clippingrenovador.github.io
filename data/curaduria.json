@@ -1,92 +1,21 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
-    {
-      "texto": "Según Visión Política, Sergio Massa le pidió al gobernador de Córdoba, Martín Llaryora, unir al peronismo para competir con Javier Milei en 2027. InfoPlatense describió el inicio de un verano de campaña sin candidatos ni reglas electorales definidas.",
-      "fuentes": [
-        "76dd2de7761f",
-        "6c3d599e1d1e"
-      ]
-    },
-    {
-      "texto": "Realpolitik publicó una opinión según la cual una candidatura de Sergio Massa resultaría más aceptable para el empresariado que una de Axel Kicillof.",
-      "fuentes": [
-        "097d5986ba39"
-      ]
-    },
-    {
-      "texto": "Letra P calificó como una derrota política el rechazo del Presupuesto 2027 en Tres Arroyos. El intendente Pablo Garate convocó a una sesión extraordinaria del Concejo Deliberante para este 31 de diciembre.",
-      "fuentes": [
-        "c8c99f87ca92",
-        "663fdfc0aab3"
-      ]
-    },
-    {
-      "texto": "El intendente de San Fernando, Juan Andreotti, recorrió el inicio de las obras de renovación de cinco escuelas que se realizarán durante las vacaciones de verano.",
-      "fuentes": [
-        "fe9a87654501",
-        "731c52716a0b"
-      ]
-    }
+    {"texto": "Clarín difundió una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, con diferencias de 5 y 8 puntos.", "fuentes": ["90ffcd62e76a"]},
+    {"texto": "Otros relevamientos de fin de año, publicados por La Política Online y Revista Noticias, coinciden en que Milei perdería la segunda vuelta frente al peronismo.", "fuentes": ["8e16346c16f2", "145ed5e9d74b"]},
+    {"texto": "En Olavarría, el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.", "fuentes": ["d12ee1ea7f1c"]}
   ],
   "retirar": [],
   "temas": [
-    {
-      "id": "massa-estrategia-2027",
-      "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
-      "resumen": "Según Visión Política, Sergio Massa le pidió al gobernador cordobés Martín Llaryora unir al peronismo para enfrentar a Javier Milei en 2027. InfoPlatense describió que Kicillof, Massa y Máximo Kirchner inician un verano de campaña sin candidatos ni reglas electorales definidas, y La Noticia Web señaló que el nombre de Massa mantiene en suspenso a los 16 precandidatos a gobernador bonaerense. Realpolitik publicó una opinión según la cual una candidatura de Massa sería más aceptable para el Círculo Rojo que una de Kicillof.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sergio Massa"
-      ],
-      "principales": [
-        "76dd2de7761f",
-        "6c3d599e1d1e",
-        "bcd032593aca"
-      ],
-      "otras": [
-        "097d5986ba39",
-        "d8bae4bd8422",
-        "bd57b76d469c",
-        "e447890ce125"
-      ]
-    },
-    {
-      "id": "garate-tres-arroyos-presupuesto",
-      "titulo": "Tres Arroyos: el rechazo al Presupuesto 2027 y la sesión extraordinaria convocada por Garate",
-      "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027. Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre y, según La Brújula 24, sostuvo que no tener presupuesto genera incertidumbre.",
-      "tono": "negativo",
-      "dirigentes": [
-        "Pablo Garate"
-      ],
-      "principales": [
-        "c8c99f87ca92",
-        "663fdfc0aab3"
-      ],
-      "otras": [
-        "06edf4761ee0",
-        "e40af23fe72b"
-      ]
-    },
-    {
-      "id": "san-fernando-escuelas",
-      "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
-      "resumen": "El intendente Juan Andreotti visitó el inicio de las obras de renovación de escuelas en San Fernando. Según InfoBAN y Grupo La Provincia, se intervendrán cinco establecimientos durante las vacaciones de verano.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "fe9a87654501",
-        "731c52716a0b",
-        "215bde08c767"
-      ],
-      "otras": [
-        "29f03fdff0f8",
-        "ce7a4c555fc3"
-      ]
-    }
+    {"id": "encuestas-peronismo-balotaje", "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
+     "resumen": "Clarín publicó una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos. La Política Online e InfoPlatense habían difundido un sondeo en el mismo sentido, aunque con Milei ganando en primera vuelta si el peronismo va dividido, y Revista Noticias publicó otro según el cual el peronismo unido lo derrotaría en segunda vuelta.",
+     "tono": "positivo", "dirigentes": ["Sergio Massa"],
+     "principales": ["90ffcd62e76a", "8e16346c16f2", "145ed5e9d74b"], "otras": ["5528ccadc19e", "09ee0a19c79d", "fcc209bb9042", "f0e2e38e2482"]},
+    {"id": "olavarria-nueva-sede", "titulo": "Olavarría: nueva sede con un llamado a la unidad del peronismo",
+     "resumen": "Vive Click informó que el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.",
+     "tono": "positivo", "dirigentes": [],
+     "principales": ["d12ee1ea7f1c"], "otras": []}
   ],
   "redes": [],
-  "entrevistas": []
+  "entrevistas": [{"video_id": "S-KnLw2fGX0"}, {"video_id": "czTqpTkfvbk"}, {"video_id": "ZLMDLJjaHKU"}]
 }
