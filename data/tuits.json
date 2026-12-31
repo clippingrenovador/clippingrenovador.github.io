@@ -1,7 +1,33 @@
 {
- "generado": "2026-12-30T19:15-03:00",
- "total": 104,
+ "generado": "2026-12-30T23:52-03:00",
+ "total": 106,
  "tuits": [
+  {
+   "id": "2138274217225539783",
+   "usuario": "AdolBermejo",
+   "visto": "2026-12-30T23:52-03:00",
+   "url": "https://twitter.com/AdolBermejo/status/2138274217225539783",
+   "citado_en": [
+    {
+     "medio": "Diario El Sol Mendoza",
+     "titulo": "El reconocido dirigente del peronismo mendocino que se recibió a los 66 años",
+     "nota_id": "a428b6124a34"
+    }
+   ]
+  },
+  {
+   "id": "2138046911600787524",
+   "usuario": "FlaviaRoyon",
+   "visto": "2026-12-30T23:52-03:00",
+   "url": "https://twitter.com/FlaviaRoyon/status/2138046911600787524",
+   "citado_en": [
+    {
+     "medio": "Elintra.com.ar",
+     "titulo": "Flavia Royón reclama las obras eléctricas que anunció cuando era secretaria de Energía",
+     "nota_id": "f48733b6c921"
+    }
+   ]
+  },
   {
    "id": "2138114238522519626",
    "usuario": "SebasGalmarini",
@@ -21,6 +47,11 @@
    "visto": "2026-12-30T19:15-03:00",
    "url": "https://twitter.com/passalacquaok/status/2138330693264408581",
    "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Hugo Passalacqua reclamó medidas por los más de 300 camiones varados en Posadas",
+     "nota_id": "abf1baec1094"
+    },
     {
      "medio": "El Intransigente",
      "titulo": "Hugo Passalacqua reclamó medidas por los más de 300 camiones varados en Posadas",
