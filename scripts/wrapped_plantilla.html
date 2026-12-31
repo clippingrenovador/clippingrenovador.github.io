@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wrapped 2026 · Frente Renovador</title>
+<meta name="description" content="El año 2026 del Frente Renovador y Sergio Massa, en historias.">
+<meta property="og:title" content="WRAPPED 2026 · FRENTE RENOVADOR">
+<meta property="og:image" content="https://clippingrenovador.github.io/wrapped/01.jpg">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"AB";src:url(wrapped/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:"AN";src:url(wrapped/fuentes/Anton-Regular.ttf)}
+@font-face{font-family:"CR";font-style:italic;src:url(wrapped/fuentes/CrimsonText-Italic.ttf)}
+@font-face{font-family:"CR";font-style:italic;font-weight:600;src:url(wrapped/fuentes/CrimsonText-SemiBoldItalic.ttf)}
+@font-face{font-family:"IN";font-weight:500;src:url(wrapped/fuentes/Inter-Medium.otf)}
+@font-face{font-family:"IN";font-weight:700;src:url(wrapped/fuentes/Inter-Bold.otf)}
+:root{--crema:#F4F0E4;--azul:#1E88E5;--azul2:#0F5CB8;--negro:#0B1220;--tinta:#111827}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--negro);overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{font:500 14px/1.4 "IN",system-ui,sans-serif;color:var(--crema);display:grid;place-items:center}
+#escena{position:relative;width:360px;height:640px;transform-origin:center;flex:none}
+.placa{position:absolute;inset:0;overflow:hidden;opacity:0;visibility:hidden;padding:64px 28px 40px;display:flex;flex-direction:column;background:var(--negro)}
+.placa.activa{opacity:1;visibility:visible}
+.placa.semitono{background:var(--negro) center/cover}
+.placa.semitono::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,32,.25) 0%,rgba(11,18,32,.35) 35%,rgba(11,18,32,.82) 62%,rgba(11,18,32,.9) 100%);pointer-events:none}
+.placa>*{position:relative}.placa>.soles{position:absolute}
+.semitono .texto,.semitono .cita,.semitono .fuente{text-shadow:0 1px 8px rgba(11,18,32,.6)}
+.placa.f1{background-image:url(wrapped/fondos/f1.jpg)}.placa.f2{background-image:url(wrapped/fondos/f2.jpg)}.placa.f3{background-image:url(wrapped/fondos/f3.jpg)}
+.placa.crema{background:var(--crema);color:var(--tinta)}
+.placa.azul{background:var(--azul2)}
+.kicker{font:700 11px/1 "IN";letter-spacing:.14em;text-transform:uppercase;opacity:.92;display:flex;align-items:center;gap:8px}
+.kicker::before{content:"";width:22px;height:2px;background:currentColor}
+.titulo{font:400 30px/1.02 "AB";text-transform:uppercase;margin:14px 0 0;letter-spacing:-.01em}
+.cifra{font:400 132px/.9 "AN";margin:auto 0 6px;letter-spacing:-.01em}
+.cifra.media{font-size:104px}
+.texto{font:500 16.5px/1.42 "IN";margin:10px 0 0}
+.cita{font:600 italic 31px/1.12 "CR";margin:18px 0 0}
+.cita small{display:block;font:700 11.5px/1.3 "IN";font-style:normal;letter-spacing:.08em;text-transform:uppercase;margin-top:10px;opacity:.85}
+.fuente{margin-top:auto;padding-top:12px;font:500 10px/1.35 "IN";opacity:.78}
+.crema .fuente{opacity:.66}
+.firma{position:absolute;left:28px;right:28px;top:30px;display:flex;justify-content:space-between;align-items:center;font:400 10.5px/1 "AB";letter-spacing:.06em;text-transform:uppercase}
+.firma i{font-style:normal;opacity:.85}
+.filete{height:0;border-top:3px double currentColor;margin:12px 0}
+.sol{fill:var(--crema)}
+.crema .sol{fill:var(--azul2)}
+.lista{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
+.lista li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:baseline;border-bottom:1px solid rgba(17,24,39,.14);padding-bottom:6px}
+.lista b{font:400 15px/1.1 "AB";text-transform:uppercase;color:var(--azul2)}
+.lista span{font:500 12.5px/1.3 "IN"}
+.equipo{display:grid;gap:8px;margin-top:14px}
+.equipo div{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center}
+.equipo .ini{width:34px;height:34px;border-radius:50%;background:var(--azul2);color:var(--crema);display:grid;place-items:center;font:400 12px/1 "AB"}
+.equipo p{margin:0;font:500 12px/1.28 "IN"}
+.equipo strong{font:700 12.5px "IN"}
+.portada h1{font:400 86px/.86 "AN";margin:auto 0 0;letter-spacing:.005em}
+.portada h1 span{display:block;color:var(--azul);-webkit-text-stroke:2px var(--crema);color:transparent;font-size:150px}
+.portada .sub{font:400 17px/1.15 "AB";text-transform:uppercase;margin:16px 0 0}
+.portada .pie{margin-top:auto;font:500 12px "IN";opacity:.85}
+.grande-it{font:600 italic 48px/1 "CR";margin:auto 0 0}
+.no{font:400 210px/.8 "AN";margin:auto 0 0;color:var(--crema)}
+.chip{display:inline-block;border:1.5px solid currentColor;border-radius:30px;padding:5px 11px;font:700 11px/1 "IN";letter-spacing:.06em;text-transform:uppercase;margin:14px 6px 0 0}
+.soles{position:absolute;right:-60px;top:110px;width:250px;height:250px;opacity:.16}
+/* Movimiento: entrada escalonada de la placa activa */
+.placa.activa .anim{animation:sube .7s cubic-bezier(.2,.75,.2,1) both}
+.placa.activa .anim:nth-child(2){animation-delay:.08s}.placa.activa .anim:nth-child(3){animation-delay:.16s}.placa.activa .anim:nth-child(4){animation-delay:.24s}.placa.activa .anim:nth-child(5){animation-delay:.32s}.placa.activa .anim:nth-child(6){animation-delay:.4s}
+.placa.activa .cifra,.placa.activa .no,.placa.activa .portada h1{animation:golpe .8s cubic-bezier(.2,.9,.25,1.2) both}
+.placa.activa .soles{animation:gira 24s linear infinite}
+@keyframes sube{from{opacity:0;transform:translateY(16px)}}
+@keyframes golpe{from{opacity:0;transform:scale(.82)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.placa.activa *{animation:none!important}}
+/* Controles */
+#barras{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:4px;z-index:5}
+#barras i{flex:1;height:3px;border-radius:3px;background:rgba(244,240,228,.32);overflow:hidden}
+#barras i b{display:block;height:100%;width:0;background:var(--crema)}
+#barras i.lista-b b{width:100%}
+.en-crema #barras i{background:rgba(17,24,39,.2)}.en-crema #barras i b{background:var(--tinta)}
+#zonas{position:absolute;inset:0;display:flex;z-index:4}
+#zonas button{flex:1;border:0;background:none;cursor:pointer}
+#zonas button:first-child{flex:.45}
+#acciones{position:absolute;left:0;right:0;bottom:-58px;display:flex;gap:8px;justify-content:center;z-index:6}
+#acciones a,#acciones button{font:700 13px "IN";color:var(--crema);background:rgba(244,240,228,.12);border:1.5px solid rgba(244,240,228,.5);border-radius:30px;padding:9px 14px;text-decoration:none;cursor:pointer}
+#acciones a:focus-visible,#acciones button:focus-visible,#zonas button:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+body.captura #barras,body.captura #zonas,body.captura #acciones{display:none}
+body.captura{background:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>__SOL__</defs></svg>
+<main id="escena" aria-live="polite">
+  <div id="barras" aria-hidden="true"></div>
+__PLACAS__
+  <div id="zonas"><button aria-label="Anterior"></button><button aria-label="Siguiente"></button></div>
+  <div id="acciones"><a id="bajar" download>Descargar imagen</a><a id="wa" target="_blank" rel="noopener">Compartir</a></div>
+</main>
+<script>
+(function(){
+  var placas=[].slice.call(document.querySelectorAll(".placa")),N=placas.length,i=0,t0=0,dur=6500,pausa=false,raf;
+  var q=new URLSearchParams(location.search),cap=q.get("captura");
+  var esc=document.getElementById("escena"),barras=document.getElementById("barras");
+  function ajustar(){var extra=cap?0:70,s=Math.min(innerWidth/360,(innerHeight-extra)/640);esc.style.transform="scale("+s+")"+(cap?"":" translateY(-"+(extra/2/s)+"px)");}
+  addEventListener("resize",ajustar);ajustar();
+  barras.innerHTML=placas.map(function(){return"<i><b></b></i>";}).join("");
+  var bs=[].slice.call(barras.children);
+  function ir(n){i=Math.max(0,Math.min(N-1,n));placas.forEach(function(p,k){p.classList.toggle("activa",k===i);p.setAttribute("aria-hidden",k!==i);});
+    bs.forEach(function(b,k){b.classList.toggle("lista-b",k<i);b.firstChild.style.width=k<i?"100%":"0";});
+    document.body.classList.toggle("en-crema",placas[i].classList.contains("crema"));
+    var num=String(i+1).padStart(2,"0");
+    document.getElementById("bajar").href="wrapped/"+num+".jpg";document.getElementById("bajar").setAttribute("download","wrapped-fr-2026-"+num+".jpg");
+    t0=performance.now();}
+  function paso(ts){if(!pausa){var p=(ts-t0)/dur;if(p>=1){if(i<N-1)ir(i+1);else p=1;}bs[i].firstChild.style.width=Math.min(100,p*100)+"%";}raf=requestAnimationFrame(paso);}
+  var url=location.origin+location.pathname;
+  document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent("*WRAPPED 2026 · FRENTE RENOVADOR*\nEl año de Sergio Massa y el FR, en historias: "+url);
+  if(cap){document.body.classList.add("captura");document.querySelectorAll("*").forEach(function(e){e.style.animation="none";});ir(parseInt(cap,10)-1);return;}
+  var z=document.querySelectorAll("#zonas button");
+  z[0].addEventListener("click",function(){ir(i-1);});z[1].addEventListener("click",function(){ir(i+1);});
+  esc.addEventListener("pointerdown",function(){pausa=true;});addEventListener("pointerup",function(){if(pausa){pausa=false;t0=performance.now()-(parseFloat(bs[i].firstChild.style.width)||0)/100*dur;}});
+  addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key===" ")ir(i+1);if(e.key==="ArrowLeft")ir(i-1);});
+  ir(0);raf=requestAnimationFrame(paso);
+})();
+</script>
+</body>
+</html>
