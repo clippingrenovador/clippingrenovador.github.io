@@ -252,6 +252,17 @@ body[data-modo=semanal] .solo-diario{display:none}
 .fuentes-clave a{color:var(--cobalto-2);text-decoration:none;font-weight:600}
 .fuentes-clave a:hover{text-decoration:underline}
 </style>
+
+<style>
+.meses-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px;padding:2px 0 4px;position:sticky;top:49px;z-index:4;background:var(--papel)}
+.meses-nav::-webkit-scrollbar{display:none}
+.meses-nav button{flex:none;border:1.5px solid var(--azul);background:transparent;color:var(--azul);border-radius:30px;padding:6px 12px;font:700 13px var(--sans);cursor:pointer}
+.meses-nav button:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+.mes-cabeza{grid-column:1/-1;margin:26px 0 12px;padding-top:14px;border-top:3px double var(--linea);scroll-margin-top:110px}
+.mes-cabeza h2{margin:0;font:900 26px/1 var(--sans);font-variation-settings:"wdth" 120;text-transform:uppercase;color:var(--tinta)}
+.mes-cabeza p{margin:6px 0 0;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--tinta-2)}
+.mes-cabeza:first-of-type{margin-top:4px}
+</style>
 </head>
 <body data-modo="semanal" data-anual="1">
 <header class="cabecera">
@@ -581,12 +592,34 @@ document.querySelector(".cabecera").addEventListener("click",function(e){if(e.ta
   var l1=$("linea1"); if(l1)l1.textContent="BALANCE 2026";
   $("marca")&&$("marca").setAttribute("aria-label","Balance 2026 del Clipping Renovador");
   $("t-claves")&&($("t-claves").textContent="Lo más importante del año");
+  var bt=$("b-temas"); if(bt&&bt.firstChild)bt.firstChild.textContent="Mes por mes ";
   ["b-redes","b-videos","b-encuestas","b-cable","b-archivo"].forEach(function(id){var b=$(id);if(b)b.hidden=true;});
   var av=document.querySelector("#p-agenda .aviso"); if(av)av.textContent="Actividades del Frente Renovador y sus dirigentes anunciadas para el comienzo de 2027.";
   var v=document.querySelector(".vivo"); if(v)v.style.visibility="hidden";
   var s=$("ir-semanal"); if(s){s.textContent="Diario";s.href="./";}
-  var obs=new MutationObserver(function(){var m=$("metricas");if(m&&/semana/.test(m.textContent)){var x=m.textContent.match(/(\d+) notas de (\d+) medios/);m.textContent="Lo más importante del año del Frente Renovador, contado en "+(x?x[1]+" notas de "+x[2]+" medios":"las notas más importantes")+".";}});
+  var obs=new MutationObserver(function(){var m=$("metricas");if(m&&/semana/.test(m.textContent)){var x=m.textContent.match(/(\d+) notas de (\d+) medios/);m.textContent="El año del Frente Renovador, mes por mes, contado en "+(x?x[1]+" notas de "+x[2]+" medios":"las notas más importantes")+".";}});
   obs.observe(document.body,{subtree:true,childList:true,characterData:true});
+  function meses(){
+    var T=document.getElementById("temas"); var ED=window.__ANUAL; if(!T||!ED||!ED.meses||!T.querySelector("article.tema"))return;
+    var porTitulo={}; (ED.temas||[]).forEach(function(t){porTitulo[t.titulo]=t.mes;});
+    var info={}; ED.meses.forEach(function(m){info[m.id]=m;});
+    var previo=null, vistos=[];
+    [].slice.call(T.querySelectorAll("article.tema")).forEach(function(a){
+      var h=a.querySelector("h3"), mes=h&&porTitulo[h.textContent];
+      if(mes&&mes!==previo){var c=document.createElement("div");c.className="mes-cabeza";c.id="mes-"+mes;
+        c.innerHTML="<h2>"+info[mes].nombre+"</h2><p>"+info[mes].bajada+"</p>";T.insertBefore(c,a);vistos.push(mes);}
+      if(mes)previo=mes;
+      a.classList.remove("destacado");
+    });
+    var nav=document.getElementById("meses-nav");
+    if(!nav){nav=document.createElement("nav");nav.id="meses-nav";nav.className="meses-nav";nav.setAttribute("aria-label","Ir a un mes");T.parentNode.insertBefore(nav,T);}
+    nav.innerHTML=vistos.map(function(m){return'<button type="button" data-mes="'+m+'">'+info[m].nombre+'</button>';}).join("");
+    [].slice.call(nav.querySelectorAll("button")).forEach(function(b){b.addEventListener("click",function(){var d=document.getElementById("mes-"+b.dataset.mes);if(d)d.scrollIntoView({behavior:"smooth",block:"start"});});});
+  }
+  var tObs=new MutationObserver(function(){var T=document.getElementById("temas");if(T&&T.querySelector("article.tema")&&!T.querySelector(".mes-cabeza")){tObs.disconnect();meses();tObs.observe(T,{childList:true});}});
+  var Tm=document.getElementById("temas"); if(Tm)tObs.observe(Tm,{childList:true});
+  fetch("data/anual/2026.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){window.__ANUAL=d;var T=document.getElementById("temas");if(T&&!T.querySelector(".mes-cabeza")){tObs.disconnect();meses();tObs.observe(T,{childList:true});}});
+
 })();
 </script>
 </body>

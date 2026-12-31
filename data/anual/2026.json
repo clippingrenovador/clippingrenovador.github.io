@@ -1,7 +1,7 @@
 {
  "id": "2026",
  "generado": "2026-12-31T18:00-03:00",
- "titulo_semana": "De febrero a diciembre de 2026",
+ "titulo_semana": "Mes por mes, de febrero a diciembre de 2026",
  "rango_dias": "2026",
  "rango_mes": "",
  "claves": [
@@ -54,27 +54,27 @@
    ]
   },
   {
-   "texto": "El Frente Renovador amplió su presencia en el país: convocó una cumbre regional en La Rioja, avanzó con su armado en Río Negro, designó a Alejandro Deanes al frente del partido en Tierra del Fuego y Massa visitó Misiones y recibió a intendentes de Chaco.",
+   "texto": "El FR multiplicó sus encuentros en el país: el encuentro federal de mujeres, la cumbre regional convocada en La Rioja, el plenario de la Quinta Sección en Maipú, el encuentro del NEA en Resistencia y la nueva conducción en Tierra del Fuego.",
    "fuentes": [
+    {
+     "medio": "Código Baires",
+     "url": "https://www.codigobaires.com.ar/2026-08-09/el-frente-renovador-activa-motores-250070/"
+    },
     {
      "medio": "elDiarioAR",
      "url": "https://www.eldiarioar.com/politica/frente-renovador-reune-dirigentes-seis-provincias-rioja-massa-avanza-acercamiento-quintela_1_13443951.html"
     },
     {
-     "medio": "La Tecla Patagonia",
-     "url": "https://www.lateclapatagonia.com.ar/99712-el-frente-renovador-suma-territorio-y-avanza-con-su-armado-en-el-alto-valle"
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/rumbo-a-las-elecciones-2027-el-frente-renovador-decide-dar-la-pelea-por-la-intendencia-en-14-municipios-de-la-quinta"
+    },
+    {
+     "medio": "La Noticia 1",
+     "url": "https://www.lanoticia1.com/noticia/el-massismo-reunio-a-dirigentes-de-la-sexta-en-carmen-de-patagones-y-puso-el-foco-en-la-unidad-de-cara-a-2027"
     },
     {
      "medio": "Noticias24 (NA)",
      "url": "https://www.noticias24.com.ar/2026/11/17/massa-suma-a-tierra-del-fuego-a-la-reorganizacion-federal-del-frente-renovador/"
-    },
-    {
-     "medio": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/03/sergio-massa-respaldo-en-misiones-el-proyecto-de-reeleccion-de-hugo-passalacqua-y-el-quiebre-con-carlos-rovira/"
-    },
-    {
-     "medio": "HDP Noticias",
-     "url": "https://hdpnoticias.com.ar/intendentes-del-pj-golpean-la-puerta-del-frente-renovador-de-sergio-massa/"
     }
    ]
   },
@@ -132,8 +132,9 @@
  ],
  "temas": [
   {
-   "id": "anual-febrero-imputabilidad",
-   "titulo": "Febrero: el Frente Renovador fijó posición propia sobre la edad de imputabilidad",
+   "id": "feb-imputabilidad",
+   "mes": "febrero",
+   "titulo": "El Frente Renovador fijó posición propia sobre la edad de imputabilidad",
    "resumen": "Según Infobae, Sergio Massa acordó con los diputados del Frente Renovador acompañar el proyecto del Gobierno para bajar la edad de imputabilidad, en línea con la posición histórica del espacio, que ya había propuesto bajarla a 14 años.",
    "tono": "neutro",
    "dirigentes": [
@@ -152,9 +153,10 @@
    "cantidad_notas": 1
   },
   {
-   "id": "anual-marzo-memoria",
-   "titulo": "Marzo: a 50 años del golpe, Massa marchó con la columna del Frente Renovador",
-   "resumen": "El 24 de marzo, a 50 años del golpe de Estado de 1976, Sergio Massa publicó «A 50 años del golpe: memoria para no olvidar, democracia para construir futuro» y participó de la movilización hacia Plaza de Mayo con la columna del Frente Renovador, según El Esquiú, La Noticia 1 y Compendio Federal. Ese mes, Semanario Nuestra Gente informó que Massa no descartaba una revancha frente a Javier Milei.",
+   "id": "mar-memoria",
+   "mes": "marzo",
+   "titulo": "A 50 años del golpe, Massa marchó con la columna del Frente Renovador",
+   "resumen": "El 24 de marzo, a 50 años del golpe de Estado de 1976, Sergio Massa publicó «A 50 años del golpe: memoria para no olvidar, democracia para construir futuro» y participó de la movilización hacia Plaza de Mayo con la columna del Frente Renovador, según El Esquiú, La Noticia 1 y Compendio Federal.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -182,7 +184,26 @@
      "dominio": "lanoticia1.com"
     }
    ],
-   "otras": [
+   "otras": [],
+   "cantidad_notas": 3
+  },
+  {
+   "id": "mar-legislatura",
+   "mes": "marzo",
+   "titulo": "Agenda propia en la Legislatura: pistolas Taser y presos sin celulares",
+   "resumen": "Según Letra P, con el aval de Massa, los diputados y senadores del Frente Renovador buscan que su agenda en la Legislatura bonaerense corra por fuera de la reforma electoral, con proyectos como el uso de pistolas Taser y la prohibición de celulares para los presos. Ese mes, Semanario Nuestra Gente informó que Massa no descartaba una revancha frente a Javier Milei en 2027.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Pistolas Taser y presos sin celulares, la agenda propia del massismo en la Legislatura bonaerense",
+     "url": "https://www.letrap.com.ar/politica/pistolas-taser-y-presos-celulares-la-agenda-propia-del-massismo-la-legislatura-bonaerense-n5422721",
+     "fecha": "",
+     "dominio": "letrap.com.ar"
+    },
     {
      "medio": "Semanario Nuestra Gente",
      "titulo": "Sergio Massa avisa que no descarta ir por la revancha frente a Javier Milei",
@@ -191,16 +212,45 @@
      "dominio": "semanarionuestragente.com"
     }
    ],
-   "cantidad_notas": 4
+   "otras": [],
+   "cantidad_notas": 2
   },
   {
-   "id": "anual-otono-territorio",
-   "titulo": "Otoño: la orden de caminar los distritos",
-   "resumen": "Según Letra P, Sergio Massa le pidió a toda la estructura del Frente Renovador que empiece a caminar los distritos bonaerenses: primero el trabajo territorial, después las reglas de juego y por último las candidaturas, eventualmente en una interna. En mayo, Cecilia Moreau reivindicó a Massa y sostuvo que «fue el spoiler más grande de la historia», en referencia a sus advertencias de la campaña de 2023, según Parlamentario.",
+   "id": "abr-san-vicente",
+   "mes": "abril",
+   "titulo": "Fútbol y asado con intendentes en San Vicente",
+   "resumen": "Sergio Massa compartió un partido de fútbol entre el Frente Renovador y un equipo del peronismo del conurbano, que terminó 4 a 1 para el PJ, y luego un asado en la Quinta de San Vicente, según Urgente24. Según Letra P, Massa sale del silencio que mantenía desde 2023 con la convicción de que el peronismo puede ganarle a Milei en 2027 y de que él debe ser un actor central en ese reordenamiento.",
    "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa",
-    "Cecilia Moreau"
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Urgente24",
+     "titulo": "Peronismo 4 - Frente Renovador 1 pero Sergio Massa estuvo con todos",
+     "url": "https://urgente24.com/actualidad/peronismo-4-frente-renovador-1-pero-sergio-massa-estuvo-todos-n622512",
+     "fecha": "",
+     "dominio": "urgente24.com"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "El doble juego de Sergio Massa",
+     "url": "https://www.letrap.com.ar/politica/el-doble-juego-sergio-massa-n5423197",
+     "fecha": "",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "abr-caminar",
+   "mes": "abril",
+   "titulo": "La orden de caminar los distritos",
+   "resumen": "Según Letra P, Massa le pidió a toda la estructura del Frente Renovador que empiece a caminar los distritos bonaerenses: primero el trabajo territorial, después las reglas de juego y por último las candidaturas, eventualmente en una interna. En San Juan, el presidente del FR provincial, Franco Aranda, se reunió con Massa para coordinar la estrategia rumbo a 2027, según eNoticias.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
    ],
    "principales": [
     {
@@ -211,20 +261,86 @@
      "dominio": "letrap.com.ar"
     },
     {
-     "medio": "Parlamentario",
-     "titulo": "Moreau reivindicó a Massa: “Fue el spoiler más grande de la historia”",
-     "url": "https://www.parlamentario.com/2026/05/27/moreau-reivindico-a-massa-fue-el-spoiler-mas-grande-de-la-historia/",
-     "fecha": "2026-05-27",
-     "dominio": "parlamentario.com"
+     "medio": "eNoticias",
+     "titulo": "Aranda y Massa afinan la estrategia política del Frente Renovador de cara a 2027",
+     "url": "https://www.enoticias.com.ar/articulo/aranda-y-massa-afinan-la-estrategia-politica-del-frente-renovador-de-cara-a-2027",
+     "fecha": "2026-04-23",
+     "dominio": "enoticias.com.ar"
     }
    ],
    "otras": [],
    "cantidad_notas": 2
   },
   {
-   "id": "anual-junio-lezama",
-   "titulo": "Junio: el Frente Renovador se sumó a la movilización por Cristina Kirchner",
-   "resumen": "Según Código Baires, el Frente Renovador confirmó que participaría el 20 de junio de la movilización en apoyo a Cristina Kirchner en Parque Lezama, con una columna propia encabezada por Rubén Eslaiman y Cecilia Moreau.",
+   "id": "may-spoiler",
+   "mes": "mayo",
+   "titulo": "Moreau: «Fue el spoiler más grande de la historia»",
+   "resumen": "El 27 de mayo, Cecilia Moreau reivindicó a Sergio Massa por sus advertencias de la campaña de 2023 y sostuvo que «pasó todo lo que dijo que iba a pasar» con las universidades, los salarios, los aguinaldos, los remedios y el transporte público, según Parlamentario y La Noticia 1.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Parlamentario",
+     "titulo": "Moreau reivindicó a Massa: “Fue el spoiler más grande de la historia”",
+     "url": "https://www.parlamentario.com/2026/05/27/moreau-reivindico-a-massa-fue-el-spoiler-mas-grande-de-la-historia/",
+     "fecha": "2026-05-27",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Cecilia Moreau sobre las advertencias de Massa en la campaña: \"Fue el spoiler más grande de la historia\"",
+     "url": "https://www.lanoticia1.com/noticia/cecilia-moreau-sobre-las-advertencias-de-massa-en-la-campana-fue-el-spoiler-mas-grande-de-la-historia",
+     "fecha": "2026-05-27",
+     "dominio": "lanoticia1.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "jun-reforma",
+   "mes": "junio",
+   "titulo": "Malena Galmarini, voz del FR en la reforma electoral bonaerense",
+   "resumen": "Malena Galmarini asumió al frente de una comisión clave del Senado bonaerense y quedó como voz del Frente Renovador en la discusión de la reforma electoral: «En año electoral no se cambian las reglas de juego, tenemos que resolverlo ahora», dijo, según Letra P. A mediados de mes, Sebastián Galmarini sostuvo que «no es hoy el momento de candidaturas», según Cuatro Líneas, y Agencia del Plata informó que Malena impulsa un proyecto con multas para sancionar el negacionismo de los crímenes de la dictadura.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini",
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "Buenos Aires: con Malena Galmarini de vocera, el massismo obtura la vuelta de las reelecciones indefinidas",
+     "url": "https://www.letrap.com.ar/politica/buenos-aires-malena-galmarini-vocera-el-massismo-obtura-la-vuelta-las-reelecciones-indefinidas-n5424194",
+     "fecha": "",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "Cuatro Líneas",
+     "titulo": "El Frente Renovador pone paños fríos a la interna y dice “no es hoy el momento de candidaturas”",
+     "url": "https://cuatrolineas.net/contenido/4777/el-frente-renovador-pone-panos-frios-a-la-interna-y-dice-no-es-hoy-el-momento-de",
+     "fecha": "2026-06-16",
+     "dominio": "cuatrolineas.net"
+    },
+    {
+     "medio": "Agencia del Plata",
+     "titulo": "Malena Galmarini planta bandera contra Milei: «Impulsa ley con multas millonarias para sepultar el negacionismo de los crímenes de la dictadura militar»",
+     "url": "https://agenciadelplata.info/2026/06/22/malena-galmarini-planta-bandera-contra-milei-impulsa-ley-con-multas-millonarias-para-sepultar-el-negacionismo-de-los-crimenes-de-la-dictadura-militar/",
+     "fecha": "2026-06-22",
+     "dominio": "agenciadelplata.info"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 3
+  },
+  {
+   "id": "jun-lezama",
+   "mes": "junio",
+   "titulo": "El Frente Renovador se sumó a la movilización por Cristina Kirchner",
+   "resumen": "Según Código Baires, el Frente Renovador confirmó que participaría el sábado 20 de junio de la movilización en apoyo a Cristina Kirchner en Parque Lezama, con una columna propia encabezada por Rubén Eslaiman y Cecilia Moreau.",
    "tono": "neutro",
    "dirigentes": [
     "Rubén Eslaiman",
@@ -243,8 +359,9 @@
    "cantidad_notas": 1
   },
   {
-   "id": "anual-julio-armado",
-   "titulo": "Julio: nuevas incorporaciones y armado en Río Negro",
+   "id": "jul-armado",
+   "mes": "julio",
+   "titulo": "Reaparición en la UNSAM, nuevas incorporaciones y armado en Río Negro",
    "resumen": "Sergio Massa volvió a mostrarse en público en la Universidad Nacional de San Martín, mientras el Frente Renovador sumaba dirigentes provenientes de La Libertad Avanza en Quilmes, Tres Arroyos y San Isidro, según NewsDigitales y El Intransigente. En Río Negro, el partido formalizó su representación en Fernández Oro y anticipó que seguiría en General Roca, según La Tecla Patagonia.",
    "tono": "positivo",
    "dirigentes": [
@@ -278,13 +395,64 @@
    "cantidad_notas": 3
   },
   {
-   "id": "anual-reelecciones",
-   "titulo": "Reelecciones indefinidas: el Frente Renovador sostuvo su rechazo todo el año",
-   "resumen": "En julio, el Frente Renovador anticipó que no acompañaría la derogación de la ley que limita las reelecciones de los intendentes bonaerenses; según La Nación, Rubén Eslaiman afirmó que los 17 intendentes del espacio también rechazaban el cambio. En noviembre lo ratificó con un comunicado firmado por Eslaiman, presidente del partido en la provincia, que advirtió que 82 intendentes no podrían competir si sigue vigente la ley, según El Intransigente. El intendente de Ensenada, Mario Secco, cuestionó a Massa por defender la ley, según Diario Anticipos. En diciembre, el FR volvió a ratificar su postura, según La Letra Chica.",
+   "id": "jul-milei",
+   "mes": "julio",
+   "titulo": "El FR le respondió a Milei por Lula y por los insultos a De Mendiguren",
+   "resumen": "El 26 de julio, el Frente Renovador cuestionó los ataques de Javier Milei a Lula da Silva, en una réplica organizada por Cecilia Moreau, según Informe Digital. Ese mismo fin de semana, Milei insultó en la Exposición Rural a José Ignacio de Mendiguren, que respondió que «las ideas se defienden con hechos, no con insultos» y evaluó querellarlo; el Frente Renovador calificó los dichos del Presidente como un «agravio inadmisible», según RosarioPlus.",
    "tono": "mixto",
    "dirigentes": [
-    "Rubén Eslaiman",
-    "Sergio Massa"
+    "Cecilia Moreau",
+    "José Ignacio de Mendiguren"
+   ],
+   "principales": [
+    {
+     "medio": "Informe Digital",
+     "titulo": "La réplica de Massa. El Frente Renovador cruzó a Milei y Quirno, con fuertes críticas al ataque presidencial contra Lula",
+     "url": "https://informedigital.com.ar/la-replica-de-massa-el-frente-renovador-cruzo-a-milei-y-quirno-con-fuertes-criticas-al-ataque-presidencial-contra-lula/",
+     "fecha": "2026-07-26",
+     "dominio": "informedigital.com.ar"
+    },
+    {
+     "medio": "Infobrisas",
+     "titulo": "De Mendiguren: \"Las ideas se defienden con hechos, no con insultos\"",
+     "url": "https://www.infobrisas.com/noticias/2026/07/27/102418-de-mendiguren-las-ideas-se-defienden-con-hechos-no-con-insultos",
+     "fecha": "2026-07-27",
+     "dominio": "infobrisas.com"
+    },
+    {
+     "medio": "RosarioPlus",
+     "titulo": "Otro lío gratis: el agravio de Milei a De Mendiguren, y la reacción del Vasco",
+     "url": "https://www.rosarioplus.com/actualidad/politica/otro-lio-gratis--el-agravio-de-milei-a-de-mendiguren--y-la-reaccion-del-vasco_a6a67421018e8889656600c9c",
+     "fecha": "",
+     "dominio": "rosarioplus.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "De Mendiguren le contestó a Milei: \"Es penoso insultar a alguien que no tiene el mismo sillón desde donde contestar\"",
+     "url": "https://www.lanoticia1.com/noticia/de-mendiguren-le-contesto-a-milei-es-penoso-insultar-a-alguien-que-no-tiene-el-mismo-sillon-desde-donde-contestar",
+     "fecha": "2026-07-26",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Bien Despiertos",
+     "titulo": "De Mendiguren evalúa denunciar a Milei por los insultos en La Rural",
+     "url": "https://biendespiertos.com/de-mendiguren-evalua-denunciar-a-milei-por-los-insultos-en-la-rural/",
+     "fecha": "",
+     "dominio": "biendespiertos.com"
+    }
+   ],
+   "cantidad_notas": 5
+  },
+  {
+   "id": "jul-reelecciones",
+   "mes": "julio",
+   "titulo": "El FR anticipó su rechazo a las reelecciones indefinidas",
+   "resumen": "El Frente Renovador anticipó que no acompañaría la derogación de la ley que limita las reelecciones de los intendentes bonaerenses; según La Nación, Rubén Eslaiman afirmó que los 17 intendentes del espacio también rechazaban el cambio.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Rubén Eslaiman"
    ],
    "principales": [
     {
@@ -293,44 +461,16 @@
      "url": "https://www.lanacion.com.ar/politica/reeleccion-indefinida-de-intendentes-el-massismo-anticipo-su-rechazo-al-proyecto-de-kicillof-y-se-nid28072026/",
      "fecha": "2026-07-28",
      "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "El Massismo ratifica su postura contra las reelecciones indefinidas de intendentes",
-     "url": "https://elintransigente.com/2026/11/04/massismo-frente-renovador-rechazo-reelecciones-indefinidas-82-intendentes/",
-     "fecha": "2026-11-04",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "La Letra Chica",
-     "titulo": "El Frente Renovador ratificó su rechazo a las reelecciones indefinidas",
-     "url": "https://laletrachica.com.ar/nota/27105/el-frente-renovador-ratifico-su-rechazo-a-las-reelecciones-indefinidas/",
-     "fecha": "2026-12-10",
-     "dominio": "laletrachica.com.ar"
     }
    ],
-   "otras": [
-    {
-     "medio": "Infocielo",
-     "titulo": "El Frente Renovador formalizó su rechazo a las re-re de los intendentes: “Algunos buscan atajos para atornillarse a la silla”",
-     "url": "https://www.infocielo.com/politica-y-economia/el-frente-renovador-formalizo-su-rechazo-a-las-re-re-de-los-intendentes-algunos-buscan-atajos-para-atornillarse-a-la-silla",
-     "fecha": "2026-11-04",
-     "dominio": "infocielo.com"
-    },
-    {
-     "medio": "Diario Anticipos",
-     "titulo": "Reelección indefinida de intendentes: el Frente Renovador ratificó su rechazo y se tensa el peronismo bonaerense",
-     "url": "https://diarioanticipos.com/2026/11/05/reeleccion-indefinida-de-intendentes-el-frente-renovador-ratifico-su-rechazo-y-se-tensa-el-peronismo-bonaerense/",
-     "fecha": "2026-11-05",
-     "dominio": "diarioanticipos.com"
-    }
-   ],
-   "cantidad_notas": 5
+   "otras": [],
+   "cantidad_notas": 1
   },
   {
-   "id": "anual-agosto-federal",
-   "titulo": "Agosto: encuentro federal y cumbre en La Rioja",
-   "resumen": "Con Sergio Massa y Malena Galmarini, más de 400 militantes y dirigentes participaron de un encuentro federal del Frente Renovador en el marco del Encuentro Nacional de Mujeres, según Código Baires. El FR convocó una cumbre regional en La Rioja con dirigentes de seis provincias para avanzar en la unidad del peronismo, según elDiarioAR, y Ámbito anticipó que el gobernador Ricardo Quintela recibiría a los dirigentes en su residencia.",
+   "id": "ago-mujeres",
+   "mes": "agosto",
+   "titulo": "Encuentro federal de mujeres del Frente Renovador",
+   "resumen": "Con Sergio Massa y Malena Galmarini, más de 400 militantes y dirigentes participaron de un encuentro federal del Frente Renovador en el marco del Encuentro Nacional de Mujeres, según Código Baires. Los Andes informó que hubo presencia de dirigentes de Mendoza.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa",
@@ -345,11 +485,39 @@
      "dominio": "codigobaires.com.ar"
     },
     {
+     "medio": "Los Andes",
+     "titulo": "Reapareció Sergio Massa y sus filas se activan en Mendoza con la visita de referentes nacionales",
+     "url": "https://www.losandes.com.ar/politica/reaparecio-sergio-massa-y-sus-filas-se-activan-mendoza-la-visita-referentes-nacionales-n6001918",
+     "fecha": "",
+     "dominio": "losandes.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "ago-rioja",
+   "mes": "agosto",
+   "titulo": "Cumbre regional del FR en La Rioja",
+   "resumen": "El Frente Renovador convocó para el viernes 14 de agosto una cumbre regional en La Rioja con dirigentes y legisladores de Córdoba, San Juan, Mendoza, Santiago del Estero, Catamarca y La Rioja, para avanzar en la unidad del peronismo, según elDiarioAR y LT10. Ámbito anticipó que el gobernador Ricardo Quintela recibiría a los dirigentes en su residencia.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
      "medio": "elDiarioAR",
      "titulo": "El Frente Renovador reúne a dirigentes de seis provincias en La Rioja y Massa avanza en un acercamiento con Quintela",
      "url": "https://www.eldiarioar.com/politica/frente-renovador-reune-dirigentes-seis-provincias-rioja-massa-avanza-acercamiento-quintela_1_13443951.html",
      "fecha": "2026-08-12",
      "dominio": "eldiarioar.com"
+    },
+    {
+     "medio": "LT10",
+     "titulo": "El Frente Renovador se reúne en La Rioja y Massa estrecha vínculos con Quintela",
+     "url": "https://www.lt10.com.ar/noticia/505626--el-frente-renovador-se-reune-en-la-rioja-y-massa-estrecha-vinculos-con-quintela&seccion=nacionales",
+     "fecha": "",
+     "dominio": "lt10.com.ar"
     },
     {
      "medio": "Ámbito",
@@ -359,13 +527,57 @@
      "dominio": "ambito.com"
     }
    ],
+   "otras": [
+    {
+     "medio": "iProfesional",
+     "titulo": "Massa llega a La Rioja y se reúne con Quintela para avanzar en un nuevo esquema peronista",
+     "url": "https://www.iprofesional.com/politica/462283-massa-llega-a-la-rioja-y-busca-sumar-a-quintela-a-un-nuevo-esquema-peronista",
+     "fecha": "2026-08-14",
+     "dominio": "iprofesional.com"
+    }
+   ],
+   "cantidad_notas": 4
+  },
+  {
+   "id": "ago-maipu",
+   "mes": "agosto",
+   "titulo": "Maipú: el FR va por 14 intendencias de la Quinta Sección",
+   "resumen": "Referentes del Frente Renovador de los 27 municipios de la Quinta Sección se reunieron en Maipú y plantearon competir por 14 intendencias con candidatos propios, según La Noticia 1 e InfoPlatense. Según Letra P, Juan Manuel Cheppi es el candidato de Massa para disputar Mar del Plata.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "Rumbo a las Elecciones 2027: El Frente Renovador decide dar la pelea por la intendencia en 14 municipios de la Quinta",
+     "url": "https://www.lanoticia1.com/noticia/rumbo-a-las-elecciones-2027-el-frente-renovador-decide-dar-la-pelea-por-la-intendencia-en-14-municipios-de-la-quinta",
+     "fecha": "2026-08-23",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Massa activó a su dirigencia bonaerense: va por 14 intendencias con agenda propia",
+     "url": "https://www.infoplatense.com.ar/massa-activo-a-su-dirigencia-bonaerense-va-por-14-intendencias-con-agenda-propia/",
+     "fecha": "",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Cheppi, el candidato de Sergio Massa para disputar la intendencia de Mar del Plata",
+     "url": "https://www.letrap.com.ar/politica/cheppi-el-candidato-sergio-massa-disputar-la-intendencia-mar-del-plata-n5426032",
+     "fecha": "",
+     "dominio": "letrap.com.ar"
+    }
+   ],
    "otras": [],
    "cantidad_notas": 3
   },
   {
-   "id": "anual-septiembre-candidato",
-   "titulo": "Septiembre: el Frente Renovador puso a Massa como su candidato natural",
-   "resumen": "Según Infocielo, Sergio Massa les dijo a los intendentes que quiere ser candidato y aceleró su armado con reuniones seccionales. En Junín, más de 150 dirigentes de 16 de los 19 distritos de la Cuarta Sección, con la participación de Alexis Guerrera, señalaron a Massa como el «candidato natural» del espacio, según Infocielo, NewsDigitales y La Razón de Chivilcoy.",
+   "id": "sep-candidato",
+   "mes": "septiembre",
+   "titulo": "Junín: el FR puso a Massa como su «candidato natural»",
+   "resumen": "Según Infocielo, Sergio Massa les dijo a los intendentes que quiere ser candidato. En Junín, más de 150 dirigentes de 16 de los 19 distritos de la Cuarta Sección, con la participación de Alexis Guerrera, señalaron a Massa como el «candidato natural» del espacio, según Infocielo, NewsDigitales y La Razón de Chivilcoy. Guerrera sostuvo que es «la persona indicada para la etapa de la Argentina que se viene», según DataClave.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa",
@@ -420,9 +632,10 @@
    "cantidad_notas": 6
   },
   {
-   "id": "anual-juventud",
-   "titulo": "La juventud del Frente Renovador: «Se viene una renovación en el peronismo»",
-   "resumen": "Sergio Massa encabezó un encuentro con más de mil jóvenes del Frente Renovador de todo el país y, sin hablar de candidaturas, advirtió que «se viene una renovación en el peronismo», según La Política Online. En octubre, Emilio Monzó se reunió con la juventud del Frente Renovador de la Ciudad de Buenos Aires y destacó a Massa como un dirigente que reúne «diálogo y poder», según Séptima Sección.",
+   "id": "sep-jovenes",
+   "mes": "septiembre",
+   "titulo": "Más de mil jóvenes: «Se viene una renovación en el peronismo»",
+   "resumen": "El 19 de septiembre, el mismo día en que Axel Kicillof se lanzó como candidato presidencial, Sergio Massa encabezó un encuentro con más de mil jóvenes del Frente Renovador de todo el país. Sin hablar de candidaturas, advirtió que «se viene una renovación en el peronismo», según La Política Online y Tucumán24.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
@@ -436,20 +649,65 @@
      "dominio": "lapoliticaonline.com"
     },
     {
-     "medio": "Séptima Sección",
-     "titulo": "Monzó se juntó con jóvenes del Frente Renovador y resaltó la figura de Sergio Massa",
-     "url": "https://septimaseccion.com.ar/monzo-se-junto-con-jovenes-del-frente-renovador-y-resalto-la-figura-de-sergio-massa/",
-     "fecha": "2026-10-15",
-     "dominio": "septimaseccion.com.ar"
+     "medio": "Tucumán24",
+     "titulo": "Massa advirtió: «Se viene una renovación en el peronismo»",
+     "url": "https://tucuman24.com/nota/222547/massa-advirtio-se-viene-una-renovacion-en-el-peronismo.html",
+     "fecha": "2026-09-19",
+     "dominio": "tucuman24.com"
     }
    ],
    "otras": [],
    "cantidad_notas": 2
   },
   {
-   "id": "anual-octubre",
-   "titulo": "Octubre: la reunión con Cristina Kirchner y la vuelta a la UNSAM",
-   "resumen": "Según Perfil, trascendió una reunión entre Cristina Kirchner y Sergio Massa el 17 de octubre; Diego Giuliano, presidente del Frente Renovador, destacó el trabajo «artesanal» de Massa para consolidar la unidad opositora. En la Universidad Nacional de San Martín, ante rectores y académicos, Massa afirmó que «el año que viene la sociedad va a dar vuelta la página», según Compendio Federal. Provincia Noticias informó que el FR avanza con candidatos propios en los distritos donde los tiene.",
+   "id": "sep-nea",
+   "mes": "septiembre",
+   "titulo": "Encuentros en Resistencia y Carmen de Patagones",
+   "resumen": "El 26 de septiembre, el Frente Renovador reunió en Resistencia a más de 300 referentes de Chaco, Corrientes y Misiones y, en paralelo, a dirigentes de la Sexta Sección en Carmen de Patagones, con Cecilia Moreau, Jimena López y Sofía Vanelli; allí cuestionaron los cambios en el régimen de Zona Fría, según La Noticia 1 y Ámbito. Massa envió un mensaje a los dirigentes: «Abramos los brazos, trabajemos por la unidad del peronismo», según Cadena 3.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "La Noticia 1",
+     "titulo": "El massismo reunió a dirigentes de la Sexta en Carmen de Patagones y puso el foco en la unidad de cara a 2027",
+     "url": "https://www.lanoticia1.com/noticia/el-massismo-reunio-a-dirigentes-de-la-sexta-en-carmen-de-patagones-y-puso-el-foco-en-la-unidad-de-cara-a-2027",
+     "fecha": "2026-09-26",
+     "dominio": "lanoticia1.com"
+    },
+    {
+     "medio": "Ámbito",
+     "titulo": "Sergio Massa pidió al Frente Renovador impulsar una agenda federal y unir al peronismo",
+     "url": "https://www.ambito.com/politica/sergio-massa-pidio-al-frente-renovador-impulsar-una-agenda-federal-y-unir-al-peronismo-n6327071",
+     "fecha": "",
+     "dominio": "ambito.com"
+    },
+    {
+     "medio": "Cadena 3 Argentina",
+     "titulo": "Massa reunió al Frente Renovador con un llamado al federalismo y la unidad rumbo a 2027",
+     "url": "https://www.cadena3.com/noticia/politica-y-economia/massa-reunio-al-frente-renovador-con-un-llamado-al-federalismo-y-la-unidad-rumbo-a-2027_598134",
+     "fecha": "",
+     "dominio": "cadena3.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "El nuevo movimiento de Massa que vuelve a poner al peronismo en discusión",
+     "url": "https://www.newsdigitales.com/nota/345938/el-nuevo-movimiento-de-massa-que-vuelve-a-poner-al-peronismo-en-discusion/",
+     "fecha": "2026-09-27",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "cantidad_notas": 4
+  },
+  {
+   "id": "oct-cristina",
+   "mes": "octubre",
+   "titulo": "La reunión con Cristina Kirchner y la vuelta a la UNSAM",
+   "resumen": "Según Perfil, trascendió una reunión entre Cristina Kirchner y Sergio Massa el 17 de octubre; Diego Giuliano, presidente del Frente Renovador, destacó el trabajo «artesanal» de Massa para consolidar la unidad opositora. En la Universidad Nacional de San Martín, ante rectores y académicos, Massa afirmó que «el año que viene la sociedad va a dar vuelta la página», según Compendio Federal.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa",
@@ -471,7 +729,57 @@
      "dominio": "compendio.com.ar"
     }
    ],
-   "otras": [
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "oct-brasil",
+   "mes": "octubre",
+   "titulo": "Brasil: el FR acompañó la elección y Massa celebró el triunfo de Lula",
+   "resumen": "Una delegación del Frente Renovador integrada por Cecilia Moreau, Diego Giuliano, Sebastián Galmarini y Marina Salzmann acompañó la jornada electoral en Brasil, según Deuda Prometida. Tras el triunfo de Lula da Silva en el balotaje, Massa escribió: «Hoy, como ayer, del lado Lula de la vida», según InfoBAN.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Cecilia Moreau",
+    "Diego Giuliano",
+    "Sebastián Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "InfoBAN",
+     "titulo": "Massa celebró el triunfo de Lula en Brasil: “Hoy, como ayer, del lado Lula de la vida”",
+     "url": "https://www.infoban.com.ar/25/10/2026/massa-celebro-el-triunfo-de-lula-en-brasil-hoy-como-ayer-del-lado-lula-de-la-vida/",
+     "fecha": "2026-10-25",
+     "dominio": "infoban.com.ar"
+    },
+    {
+     "medio": "Deuda Prometida",
+     "titulo": "Las lecciones que el Frente Renovador fue a buscar al Brasil de Lula para derrotar a Milei",
+     "url": "https://deudaprometida.com/de-lula-a-milei-las-lecciones-que-el-frente-renovador-busca-en-brasil/",
+     "fecha": "",
+     "dominio": "deudaprometida.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "oct-juventud",
+   "mes": "octubre",
+   "titulo": "Monzó con la juventud del FR y candidatos en los distritos",
+   "resumen": "Emilio Monzó se reunió con la juventud del Frente Renovador de la Ciudad de Buenos Aires y destacó a Massa como un dirigente que reúne «diálogo y poder», según Séptima Sección. Provincia Noticias informó que el FR avanza con candidatos propios en los distritos donde los tiene.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Séptima Sección",
+     "titulo": "Monzó se juntó con jóvenes del Frente Renovador y resaltó la figura de Sergio Massa",
+     "url": "https://septimaseccion.com.ar/monzo-se-junto-con-jovenes-del-frente-renovador-y-resalto-la-figura-de-sergio-massa/",
+     "fecha": "2026-10-15",
+     "dominio": "septimaseccion.com.ar"
+    },
     {
      "medio": "Provincia Noticias",
      "titulo": "El Frente Renovador lo avisó y ya está cumpliendo: va con candidatos en todos los distritos",
@@ -480,12 +788,51 @@
      "dominio": "provincianoticias.com.ar"
     }
    ],
+   "otras": [],
+   "cantidad_notas": 2
+  },
+  {
+   "id": "nov-reelecciones",
+   "mes": "noviembre",
+   "titulo": "El FR ratificó su rechazo a las reelecciones indefinidas",
+   "resumen": "El 4 de noviembre, el Frente Renovador ratificó su rechazo con un comunicado firmado por Rubén Eslaiman, presidente del partido en la provincia, que advirtió que 82 intendentes no podrían competir si sigue vigente la ley, según El Intransigente. El intendente de Ensenada, Mario Secco, cuestionó a Massa por defender la ley, según Diario Anticipos.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Rubén Eslaiman",
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "El Massismo ratifica su postura contra las reelecciones indefinidas de intendentes",
+     "url": "https://elintransigente.com/2026/11/04/massismo-frente-renovador-rechazo-reelecciones-indefinidas-82-intendentes/",
+     "fecha": "2026-11-04",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Infocielo",
+     "titulo": "El Frente Renovador formalizó su rechazo a las re-re de los intendentes: “Algunos buscan atajos para atornillarse a la silla”",
+     "url": "https://www.infocielo.com/politica-y-economia/el-frente-renovador-formalizo-su-rechazo-a-las-re-re-de-los-intendentes-algunos-buscan-atajos-para-atornillarse-a-la-silla",
+     "fecha": "2026-11-04",
+     "dominio": "infocielo.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Anticipos",
+     "titulo": "Reelección indefinida de intendentes: el Frente Renovador ratificó su rechazo y se tensa el peronismo bonaerense",
+     "url": "https://diarioanticipos.com/2026/11/05/reeleccion-indefinida-de-intendentes-el-frente-renovador-ratifico-su-rechazo-y-se-tensa-el-peronismo-bonaerense/",
+     "fecha": "2026-11-05",
+     "dominio": "diarioanticipos.com"
+    }
+   ],
    "cantidad_notas": 3
   },
   {
-   "id": "anual-noviembre-san-fernando",
-   "titulo": "Noviembre: San Fernando y el Día de la Militancia",
-   "resumen": "El 17 de noviembre, el Frente Renovador y el Peronismo Federal organizaron en el Teatro Otamendi de San Fernando, con Juan Andreotti como anfitrión, un acto por el Día de la Militancia con Sergio Massa, Sergio Uñac, Juan Manuel Urtubey y Miguel Ángel Pichetto, según Minuto de Cierre y Código Baires. El Argentino Diario informó que Axel Kicillof no recibió invitación. Allí Massa mencionó a Gerardo Zamora, Sergio Uñac y Natalia de la Sota como posibles candidatos presidenciales, según C5N, y Malena Galmarini respondió luego a las críticas del ministro Luis Caputo, según La Nación. También en noviembre, el FR designó a Alejandro Deanes al frente del partido en Tierra del Fuego, según Letra P.",
+   "id": "nov-san-fernando",
+   "mes": "noviembre",
+   "titulo": "San Fernando: el acto del Día de la Militancia",
+   "resumen": "El 17 de noviembre, el Frente Renovador y el Peronismo Federal organizaron en el Teatro Otamendi de San Fernando, con Juan Andreotti como anfitrión, un acto por el Día de la Militancia con Sergio Massa, Sergio Uñac, Juan Manuel Urtubey y Miguel Ángel Pichetto, según Minuto de Cierre y Código Baires. El Argentino Diario informó que Axel Kicillof no recibió invitación. Allí Massa mencionó a Gerardo Zamora, Sergio Uñac y Natalia de la Sota como posibles candidatos presidenciales, según C5N, y Malena Galmarini respondió luego a las críticas del ministro Luis Caputo, según La Nación.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa",
@@ -536,28 +883,15 @@
      "url": "https://www.lanacion.com.ar/politica/galmarini-cruzo-a-caputo-por-su-reaccion-al-evento-del-peronismo-organizado-por-massa-esta-bien-que-nid19112026/",
      "fecha": "2026-11-19",
      "dominio": "lanacion.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Tierra del Fuego: Sergio Massa reactiva el Frente Renovador y pone a Alejandro Deanes al frente del partido",
-     "url": "https://www.letrap.com.ar/politica/tierra-del-fuego-sergio-massa-reactiva-el-frente-renovador-y-pone-alejandro-deanes-al-frente-del-partido-n5428278/amp",
-     "fecha": "2026-11-17",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "Noticias24 (NA)",
-     "titulo": "Massa suma a Tierra del Fuego a la reorganización federal del Frente Renovador",
-     "url": "https://www.noticias24.com.ar/2026/11/17/massa-suma-a-tierra-del-fuego-a-la-reorganizacion-federal-del-frente-renovador/",
-     "fecha": "2026-11-17",
-     "dominio": "noticias24.com.ar"
     }
    ],
-   "cantidad_notas": 8
+   "cantidad_notas": 6
   },
   {
-   "id": "anual-michel-magistratura",
-   "titulo": "Guillermo Michel, al Consejo de la Magistratura",
-   "resumen": "Cristina Kirchner respaldó la postulación de Guillermo Michel para representar al bloque peronista de la Cámara de Diputados en el Consejo de la Magistratura, según Infobae y Minutouno. Michel juró en diciembre, según Rosario3, y volvió a reclamar una interna abierta para elegir al candidato del peronismo, según Infobae.",
+   "id": "nov-michel-tdf",
+   "mes": "noviembre",
+   "titulo": "Michel, al Consejo de la Magistratura; Deanes, al frente del FR fueguino",
+   "resumen": "Cristina Kirchner respaldó la postulación de Guillermo Michel para representar al bloque peronista de la Cámara de Diputados en el Consejo de la Magistratura, según Infobae y Minutouno. El Frente Renovador designó a Alejandro Deanes al frente del partido en Tierra del Fuego, según Letra P y Noticias Argentinas.",
    "tono": "positivo",
    "dirigentes": [
     "Guillermo Michel"
@@ -571,18 +905,11 @@
      "dominio": "infobae.com"
     },
     {
-     "medio": "Rosario3",
-     "titulo": "Guillermo Michel juró como integrante del Consejo de la Magistratura de la Nación",
-     "url": "https://www.rosario3.com/informaciongeneral/guillermo-michel-juro-como-integrante-del-consejo-de-la-magistratura-de-la-nacion-20261210-0046.html",
-     "fecha": "2026-12-10",
-     "dominio": "rosario3.com"
-    },
-    {
-     "medio": "Infobae",
-     "titulo": "Guillermo Michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de Sergio Massa",
-     "url": "https://www.infobae.com/politica/2026/12/06/guillermo-michel-volvio-a-pedir-una-interna-abierta-para-elegir-el-candidato-del-peronismo-y-resalto-la-figura-de-sergio-massa/",
-     "fecha": "2026-12-06",
-     "dominio": "infobae.com"
+     "medio": "Letra P",
+     "titulo": "Tierra del Fuego: Sergio Massa reactiva el Frente Renovador y pone a Alejandro Deanes al frente del partido",
+     "url": "https://www.letrap.com.ar/politica/tierra-del-fuego-sergio-massa-reactiva-el-frente-renovador-y-pone-alejandro-deanes-al-frente-del-partido-n5428278/amp",
+     "fecha": "2026-11-17",
+     "dominio": "letrap.com.ar"
     }
    ],
    "otras": [
@@ -592,22 +919,35 @@
      "url": "https://www.minutouno.com/politica/cristina-kirchner-impulsa-guillermo-michel-representar-al-bloque-diputados-la-magistratura-n6345921",
      "fecha": "2026-11-16",
      "dominio": "minutouno.com"
+    },
+    {
+     "medio": "Noticias24 (NA)",
+     "titulo": "Massa suma a Tierra del Fuego a la reorganización federal del Frente Renovador",
+     "url": "https://www.noticias24.com.ar/2026/11/17/massa-suma-a-tierra-del-fuego-a-la-reorganizacion-federal-del-frente-renovador/",
+     "fecha": "2026-11-17",
+     "dominio": "noticias24.com.ar"
     }
    ],
    "cantidad_notas": 4
   },
   {
-   "id": "anual-paso",
-   "titulo": "PASO: de la media sanción en el Senado a la suspensión en Diputados",
-   "resumen": "Cuando el Senado dio media sanción a la suspensión de las PASO, Sergio Massa advirtió que el Gobierno «se apura si celebra», según La Política Online. El 16 de diciembre, la Cámara de Diputados suspendió las PASO de 2027 por 139 votos contra 113, según La Nueva. Cecilia Moreau anticipó que el peronismo competirá unido y organizado, según Noticias Argentinas, y Diego Giuliano sostuvo que se le devolvió el poder «a los que tienen la lapicera», según Cadena 3. Durante el debate del dictamen, Sebastián Galmarini había calificado el proyecto como «un zafarrancho», según Perfil.",
-   "tono": "mixto",
+   "id": "nov-paso",
+   "mes": "noviembre",
+   "titulo": "PASO en el Senado, IA en Córdoba y la primera encuesta del cierre",
+   "resumen": "Cecilia Moreau afirmó que «con PASO o sin PASO, el peronismo va a ir unido a la elección», según Noticias Argentinas. Cuando el Senado dio media sanción a la suspensión de las PASO, Massa advirtió que el Gobierno «se apura si celebra», según La Política Online. En Córdoba, Massa anticipó que la propuesta del peronismo incluirá un capítulo sobre inteligencia artificial, empleo y producción, según Infobae. Según Analogías, publicada por El Destape, Massa le ganaría a Milei un eventual balotaje por 2,4 puntos.",
+   "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa",
     "Cecilia Moreau",
-    "Diego Giuliano",
-    "Sebastián Galmarini"
+    "Sergio Massa"
    ],
    "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Cecilia Moreau: \"Con PASO o sin PASO, el peronismo va a ir unido a la elección\"",
+     "url": "https://noticiasargentinas.com/politica/cecilia-moreau---con-paso-o-sin-paso--el-peronismo-va-a-ir-unido-a-la-eleccion-_a6b003a42f48d6d3ab47af810",
+     "fecha": "2026-11-20",
+     "dominio": "noticiasargentinas.com"
+    },
     {
      "medio": "La Política Online",
      "titulo": "Massa: \"El Gobierno se apura si celebra la suspensión de las Paso en el Senado, falta Diputados\"",
@@ -615,6 +955,38 @@
      "fecha": "2026-11-26",
      "dominio": "lapoliticaonline.com"
     },
+    {
+     "medio": "Infobae",
+     "titulo": "En Córdoba, Massa anticipó que el peronismo incluirá un capítulo sobre IA, empleo y producción en su propuesta electoral",
+     "url": "https://www.infobae.com/politica/2026/11/27/en-cordoba-massa-anticipo-que-el-peronismo-incluira-un-capitulo-sobre-ia-empleo-y-produccion-en-su-propuesta-electoral/",
+     "fecha": "2026-11-27",
+     "dominio": "infobae.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Destape",
+     "titulo": "Encuesta balotaje elecciones presidenciales Argentina 2027: Kicillof le gana a Milei por 6 puntos y Massa por 2,4, según Analogías",
+     "url": "https://www.eldestapeweb.com/politica/encuesta-balotaje-elecciones-presidenciales-argentina-2027-kicillof-le-gana-milei-6-puntos-massa-2-4-analogias-20261123115946?outputType=amp",
+     "fecha": "2026-11-23",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "cantidad_notas": 4
+  },
+  {
+   "id": "dic-paso",
+   "mes": "diciembre",
+   "titulo": "Diputados suspendió las PASO: la posición del FR",
+   "resumen": "El 16 de diciembre, la Cámara de Diputados suspendió las PASO de 2027 por 139 votos contra 113, según La Nueva. Cecilia Moreau anticipó que el peronismo competirá unido y organizado, según Noticias Argentinas, y Diego Giuliano sostuvo que se le devolvió el poder «a los que tienen la lapicera», según Cadena 3. Durante el debate del dictamen, Sebastián Galmarini había calificado el proyecto como «un zafarrancho», según Perfil, y Guillermo Michel volvió a pedir una interna abierta, según Infobae.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau",
+    "Diego Giuliano",
+    "Sebastián Galmarini",
+    "Guillermo Michel"
+   ],
+   "principales": [
     {
      "medio": "La Nueva",
      "titulo": "En vivo: con Karina Milei en el recinto, Diputados suspendió las PASO 2027",
@@ -628,35 +1000,41 @@
      "url": "https://noticiasargentinas.com/politica/moreau-anticipo-que-el-peronismo-competira-unido-y-organizado-en-2027_a6b231fb5ce9db62e4a06f60f",
      "fecha": "2026-12-16",
      "dominio": "noticiasargentinas.com"
-    }
-   ],
-   "otras": [
+    },
     {
      "medio": "Cadena 3 Argentina",
      "titulo": "Giuliano cuestionó la suspensión de las PASO: \"Le devolvieron el poder a los que tienen la lapicera\"",
      "url": "https://www.cadena3.com/noticia/informados-al-regreso/giuliano-cuestiono-la-suspension-de-las-paso-le-devolvieron-el-poder-a-los-que-tienen-la-lapicera_622568",
      "fecha": "2026-12-16",
      "dominio": "cadena3.com"
-    },
+    }
+   ],
+   "otras": [
     {
      "medio": "Perfil",
      "titulo": "Diputados: el Gobierno logró firmar dictamen para suspender las PASO y sancionar Ficha Limpia en diciembre",
      "url": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q",
      "fecha": "",
      "dominio": "perfil.com"
+    },
+    {
+     "medio": "Infobae",
+     "titulo": "Guillermo Michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de Sergio Massa",
+     "url": "https://www.infobae.com/politica/2026/12/06/guillermo-michel-volvio-a-pedir-una-interna-abierta-para-elegir-el-candidato-del-peronismo-y-resalto-la-figura-de-sergio-massa/",
+     "fecha": "2026-12-06",
+     "dominio": "infobae.com"
     }
    ],
    "cantidad_notas": 5
   },
   {
-   "id": "anual-diciembre-provincias",
-   "titulo": "Diciembre: Misiones, Chascomús, Chacabuco y el armado en las provincias",
-   "resumen": "Sergio Massa visitó Misiones y respaldó al gobernador Hugo Passalacqua, según Infobae. El 10 de diciembre encabezó en Chascomús el homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, con referentes peronistas y radicales. También se reunió en Chacabuco con productores rurales. Recibió a intendentes de Chaco junto a la diputada provincial Katia Blanc, según HDP Noticias, y al senador rionegrino Martín Soria, mientras el vicegobernador Pedro Pesatti confirmó que competirá por la gobernación de Río Negro con la estructura del Frente Renovador, según Diario Río Negro. En Chubut, el FR integra el frente Unidos por Chubut, según Diario Jornada.",
+   "id": "dic-massa",
+   "mes": "diciembre",
+   "titulo": "Misiones, Chascomús, Chacabuco y el mensaje al Grupo de Puebla",
+   "resumen": "Sergio Massa visitó Misiones y respaldó al gobernador Hugo Passalacqua, según Infobae. El 10 de diciembre encabezó en Chascomús el homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, con referentes peronistas y radicales. También se reunió en Chacabuco con productores rurales, según Infobae y El Destape, y envió al Grupo de Puebla un mensaje hecho con inteligencia artificial para advertir sobre campañas falsas, según La Nación.",
    "tono": "positivo",
    "dirigentes": [
-    "Sergio Massa",
-    "Katia Blanc",
-    "Pedro Pesatti"
+    "Sergio Massa"
    ],
    "principales": [
     {
@@ -674,11 +1052,11 @@
      "dominio": "infobae.com"
     },
     {
-     "medio": "Diario Río Negro",
-     "titulo": "Pesatti será candidato a gobernador de Río Negro con la estructura del Frente Renovador",
-     "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/",
-     "fecha": "2026-12-15",
-     "dominio": "rionegro.com.ar"
+     "medio": "Infobae",
+     "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
+     "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
+     "fecha": "2026-12-12",
+     "dominio": "infobae.com"
     }
    ],
    "otras": [
@@ -690,18 +1068,40 @@
      "dominio": "buenosairesaldia.com.ar"
     },
     {
-     "medio": "Infobae",
-     "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
-     "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
-     "fecha": "2026-12-12",
-     "dominio": "infobae.com"
+     "medio": "El Destape",
+     "titulo": "Sergio Massa se reunió con productores agropecuarios y le advirtieron que en cada campaña se reduce la rentabilidad",
+     "url": "https://www.eldestapeweb.com/politica/sergio-massa-reunio-productores-agropecuarios-le-advirtieron-cada-campana-reduce-rentabilidad-20261213114522",
+     "fecha": "2026-12-13",
+     "dominio": "eldestapeweb.com"
     },
     {
-     "medio": "HDP Noticias",
-     "titulo": "Intendentes del PJ golpean la puerta del Frente Renovador de Sergio Massa",
-     "url": "https://hdpnoticias.com.ar/intendentes-del-pj-golpean-la-puerta-del-frente-renovador-de-sergio-massa/",
-     "fecha": "2026-12-13",
-     "dominio": "hdpnoticias.com.ar"
+     "medio": "La Nación",
+     "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
+     "url": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
+     "fecha": "2026-12-12",
+     "dominio": "lanacion.com.ar"
+    }
+   ],
+   "cantidad_notas": 6
+  },
+  {
+   "id": "dic-provincias",
+   "mes": "diciembre",
+   "titulo": "Río Negro, Chaco y Chubut: el FR en las provincias",
+   "resumen": "Massa recibió al senador rionegrino Martín Soria, y el vicegobernador Pedro Pesatti confirmó que competirá por la gobernación de Río Negro con la estructura del Frente Renovador, según Diario Río Negro. Massa también recibió a intendentes de Chaco junto a la diputada provincial Katia Blanc, según HDP Noticias. En Chubut, el FR integra el frente Unidos por Chubut, según Diario Jornada.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa",
+    "Pedro Pesatti",
+    "Katia Blanc"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Río Negro",
+     "titulo": "Pesatti será candidato a gobernador de Río Negro con la estructura del Frente Renovador",
+     "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/",
+     "fecha": "2026-12-15",
+     "dominio": "rionegro.com.ar"
     },
     {
      "medio": "Diario Río Negro",
@@ -711,6 +1111,15 @@
      "dominio": "rionegro.com.ar"
     },
     {
+     "medio": "HDP Noticias",
+     "titulo": "Intendentes del PJ golpean la puerta del Frente Renovador de Sergio Massa",
+     "url": "https://hdpnoticias.com.ar/intendentes-del-pj-golpean-la-puerta-del-frente-renovador-de-sergio-massa/",
+     "fecha": "2026-12-13",
+     "dominio": "hdpnoticias.com.ar"
+    }
+   ],
+   "otras": [
+    {
      "medio": "Diario Jornada",
      "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
      "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
@@ -718,12 +1127,13 @@
      "dominio": "diariojornada.com.ar"
     }
    ],
-   "cantidad_notas": 8
+   "cantidad_notas": 4
   },
   {
-   "id": "anual-provincia",
+   "id": "dic-provincia-ba",
+   "mes": "diciembre",
    "titulo": "Provincia de Buenos Aires: Guerrera, la fórmula Andreotti–Guerrera y los 135 municipios",
-   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados bonaerense, según Infocielo. Según La Política Online, Massa impulsa la fórmula Juan Andreotti–Alexis Guerrera para la provincia; según Código Baires, en el FR sostienen que la prioridad es la unidad, pero que si hay interna esa sería la fórmula. Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios, según La Letra Chica, y Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al FR.",
+   "resumen": "Alexis Guerrera reasumió la presidencia de la Cámara de Diputados bonaerense, según Infocielo. Según La Política Online, Massa impulsa la fórmula Juan Andreotti–Alexis Guerrera para la provincia; según Código Baires, en el FR sostienen que la prioridad es la unidad, pero que si hay interna esa sería la fórmula. Guerrera convocó al Frente Renovador a organizar listas propias en los 135 municipios, según La Letra Chica. El proyecto del FR para habilitar pistolas Taser quedó a un paso del recinto, según Deuda Prometida, y Grupo La Provincia informó que el relevo en el Tribunal Fiscal se cerró con un acuerdo que favoreció al FR.",
    "tono": "positivo",
    "dirigentes": [
     "Alexis Guerrera",
@@ -761,6 +1171,13 @@
      "dominio": "infocielo.com"
     },
     {
+     "medio": "Deuda Prometida",
+     "titulo": "El proyecto que habilita el uso de pistola taser quedó a un paso de su tratamiento en el recinto bonaerense",
+     "url": "https://deudaprometida.com/el-proyecto-que-habilita-el-uso-de-pistola-taser-quedo-a-un-paso-de-su-tratamiento-en-el-recinto-bonaerense/",
+     "fecha": "2026-12-02",
+     "dominio": "deudaprometida.com"
+    },
+    {
      "medio": "Grupo La Provincia",
      "titulo": "Detrás del acuerdo que favoreció al massismo: cómo se cerró el relevo en el Tribunal Fiscal en plena rosca legislativa",
      "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu",
@@ -768,24 +1185,69 @@
      "dominio": "grupolaprovincia.com"
     }
    ],
+   "cantidad_notas": 6
+  },
+  {
+   "id": "dic-congreso",
+   "mes": "diciembre",
+   "titulo": "Moreau: reelecta vicepresidenta de Diputados y denuncia por armas largas",
+   "resumen": "Cecilia Moreau fue reelecta vicepresidenta de la Cámara de Diputados, según Diario Digital Conclusión, y Guillermo Michel juró como integrante del Consejo de la Magistratura, según Rosario3. Moreau denunció la presencia de personal con armas largas en plena sesión, según El Intransigente; el presidente de la Cámara, Martín Menem, le respondió. En su balance del año, Moreau sostuvo que lo más importante no pasó dentro del recinto sino afuera, según Examedia.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Cecilia Moreau",
+    "Guillermo Michel"
+   ],
+   "principales": [
+    {
+     "medio": "Diario Digital Conclusión",
+     "titulo": "Tras ser reelecta como vicepresidenta en Diputados, Cecilia Moreau sostuvo que «tratarán de cerrar el Parlamento»",
+     "url": "https://www.conclusion.com.ar/politica/tras-ser-reelecta-como-vicepresidenta-en-diputados-cecilia-moreau-sostuvo-que-trataran-de-cerrar-el-parlamento/12/2026/",
+     "fecha": "2026-12-02",
+     "dominio": "conclusion.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
+     "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/",
+     "fecha": "2026-12-22",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Rosario3",
+     "titulo": "Guillermo Michel juró como integrante del Consejo de la Magistratura de la Nación",
+     "url": "https://www.rosario3.com/informaciongeneral/guillermo-michel-juro-como-integrante-del-consejo-de-la-magistratura-de-la-nacion-20261210-0046.html",
+     "fecha": "2026-12-10",
+     "dominio": "rosario3.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Martín Menem le respondió a Cecilia Moreau tras su denuncia por la presencia de personal armado en Diputados",
+     "url": "https://elintransigente.com/2026/12/23/martin-menem-le-respondio-cecilia-moreau-denuncia-presencia-personal-armado-diputados/",
+     "fecha": "2026-12-23",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Examedia",
+     "titulo": "La voz del Congreso: qué opinan los legisladores del año parlamentario",
+     "url": "https://www.examedia.com.ar/portada/post/88531722",
+     "fecha": "2026-12-31",
+     "dominio": "examedia.com.ar"
+    }
+   ],
    "cantidad_notas": 5
   },
   {
-   "id": "anual-lula",
-   "titulo": "Brasil: Lula, aliado del Frente Renovador",
-   "resumen": "En julio, el Frente Renovador cuestionó los ataques de Javier Milei a Lula da Silva, según Informe Digital. En octubre, Massa celebró el triunfo de Lula en el balotaje brasileño: «Hoy, como ayer, del lado Lula de la vida», según InfoBAN. En diciembre, Lula invitó a Massa a su asunción del 5 de enero de 2027 en Brasilia y no invitó a Milei, según Infobae; Massa confirmó su asistencia, según ECO Medios.",
+   "id": "dic-lula",
+   "mes": "diciembre",
+   "titulo": "Lula invitó a Massa a su asunción",
+   "resumen": "Lula da Silva invitó a Sergio Massa a su asunción del 5 de enero de 2027 en Brasilia y no invitó a Javier Milei, según Infobae. Massa confirmó su asistencia, según ECO Medios.",
    "tono": "positivo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    {
-     "medio": "InfoBAN",
-     "titulo": "Massa celebró el triunfo de Lula en Brasil: “Hoy, como ayer, del lado Lula de la vida”",
-     "url": "https://www.infoban.com.ar/25/10/2026/massa-celebro-el-triunfo-de-lula-en-brasil-hoy-como-ayer-del-lado-lula-de-la-vida/",
-     "fecha": "2026-10-25",
-     "dominio": "infoban.com.ar"
-    },
     {
      "medio": "Infobae",
      "titulo": "Fuerte gesto de Lula: excluyó a Milei de su jura, pero invitó a Cristina Kirchner, Macri, Kicillof y Massa",
@@ -794,21 +1256,14 @@
      "dominio": "infobae.com"
     },
     {
-     "medio": "Informe Digital",
-     "titulo": "La réplica de Massa. El Frente Renovador cruzó a Milei y Quirno, con fuertes críticas al ataque presidencial contra Lula",
-     "url": "https://informedigital.com.ar/la-replica-de-massa-el-frente-renovador-cruzo-a-milei-y-quirno-con-fuertes-criticas-al-ataque-presidencial-contra-lula/",
-     "fecha": "2026-07-26",
-     "dominio": "informedigital.com.ar"
-    }
-   ],
-   "otras": [
-    {
      "medio": "ECO Medios",
      "titulo": "Sergio Massa confirmó su asistencia a la asunción presidencial de Lula da Silva en Brasil",
      "url": "https://ecomedios.com/sergio-massa-confirmo-su-asistencia-a-la-asuncion-presidencial-de-lula-da-silva-en-brasil/",
      "fecha": "",
      "dominio": "ecomedios.com"
-    },
+    }
+   ],
+   "otras": [
     {
      "medio": "Infobae",
      "titulo": "Antes de definir su candidatura, Kicillof viajará a la asunción de Lula y planea ir al Festival de Folklore de Cosquín",
@@ -817,24 +1272,39 @@
      "dominio": "infobae.com"
     }
    ],
-   "cantidad_notas": 5
+   "cantidad_notas": 3
   },
   {
-   "id": "anual-encuestas",
+   "id": "dic-san-fernando",
+   "mes": "diciembre",
+   "titulo": "San Fernando: Andreotti reclamó más presencia policial",
+   "resumen": "Tras la muerte de Ramiro, un niño baleado en el barrio San Jorge, el intendente de San Fernando, Juan Andreotti, reclamó a la Provincia más presencia policial, y el ministro de Seguridad bonaerense, Javier Alonso, lo acusó de hacer «comunicados para la tribuna», según Noticias Argentinas.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Alonso acusó a Andreotti de hacer “comunicados para la tribuna” por la seguridad",
+     "url": "https://noticiasargentinas.com/municipios/alonso-acuso-a-andreotti-de-hacer--comunicados-para-la-tribuna--por-la-seguridad_a6b229a34ce9db62e4afb66b2",
+     "fecha": "2026-12-17",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1
+  },
+  {
+   "id": "dic-encuestas",
+   "mes": "diciembre",
    "titulo": "Encuestas: Massa en los balotajes medidos para 2027",
-   "resumen": "Según Analogías, publicada por El Destape, Massa le ganaría a Javier Milei un eventual balotaje por 2,4 puntos. El Argentino Diario difundió una medición de 45% a 41% a favor de Massa, y Diario de Cuyo, otra que lo ubica cuatro puntos por encima de Milei. Un relevamiento publicado por Clarín encontró que más de la mitad de los consultados afirma que nunca votaría a Massa, Milei, Axel Kicillof o Patricia Bullrich.",
+   "resumen": "El Argentino Diario difundió una medición de 45% a 41% a favor de Massa frente a Milei en un eventual balotaje, y Diario de Cuyo, otra que lo ubica cuatro puntos por encima. Un relevamiento publicado por Clarín encontró que más de la mitad de los consultados afirma que nunca votaría a Massa, Milei, Axel Kicillof o Patricia Bullrich.",
    "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
-    {
-     "medio": "El Destape",
-     "titulo": "Encuesta balotaje elecciones presidenciales Argentina 2027: Kicillof le gana a Milei por 6 puntos y Massa por 2,4, según Analogías",
-     "url": "https://www.eldestapeweb.com/politica/encuesta-balotaje-elecciones-presidenciales-argentina-2027-kicillof-le-gana-milei-6-puntos-massa-2-4-analogias-20261123115946?outputType=amp",
-     "fecha": "2026-11-23",
-     "dominio": "eldestapeweb.com"
-    },
     {
      "medio": "El Argentino Diario",
      "titulo": "Encuesta: Massa le ganaría a Milei un balotaje por 45% a 41%",
@@ -848,9 +1318,7 @@
      "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815",
      "fecha": "2026-12-10",
      "dominio": "diariodecuyo.com.ar"
-    }
-   ],
-   "otras": [
+    },
     {
      "medio": "Clarín",
      "titulo": "\"Nunca los votaría\": midieron a los cuatro principales candidatos para 2027 y tuvieron un rechazo muy alto",
@@ -859,34 +1327,91 @@
      "dominio": "clarin.com"
     }
    ],
-   "cantidad_notas": 4
-  },
-  {
-   "id": "anual-congreso",
-   "titulo": "El balance del año parlamentario de Cecilia Moreau",
-   "resumen": "En su balance del año parlamentario, Cecilia Moreau sostuvo que lo más importante no pasó dentro del recinto sino afuera, y destacó que la oposición logró modificar el proyecto sobre discapacidad, según Examedia.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
+   "otras": [
     {
-     "medio": "Examedia",
-     "titulo": "La voz del Congreso: qué opinan los legisladores del año parlamentario",
-     "url": "https://www.examedia.com.ar/portada/post/88531722",
-     "fecha": "2026-12-31",
-     "dominio": "examedia.com.ar"
+     "medio": "PalpaláInforma",
+     "titulo": "Encuesta nacional 2027: Milei cae a su piso histórico de aprobación y pierde un eventual balotaje contra Kicillof y Massa",
+     "url": "https://palpalainforma.com/encuesta-nacional-2027-milei-cae-a-su-piso-historico-de-aprobacion-y-pierde-un-eventual-balotaje-contra-kicillof-y-massa/",
+     "fecha": "2026-12-19",
+     "dominio": "palpalainforma.com"
     }
    ],
-   "otras": [],
-   "cantidad_notas": 1
+   "cantidad_notas": 4
   }
  ],
  "redes": [],
  "entrevistas": [],
  "metricas": {
-  "notas_analizadas": 70,
-  "medios": 45,
-  "temas": 18
- }
+  "notas_analizadas": 103,
+  "medios": 60,
+  "temas": 32
+ },
+ "meses": [
+  {
+   "id": "febrero",
+   "nombre": "Febrero",
+   "bajada": "El FR fija posición propia en Diputados",
+   "temas": 1
+  },
+  {
+   "id": "marzo",
+   "nombre": "Marzo",
+   "bajada": "50 años del golpe y agenda propia en la Legislatura",
+   "temas": 2
+  },
+  {
+   "id": "abril",
+   "nombre": "Abril",
+   "bajada": "Massa vuelve a moverse",
+   "temas": 2
+  },
+  {
+   "id": "mayo",
+   "nombre": "Mayo",
+   "bajada": "Moreau reivindica las advertencias de 2023",
+   "temas": 1
+  },
+  {
+   "id": "junio",
+   "nombre": "Junio",
+   "bajada": "Reforma electoral, unidad y Parque Lezama",
+   "temas": 2
+  },
+  {
+   "id": "julio",
+   "nombre": "Julio",
+   "bajada": "Reaparición, nuevas incorporaciones y cruces con Milei",
+   "temas": 3
+  },
+  {
+   "id": "agosto",
+   "nombre": "Agosto",
+   "bajada": "Encuentros federales y armado en la Quinta",
+   "temas": 3
+  },
+  {
+   "id": "septiembre",
+   "nombre": "Septiembre",
+   "bajada": "Massa, «candidato natural» del FR",
+   "temas": 3
+  },
+  {
+   "id": "octubre",
+   "nombre": "Octubre",
+   "bajada": "Cristina, la UNSAM y el triunfo de Lula",
+   "temas": 3
+  },
+  {
+   "id": "noviembre",
+   "nombre": "Noviembre",
+   "bajada": "San Fernando y el Día de la Militancia",
+   "temas": 4
+  },
+  {
+   "id": "diciembre",
+   "nombre": "Diciembre",
+   "bajada": "PASO suspendidas, Chascomús y armado en las provincias",
+   "temas": 8
+  }
+ ]
 }
