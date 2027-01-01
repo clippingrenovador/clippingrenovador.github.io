@@ -1,19 +1,32 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
-    {"texto": "Letra P informó que el proyecto de autarquía judicial quedó afectado por el conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.", "fuentes": ["d1e6fa5e02ba"]},
-    {"texto": "Impacto Castex y Diario Voces difundieron encuestas según las cuales Javier Milei se impondría en un balotaje frente a Axel Kicillof y a Sergio Massa, a diferencia del relevamiento publicado por Clarín.", "fuentes": ["93360c3e9a55", "abcba4c7391e", "90ffcd62e76a"]},
-    {"texto": "La Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral, según El Intransigente, que citó una publicación de la diputada Cecilia Moreau.", "fuentes": ["dd4ea0f399ca"]},
-    {"texto": "El intendente de Tres Arroyos, Pablo Garate, realizó un balance de fin de año que La Voz del Pueblo tituló con la autocrítica y el rechazo a los aduladores.", "fuentes": ["8d1de237fb85", "091366170517"]}
+    {"texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.", "fuentes": ["762649ae8b1b", "3eaaa3b3250e"]},
+    {"texto": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires, según Provincia Noticias.", "fuentes": ["82e9b0960248"]},
+    {"texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.", "fuentes": ["1fddb3e7329e"]},
+    {"texto": "El municipio de San Fernando renovará cinco establecimientos educativos durante el verano. El intendente Juan Andreotti recorrió el inicio de las obras.", "fuentes": ["395272113d68", "7e36574ed61b"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "autarquia-judicial-fr", "titulo": "Autarquía judicial: el proyecto, afectado por el conflicto entre Kicillof, La Cámpora y el Frente Renovador", "resumen": "Letra P publicó que la autarquía judicial bonaerense quedó como víctima del conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.", "tono": "negativo", "dirigentes": [], "principales": ["d1e6fa5e02ba"], "otras": []},
-    {"id": "encuestas-peronismo-balotaje", "titulo": "Encuestas de cierre de año: resultados dispares en un balotaje entre Milei, Kicillof y Massa", "resumen": "Clarín publicó una encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos, en línea con sondeos difundidos por La Política Online y Revista Noticias. En cambio, Impacto Castex y Diario Voces publicaron relevamientos según los cuales Milei aventajaría a Kicillof y a Massa en una segunda vuelta.", "tono": "mixto", "dirigentes": ["Sergio Massa"], "principales": ["90ffcd62e76a", "93360c3e9a55", "abcba4c7391e"], "otras": ["8e16346c16f2", "145ed5e9d74b", "fc87a840af56", "87d082d2d56c", "5528ccadc19e", "09ee0a19c79d", "fcc209bb9042", "f0e2e38e2482"]},
-    {"id": "moreau-estatuto-periodista", "titulo": "La Justicia suspendió la derogación del Estatuto del Periodista", "resumen": "El Intransigente informó que la Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral. La nota citó una publicación de la diputada Cecilia Moreau sobre el fallo.", "tono": "positivo", "dirigentes": ["Cecilia Moreau"], "principales": ["dd4ea0f399ca"], "otras": []},
-    {"id": "garate-tres-arroyos-presupuesto", "titulo": "Tres Arroyos: Garate cerró el año entre el rechazo al Presupuesto 2027 y un balance autocrítico", "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027, y Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre. La Voz del Pueblo publicó su balance, que tituló con las tensiones políticas, la autocrítica y el rechazo a los aduladores, y LU24 informó que compartió un mensaje de fin de año con los vecinos.", "tono": "mixto", "dirigentes": ["Pablo Garate"], "principales": ["8d1de237fb85", "c8c99f87ca92", "663fdfc0aab3"], "otras": ["091366170517", "06edf4761ee0", "e40af23fe72b"]},
-    {"id": "golia-chacabuco", "titulo": "Chacabuco: Golía cerró el año con actividades de gestión", "resumen": "El intendente Darío Golía cedió por cinco años un inmueble a la Comisión Memoria y Justicia de Chacabuco, según Chacabuco en Red. También compartió el brindis de fin de año con los trabajadores municipales y la Municipalidad presentó el Programa Municipal de Verano 2027.", "tono": "positivo", "dirigentes": ["Darío Golía"], "principales": ["ac399dd7bd91", "00ae16fcc2fd", "b6ec93b71ecc"], "otras": ["abbe0dff4bf2", "deb33bb6e0ff", "b2682968f84f"]}
+    {"id": "kicillof-lula-massa", "titulo": "Asunción de Lula: Kicillof viajará a Brasil y se espera la presencia de Massa y Máximo Kirchner",
+     "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil. TN y Diario Popular informaron que se esperan las presencias de Máximo Kirchner y Sergio Massa, y Los Andes mencionó un posible encuentro entre los tres. Varios medios señalaron que Javier Milei quedó fuera de la convocatoria.",
+     "tono": "neutro", "dirigentes": ["Sergio Massa"],
+     "principales": ["762649ae8b1b", "531d31a5df29", "3eaaa3b3250e"],
+     "otras": ["3ca2a913965b", "8c7d40abc635", "ef8857e862ad", "05aa998c4be7", "8b8d8a17edc0", "8e18f2f0ec01", "f0d372e2582b", "bf1a9335befd"]},
+    {"id": "malena-galmarini-ordenar-peronismo", "titulo": "Malena Galmarini pidió ordenar al peronismo bonaerense",
+     "resumen": "Según Provincia Noticias, Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires.",
+     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
+     "principales": ["82e9b0960248"], "otras": []},
+    {"id": "tribuna-cuevas-dolares", "titulo": "Tribuna de Periodistas vinculó a hombres de Alberto Fernández y Massa con un entramado de cuevas",
+     "resumen": "Tribuna de Periodistas publicó una nota sobre un entramado millonario de dólares y cuevas no autorizadas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
+     "tono": "negativo", "dirigentes": ["Sergio Massa"],
+     "principales": ["1fddb3e7329e"], "otras": []},
+    {"id": "san-fernando-escuelas", "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
+     "resumen": "El intendente Juan Andreotti recorrió el inicio de las obras de renovación de escuelas en San Fernando. Según El Comercio Online e Infomiba, se intervendrán cinco establecimientos durante el verano; Diario Lo Nuestro destacó la inversión en educación del municipio a lo largo del año.",
+     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
+     "principales": ["395272113d68", "7e36574ed61b", "731c52716a0b"],
+     "otras": ["d921e28f59ed", "fe9a87654501", "215bde08c767", "29f03fdff0f8", "ce7a4c555fc3"]}
   ],
-  "redes": [{"tuit_id": "2138379511850737816", "nota": "Cecilia Moreau, sobre la suspensión judicial de la derogación del Estatuto del Periodista."}],
+  "redes": [],
   "entrevistas": []
 }

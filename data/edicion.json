@@ -1,58 +1,241 @@
 {
- "id": "2026-12-31-22",
- "generado": "2026-12-31T21:33-03:00",
- "hora": "22",
+ "id": "2027-01-01-06",
+ "generado": "2027-01-01T05:33-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "Letra P informó que el proyecto de autarquía judicial quedó afectado por el conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.",
+   "texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.",
    "fuentes": [
     {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/judiciales/la-autarquia-judicial-victima-del-conflicto-axel-kicillof-la-campora-y-el-frente-renovador-n5429324"
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/"
+    },
+    {
+     "medio": "Diario Popular",
+     "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610"
     }
    ]
   },
   {
-   "texto": "Impacto Castex y Diario Voces difundieron encuestas según las cuales Javier Milei se impondría en un balotaje frente a Axel Kicillof y a Sergio Massa, a diferencia del relevamiento publicado por Clarín.",
+   "texto": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires, según Provincia Noticias.",
    "fuentes": [
     {
-     "medio": "Impacto Castex",
-     "url": "https://impactocastex.com.ar/politica/24088/milei-aventaja-a-kicillof-y-massa-en-dos-balotajes-segun-una-encuesta"
-    },
-    {
-     "medio": "diariovoces.com.ar",
-     "url": "https://www.diariovoces.com.ar/politica/la-encuesta-que-revela-que-milei-le-gana-un-balotaje-a-cualquier-peronista/"
-    },
-    {
-     "medio": "Clarin.com",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html"
+     "medio": "Provincia Noticias",
+     "url": "https://provincianoticias.com.ar/nota/23287/malena-galmarini-pidio-ordenar-al-peronismo-y-reclamo-mas-acuerdos-para-impulsar-reformas-en-la-provincia/"
     }
    ]
   },
   {
-   "texto": "La Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral, según El Intransigente, que citó una publicación de la diputada Cecilia Moreau.",
+   "texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
    "fuentes": [
     {
-     "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/31/justicia-suspendio-derogacion-estatuto-periodista-prevista-reforma-laboral/"
+     "medio": "Tribuna de Periodistas",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dHS1lnWUd4ZzhKTnNNRmd3X3IyNDRfNWt4X2VSRG4zNlR0d1VsdEhmalJGeFIyOUVZYkJQckRoQndsRW5Uc2dRbjlyaEdLTXRMQ2ZSekc1cmFXLVY3UkJCSzdnb0NjM08tMzlWY0wyWGFReUdaWEZBZHFfa1F4a3lPaml5OTUxN0o3dE9hMEN6bTR3M3RyRXRYdTRzZTNCc0xEaHNGZEVyMUU0N1MyQmNqSmt4Z0czU2lsWU4zYTBzeFN6Qm9McnFEaw?oc=5"
     }
    ]
   },
   {
-   "texto": "El intendente de Tres Arroyos, Pablo Garate, realizó un balance de fin de año que La Voz del Pueblo tituló con la autocrítica y el rechazo a los aduladores.",
+   "texto": "El municipio de San Fernando renovará cinco establecimientos educativos durante el verano. El intendente Juan Andreotti recorrió el inicio de las obras.",
    "fuentes": [
     {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/garate-desde-las-tensiones-politicas-a-la-autocritica-y-el-rechazo-a-los-aduladores"
+     "medio": "elcomercioonline.com.ar",
+     "url": "https://www.elcomercioonline.com.ar/articulos/60109438-San-Fernando-renovara-cinco-escuelas-durante-el-verano-Andreotti-recorrio-el-inicio-de-las-obras.html"
     },
     {
-     "medio": "LU24 – Radio Tres Arroyos",
-     "url": "https://www.lu24.com.ar/locales/pablo-garate-compartio-un-mensaje-de-fin-de-ano-y-saludo-a-los-vecinos-de-tres-a"
+     "medio": "Infomiba",
+     "url": "https://infomiba.com.ar/nota/60525/san-fernando-renovara-cinco-establecimientos-educativos-durante-el-verano/"
     }
    ]
   }
  ],
  "temas": [
+  {
+   "id": "kicillof-lula-massa",
+   "titulo": "Asunción de Lula: Kicillof viajará a Brasil y se espera la presencia de Massa y Máximo Kirchner",
+   "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil. TN y Diario Popular informaron que se esperan las presencias de Máximo Kirchner y Sergio Massa, y Los Andes mencionó un posible encuentro entre los tres. Varios medios señalaron que Javier Milei quedó fuera de la convocatoria.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "TN",
+     "titulo": "Axel Kicillof confirmó que irá a la asunción de Lula en Brasil y se esperan las presencias de Máximo Kirchner y Massa",
+     "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/",
+     "fecha": "2026-12-31T17:08-03:00",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Los Andes",
+     "titulo": "Asunción de Lula en Brasil: posible encuentro entre Kicillof, Máximo y Massa, y una invitación a Villarruel por encima de Milei",
+     "url": "https://www.losandes.com.ar/politica/asuncion-lula-brasil-posible-encuentro-kicillof-maximo-y-massa-y-una-invitacion-villarruel-encima-milei-n6019907",
+     "fecha": "2026-12-31T18:39-03:00",
+     "dominio": "losandes.com.ar"
+    },
+    {
+     "medio": "Diario Popular",
+     "titulo": "Axel Kicillof viajará a Brasil para la asunción de Lula y se espera por Massa y Máximo Kirchner",
+     "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610",
+     "fecha": "2026-12-31T18:21-03:00",
+     "dominio": "diariopopular.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Liberal",
+     "url": "https://www.elliberal.com.ar/nota/102919/2026/12/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-reunirse-con-massa-y-maximo-kirchner",
+     "dominio": "elliberal.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-coincidir-con-maximo-kirchner-y-sergio-massa/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/31/axel-kicillof-viajara-brasil-asuncion-lula-da-silva-mientras-crece-tension-javier-milei/",
+     "dominio": "elintransigente.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604829/kicillof-viajara-a-la-asuncion-de-lula-en-plena-interna-peronista-y-con-milei-fu",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Cronos noticias",
+     "url": "https://infocronos.com.ar/nota/59643/kicillof-arranca-el-2027-en-clave-electoral-y-lejos-de-la-provincia-visita-a-brasil-para-la-asuncion-de-lula/",
+     "dominio": "infocronos.com.ar"
+    },
+    {
+     "medio": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/politica/axel-kicillof-posterga-las-definiciones-sobre-su-candidatura-y-prepara-un-viaje-a-brasil-por-la-asuncion-de-lula-4855067/",
+     "dominio": "rionegro.com.ar"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "Diputados Bonaerenses",
+     "url": "https://diputadosbsas.com.ar/kicillof-viaja-asuncion-lula-da-silva-brasil/",
+     "dominio": "diputadosbsas.com.ar"
+    }
+   ],
+   "cantidad_notas": 11,
+   "vigente_desde": "2027-01-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T05:33-03:00"
+  },
+  {
+   "id": "malena-galmarini-ordenar-peronismo",
+   "titulo": "Malena Galmarini pidió ordenar al peronismo bonaerense",
+   "resumen": "Según Provincia Noticias, Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Malena Galmarini"
+   ],
+   "principales": [
+    {
+     "medio": "Provincia Noticias",
+     "titulo": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la Provincia",
+     "url": "https://provincianoticias.com.ar/nota/23287/malena-galmarini-pidio-ordenar-al-peronismo-y-reclamo-mas-acuerdos-para-impulsar-reformas-en-la-provincia/",
+     "fecha": "2026-12-31T18:56-03:00",
+     "dominio": "provincianoticias.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T05:33-03:00"
+  },
+  {
+   "id": "tribuna-cuevas-dolares",
+   "titulo": "Tribuna de Periodistas vinculó a hombres de Alberto Fernández y Massa con un entramado de cuevas",
+   "resumen": "Tribuna de Periodistas publicó una nota sobre un entramado millonario de dólares y cuevas no autorizadas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Tribuna de Periodistas",
+     "titulo": "Dólares y cuevas “truchas”: cómo es el millonario entramado vinculado a hombres de Alberto y Massa",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dHS1lnWUd4ZzhKTnNNRmd3X3IyNDRfNWt4X2VSRG4zNlR0d1VsdEhmalJGeFIyOUVZYkJQckRoQndsRW5Uc2dRbjlyaEdLTXRMQ2ZSekc1cmFXLVY3UkJCSzdnb0NjM08tMzlWY0wyWGFReUdaWEZBZHFfa1F4a3lPaml5OTUxN0o3dE9hMEN6bTR3M3RyRXRYdTRzZTNCc0xEaHNGZEVyMUU0N1MyQmNqSmt4Z0czU2lsWU4zYTBzeFN6Qm9McnFEaw?oc=5",
+     "fecha": "2026-12-31T14:02-03:00",
+     "dominio": "periodicotribuna.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T05:33-03:00"
+  },
+  {
+   "id": "san-fernando-escuelas",
+   "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
+   "resumen": "El intendente Juan Andreotti recorrió el inicio de las obras de renovación de escuelas en San Fernando. Según El Comercio Online e Infomiba, se intervendrán cinco establecimientos durante el verano; Diario Lo Nuestro destacó la inversión en educación del municipio a lo largo del año.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "elcomercioonline.com.ar",
+     "titulo": "San Fernando renovará cinco escuelas durante el verano: Andreotti recorrió el inicio de las obras",
+     "url": "https://www.elcomercioonline.com.ar/articulos/60109438-San-Fernando-renovara-cinco-escuelas-durante-el-verano-Andreotti-recorrio-el-inicio-de-las-obras.html",
+     "fecha": "2026-12-31T00:34-03:00",
+     "dominio": "elcomercioonline.com.ar"
+    },
+    {
+     "medio": "Infomiba",
+     "titulo": "San Fernando renovará cinco establecimientos educativos durante el verano",
+     "url": "https://infomiba.com.ar/nota/60525/san-fernando-renovara-cinco-establecimientos-educativos-durante-el-verano/",
+     "fecha": "2026-12-31T17:03-03:00",
+     "dominio": "infomiba.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "titulo": "San Fernando renovará cinco escuelas durante las vacaciones de verano",
+     "url": "https://www.infoban.com.ar/30/12/2026/san-fernando-renovara-cinco-escuelas-durante-las-vacaciones-de-verano/",
+     "fecha": "2026-12-30T18:44-03:00",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Diario Lo Nuestro",
+     "url": "https://www.diariolonuestro.com.ar/single-post/san-fernando-cierra-al-a%C3%B1o-como-lo-comenz%C3%B3-con-fuerte-inversi%C3%B3n-en-educaci%C3%B3n",
+     "dominio": "diariolonuestro.com.ar"
+    },
+    {
+     "medio": "Zona Norte Hoy",
+     "url": "https://www.zonanortehoy.com/san-fernando/juan-andreotti-visito-el-inicio-de-la-renovacion-de-escuelas-de-san-fernando/",
+     "dominio": "zonanortehoy.com"
+    },
+    {
+     "medio": "Grupo La Provincia",
+     "url": "https://grupolaprovincia.com/contenido/604775/andreotti-confirmo-el-inicio-de-obras-en-cinco-escuelas-de-san-fernando",
+     "dominio": "grupolaprovincia.com"
+    },
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/30/12/2026/juan-andreotti-recorrio-el-inicio-de-las-obras-de-renovacion-de-cinco-escuelas-de-san-fernando/",
+     "dominio": "zonanortediario.com.ar"
+    },
+    {
+     "medio": "REALPOLITIK",
+     "url": "https://realpolitik.com.ar/nota/75962/san-fernando-renovara-cinco-escuelas-durante-el-verano-con-fondos-municipales/",
+     "dominio": "realpolitik.com.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2027-01-01T05:33-03:00",
+   "desde_hora": "06",
+   "sumado": "2026-12-30T21:34-03:00"
+  },
   {
    "id": "autarquia-judicial-fr",
    "titulo": "Autarquía judicial: el proyecto, afectado por el conflicto entre Kicillof, La Cámpora y el Frente Renovador",
@@ -301,253 +484,6 @@
    "vigente_desde": "2026-12-31T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-31T13:34-03:00"
-  },
-  {
-   "id": "massa-estrategia-2027",
-   "titulo": "La estrategia de Sergio Massa para 2027 y su rol en la unidad del peronismo",
-   "resumen": "Según Visión Política, Sergio Massa le pidió al gobernador cordobés Martín Llaryora unir al peronismo para enfrentar a Javier Milei en 2027. InfoPlatense describió que Kicillof, Massa y Máximo Kirchner inician un verano de campaña sin candidatos ni reglas electorales definidas, y La Noticia Web señaló que el nombre de Massa mantiene en suspenso a los 16 precandidatos a gobernador bonaerense. Realpolitik publicó una opinión según la cual una candidatura de Massa sería más aceptable para el Círculo Rojo que una de Kicillof.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Visión Política",
-     "titulo": "Massa le pide a Llaryora unir al peronismo para voltear a Milei en 2027",
-     "url": "https://visionpolitica.com.ar/nacionales/massa-le-pide-a-llaryora-unir-al-peronismo-para-voltear-a-milei-en-2027_a6b33fa4d81a7620217a0a538",
-     "fecha": "2026-12-30T14:00-03:00",
-     "dominio": "visionpolitica.com.ar"
-    },
-    {
-     "medio": "InfoPlatense",
-     "titulo": "Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas",
-     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
-     "fecha": "2026-12-30T17:12-03:00",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "La Noticia Web",
-     "titulo": "Sergio Massa, el nombre que congelan los 16 precandidatos a gobernador para el 2027",
-     "url": "https://www.lanoticiaweb.com.ar/sergio-massa-el-nombre-que-congelan-los-16-precandidatos-a-gobernador-para-el-2027/",
-     "fecha": "2026-12-30T10:43-03:00",
-     "dominio": "lanoticiaweb.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75842/resultaria-mas-potable-para-el-circulo-rojo-una-candidatura-de-massa-que-una-de-kicillof/",
-     "dominio": "realpolitik.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/buenos-aires-el-factor-massa-kirchner-que-puede-detonar-el-tablero-electoral-del-peronismo-n5429351",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "El Debate",
-     "url": "https://www.eldebate.com/internacional/iberoamerica/20261230/peronismo-busca-conductor-entre-paridad-electoral-interna-resolver-hacia-2027_496428.html",
-     "dominio": "eldebate.com"
-    },
-    {
-     "medio": "El Suburbano Digital",
-     "url": "https://elsuburbanodigital.com.ar/el-concejal-quilmeno-ricardo-rij-se-reunio-con-sergio-massa/",
-     "dominio": "elsuburbanodigital.com.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-31T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-27T14:08-03:00"
-  },
-  {
-   "id": "san-fernando-escuelas",
-   "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
-   "resumen": "El intendente Juan Andreotti visitó el inicio de las obras de renovación de escuelas en San Fernando. Según InfoBAN y Grupo La Provincia, se intervendrán cinco establecimientos durante las vacaciones de verano.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "Zona Norte Hoy",
-     "titulo": "Juan Andreotti visitó el inicio de la renovación de Escuelas de San Fernando",
-     "url": "https://www.zonanortehoy.com/san-fernando/juan-andreotti-visito-el-inicio-de-la-renovacion-de-escuelas-de-san-fernando/",
-     "fecha": "2026-12-30T18:44-03:00",
-     "dominio": "zonanortehoy.com"
-    },
-    {
-     "medio": "InfoBAN",
-     "titulo": "San Fernando renovará cinco escuelas durante las vacaciones de verano",
-     "url": "https://www.infoban.com.ar/30/12/2026/san-fernando-renovara-cinco-escuelas-durante-las-vacaciones-de-verano/",
-     "fecha": "2026-12-30T18:44-03:00",
-     "dominio": "infoban.com.ar"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "Andreotti confirmó el inicio de obras en cinco escuelas de San Fernando",
-     "url": "https://grupolaprovincia.com/contenido/604775/andreotti-confirmo-el-inicio-de-obras-en-cinco-escuelas-de-san-fernando",
-     "fecha": "2026-12-30T07:50-03:00",
-     "dominio": "grupolaprovincia.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/30/12/2026/juan-andreotti-recorrio-el-inicio-de-las-obras-de-renovacion-de-cinco-escuelas-de-san-fernando/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75962/san-fernando-renovara-cinco-escuelas-durante-el-verano-con-fondos-municipales/",
-     "dominio": "realpolitik.com.ar"
-    }
-   ],
-   "cantidad_notas": 5,
-   "vigente_desde": "2026-12-31T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "san-fernando-patrullas",
-   "titulo": "San Fernando: nueva base de Patrullas Municipales y Central de Protección Ciudadana",
-   "resumen": "El intendente Juan Andreotti anunció la construcción de una nueva base para las Patrullas Municipales y una Central de Protección Ciudadana. Realpolitik destacó la nueva central como una pieza clave del sistema de seguridad municipal, y Diario Lo Nuestro informó que contará con tecnología de última generación.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "REALPOLITIK",
-     "titulo": "San Fernando mueve una pieza clave: la nueva Central de Protección Ciudadana",
-     "url": "https://realpolitik.com.ar/nota/75952/san-fernando-mueve-una-pieza-clave-la-nueva-central-de-proteccion-ciudadana/",
-     "fecha": "2026-12-30T15:24-03:00",
-     "dominio": "realpolitik.com.ar"
-    },
-    {
-     "medio": "NorteOnline",
-     "titulo": "San Fernando: Andreotti anunció una nueva base para las patrullas municipales",
-     "url": "https://norteonline.com.ar/san-fernando-nueva-central-proteccion-ciudadana/",
-     "fecha": "2026-12-29T19:07-03:00",
-     "dominio": "norteonline.com.ar"
-    },
-    {
-     "medio": "Diario Lo Nuestro",
-     "titulo": "En San Fernando construyen una nueva Central de Monitoreo con tecnología de última generación",
-     "url": "https://www.diariolonuestro.com.ar/single-post/en-san-fernando-construyen-una-nueva-central-de-monitoreo-con-tecnolog%C3%ADa-de-%C3%BAltima-generaci%C3%B3n",
-     "fecha": "2026-12-30T11:29-03:00",
-     "dominio": "diariolonuestro.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/29/12/2026/san-fernando-comenzo-a-construir-una-nueva-central-de-proteccion-ciudadana/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "InfoBAN",
-     "url": "https://www.infoban.com.ar/29/12/2026/san-fernando-amplia-su-sistema-de-seguridad-con-una-nueva-base-de-patrullas-municipales/",
-     "dominio": "infoban.com.ar"
-    },
-    {
-     "medio": "elcomercioonline.com.ar",
-     "url": "https://www.elcomercioonline.com.ar/articulos/60109433-San-Fernando-comenzo-la-construccion-de-una-nueva-base-para-las-Patrullas-Municipales.html",
-     "dominio": "elcomercioonline.com.ar"
-    },
-    {
-     "medio": "San Fernando Municipio",
-     "url": "https://www.sanfernando.gob.ar/noticias/seguridad/san-fernando-anuncio-la-construccion-de-una-nueva-central-de-proteccion-ciudadana",
-     "dominio": "sanfernando.gob.ar"
-    }
-   ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T05:39-03:00"
-  },
-  {
-   "id": "michel-ciudadania-inversion",
-   "titulo": "Guillermo Michel advirtió por la ciudadanía por inversión y cuestionó el modelo económico",
-   "resumen": "Según El Intransigente, el diputado Guillermo Michel advirtió que la ciudadanía por inversión puede generar desigualdades y juicios. El mismo medio había reflejado su crítica al modelo económico, con la frase \"llega el día 15 y es fin de mes\".",
-   "tono": "neutro",
-   "dirigentes": [
-    "Guillermo Michel"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Guillermo Michel advirtió por desigualdades y juicios por la ciudadanía por inversión",
-     "url": "https://elintransigente.com/2026/12/30/diputados-rechazo-pedido-guillermo-michel-modificar-articulo-194/",
-     "fecha": "2026-12-30T18:04-03:00",
-     "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "El Intransigente",
-     "titulo": "Guillermo Michel cuestionó el modelo económico: «Llega el día 15 y es fin de mes»",
-     "url": "https://elintransigente.com/2026/12/29/guillermo-michel-cuestiono-modelo-economico-llega-dia-15-es-fin-mes/",
-     "fecha": "2026-12-29T19:20-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "galmarini-lla-chubut",
-   "titulo": "Sebastián Galmarini ironizó sobre el avance de La Libertad Avanza en las provincias",
-   "resumen": "Según El Intransigente, Sebastián Galmarini ironizó sobre el avance de La Libertad Avanza en Chubut y otros distritos.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Sebastián Galmarini ironizó sobre el avance de LLA en Chubut y otros distritos",
-     "url": "https://elintransigente.com/2026/12/30/sebastian-galmarini-ironizo-sobre-avance-lla-chubut-otros-distritos/",
-     "fecha": "2026-12-30T18:57-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "katia-blanc-escuela-oficio",
-   "titulo": "Katia Blanc hizo un balance de su gestión y destacó la Escuela de Oficio",
-   "resumen": "En un balance publicado por Chaco Día por Día, Katia Blanc afirmó que hay proyectos guardados en las comisiones y que le queda mucho pendiente. Según Radio Natagalá, también resaltó el rol de los talleres de la Escuela de Oficio para la \"independencia económica\".",
-   "tono": "neutro",
-   "dirigentes": [
-    "Katia Blanc"
-   ],
-   "principales": [
-    {
-     "medio": "CHACODIAPORDIA.COM",
-     "titulo": "\"Hay proyectos guardados en los cajones de las comisiones, me queda mucho en el tintero\", afirmó Katia Blanc en su balance anual",
-     "url": "https://chacodiapordia.com/hay-proyectos-guardados-en-los-cajones-de-las-comisiones-me-queda-mucho-en-el-tintero-afirmo-katia-blanc-en-su-balance-anual/",
-     "fecha": "2026-12-30T17:15-03:00",
-     "dominio": "chacodiapordia.com"
-    },
-    {
-     "medio": "Radio Natagalá",
-     "titulo": "Katia Blanc resaltó el rol de los talleres de la Escuela de Oficio para la \"independencia económica\"",
-     "url": "https://radionatagala.com/katia-blanc-resalta-el-rol-de-los-talleres-de-la-escuela-de-oficio-para-la-independencia-economica/",
-     "fecha": "2026-12-30T10:04-03:00",
-     "dominio": "radionatagala.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T14:09-03:00"
   }
  ],
  "redes": [
@@ -558,22 +494,6 @@
    "vigente_desde": "2026-12-31T21:33-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-31T21:33-03:00"
-  },
-  {
-   "url": "https://twitter.com/MichelGuilleOK/status/2138228019944739317",
-   "autor": "@MichelGuilleOK",
-   "nota": "Citado por El Intransigente sobre la ciudadanía por inversión.",
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "url": "https://twitter.com/SebasGalmarini/status/2138114238522519626",
-   "autor": "@SebasGalmarini",
-   "nota": "Citado por El Intransigente sobre el avance de LLA en Chubut y otros distritos.",
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
   }
  ],
  "entrevistas": [
@@ -609,22 +529,11 @@
    "vigente_desde": "2026-12-31T13:34-03:00",
    "desde_hora": "14",
    "sumado": "2026-12-31T13:34-03:00"
-  },
-  {
-   "youtube": "nzziJPotibE",
-   "titulo": "FRENTE RENOVADOR",
-   "canal": "Noticias EPS",
-   "fecha_txt": "hace 5 h",
-   "duracion": "19:12",
-   "url": "https://www.youtube.com/watch?v=nzziJPotibE",
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 29,
-  "medios": 27,
-  "temas": 12
+  "notas_analizadas": 37,
+  "medios": 34,
+  "temas": 10
  }
 }

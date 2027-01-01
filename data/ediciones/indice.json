@@ -1,6 +1,11 @@
 {
  "ediciones": [
   {
+   "id": "2027-01-01-06",
+   "temas": 10,
+   "titulo": "1 de enero, 06 h"
+  },
+  {
    "id": "2026-12-31-22",
    "temas": 12,
    "titulo": "31 de diciembre, 22 h"
