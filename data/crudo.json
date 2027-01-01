@@ -1,9 +1,194 @@
 {
- "generado": "2027-01-01T05:35-03:00",
- "total": 570,
- "nuevas_ultima_corrida": 22,
+ "generado": "2027-01-01T14:38-03:00",
+ "total": 560,
+ "nuevas_ultima_corrida": 21,
  "errores": [],
  "notas": [
+  {
+   "id": "521ad6e5e1ae",
+   "titulo": "Una encuesta midió las tendencias electorales para 2027",
+   "medio": "7Paginas.com.ar",
+   "medio_url": "https://7paginas.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUJsZDhtNzVQRzFHRDN2cjNsUkttUmVRbXUyc3BUUnVKeUFzZzZfd3c5VHZ3M0xZZWhFTUpzeGwtWXhBX1JCNUZYWUFhdVhaVVJ1cTNmNFRvRmZEZFJJTWpVVEplWTlTY3BxMnJxNjUyUUc4RlBTcmNHNVRscWNZQUxSWUd4YzQ?oc=5",
+   "fecha": "2027-01-01T12:48-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://7paginas.com.ar/una-encuesta-midio-las-tendencias-electorales-para-2027/",
+   "revisada": true
+  },
+  {
+   "id": "1f2c6a378bb6",
+   "titulo": "️ \"EL PERONISMO TIENE QUE ORDENARLE LA VIDA A LOS ARGENTINOS\" | Cecilia Moreau en Batalla Cultural",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXRTaVZFTTJKYTM4QjZEbHAzOVJvWkdYUEpIYWJYVHVuRUR5d2tmdE80T1pfTE0wYkx5d3RmelJRTjhQeTZQM2l0cHdnZGFWOHdDeEpaVTZOOWd1aWJFcnF4Y3ZLWWdzcEZwaUZ6MXkxY1pvZ0RaWlZGR1lJVzRGZFMwdWZHVy1XSWZVY29lTjlPcDBRcVFYTFdXWUN6eHoxdjJtUXd0TGtOclJmR1FqTWRvbE1ia3JTY3dKcXRQZWFMRHNoc1J3ZHJ6cVFFalpLcVdLZjhmdVQ5dlVTRmc?oc=5",
+   "fecha": "2027-01-01T12:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.eldestapeweb.com/multimedia/04JvNH-DKAY/-el-peronismo-tiene-que-ordenarle-la-vida-a-los-argentinos-cecilia-moreau-en-batalla-cultural",
+   "revisada": true
+  },
+  {
+   "id": "10e35db04797",
+   "titulo": "Las calles dicen: \"Este Gobierno es pésimo\"",
+   "medio": "El Destape",
+   "medio_url": "https://www.eldestapeweb.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejMtRWxuMTFrdWNleFF2eGx6T2t0THNRVFRfMHpQZFZNUnBGbk14cnpTWkhQRW90M1RpaEtHNzQ4eXZneWxhTWUtRHNuQUZfMlF6S0RRd3p6bnR1X1Bzd2pUNDczTWNWelc4Y0ZkckI4VnMwUEhOYnExZTNTd211WjBjSDE0YTNLZ2JLVVBzazBvV2Vqb3BJ?oc=5",
+   "fecha": "2027-01-01T12:30-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.eldestapeweb.com/multimedia/w-ccqSRni00/las-calles-dicen-este-gobierno-es-pesimo",
+   "revisada": true
+  },
+  {
+   "id": "fd928634ffc9",
+   "titulo": "Kicillof confirmó que irá a la asunción de Lula el 5 de enero en Brasilia",
+   "medio": "Fm La Boca",
+   "medio_url": "https://fmlaboca.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfdFFJV2ZoOVUyV1V3OTdBWldMVnpYQURka1F6QzB2ZzlKMHpoTUJfVEtaNXRtbmpVWEMtaGhZMkZPRjRfVzB6eVY5MllNYXlzamdzLXhMa2VOTWpXay1ONFZfcnIwRDQ0R3Fpd3dTVQ?oc=5",
+   "fecha": "2027-01-01T11:56-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://fmlaboca.com.ar/kicillof-asuncion-lula-brasilia-enero/",
+   "revisada": true
+  },
+  {
+   "id": "933a02cfa89f",
+   "titulo": "Axel Kicillof viajará a Brasil para participar de la asunción de Lula en medio de la tensión entre Milei y el gobierno brasileño",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdl9FUE53WjRycFAzTm1GYjY4V2NwSVZVdEIwa1ZNTE1SVG5iaWlQUW5ZUWpydEgtQ0o5N09ydDB0VFhTVmtPSW5vWTBqM2dhczQ0dmJ5U2N5aXplZ0VJdmJvX3E3RGI5U0NhY3VKNzk0QS1OekhrZU1Vbm5rbTFpOWpoamExMS1MMFZURWNNMmRFOE5ieC1JT1FWa0hhMTNqVnR3WjFobnRCN1FCN0MteUpPWUlsS09FMmpSR053bDl1ek5EcXcwblZMSDhUYUMtOGtDU29ublBJY3NlMmRKeDJKT1QtY1ZPajhyakVUWWNFSF84ZUs0clJyOHFNZnhsZXBhSlotemVCZw?oc=5",
+   "fecha": "2027-01-01T11:52-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.perfil.com/internacional/axel-kicillof-viajara-a-brasil-para-participar-de-la-asuncion-de-lula-en-medio-de-la-tension-entre-milei-y-el-gobierno-brasileno-aUGhY5D8SZmZ",
+   "revisada": true
+  },
+  {
+   "id": "784e0378eb9d",
+   "titulo": "Andreotti anunció la construcción de una nueva Central de Protección Ciudadana para San Fernando",
+   "medio": "Cronos noticias",
+   "medio_url": "https://infocronos.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWRwckpZZkkwVVJ2S0xLTUo4dmdsY1VOQmFMSzRleWdXTGFkUU1ubXhfRS12RWRGcGNwaW1SSEs1XzZGTUswRFBfZnY2MkV6WWpQcUwwaGJFVG5GRV9oRVNyNlpSeE5VUENLQVRoWUZnYTRGYURFd1RsRjZGSllyOW1uanMxTWpGRlFEQjR3c1JObXRfRWZhcGR1ZjJPYVNFTnNLR3puMkhXZTRZNjlTVjl1UzRkZHc4bWJ0bldvd3NrbXBFTnFMdUVPMTR6cGM?oc=5",
+   "fecha": "2027-01-01T11:30-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://infocronos.com.ar/nota/59634/andreotti-anuncio-la-construccion-de-una-nueva-central-de-proteccion-ciudadana-para-san-fernando/",
+   "revisada": true
+  },
+  {
+   "id": "05176c856a4c",
+   "titulo": "San Fernando inició la renovación de cinco establecimientos educativos durante el verano",
+   "medio": "Que Pasa Web",
+   "medio_url": "https://www.quepasaweb.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcFR3a0xuUjZGOWJBUlh3cWhUQWRfUXFwNTIxd2l3VVhZeVktSGtYN01GMDBtdUN0R3BXWkJxRmRTMlRmY2RzbHBMLVpfZ0FaVGtDRDdIY2dDejFJa3dBcm5ZdHZ6RmgxUUx0Q3U3WnNLM3NWdEdTbmxTX3Q1UHFwSlEtenhqV2Y0T1BSUHZTc21keldJRF9WOUtQT2xlUDQ4d01Na3Nfd1FjYkNhVEVjN2ZLTTM1cnFRUk14RW9aZjktUQ?oc=5",
+   "fecha": "2027-01-01T10:47-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.quepasaweb.com.ar/san-fernando-inicio-la-renovacion-de-cinco-establecimientos-educativos-durante-el-verano-szn1/",
+   "revisada": true
+  },
+  {
+   "id": "278773dd7922",
+   "titulo": "¿Qué dice la nueva encuesta sobre un posible balotaje entre Milei y Kicillof?",
+   "medio": "Diario El Día de La Plata",
+   "medio_url": "https://www.eldia.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNjh4bHZPQmhNVE9teXFIUU9PREM5ODhxU3liMWFPU3kwQUdJdkEwdnc1bXhFbGFnWWREU2FlVDVMUUF4a09kb3dZYWpuT09CU0p3ZFBYRHQ2UUtkMEZ3U3NadnU0LVQ2cElUcHd2UVV4OU9ER1RyTmw0RWJYZFNhMHFuUG0tem02VnVYZERFbUZ0RDdkNkJzUHpJd2t1Q0VELTdYXzVPcHZERmp3TU45RHl3VTB4Qm5WNGs5a0d2SEVyWVJfckQtVHZCWUtZVkpwVjRkS0o3bkxLS0dUVjNjSDJn?oc=5",
+   "fecha": "2027-01-01T09:56-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.eldia.com/politica-y-economia/que-dice-la-nueva-encuesta-sobre-un-posible-balotaje-entre-milei-y-kicillof-politica-y-economia_1798808207",
+   "revisada": true
+  },
+  {
+   "id": "1ca9a7a2997b",
+   "titulo": "Una encuesta midió las tendencias de primera vuelta y balotaje y qué le piden los argentinos al próximo presidente",
+   "medio": "Perfil",
+   "medio_url": "https://www.perfil.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkNfbDU3M0xQaFF1bnNNVEhlMHNxRkJ3SXc5OFBOMUI5anB0Uk9ZcHZOOW94SVpYbC1WSGpkZDFISHJBQThrLWZ6OHEyUUlBR3FHeXJnMTJia0Z0NzFYVDBPRlMwTHBnandtdXd3eEpnYURENEg4UzNkU09wa2tvaUYxdnRwbTV0dUV0WUc4XzFrc1F2Vm8wWlZmMjUyRWVjTU5la0Rsa2FuZFFMT3ZVQ25uV0hCVkNWeGZNWkxOUjAwNDE3Qm10LWlVNDh5Ymx1UE1WN1lBV2RfOG5jN3hfOFlaYkJWUFJaTnFDQk1YekM?oc=5",
+   "fecha": "2027-01-01T08:19-03:00",
+   "busquedas": [
+    "encuesta \"Sergio Massa\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.perfil.com/politica/una-encuesta-midio-las-tendencias-de-primera-vuelta-y-balotaje-y-que-le-piden-los-argentinos-al-proximo-presidente-aodyb4K1GNWV",
+   "revisada": true
+  },
+  {
+   "id": "db1c50cf906a",
+   "titulo": "Kicillof se prepara para enfrentar a Milei en 2027, pero deberá resolver la interna del peronismo",
+   "medio": "Diario Panorama",
+   "medio_url": "https://www.diariopanorama.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHZDOHJVbEd5MlBYTG94N1FMZkQxWjJ3eEQzaU9BdjFyVWxveHFKZEd6MkI3QXljTmZPOTQ0UHNFdkZsUHByMk5OSVF6dzRIeEhjb0JlLWZ0c1J1U3JtMEFUU2FKaUc3ZFVlQVFhR1FUazJGZGp0aVJ2d25CNVpHZzR2anpsUEJad0dxMk9IUlducVltV2ZJX0Z2Nkt6WTB4b3Q4ZDgwbjRPTnFTSzlFZUdZX0c4Uld6bnRZVjFBeVhLalBTelFjTTNB?oc=5",
+   "fecha": "2027-01-01T07:21-03:00",
+   "busquedas": [
+    "\"Sergio Massa\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.diariopanorama.com/noticia/578087/kicillof-se-prepara-para-enfrentar-milei-2027-pero-debera-resolver-interna-peronismo",
+   "revisada": true
+  },
+  {
+   "id": "d92430db02da",
+   "titulo": "¿Debilitada o empoderada?: cómo llega Cristina Kirchner al año donde el PJ intentará frenar la reelección de Milei",
+   "medio": "Cityenlinea",
+   "medio_url": "https://cityenlinea.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXo3czhpYzNRemhPWVZ1c3c1aTQyTVlWMHJ0LW1rbFJvdDZnTUZ2NGpEV04zZi1UQWtZMkwzbHhIUXhPSWRQY2xBMUFVOHV4VHBtQzJjY1M0d0lNSkw3ZWJXdkV1SzgxLXg4YU9WVV84bzZwUWJTRTlZWDhNVHhLOTFJdk1GRHlCRDkxcjFtelY2Z3ltY3ExRC1iS0F2MWJna1g5T2dkQ0ZzellueUhEdlAxSm1nTGtTcHFNNERhb2wzZ1BWSTVvQXlBR3FvOXJqUTBYQWh2V01KUG1MLWVDdlVB?oc=5",
+   "fecha": "2027-01-01T07:11-03:00",
+   "busquedas": [
+    "\"Sergio Massa\"",
+    "\"Frente Renovador\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://cityenlinea.com.ar/a-nota/238958/debilitada-o-empoderada-cmo-llega-cristina-kirchner-al-ao-donde-el-pj-intentar-frenar-la-reeleccin-de-milei",
+   "revisada": true
+  },
+  {
+   "id": "fbe12ea4f3e4",
+   "titulo": "San Fernando: comenzaron las obras de renovación de cinco establecimientos educativos",
+   "medio": "Redacción Norte",
+   "medio_url": "https://www.redaccionnorte.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEhXQUFlVV9raDJvYzk2aGIwMXY3Q0hEMWxNeUwwYlgtbmlvVTV4NEFMdlA1V3hTbFNMV1pIZ2N2SmtIUkdycVVBa1dEc2NyalRZSWNhVGdVb2lVSmVMTlE5Rl9WYldZdzN6X1NGUVlKRVJKZUIxWDc0YWJrMGl6amhlWEpXbkRsdFFaNmtLWDM5UTVEZlRqN0tmVnJSOTNoNldoWFdoeEx1TVZYVmdZanRZeUxmTGtiNkJj?oc=5",
+   "fecha": "2027-01-01T06:22-03:00",
+   "busquedas": [
+    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.redaccionnorte.com.ar/san-fernando-comenzaron-las-obras-de-renovacion-de-cinco-establecimientos-educativos/",
+   "revisada": true
+  },
+  {
+   "id": "8b774156d87c",
+   "titulo": "El Gobierno consolidó su poder en el Congreso, pero enfrentó tensiones por los fondos para universidades y discapacidad",
+   "medio": "TN",
+   "medio_url": "https://tn.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd1pPeE5oTWRFTDJ1dnJVZU1YZThJYWRvYjFJN2lsZEh3ZnVoMEwtNTJpenVGVGNqS0RZNVVOYWowVHNkR1ZQd29uU3dJOWlLVGlGNkI1eFdnbWR4aXZfVlRUMHFNUm1oSzI1TjhTN285TTkxS01nM2IxaC12V1FUdHZZNG1MSnl1cGFVdUM2b1g2VjM2VTV4WHliWWMxVDVsSmlVR2xzT2ZSLWwxSWlaM3VEQndMeTBFVVI0TllRcm5zLTVaZzRlU05WcW1tbFNaSGNLZ25sVkZjNmZkOTB3NE9VMUJvUE5odnI3Z1Rn0gGCAkFVX3lxTFBKbmJkenphM0NIMzVHLVBWV1Bud2MwZlBoRlRZMkNQay1tQlRqN29yMFRuTGtqWTZMaWMzNGotdnVzZjBYaVlrVm5VemFxQkFvVUZOMWk2QTJkRG1mYUdtRFVqSUdiRm9Ra2l6N1JtY29BQ2U1N29zTnZJV0JrMVk0ZUVDN0JMT3RsQ0w1SUhLSnBpNlY4bEFwWktNM2pPZ2JtNFFnaDNWQ1NKZHlvOTFsR3hIOFpKNHlpTEJTTHJRVDRDX2RwVlRWRTlycjRSYkhBemZ4dzRZN3pJT3JDM05wWEFUbE1XX1NyeFFRcFg5VG92ZC1CcW1xdXB2VktRWmR3Zw?oc=5",
+   "fecha": "2027-01-01T05:55-03:00",
+   "busquedas": [
+    "\"Sebastián Galmarini\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://tn.com.ar/politica/2027/01/01/el-gobierno-consolido-su-poder-en-el-congreso-pero-enfrento-tensiones-por-los-fondos-para-universidades-y-discapacidad/",
+   "revisada": true
+  },
   {
    "id": "289f238f070c",
    "titulo": "Cristina Kirchner inicia el año electoral con su liderazgo en disputa y un peronismo sin candidato definido",
@@ -49,6 +234,21 @@
    "revisada": true
   },
   {
+   "id": "3b5949ad5543",
+   "titulo": "Axel Kicillof apunta a su candidatura presidencial para 2027",
+   "medio": "HolaSalta Noticias",
+   "medio_url": "https://holasalta.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQlFLcUlMaE4xUUFJdzhTMmVHWGFyanBDdWxsYU5rRkRCQ2VtOUpKV0tyQWU0VUY4aUI4MUtZcldZeTA1bWZ4ZkhDWTI3bHJGRlM2Q2NpdnpsUl9vc3Q3UW5YSnlZeWphOUNkZHJ4OWNYWXRudFpGMnlCd0dQUldCc0x2OEMyTTdWNndJaDYwSFdjdlZCTEJudmVBeVRianJmRFR1M0oyN1VrYkRYbXpIMg?oc=5",
+   "fecha": "2027-01-01T03:27-03:00",
+   "busquedas": [
+    "\"Frente Renovador\"",
+    "massismo"
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://holasalta.com/post/axel-kicillof-inicia-2027-con-el-objetivo-de-consolidar-su-candidatura-presidencial/",
+   "revisada": true
+  },
+  {
    "id": "1697815918e3",
    "titulo": "El peronismo ante el año electoral: la interna entre Kicillof y Massa con Cristina Kirchner",
    "medio": "HolaSalta Noticias",
@@ -79,6 +279,20 @@
    "revisada": true
   },
   {
+   "id": "1f8e9ef50547",
+   "titulo": "Causa AFA: apartan a Tofoni de la denuncia contra Tapia y Toviggino",
+   "medio": "Impacto Castex",
+   "medio_url": "https://impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWU1MjNsUUgzWlNZUEd5Z2djNk9LYWV5b18ydUxZMWtVaENTUzVOZTJOZl9nQjNYMFptZTdYcnlYd0xEZ2lhZktVRWVqdWVYT1B2dHd4S1NmMlhLbmdHMVl6TlJSdUJ0dnppb3RjTEJVYVFVUmE3dS0yRXJHWHNmaHZHUXplLURheC13ZDFtbkh1WjJFMXRwdXo2VlB2YUxPSlNvSm44Mkt6a3JOMGhFXzFn?oc=5",
+   "fecha": "2026-12-31T23:00-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://impactocastex.com.ar/policiales/24156/causa-afa-apartan-a-tofoni-de-la-denuncia-contra-tapia-y-toviggino",
+   "revisada": true
+  },
+  {
    "id": "deffa88fe9ca",
    "titulo": "El peronismo y La Libertad Avanza quedaron al frente de un empate técnico hacia 2027",
    "medio": "REALPOLITIK",
@@ -86,7 +300,8 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX3gtcjU1aHRXc1k2TVJqSkRZVTZLSUZnNVdZaFhRWTBYUnBlRmo4YzBjc3FFaXB4ckw4WGJaM1JYR3JKYkpmYVpheThIaFdRaU5MREp3LWVhMmZiR082RGdUaHU1TlZwVFYwS2cxNXVnS2Y2YzBQLWpIY1VwNktpTTJodlhWSXZvRTVsNVZCbkZIaUhCMmFacHVTbFY1Ync3OEJOUnU3VzRGaGdJdnNPaXZYekxUYUxoVU1XNGd1cG0?oc=5",
    "fecha": "2026-12-31T21:00-03:00",
    "busquedas": [
-    "\"Sergio Massa\""
+    "\"Sergio Massa\"",
+    "encuesta \"Sergio Massa\""
    ],
    "visto": "2026-12-31T21:49-03:00",
    "url_original": "https://realpolitik.com.ar/nota/75923/el-peronismo-y-la-libertad-avanza-quedaron-al-frente-de-un-empate-tecnico-hacia-2027/",
@@ -235,6 +450,20 @@
    "revisada": true
   },
   {
+   "id": "545d90c017d9",
+   "titulo": "La lucha permanente contra el cáncer",
+   "medio": "La Voz del Pueblo",
+   "medio_url": "https://www.lavozdelpueblo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04cktOaWZtQTFmbk5MdjktOTRSR211MTlEb1NVM3h1bm9DdDdoVGxlZXJTZlJzVUUtak9GWWdwM1BFOEpFQllpelNXajBEMXVZUXA3YnNjWTRsbDc4UGJ6bnllNm5HdEJQcWI4MHFiT1JFbmFtWTk0VTNn?oc=5",
+   "fecha": "2026-12-31T17:25-03:00",
+   "busquedas": [
+    "\"Frente Renovador\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.lavozdelpueblo.com.ar/la-lucha-permanente-contra-el-cancer",
+   "revisada": true
+  },
+  {
    "id": "762649ae8b1b",
    "titulo": "Axel Kicillof confirmó que irá a la asunción de Lula en Brasil y se esperan las presencias de Máximo Kirchner y Massa",
    "medio": "TN",
@@ -289,6 +518,20 @@
    ],
    "visto": "2026-12-31T21:49-03:00",
    "url_original": "https://grupolaprovincia.com/contenido/604850/encuesta-2027-balotaje-kicillof-milei-bullrich-massa",
+   "revisada": true
+  },
+  {
+   "id": "b34d48d8db87",
+   "titulo": "La voz del Congreso: qué opinan los legisladores del año parlamentario",
+   "medio": "www.examedia.com.ar",
+   "medio_url": "https://www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CeXdiV3IteHJpYzdxNlNReGh2bmxabXJKdlJVa1M4Z0s3VmxhZUNRQW5IVGtWSUJLazhfd2MySTN4Z0VlZGdFSXZFLVVsOWs2d0hCMmM0TXU1dVJIOWc?oc=5",
+   "fecha": "2026-12-31T15:37-03:00",
+   "busquedas": [
+    "\"Cecilia Moreau\""
+   ],
+   "visto": "2027-01-01T14:36-03:00",
+   "url_original": "https://www.examedia.com.ar/portada/post/88531722",
    "revisada": true
   },
   {
@@ -7786,392 +8029,6 @@
    ],
    "visto": "2026-12-22T16:28-03:00",
    "url_original": "https://www.lanacion.com.ar/economia/campo/el-diputado-guillermo-michel-le-solicito-al-gobierno-que-informe-sobre-una-iniciativa-europea-que-nid22122026/",
-   "revisada": true
-  },
-  {
-   "id": "931ca04f29dd",
-   "titulo": "Chubut: una por una, las alianzas que competirán en las elecciones del 21 de marzo",
-   "medio": "Letra P",
-   "medio_url": "https://www.letrap.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0REQllBNWNYVUVMaW8tdEZlbWdDc1pVWngyRHB0WHRhcGd1WnN0WnRsLURPZ2E3YU54OGxLODV6NDdOZTFNWF9HaFJSVkhBRDF1Qk41RW05a3dTNzEwc09Ybkt6b29XcWRoQlJ5TS1NOERmWjN0TDJYZWZMRmtsQjY5TmNHWk91RnkxbmQzOGpZc1lMMnRnd1RONFZXRXg1eWdzNWdSVFLSAa4BQVVfeXFMT3BKWGN2VnVadkpwTVRrS2U0cENmTzVpa0tJc3VweGdwTFJxdGFCTDZqc1l2WVVtRXBiaEl4SnRwR1NQSkhxdU5Nc1hZeEdRUVRXaVJwZzVBUFhMbTRibllLZmlySC1SNlBtZGlsQ3FNZzVqWTk1cXBwWDZ1SGRPR3J5TTM2NTFGa1FYTmxQelZfSjRlcjJWMlJPVHB1eXR3WTEybXF6Ri1HMkRVY0F3?oc=5",
-   "fecha": "2026-12-22T14:16-03:00",
-   "busquedas": [
-    "encuesta \"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.letrap.com.ar/chubut-una-una-las-alianzas-que-competiran-las-elecciones-del-21-marzo-n5429199",
-   "revisada": true
-  },
-  {
-   "id": "ef191eb020a6",
-   "titulo": "El Senado bonaerense entra en la recta final para cubrir vacantes judiciales",
-   "medio": "Provincia Noticias",
-   "medio_url": "https://provincianoticias.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRENKTk4wZGlyQW1ua1dNR05wbG82UGVDQjNFYUoyUmd1RXljSGNsTWtXYjZPTnVOc0JveVp3aWhCU09fVVhVUEo5a0JDWHd6eHlVQ0h3djRsVUMzYVZxTXZ2Y3ROQTZyOHI3Xy15YnFwSlZZVmtHSktjRVN5ZWRneUV2UUh4UkYwYmZ4X2k3WVFXWDFaUjdBVG1GOGJZZ28wS25pSk9OYUc5WGJWZEpSVnhsT3oxdGRTbmF5R0h3?oc=5",
-   "fecha": "2026-12-22T14:10-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-23T12:00-03:00",
-   "url_original": "https://provincianoticias.com.ar/nota/23226/el-senado-bonaerense-entra-en-la-recta-final-para-cubrir-vacantes-judiciales/",
-   "revisada": true
-  },
-  {
-   "id": "0decf72b6e52",
-   "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
-   "medio": "Parlamentario",
-   "medio_url": "https://www.parlamentario.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2ZfVk5XYW5IakdqN1Y0TnpSbWZQS0RDbFd4U3o5cklXODg4VTFyTENkN0JrMmtoX1BUcWFsUVpKNTlmd1ZnM0ZiZnRVQ2VOdjhfZE9QeHBYN2lqZ1dVdld4cWVnYnppNF9XYUFxTDY0NEQtUmFDaEtnVHd3b1A4eWlIR3FGMDVYTmtBZFcwWFVOQjk4UVFDTUVvMjhjNGtxMGppVUZNRkRSNU4yY0FPb0gwWEk1b3g1Vl9zV1BxbDFhaVpnY05aWC1sdUgxdw?oc=5",
-   "fecha": "2026-12-22T13:47-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.parlamentario.com/2026/12/22/la-oposicion-celebro-la-caida-de-la-sesion-en-el-senado-sobre-el-tratado-con-estados-unidos/",
-   "revisada": true
-  },
-  {
-   "id": "1c342590d361",
-   "titulo": "Qué significa el apoyo de Kicillof y Massa a la reelección de Figueroa",
-   "medio": "Prensa Obrera",
-   "medio_url": "https://prensaobrera.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1pKNXQ4ZWtLSVlhVEsyaHJHMjFnZU5CeldwQ2FFck1hMWx2R3RLX0Y2aVZiTHVlM1ZQb1lwLUM2VHV3RnlzbDlxcFN4ak0xX28yUFhFbF9Od1N6RUpFUXozVEFFRnc1VDlnWDlVQS1IMWNvYTRDYktLaDFNcmhtRU9KalpWNjhfcm5Ddmg5YnJWSm9NR2w4LVdNdjM2T0JiOVkwZ0gwX1Q?oc=5",
-   "fecha": "2026-12-22T12:56-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://prensaobrera.com/politicas/que-significa-el-apoyo-de-kicillof-y-massa-a-la-reeleccion-de-figueroa",
-   "revisada": true
-  },
-  {
-   "id": "63d52ff23fdf",
-   "titulo": "Lula invitó a Villarruel a su asunción y profundiza su distanciamiento de Milei",
-   "medio": "Diario Mendoza",
-   "medio_url": "https://www.diariomendoza.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNHpJWXA5empHNFFWbTFDSWpTa292MkxsaVZOZWpuNXhjeGRlWTdCUjJUUzF2alJhY0xxZXU2MzVfTUwySTBNZTVFc0dpbW1DUHFtTlJ0cl9VWGdLOFl1czc2QUlZVnhvUFZfWTJyanhQR1hXQnQxanhWTGsxT0dVTE1qdm01X09Dc1V5Rml2RF9QeExWWUJ2azBHZWxTYl8wUzk0MlZoNldMdW9fMmdORnd2RXVvWWs3cVpRZdIBwgFBVV95cUxPeHUyVmdtOFk5RUw4S1FlaVhOR2hBYnhpVTRZNjJUdExkODFlRWltekRXbndPOXZpVktRcXQ1UTlLNklQcHVyNEpsWHdwS0RBQUdieUJHUHZjMy11TENiSDlPN05QOEV6ejBidkt3S1V3bjBILTZSUXFpamZSMWQ4SUU5aVJHdVNraW9pMlNFSWpXZUJ3U1d5REcya2ZIWF96ck1FaHRUSVZRYTE1VXVDZFFDalNDNmhxQ0xGS2EtS3NaZw?oc=5",
-   "fecha": "2026-12-22T12:29-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.diariomendoza.com.ar/politica/lula-invito-villarruel-su-asuncion-profundiza-su-distanciamiento-milei-n190589",
-   "revisada": true
-  },
-  {
-   "id": "ca25e6d5ba43",
-   "titulo": "Lula da Silva invitó a Mauricio Macri y Victoria Villarruel a su asunción: Milei aún no recibió una convocatoria",
-   "medio": "El Intransigente",
-   "medio_url": "https://elintransigente.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHFubHNacjNoUEdiUGlPZlNjMTA3VWgtYnBEemx1YlJhVlJfZGVBbjloa0pUOExBY2poc0hVLUlCV19wTUFvRXdKVjFEOGJBR2xkMTZ0UVJXQ015NGVSUjhWQld2dzBaM3NZQVlhLVlFd1hWSG5kWnVEMG1FOE5FRGVBcTY1RXJaXzFNV3Z1R2c4SEhLYzJZMXpFVExmYlhRRjhPVGNmdHBMenB5OHNiaVQ4bjU0NzNRQTdYZGxXcV8yTTV1alhIanM0bGZ2SXJTVUVKZw?oc=5",
-   "fecha": "2026-12-22T11:53-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://elintransigente.com/2026/12/22/lula-da-silva-invito-mauricio-macri-victoria-villarruel-asuncion-milei-aun-no-recibio-convocatoria/",
-   "revisada": true
-  },
-  {
-   "id": "d1fda05f26e6",
-   "titulo": "La Comisión de Asuntos Constitucionales y Acuerdos finaliza el análisis de los pliegos judiciales",
-   "medio": "Senado BA",
-   "medio_url": "https://www.senado-ba.gov.ar",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmRTSE5naEZWZlpwWEp3RVZHZmNGbW5ndkpobi1YMUpZUmdyRFhXSDZRYURFTGpqRU5FOGhESEUyelBPU29RTDJ6OS1zNjh3SjBZNFJodldacEM5RWVxWGE5YzU2MDVFc1huRHQtTDM0TUstcVc3RXdscU1UcWpJaA?oc=5",
-   "fecha": "2026-12-22T11:29-03:00",
-   "busquedas": [
-    "\"Malena Galmarini\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.senado-ba.gov.ar/Prensa_Noticia_Individual.aspx?IdNoticia=18610",
-   "revisada": true
-  },
-  {
-   "id": "ef70f535485d",
-   "titulo": "Sucesión de Kicillof: Tolosa Paz se sumó al PJ en Buenos Aires y ya son 16 nombres para las PASO bonaerenses 2027",
-   "medio": "Diario Río Negro",
-   "medio_url": "https://www.rionegro.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlllUDVsMElxenhkaENGMmdrc2NoVnFnY1VHMUJzRFFDcEQtZGMzVG5BWGY4dmQzMDN2dDdxc016OHJLTFNDVmx4eHpGWHc2MTZCbjhMU0ZNNkNUR2tUcmVPeDk0VktrVkdwVkpLMWVtNWc4TzktdE0wMlJnVE43azdJM25yZVk2WFFfbGNNVkJnNzR0NTRGWEZXVmpBRzJVcktOYzlCdjZfbHhweE1DcjlXY0VjZ3dPaDN1N2hQWjA5S1dJVXNBdUZrRkxiSVNFa1JxN2dNSjlRTjVPc0Jkb2FzdzZOLVBhdFRFR3huMNIB9wFBVV95cUxPTUk1bTdLUmhnaGhSUl9PTkxSVDZJc3ctYmhIXzhCTGQ5VDgxLUVBazU2SWxtNnRRM1NpNWxHc0hqMFJwc1hxWFpBendibmRmZU9HemJsLWl4bmNGVmdmYXZRdElBRmdsNVlad2x5RHdZaVBOOFBOV0E4ZmZPaTVTbHljaDRJZG9ZbF80ZzlvcU1FUjJqTlNuTVd6ZkV4TVBzRy1uU3MySVp3TkR6YVhsQWVrRFRyZENZU0xfY2N3ekw5NVQ2QjlMalItOEZaWW5NQUhZVTQ2cjVFYjBTQTV6Tmd4NW13OEdpN05yazd2OVJpcFdDdDRJ?oc=5",
-   "fecha": "2026-12-22T11:09-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.rionegro.com.ar/politica/sucesion-de-kicillof-tolosa-paz-se-sumo-al-pj-en-buenos-aires-y-ya-son-16-nombres-para-las-paso-bonaerenses-2027-4845017/",
-   "revisada": true
-  },
-  {
-   "id": "4a56c9197425",
-   "titulo": "Lula invitó a Victoria Villarruel a su asunción en Brasilia, pero excluyó a Javier Milei",
-   "medio": "Gente de Salta",
-   "medio_url": "https://www.gentedesalta.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1oyaUtrcUdKa3dHTjZUZG9RR25qUHowblRZN01Pd2NOUS1kLVRnRnR4X3BIV2pQVm5ybFU0Q25KVjJDWnp4LWRvY3hqQk5FSlplaGUwdFc0d1pDR0pjSU9NTU56MWU2LUpzMFZXclkzcVhkNlBUd0tvZklXVUk4OWRZaGJfOU0xUU9zTkdrWkFEbEl1Q2dkZWVtdElha2Fpa05hOHRiNUM1ci1xckc1M1NYdnFnaXVtNlU2MNIBwgFBVV95cUxOb25RdEhyaW5vWndTbDJOV1FjWnE0ZjEzVjZLRmplbEdqTEtMaVdkTTZRXzNJeVl2TEZmQUMwdkdPeGNkYTlsSHF1dy1zbzN1TkhqVVhwTHAzb01temxQTUdGZ0N5WG81UVA5dWNHaVI3TEJKa0hIc3duc3d1OFJJbjBIZWhVQ1ZjMFR4Y0FDRExhWW9YbllLTGlSLTBlLVlrT2szNEhoNGlKcTk4UDNmcThRcW5XdktkQnNiTXJDem9MUQ?oc=5",
-   "fecha": "2026-12-22T10:13-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.gentedesalta.com/mundo/lula-invito-victoria-villarruel-su-asuncion-brasilia-pero-excluyo-javier-milei-n15277",
-   "revisada": true
-  },
-  {
-   "id": "7e4676eef054",
-   "titulo": "Chacabuco reconoció a una docente tras 26 años de profesión",
-   "medio": "Diario Democracia",
-   "medio_url": "https://www.diariodemocracia.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVBUeWVrcFpSYlVRekloN3NSRk43b1drUlBERk9VdVdFVmx2NWIxLUQxQnZwUUxmSE1JQkdnRXN3dWwzdk5KOEZDNnU3Z05ZRERuUFJKc1owLUtSNUdUQ205a0ltWW9NTDRmWHFFWnhZRVI0bVpkU21CRnRwSS1sMHZEa0dYc2szUXhxWXpYSjJ6cEdvMXpGT0RFSlVUVVNfcGVCR1psS2tOOTA?oc=5",
-   "fecha": "2026-12-22T09:59-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T16:29-03:00",
-   "url_original": "https://www.diariodemocracia.com/ciudad/chacabuco/349789-chacabuco-reconocio-a-una-docente-tras-26-anos-de/",
-   "revisada": true
-  },
-  {
-   "id": "b58670d86274",
-   "titulo": "Vuelve el Rally “Premio Municipalidad de Chacabuco”",
-   "medio": "Diario Democracia",
-   "medio_url": "https://www.diariodemocracia.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0JrN3QxR1NUMHVtX0ZwdjJkcVNBeElVZ0ZDeGxnR2tRMWI2cGFvTWE5aDhBc3hQMWxQODNfeXFyUlVibFlYTWtZZm1zWS1WUXhrcjZmSUUwZ0pZdHE2R0REWkZsaXo0MjV2dGtuMTJtUHNKdjcxYVV4ZmM4NUdMd1dBWUZqc20wX2lPVHVhM1JEUFZTTzBXby1QbW9MS2NLQjZGQ1hkYWU5OU0?oc=5",
-   "fecha": "2026-12-22T09:35-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T16:29-03:00",
-   "url_original": "https://www.diariodemocracia.com/ciudad/chacabuco/349786-vuelve-el-rally-premio-municipalidad-de-chacabuco/",
-   "revisada": true
-  },
-  {
-   "id": "dd559ac063a9",
-   "titulo": "Echeverría, crítica con la gestión Fiorini: “Es una intendencia compuesta por dos personas”",
-   "medio": "La Verdad Junín",
-   "medio_url": "https://laverdadonline.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYVpRRTJTd1RDVVpOcE93eHNkNzVadGxmN1VkTG5SRk1HN2Z0VDVIc2l6ZDdJTkVRcHlObTktdTBsOE9QX2k2WnNpVWxCMklSZkhkamlVTlZDWmx5Zk1ndWpKcHBiaU1KVEVSR3hZVnFVTlVDSW9FVi1kaUowaWpETjBRY3ZuQVpTT3M2SkdUbUh2U09RNlQwV1lQTTgyMG5jZzJJLTE0N2tmQkF5amt4MUlTXzFGUQ?oc=5",
-   "fecha": "2026-12-22T09:32-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://laverdadonline.com/echeverria-critica-con-la-gestion-fiorini-es-una-intendencia-compuesta-por-dos-personas/",
-   "revisada": true
-  },
-  {
-   "id": "48b952426c6f",
-   "titulo": "Katia Blanc cuestionó la falta de previsión ante las inundaciones",
-   "medio": "Radio Facundo Quiroga",
-   "medio_url": "https://facundoquiroga.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX292XzJNdTdDZ25EYTQ2bW1sTVl4R0tGWHhSZ2VyaHhhUzlPeEU4RUpXVEVONHViWkpEc3NMRk1nYmJNSHlhQUpvM1RhZWxxOVFRMENGc0VTRUxuTWFNZnlLYzdVWkRLTkJvUHg2TWEyYWFaTEdPR0NDbjQxNl95Z1luZmdLZjgxa3VObDM3bkluckxmRldsbw?oc=5",
-   "fecha": "2026-12-22T09:20-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\"",
-    "\"Katia Blanc\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://facundoquiroga.com/katia-blanc-cuestiono-la-falta-de-prevision-ante-las-inundaciones/",
-   "revisada": true
-  },
-  {
-   "id": "3a97ced5aefc",
-   "titulo": "El Partido Justicialista anunció la conformación del frente \"Unidos por Chubut\"",
-   "medio": "Red43",
-   "medio_url": "https://www.red43.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHI1Yi1ESEE0YUNxaEo5azBvSTdRenFxUGRZYmZRU2o5eTRNS0hXYW5qQkJtWDQya0NQSTlJR2c4SDU4bXlOWXRDc19CclB0ZFdkTU85LXA4dG16QXVvS3N2SFlxcXltVVA1RTFkRzRYTkRqVlhuWjVEYjA1MkRIUS1oTTdKX29zZjVVWHlkTUJVRG1IV3BRVk1iaDdXZTU3eGJkMm5WUEFsODQ1VHk5X2ItejVVTFhmVEJEZjkwdGFGR3V6?oc=5",
-   "fecha": "2026-12-22T09:16-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.red43.com.ar/nota/2026-12-22-9-11-24-el-partido-justicialista-anuncio-la-conformacion-del-frente-unidos-por-chubut",
-   "revisada": true
-  },
-  {
-   "id": "f05a03adc4f9",
-   "titulo": "Elecciones 2027 en Chubut: los seis partidos que integran el frente electoral del peronismo",
-   "medio": "EQSnotas",
-   "medio_url": "https://www.eqsnotas.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3NTcm1teEhhSXZENGswNklXOWJJaks0R3hMUm1OQXNPUmhvTGF5MnoweVdiSGtPSWFhM3p3N3I0dkpQQng0OVZzSjA5UzlFNUJJM1Fldk15RDB6QW9GaUwtWjZWQnZ4OGUySDd4aFRELXFnYlA0WXBsVElYRWM4aW5xVEdvVmtRMlFWY2JMeXFWYlQ2YjJJTjJ6Z0tSWWsxMVg2ejczeDgtTURVTGF4R2VR0gHAAUFVX3lxTFB6YUZlYzE1MHdYSExsdG84SEVtUWJSaXdTMFdYdnY4NDNJWWVEemEzbGRPb2JVYXYxNnNjRm9tdDNUM2c0NG02VTV5TXlsWTFJSHpISVlKUUFrd2VvUHRScGo1c3lTZ25fVnctWU8zcE1rWmJCbkZBS1BGZ2xzbnNYeWpsaEJhSlo4RVI1b1B2a05wMkNYWTRmb1dHQmtCNm9EWUk5RHJadjBPZWV5OVNfQ3cwLTRyWjBFWWZsTE1KUA?oc=5",
-   "fecha": "2026-12-22T08:43-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.eqsnotas.com/politica/elecciones-chubut-2027-alianzas-pj-unidos-por-chubut_a6b2a5d0fa7f3ecd6ca6f20b3",
-   "revisada": true
-  },
-  {
-   "id": "79a118740fc5",
-   "titulo": "Lula invitó a Victoria Villarruel a su asunción",
-   "medio": "Bardeo.news",
-   "medio_url": "https://bardeo.news",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDlEZGpXVndoUG16NS1WX1RLSFNYcG1TbEVkRlpKTkxtek92YUdIQV9OUnZkVW9xSm1KLWxsS0hJdHRFWWdXYTVfMmZvMV81TG8tYXdrMFJsUEJsZDd2Z2JoTXhYMFdnRlUxcktkcHRFWjVlSWdQVF9OUERDbkkyNEZDaHYtQjl2Z0tHS0dlZnJ1U2Y4VG16RFg5cFZsYnNfa3IyamVwZE5CMGvSAboBQVVfeXFMTTh2azdydlVrX2JyWUJyeXVzLTVhU1FuMGZrT0NNZWNQbjN5OU9Rd1pvSEk1VHFJbjhpVk9xbWdBSUNuWHJqa3R4NEVXQzNKcEtnM2M5dy1CR1gzU1p1UEdiVVJ4ak9GMllpZ1VEN1FwNUF3S0JaMWlSeUg4RGZMN25OTHVnWXVtMGk3LXJxcThJUFZzUVJzb3FmLWsybXZQQzBtYmVmYVpIUWdKejRCdFBxamY2NWpVRENB?oc=5",
-   "fecha": "2026-12-22T08:38-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://bardeo.news/internacional/lula-invito-a-victoria-villarruel-a-su-asuncion_a6b2a6002d6d74242f2365574",
-   "revisada": true
-  },
-  {
-   "id": "116f04cb939a",
-   "titulo": "Villarruel fue invitada a la asunción de Lula da Silva",
-   "medio": "El País Diario",
-   "medio_url": "https://www.elpaisdiario.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFpjVzNwM2lvbF90T25Ba2ZyRmUxemNpcVlnSXdnNTFSRXlKSDFlWW5nSVVpNk5uSXZwRW9STjNMbUtjR29Cc2N5WGQ3X2JYWm0ta2ttQ1ZBczZSUkdXYkxpWjhrMG82R2l1VGhZdl9TWXZJd01NZWpBcEllc04wVlktb2RwQU94OXBXWC1kam5hQ2V1b0t2M3NB?oc=5",
-   "fecha": "2026-12-22T08:30-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-23T04:23-03:00",
-   "url_original": "https://www.elpaisdiario.com.ar/villarruel-fue-invitada-a-la-asuncion-de-lula-da-silva-172570/",
-   "revisada": true
-  },
-  {
-   "id": "d627686aacb2",
-   "titulo": "Internas o mesa redonda: el peronismo y el desafío de la unidad para no servirle en bandeja el triunfo a Milei",
-   "medio": "El Economista - Últimas noticias económicas y financieras",
-   "medio_url": "https://eleconomista.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVTVxNEh6S3BvbzdEWk1RbWRTczFLQWJvRmk4S3pqcWtLc3JCd19WWGgzc0FpX2FrYkpzdmhzUTBGYlZLemN3dkNuekgxSjBVcldGa3JIaDQ3UkN6aF9TaFNIQ2dzM2lic3I0Wm55dzhFMWZUX3lBV0pnM18yd0o5cUNRdUVhandJS3pZUTdNUk1JOVR1WEVtdlE3RVp4UGgyc0RUdEtYRUJBdkVON3M1UjJJLXN2amQ2ODV1NW9mRXNBUdIBxwFBVV95cUxOeVVZMWQtMzhhWlBqSHc4elVNQVZhNXhCM1ZhbmR0Rmg5MnVfVk5YS0pVMGJybVcxWV92YXVESDg3bXVUVFZuTl9GWmhCYXF6YUtZLTd0RUdFQkxhX3RCbkE4SkdpRUZCNkxPaWJ4SlJwZkFQNXp4TWFZaHYtd3lkUHZGSHZxek1SMEpjc0FocldWaHlkZXdyWHFHX0hFdjR1YUhvY014SU9kRllmQVVpNXBfRHRQYnF2VThzaDgtVnQzamllbXhn?oc=5",
-   "fecha": "2026-12-22T08:29-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://eleconomista.com.ar/politica/internas-o-mesa-redonda-peronismo-desafio-unidad-servirle-bandeja-triunfo-milei-n100723",
-   "revisada": true
-  },
-  {
-   "id": "4a80c0a2a053",
-   "titulo": "Combo navideño en Diputados",
-   "medio": "Codigo Baires",
-   "medio_url": "https://www.codigobaires.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmdQMlRWTGNITHk1RXJJblN1QzQwc0t1MS1PblNmTlY0V0I2QjRkOTRBRnpfMERHN0ZsSXZPY3FLbmJkQ1haVzI3eDU3Vkd5cUtQVVVNNUg4cFZBRXRtc1lOckJOZ0huNDltRWdVOXd6bmVEUjNSZzFUSDhCYkgySUpKeGzSAYgBQVVfeXFMTzY3OGsta0JMLWNfYlN1RHZtWDBOSDZ6Y3l6VmdxRlEyY1dhQS00cjNBYXJSTHZsYmhySnVleVlqUEVBMk9mNjJySUhZakg0WVhSS2UtU3Y1RDJQYlEycjEwY0JlTjlmaHE1U1Nub01rQUVGaEMza2JoQlZkd05iR2JqbjVRXy1PXw?oc=5",
-   "fecha": "2026-12-22T08:24-03:00",
-   "busquedas": [
-    "\"Cecilia Moreau\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.codigobaires.com.ar/2026-12-22/combo-navideno-en-diputados-252514/",
-   "revisada": true
-  },
-  {
-   "id": "08a9b15d49f4",
-   "titulo": "Lula pone el dedo en la llaga: invita a Villarruel a su asunción y deja afuera a Milei",
-   "medio": "La Tecla",
-   "medio_url": "https://www.latecla.info",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDQ1Y2hOdThnbXFCcXRBd2tydzJhMlN1ZFhPSmFwckFrVVV4SDlWM0Z0OS1zVVRhT08xdTM1SDZFWUJidnBRQnhhaDRkMU5PRVlzeUpsdEs4dlFXb0NWWXBWbG94TkJ2VXh3VFE5NEFKMWJYanFaWUpCMVdETFNUWjhjZGpLX3pRWjFNR0FpVGxtdnlodXFpQ2R5d0FTdFIyNXVpa2pXeG8zaGY5eEJwVXUybUxDY2wy?oc=5",
-   "fecha": "2026-12-22T08:04-03:00",
-   "busquedas": [
-    "\"Sergio Massa\"",
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.latecla.info/172056-lula-pone-el-dedo-en-la-llaga-invita-a-villarruel-a-su-asuncion-y-deja-afuera-a-milei",
-   "revisada": true
-  },
-  {
-   "id": "101bc9aeb838",
-   "titulo": "El PJ suma candidatos para suceder a Kicillof y aumenta la necesidad de una PASO para contener la interna",
-   "medio": "Cityenlinea",
-   "medio_url": "https://cityenlinea.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmRVWWh5dThvSjIzZEJsTFpsTVdmdVItRkdYSFJFekZEWGh2dGs4elZvRDIzcFZRdzF6UUZiTzhIQm9xMkxTbTlaRnpTaU9pUWQzZ1FFOFZfOEd0YW4yMTRCX1pJRnI5ZGhkdWdZVW1zT2F0cmw0NW9NVEdaYkJIbG9RaU1BVHJUMEJDUm0tV3E1QnlYZk43S1lBdnFlR0JKVVhreTcxc1pNLXFKckxZa0VjdjREOEJUY3JhRkJXNGttRlZKbkhfZHBLN01VVmEtTnFZcGptSFJYVEpZT3JZ?oc=5",
-   "fecha": "2026-12-22T07:51-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T08:47-03:00",
-   "url_original": "https://cityenlinea.com.ar/a-nota/237562/el-pj-suma-candidatos-para-suceder-a-kicillof-y-aumenta-la-necesidad-de-una-paso-para-contener-la-interna",
-   "revisada": true
-  },
-  {
-   "id": "43ea7202b268",
-   "titulo": "Golía destacó el trabajo de los municipales: “La prioridad es que estén cada día mejor”",
-   "medio": "Cuarto Político",
-   "medio_url": "https://www.cuartopolitico.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMV8tS1hFYktCVnBkcEQ1eTMtdm9jRUg3Z1FQaUUxbDJWSDhKMWpPYlV3XzlmUEN1R2F6VnE4VDRkbWo5eWkwZWMxbi00bjRZSl9NR1VFY3VCME5iWkM1WlNVdUhsMHl3Y3E2cExFazFxTUF6Y2hXLVpzMGd3eXFUNy1LNVQtV1dlZW5sNzdxZFBlSjdxb0VGLTZwYUhTbEJpMHM3Mms0Qm95THB3eXljS29ERjlELWMwUlhJd0xhR1ktaUw0MU9vOGVsVm5Jd19LQUdlNA?oc=5",
-   "fecha": "2026-12-22T07:30-03:00",
-   "busquedas": [
-    "\"Darío Golía\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T08:48-03:00",
-   "url_original": "https://www.cuartopolitico.com/nota/2026-12-22-7-27-0-golia-destaco-el-trabajo-de-los-municipales-la-prioridad-es-que-esten-cada-dia-mejor",
-   "revisada": true
-  },
-  {
-   "id": "fae946c47195",
-   "titulo": "Brasil: Lula invitó a Victoria Villarruel a su asunción",
-   "medio": "LV12",
-   "medio_url": "https://www.lv12.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXZKMzFXZHlnWTJJNENyMEVkc1g0QW5YMVRSdDB5Mk9FbEZWQ0xPeGt3dTI4UnhCMUUxanJaSGl2cUJ6T0pZQWFkcXVxTGVNcGhiblFya3BwX3hIcExuYzdCdEp2Y1owUWRYVmhUMEVjbnVreHZNSzJxYU9hU19WYkNDMG9rV3hRTmpjZjBCdHRnSzDSAZMBQVVfeXFMTWl2SjMxV2R5Z1kySTRDcjBFZHNYNEFuWDFUUnQweTJPRWxGVkNMT3hrd3UyOFJ4QjFFMWpyWkhpdnFCek9KWUFhZHF1cUxlTXBoYm5RcmtwcF94SHBMbmM3QnRKdmNaMFFkWFZoVDBFY251a3h2TUsycWFPYVNfVmJDQzBva1d4UU5qY2YwQnR0Z0sw?oc=5",
-   "fecha": "2026-12-22T07:04-03:00",
-   "busquedas": [
-    "\"Sergio Massa\""
-   ],
-   "visto": "2026-12-23T04:23-03:00",
-   "url_original": "https://www.lv12.com.ar/brasil/brasil-lula-invito-victoria-villarruel-su-asuncion-n208427",
-   "revisada": true
-  },
-  {
-   "id": "116d009e57ea",
-   "titulo": "Nueva encuesta sobre la intención de voto en la provincia de Buenos Aires para las elecciones 2027: cómo le fue a Javier Milei y Axel Kicillof",
-   "medio": "Radio Mitre",
-   "medio_url": "https://radiomitre.cienradios.com",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLW5LUXA1VUw4M3pxSXU0Q00zcXNxYnBtdDhCcFRMdXpVM2ZKamlDMF9BNHhxc3NSYXJxLXk0RG1QVEZlR1RPb0lvT1ZIeW16T0E0ckhYVDZ4VjBNUGhkX0Fib0UtZDllTXh0T3FzcVZBMm13a2lLY1ZtN2FDTGtZeERHdDFjQ3NrSHZkSjZiN3gtcW1TMmR5WC1qZ0NKUmNHbWs1WTNEWk9FZXFJeUdoM3dkTnV6Z1E2OVFpTnRvVnVsa2hDOTdocVZsX0VpOUFTaUZPaFF1SVpFUWwyaXh6UmUwQjVGUmtMV3RfSEk0NWZpMi02OG93eEZ6RUJUcnhBSFM1T3RuR05qVmVvZGxWSGZ0Zw?oc=5",
-   "fecha": "2026-12-22T07:00-03:00",
-   "busquedas": [
-    "encuesta \"Sergio Massa\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://radiomitre.cienradios.com/politica/nueva-encuesta-sobre-la-intencion-de-voto-en-la-provincia-de-buenos-aires-para-las-elecciones-2027-como-le-fue-a-javier-milei-y-axel-kicillof/",
-   "revisada": true
-  },
-  {
-   "id": "adb706c06567",
-   "titulo": "BLISS: polémica por las torres de hasta 74 metros en San Fernando y un proyecto que amenaza con transformar los barrios de San Isidro",
-   "medio": "Nuevo Norte Digital",
-   "medio_url": "https://nuevonortedigital.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWHdLeWw2Znk2U28tM1hIdHJJZ0RZQTRjYkdvekdNY0J4RnUzS1VPTW4wcVhSM09TSkJOaHYyU011eUE2MklzQ1RPLXMxVkhFRzlHN2M4aXZTc3lhVURUN2s2T3phbE5MdF85ZWstemdRTy1sTjFGdnNSYlNtdDJPc2M5LUJUTjNidTRGZHBKSkI4cGFCZTIxdmhCUklpNlZpUENhaHBHYzM5dm1adk41dzkzbDNGVEZxOUJza1h3MGRDS2tMUDZ0MkRWem14VktYQ3JXWWdVQURVYi1KdGExTzM1cmFFeVRUcHQ1NENlQXhaZ1VVRnpoR2VtaDZ2aUNHVEFUUjFTYkxGdnZaUDJIUXBHWGNzQWs?oc=5",
-   "fecha": "2026-12-22T07:00-03:00",
-   "busquedas": [
-    "\"Juan Andreotti\" (Massa OR \"Frente Renovador\" OR peronismo OR diputado OR diputada OR intendente OR concejal OR legislador OR bonaerense)"
-   ],
-   "visto": "2026-12-22T21:35-03:00",
-   "url_original": "https://nuevonortedigital.com.ar/municipios/san-isidro/bliss-polemica-por-las-torres-de-hasta-74-metros-en-san-fernando-y-un-proyecto-que-amenaza-con-transformar-los-barrios-de-san-isidro/",
-   "revisada": true
-  },
-  {
-   "id": "af2846636c3f",
-   "titulo": "Pesatti profundizó su ruptura con Weretilneck y lo vinculó con el proyecto político de Milei",
-   "medio": "Diario Neuquino",
-   "medio_url": "https://diarioneuquino.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWkwd2Y0TFYxY3NlS21zQW1Pa05oSHJhZnVSbEpaOTF2aW9MVEd0dWhVU2hPQ3Fibmk1MHRqRkhMNkJZM2lKRENRbGZHU25NRHhNYUF2RkRtYmlLb2pNcTZwYUE3Z1h6ZXlfU3lPXzhQU3BUT0k4Q2V5bGhsNWQtbHhGZWt2eUFMVUxNMi1PRXRGblFIcDY0bHZtdEFrVGVRWGNmNkpzc29FNTZWdk5NUW91Z2w3VDBfOXVXSldYdTY?oc=5",
-   "fecha": "2026-12-22T06:40-03:00",
-   "busquedas": [
-    "\"Frente Renovador\""
-   ],
-   "visto": "2026-12-22T08:47-03:00",
-   "url_original": "https://diarioneuquino.com.ar/pesatti-profundizo-su-ruptura-con-weretilneck-y-lo-vinculo-con-el-proyecto-politico-de-milei/",
-   "revisada": true
-  },
-  {
-   "id": "928f60e6e419",
-   "titulo": "Sebastián Galmarini cruzó a Milei por la caída de la economía: «Sin crecimiento, no hay solución»",
-   "medio": "Redacción Norte",
-   "medio_url": "https://www.redaccionnorte.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkY1NUdCNjBFZkliSERQZkh6cVVhSWltOERXellscmZnTnd0WkZ6MWdVckJBSmhvSUFqOGRwbDBfMEZ2RDNjM3B2NVE2eS1sWU0xcHBKZWcyWmtXUHlEYll3Q3ZHQ0RxbUlYdGYtbGxQUlhQZlpNWDBoNzQ2cGVINkViVy1MVjlORnR1Sm1xY1lVY0QxOC1YdmQxTjNLdWJzeU1QZk9xeEVoY0xhWGpXa181anpyYkRFRGVUWVJfZ2xabUxoQlNJ?oc=5",
-   "fecha": "2026-12-22T06:20-03:00",
-   "busquedas": [
-    "\"Frente Renovador\"",
-    "\"Malena Galmarini\"",
-    "\"Sebastián Galmarini\""
-   ],
-   "visto": "2026-12-22T16:28-03:00",
-   "url_original": "https://www.redaccionnorte.com.ar/sebastian-galmarini-cruzo-a-milei-por-la-caida-de-la-economia-sin-crecimiento-no-hay-solucion/",
    "revisada": true
   }
  ]
