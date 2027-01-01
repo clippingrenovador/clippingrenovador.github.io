@@ -1,7 +1,33 @@
 {
- "generado": "2027-01-01T14:37-03:00",
- "total": 98,
+ "generado": "2027-01-01T20:52-03:00",
+ "total": 86,
  "tuits": [
+  {
+   "id": "2138999838649860171",
+   "usuario": "forbesargentina",
+   "visto": "2027-01-01T20:52-03:00",
+   "url": "https://twitter.com/forbesargentina/status/2138999838649860171",
+   "citado_en": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+     "nota_id": "ac2c2edb3eff"
+    }
+   ]
+  },
+  {
+   "id": "2139029660444840250",
+   "usuario": "MichelGuilleOK",
+   "visto": "2027-01-01T20:52-03:00",
+   "url": "https://twitter.com/MichelGuilleOK/status/2139029660444840250",
+   "citado_en": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "Guillermo Michel cuestionó el plan tributario de Milei y enumeró sus beneficios",
+     "nota_id": "197d950639fc"
+    }
+   ]
+  },
   {
    "id": "2137546998509170901",
    "usuario": "vtolosapaz",
@@ -1251,208 +1277,6 @@
      "medio": "El Ciudadano",
      "titulo": "De cara a 2027, una encuesta refleja paridad entre La Libertad Avanza y el peronismo y un fuerte desencanto con la política",
      "nota_id": "a228b9c8f4fd"
-    }
-   ]
-  },
-  {
-   "id": "2135412264186335574",
-   "usuario": "gabiestevezok",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/gabiestevezok/status/2135412264186335574",
-   "citado_en": [
-    {
-     "medio": "Parlamentario",
-     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
-     "nota_id": "0decf72b6e52"
-    },
-    {
-     "medio": "Parlamentario",
-     "titulo": "ARTI archivos",
-     "nota_id": "a1c7f8dbab00"
-    }
-   ]
-  },
-  {
-   "id": "2135402799378596215",
-   "usuario": "JorgeTaiana",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/JorgeTaiana/status/2135402799378596215",
-   "citado_en": [
-    {
-     "medio": "Parlamentario",
-     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
-     "nota_id": "0decf72b6e52"
-    },
-    {
-     "medio": "Parlamentario",
-     "titulo": "ARTI archivos",
-     "nota_id": "a1c7f8dbab00"
-    }
-   ]
-  },
-  {
-   "id": "2135405707671294127",
-   "usuario": "GiordanoGringo",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/GiordanoGringo/status/2135405707671294127",
-   "citado_en": [
-    {
-     "medio": "Parlamentario",
-     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
-     "nota_id": "0decf72b6e52"
-    },
-    {
-     "medio": "Parlamentario",
-     "titulo": "ARTI archivos",
-     "nota_id": "a1c7f8dbab00"
-    }
-   ]
-  },
-  {
-   "id": "2135417457602961534",
-   "usuario": "AnaMarksLC",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/AnaMarksLC/status/2135417457602961534",
-   "citado_en": [
-    {
-     "medio": "Parlamentario",
-     "titulo": "La oposición celebró la caída de la sesión en el Senado sobre el tratado con Estados Unidos",
-     "nota_id": "0decf72b6e52"
-    },
-    {
-     "medio": "Parlamentario",
-     "titulo": "ARTI archivos",
-     "nota_id": "a1c7f8dbab00"
-    }
-   ]
-  },
-  {
-   "id": "2135314973966336056",
-   "usuario": "Rivadavia630",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/Rivadavia630/status/2135314973966336056",
-   "citado_en": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "Lula da Silva invitó a Mauricio Macri y Victoria Villarruel a su asunción: Milei aún no recibió una convocatoria",
-     "nota_id": "ca25e6d5ba43"
-    }
-   ]
-  },
-  {
-   "id": "2135144678886445343",
-   "usuario": "ceciliamoreauok",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/ceciliamoreauok/status/2135144678886445343",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combo navideño en Diputados",
-     "nota_id": "4a80c0a2a053"
-    }
-   ]
-  },
-  {
-   "id": "2135132317697896895",
-   "usuario": "PabloJulianoLP",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/PabloJulianoLP/status/2135132317697896895",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combo navideño en Diputados",
-     "nota_id": "4a80c0a2a053"
-    }
-   ]
-  },
-  {
-   "id": "2135100641643307147",
-   "usuario": "JorgeTaiana",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/JorgeTaiana/status/2135100641643307147",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combo navideño en Diputados",
-     "nota_id": "4a80c0a2a053"
-    }
-   ]
-  },
-  {
-   "id": "2135153523994005986",
-   "usuario": "SabriSelva",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/SabriSelva/status/2135153523994005986",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combo navideño en Diputados",
-     "nota_id": "4a80c0a2a053"
-    }
-   ]
-  },
-  {
-   "id": "2135222655338861000",
-   "usuario": "Marcelampagano",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/Marcelampagano/status/2135222655338861000",
-   "citado_en": [
-    {
-     "medio": "Codigo Baires",
-     "titulo": "Combo navideño en Diputados",
-     "nota_id": "4a80c0a2a053"
-    }
-   ]
-  },
-  {
-   "id": "2134991488421376476",
-   "usuario": "somoscorta",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/somoscorta/status/2134991488421376476",
-   "citado_en": [
-    {
-     "medio": "Cenital",
-     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
-     "nota_id": "c46f2b589806"
-    }
-   ]
-  },
-  {
-   "id": "2134995740669657375",
-   "usuario": "FedericoFuriase",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/FedericoFuriase/status/2134995740669657375",
-   "citado_en": [
-    {
-     "medio": "Cenital",
-     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
-     "nota_id": "c46f2b589806"
-    }
-   ]
-  },
-  {
-   "id": "2135046386135531964",
-   "usuario": "elcancillercom",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/elcancillercom/status/2135046386135531964",
-   "citado_en": [
-    {
-     "medio": "Cenital",
-     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
-     "nota_id": "c46f2b589806"
-    }
-   ]
-  },
-  {
-   "id": "2135069035188645916",
-   "usuario": "elcancillercom",
-   "visto": "2026-12-22T16:29-03:00",
-   "url": "https://twitter.com/elcancillercom/status/2135069035188645916",
-   "citado_en": [
-    {
-     "medio": "Cenital",
-     "titulo": "El Banco Central ejecutó 12 mil millones de yuanes del swap con China",
-     "nota_id": "c46f2b589806"
     }
    ]
   }
