@@ -1,11 +1,28 @@
 {
- "id": "2026-12-31-14",
- "generado": "2026-12-31T13:34-03:00",
- "hora": "14",
+ "id": "2026-12-31-22",
+ "generado": "2026-12-31T21:33-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Clarín difundió una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, con diferencias de 5 y 8 puntos.",
+   "texto": "Letra P informó que el proyecto de autarquía judicial quedó afectado por el conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.",
    "fuentes": [
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/judiciales/la-autarquia-judicial-victima-del-conflicto-axel-kicillof-la-campora-y-el-frente-renovador-n5429324"
+    }
+   ]
+  },
+  {
+   "texto": "Impacto Castex y Diario Voces difundieron encuestas según las cuales Javier Milei se impondría en un balotaje frente a Axel Kicillof y a Sergio Massa, a diferencia del relevamiento publicado por Clarín.",
+   "fuentes": [
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/24088/milei-aventaja-a-kicillof-y-massa-en-dos-balotajes-segun-una-encuesta"
+    },
+    {
+     "medio": "diariovoces.com.ar",
+     "url": "https://www.diariovoces.com.ar/politica/la-encuesta-que-revela-que-milei-le-gana-un-balotaje-a-cualquier-peronista/"
+    },
     {
      "medio": "Clarin.com",
      "url": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html"
@@ -13,34 +30,55 @@
    ]
   },
   {
-   "texto": "Otros relevamientos de fin de año, publicados por La Política Online y Revista Noticias, coinciden en que Milei perdería la segunda vuelta frente al peronismo.",
+   "texto": "La Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral, según El Intransigente, que citó una publicación de la diputada Cecilia Moreau.",
    "fuentes": [
     {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/"
-    },
-    {
-     "medio": "Revista Noticias",
-     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml"
+     "medio": "El Intransigente",
+     "url": "https://elintransigente.com/2026/12/31/justicia-suspendio-derogacion-estatuto-periodista-prevista-reforma-laboral/"
     }
    ]
   },
   {
-   "texto": "En Olavarría, el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.",
+   "texto": "El intendente de Tres Arroyos, Pablo Garate, realizó un balance de fin de año que La Voz del Pueblo tituló con la autocrítica y el rechazo a los aduladores.",
    "fuentes": [
     {
-     "medio": "Vive Click",
-     "url": "https://vive.click/el-foro-olavarria-inauguro-su-nueva-sede-con-un-llamado-a-la-unidad-del-peronismo-de-cara-a-2027-central-de-noticias/"
+     "medio": "La Voz del Pueblo",
+     "url": "https://www.lavozdelpueblo.com.ar/garate-desde-las-tensiones-politicas-a-la-autocritica-y-el-rechazo-a-los-aduladores"
+    },
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "url": "https://www.lu24.com.ar/locales/pablo-garate-compartio-un-mensaje-de-fin-de-ano-y-saludo-a-los-vecinos-de-tres-a"
     }
    ]
   }
  ],
  "temas": [
   {
+   "id": "autarquia-judicial-fr",
+   "titulo": "Autarquía judicial: el proyecto, afectado por el conflicto entre Kicillof, La Cámpora y el Frente Renovador",
+   "resumen": "Letra P publicó que la autarquía judicial bonaerense quedó como víctima del conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.",
+   "tono": "negativo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Letra P",
+     "titulo": "La autarquía judicial, víctima del conflicto entre Axel Kicillof, La Cámpora y el Frente Renovador",
+     "url": "https://www.letrap.com.ar/judiciales/la-autarquia-judicial-victima-del-conflicto-axel-kicillof-la-campora-y-el-frente-renovador-n5429324",
+     "fecha": "2026-12-31T09:13-03:00",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-31T21:33-03:00"
+  },
+  {
    "id": "encuestas-peronismo-balotaje",
-   "titulo": "Encuestas de cierre de año: Milei perdería un balotaje contra Kicillof o Massa",
-   "resumen": "Clarín publicó una nueva encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos. La Política Online e InfoPlatense habían difundido un sondeo en el mismo sentido, aunque con Milei ganando en primera vuelta si el peronismo va dividido, y Revista Noticias publicó otro según el cual el peronismo unido lo derrotaría en segunda vuelta.",
-   "tono": "positivo",
+   "titulo": "Encuestas de cierre de año: resultados dispares en un balotaje entre Milei, Kicillof y Massa",
+   "resumen": "Clarín publicó una encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos, en línea con sondeos difundidos por La Política Online y Revista Noticias. En cambio, Impacto Castex y Diario Voces publicaron relevamientos según los cuales Milei aventajaría a Kicillof y a Massa en una segunda vuelta.",
+   "tono": "mixto",
    "dirigentes": [
     "Sergio Massa"
    ],
@@ -53,21 +91,41 @@
      "dominio": "clarin.com"
     },
     {
+     "medio": "Impacto Castex",
+     "titulo": "Milei aventaja a Kicillof y Massa en dos balotajes, según una encuesta",
+     "url": "https://impactocastex.com.ar/politica/24088/milei-aventaja-a-kicillof-y-massa-en-dos-balotajes-segun-una-encuesta",
+     "fecha": "2026-12-31T10:00-03:00",
+     "dominio": "impactocastex.com.ar"
+    },
+    {
+     "medio": "diariovoces.com.ar",
+     "titulo": "La encuesta que revela que Milei le gana un balotaje a cualquier peronista",
+     "url": "https://www.diariovoces.com.ar/politica/la-encuesta-que-revela-que-milei-le-gana-un-balotaje-a-cualquier-peronista/",
+     "fecha": "2026-12-31T14:28-03:00",
+     "dominio": "diariovoces.com.ar"
+    }
+   ],
+   "otras": [
+    {
      "medio": "La Política Online",
-     "titulo": "Encuesta: Milei pierde el ballotage contra Kicillof o Massa",
      "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
-     "fecha": "2026-12-29T18:18-03:00",
      "dominio": "lapoliticaonline.com"
     },
     {
      "medio": "Revista Noticias",
-     "titulo": "Encuesta: el peronismo unido derrotaría a Milei en un ballotage",
      "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml",
-     "fecha": "2026-12-30T10:13-03:00",
      "dominio": "noticias.perfil.com"
-    }
-   ],
-   "otras": [
+    },
+    {
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/elecciones/encuestas-argentinas",
+     "dominio": "eldestapeweb.com"
+    },
+    {
+     "medio": "Revista Noticias",
+     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-55-por-ciento-esta-en-contra-de-la-reeleccion-de-milei.phtml",
+     "dominio": "noticias.perfil.com"
+    },
     {
      "medio": "InfoPlatense",
      "url": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
@@ -89,10 +147,139 @@
      "dominio": "urgente24.com"
     }
    ],
-   "cantidad_notas": 7,
-   "vigente_desde": "2026-12-31T13:34-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 11,
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
    "sumado": "2026-12-28T21:40-03:00"
+  },
+  {
+   "id": "moreau-estatuto-periodista",
+   "titulo": "La Justicia suspendió la derogación del Estatuto del Periodista",
+   "resumen": "El Intransigente informó que la Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral. La nota citó una publicación de la diputada Cecilia Moreau sobre el fallo.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Intransigente",
+     "titulo": "La Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral",
+     "url": "https://elintransigente.com/2026/12/31/justicia-suspendio-derogacion-estatuto-periodista-prevista-reforma-laboral/",
+     "fecha": "2026-12-31T01:04-03:00",
+     "dominio": "elintransigente.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-31T21:33-03:00"
+  },
+  {
+   "id": "garate-tres-arroyos-presupuesto",
+   "titulo": "Tres Arroyos: Garate cerró el año entre el rechazo al Presupuesto 2027 y un balance autocrítico",
+   "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027, y Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre. La Voz del Pueblo publicó su balance, que tituló con las tensiones políticas, la autocrítica y el rechazo a los aduladores, y LU24 informó que compartió un mensaje de fin de año con los vecinos.",
+   "tono": "mixto",
+   "dirigentes": [
+    "Pablo Garate"
+   ],
+   "principales": [
+    {
+     "medio": "La Voz del Pueblo",
+     "titulo": "Garate: desde las tensiones políticas a la autocrítica y el rechazo a los aduladores",
+     "url": "https://www.lavozdelpueblo.com.ar/garate-desde-las-tensiones-politicas-a-la-autocritica-y-el-rechazo-a-los-aduladores",
+     "fecha": "2026-12-31T09:00-03:00",
+     "dominio": "lavozdelpueblo.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "titulo": "Impuestazo frustrado y derrota política: Pablo Garate cierra el año contra las cuerdas en Tres Arroyos",
+     "url": "https://www.letrap.com.ar/politica/impuestazo-frustrado-y-derrota-politica-pablo-garate-cierra-el-ano-contra-las-cuerdas-tres-arroyos-n5429361",
+     "fecha": "2026-12-30T17:25-03:00",
+     "dominio": "letrap.com.ar"
+    },
+    {
+     "medio": "La Brújula 24",
+     "titulo": "En Tres Arroyos, Garate convocó a una sesión extraordinaria para el 31: \"No tener presupuesto genera incertidumbre\"",
+     "url": "https://www.labrujula24.com/notas/2026/12/30/en-tres-arroyos-garate-convoco-a-una-sesion-extraordinaria-para-el-31-no-tener-presupuesto-genera-incertidumbre-n537714/",
+     "fecha": "2026-12-30T09:36-03:00",
+     "dominio": "labrujula24.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "LU24 – Radio Tres Arroyos",
+     "url": "https://www.lu24.com.ar/locales/pablo-garate-compartio-un-mensaje-de-fin-de-ano-y-saludo-a-los-vecinos-de-tres-a",
+     "dominio": "lu24.com.ar"
+    },
+    {
+     "medio": "La Voz del Pueblo",
+     "url": "https://www.lavozdelpueblo.com.ar/presupuesto-garate-convoco-a-una-sesion-extraordinaria-para-el-31",
+     "dominio": "lavozdelpueblo.com.ar"
+    },
+    {
+     "medio": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/buenos-aires-garate-se-quedo-presupuesto-2027-el-rechazo-opositor-tres-arroyos-n5429361",
+     "dominio": "letrap.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-30T05:39-03:00"
+  },
+  {
+   "id": "golia-chacabuco",
+   "titulo": "Chacabuco: Golía cerró el año con actividades de gestión",
+   "resumen": "El intendente Darío Golía cedió por cinco años un inmueble a la Comisión Memoria y Justicia de Chacabuco, según Chacabuco en Red. También compartió el brindis de fin de año con los trabajadores municipales y la Municipalidad presentó el Programa Municipal de Verano 2027.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Darío Golía"
+   ],
+   "principales": [
+    {
+     "medio": "Chacabuco en Red",
+     "titulo": "Golía cedió por 5 años un inmueble a la Comisión Memoria y Justicia Chacabuco",
+     "url": "https://chacabucoenred.com/golia-cedio-por-5-anos-un-inmueble-a-la-comision-memoria-y-justicia-chacabuco/",
+     "fecha": "2026-12-31T14:40-03:00",
+     "dominio": "chacabucoenred.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Golía realizó el brindis de fin de año con los trabajadores municipales",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350143-golia-realizo-el-brindis-de-fin-de-ano-con-los-tra/",
+     "fecha": "2026-12-30T13:50-03:00",
+     "dominio": "diariodemocracia.com"
+    },
+    {
+     "medio": "Diario Democracia",
+     "titulo": "Se presentó el Programa Municipal de Verano 2027 en Chacabuco",
+     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350159-se-presento-el-programa-municipal-de-verano-2027-e/",
+     "fecha": "2026-12-31T09:15-03:00",
+     "dominio": "diariodemocracia.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Chacabuco en Red",
+     "url": "https://chacabucoenred.com/golia-se-reunio-con-jovenes-del-centro-de-estudiantes-de-chacabuco-en-la-plata/",
+     "dominio": "chacabucoenred.com"
+    },
+    {
+     "medio": "municipalidad de Chacabuco",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPME0yWGZ2OGl2cWJBUEE4WTR2V0JlQ2hDNENNSnB2Tlh6dERqaTMya3lmLXJvYUZRM1FUaHFFLXg5c0RRLU14OEw2SmZ2bll3NDVQVzJaRDh4R1lPWjJubmktZEdoZmtDdG9ub2xNQk4tNGdqbmc2cHVQYjJWNTJ4NDc1aDl6Z21oU3Fr?oc=5",
+     "dominio": "chacabuco.gob.ar"
+    },
+    {
+     "medio": "municipalidad de Chacabuco",
+     "url": "https://chacabuco.gob.ar/golia-entrego-reconocimientos-a-jubilados-municipales-y-trabajadores-con-extensa-trayectoria/",
+     "dominio": "chacabuco.gob.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-30T21:34-03:00"
   },
   {
    "id": "olavarria-nueva-sede",
@@ -172,47 +359,6 @@
    "vigente_desde": "2026-12-31T05:33-03:00",
    "desde_hora": "06",
    "sumado": "2026-12-27T14:08-03:00"
-  },
-  {
-   "id": "garate-tres-arroyos-presupuesto",
-   "titulo": "Tres Arroyos: el rechazo al Presupuesto 2027 y la sesión extraordinaria convocada por Garate",
-   "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027. Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre y, según La Brújula 24, sostuvo que no tener presupuesto genera incertidumbre.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "Impuestazo frustrado y derrota política: Pablo Garate cierra el año contra las cuerdas en Tres Arroyos",
-     "url": "https://www.letrap.com.ar/politica/impuestazo-frustrado-y-derrota-politica-pablo-garate-cierra-el-ano-contra-las-cuerdas-tres-arroyos-n5429361",
-     "fecha": "2026-12-30T17:25-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Brújula 24",
-     "titulo": "En Tres Arroyos, Garate convocó a una sesión extraordinaria para el 31: \"No tener presupuesto genera incertidumbre\"",
-     "url": "https://www.labrujula24.com/notas/2026/12/30/en-tres-arroyos-garate-convoco-a-una-sesion-extraordinaria-para-el-31-no-tener-presupuesto-genera-incertidumbre-n537714/",
-     "fecha": "2026-12-30T09:36-03:00",
-     "dominio": "labrujula24.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/presupuesto-garate-convoco-a-una-sesion-extraordinaria-para-el-31",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/buenos-aires-garate-se-quedo-presupuesto-2027-el-rechazo-opositor-tres-arroyos-n5429361",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-31T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T05:39-03:00"
   },
   {
    "id": "san-fernando-escuelas",
@@ -402,126 +548,17 @@
    "vigente_desde": "2026-12-30T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-30T14:09-03:00"
-  },
-  {
-   "id": "sucesion-kicillof-paso-reeleccion",
-   "titulo": "Provincia de Buenos Aires: presión por los plazos electorales y la reelección de intendentes sin definir",
-   "resumen": "Según Grupo La Provincia, la UCR se sumó al reclamo de la Junta Electoral para que el gobernador Axel Kicillof acelere los plazos de 2027. MercedesYA informó que la discusión por la reelección de los intendentes se empantana y puede desordenar al peronismo, y Diario Textual citó a Kicillof afirmando que será candidato a presidente y lo anunciará en marzo.",
-   "tono": "neutro",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Grupo La Provincia",
-     "titulo": "La UCR se suma al reclamo de la Junta Electoral y apura a Kicillof por los plazos de 2027",
-     "url": "https://grupolaprovincia.com/contenido/604806/la-ucr-se-suma-al-reclamo-de-la-junta-electoral-y-apura-a-kicillof-por-los-plazo",
-     "fecha": "2026-12-30T15:33-03:00",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "MercedesYA",
-     "titulo": "La reelección de los intendentes se empantana y amenaza con desordenar aún más al peronismo",
-     "url": "https://mercedesya.com/noticias/la-reeleccion-de-los-intendentes-se-empantana-y-amenaza-con-desordenar-aun-mas-al-peronismo-uxtcocc",
-     "fecha": "2026-12-30T12:43-03:00",
-     "dominio": "mercedesya.com"
-    },
-    {
-     "medio": "Diario Textual",
-     "titulo": "Kicillof: “El candidato a presidente soy yo y lo anuncio en marzo”",
-     "url": "https://diariotextual.com/inicio/index.php/2026/12/30/kicillof-el-candidato-a-presidente-soy-yo-y-lo-anuncio-en-marzo/",
-     "fecha": "2026-12-30T08:01-03:00",
-     "dominio": "diariotextual.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Data eNe",
-     "url": "https://dataene.com.ar/nota/17555/la-junta-electoral-reclamo-a-kicillof-acelerar-los-plazos-para-2027",
-     "dominio": "dataene.com.ar"
-    },
-    {
-     "medio": "Primera Página",
-     "url": "https://primerapagina.info/politica/kicillof--sin-opciones--la-reeleccion-indefinida--el-unico-salvavidas-para-su-candidatura_a6b350b3d81a7620217ba24c4",
-     "dominio": "primerapagina.info"
-    },
-    {
-     "medio": "Política y Medios",
-     "url": "http://politicaymedios.com.ar/nota/25264/kicillof-blindo-las-primarias-provinciales-ante-su-tropa-y-paso-a-febrero-el-debate-por-las-reelecciones/",
-     "dominio": "politicaymedios.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-24T06:10-03:00"
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Chacabuco: Golía cerró el año con actividades de gestión",
-   "resumen": "El intendente Darío Golía compartió el brindis de fin de año con los trabajadores municipales y se reunió con estudiantes de Chacabuco en La Plata. La Municipalidad informó que obtuvo en 2026 su mejor puntaje en transparencia.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Golía realizó el brindis de fin de año con los trabajadores municipales",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350143-golia-realizo-el-brindis-de-fin-de-ano-con-los-tra/",
-     "fecha": "2026-12-30T13:50-03:00",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Chacabuco en Red",
-     "titulo": "Golía se reunió con jóvenes del Centro de Estudiantes de Chacabuco en La Plata",
-     "url": "https://chacabucoenred.com/golia-se-reunio-con-jovenes-del-centro-de-estudiantes-de-chacabuco-en-la-plata/",
-     "fecha": "2026-12-30T12:09-03:00",
-     "dominio": "chacabucoenred.com"
-    },
-    {
-     "medio": "municipalidad de Chacabuco",
-     "titulo": "Chacabuco logró en 2026 su mejor puntaje en transparencia",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPME0yWGZ2OGl2cWJBUEE4WTR2V0JlQ2hDNENNSnB2Tlh6dERqaTMya3lmLXJvYUZRM1FUaHFFLXg5c0RRLU14OEw2SmZ2bll3NDVQVzJaRDh4R1lPWjJubmktZEdoZmtDdG9ub2xNQk4tNGdqbmc2cHVQYjJWNTJ4NDc1aDl6Z21oU3Fr?oc=5",
-     "fecha": "2026-12-29T21:02-03:00",
-     "dominio": "chacabuco.gob.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-entrego-reconocimientos-a-jubilados-municipales-y-trabajadores-con-extensa-trayectoria/",
-     "dominio": "chacabuco.gob.ar"
-    }
-   ],
-   "cantidad_notas": 4,
-   "vigente_desde": "2026-12-30T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "lanacion-dolar-blue-exconcejal",
-   "titulo": "La Nación vinculó a un exconcejal alineado con Massa con una investigación sobre el dólar blue",
-   "resumen": "La Nación publicó una nota sobre el denominado \"GS7\" del Banco Central y el rol de Migueles en el mercado del dólar blue, en la que menciona a un exconcejal que el diario describe como alineado con Sergio Massa.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "La Nación",
-     "titulo": "Dólar blue: el “GS7” del Banco Central, el rol de Migueles y un exconcejal alineado con Sergio Massa",
-     "url": "https://www.lanacion.com.ar/politica/dolar-blue-el-gs7-del-banco-central-el-rol-de-migueles-y-un-exconcejal-alineado-con-sergio-massa-nid30122026/",
-     "fecha": "2026-12-30T09:25-03:00",
-     "dominio": "lanacion.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-30T14:09-03:00"
   }
  ],
  "redes": [
+  {
+   "url": "https://twitter.com/ceciliamoreauok/status/2138379511850737816",
+   "autor": "@ceciliamoreauok",
+   "nota": "Cecilia Moreau, sobre la suspensión judicial de la derogación del Estatuto del Periodista.",
+   "vigente_desde": "2026-12-31T21:33-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-31T21:33-03:00"
+  },
   {
    "url": "https://twitter.com/MichelGuilleOK/status/2138228019944739317",
    "autor": "@MichelGuilleOK",
@@ -537,30 +574,6 @@
    "vigente_desde": "2026-12-30T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "url": "https://twitter.com/Letra_P/status/2137964365060157771",
-   "autor": "@Letra_P",
-   "nota": "Citado por Letra P en su nota sobre la Junta Electoral y los plazos electorales bonaerenses.",
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-30T14:09-03:00"
-  },
-  {
-   "url": "https://twitter.com/Letra_P/status/2137903970626498631",
-   "autor": "@Letra_P",
-   "nota": "Citado por NOVA Bonaerense sobre la reunión de Kicillof con los intendentes.",
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-30T14:09-03:00"
-  },
-  {
-   "url": "https://twitter.com/la_campora/status/2137889450319368550",
-   "autor": "@la_campora",
-   "nota": "Citado por El Intransigente sobre la marcha a la embajada de Estados Unidos por los ataques a Cuba.",
-   "vigente_desde": "2026-12-30T14:09-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-30T14:09-03:00"
   }
  ],
  "entrevistas": [
@@ -611,7 +624,7 @@
  ],
  "metricas": {
   "notas_analizadas": 29,
-  "medios": 25,
+  "medios": 27,
   "temas": 12
  }
 }
