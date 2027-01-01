@@ -1,8 +1,21 @@
 {
- "id": "2027-01-01-06",
- "generado": "2027-01-01T05:33-03:00",
- "hora": "06",
+ "id": "2027-01-01-14",
+ "generado": "2027-01-01T13:33-03:00",
+ "hora": "14",
  "claves": [
+  {
+   "texto": "Al comenzar el año electoral, distintos medios se ocuparon de la interna del peronismo. HolaSalta la describió como una interna entre el gobernador Axel Kicillof y Sergio Massa con Cristina Kirchner, e InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner inician el verano sin candidatos ni reglas electorales definidas.",
+   "fuentes": [
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/"
+    }
+   ]
+  },
   {
    "texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.",
    "fuentes": [
@@ -33,22 +46,62 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dHS1lnWUd4ZzhKTnNNRmd3X3IyNDRfNWt4X2VSRG4zNlR0d1VsdEhmalJGeFIyOUVZYkJQckRoQndsRW5Uc2dRbjlyaEdLTXRMQ2ZSekc1cmFXLVY3UkJCSzdnb0NjM08tMzlWY0wyWGFReUdaWEZBZHFfa1F4a3lPaml5OTUxN0o3dE9hMEN6bTR3M3RyRXRYdTRzZTNCc0xEaHNGZEVyMUU0N1MyQmNqSmt4Z0czU2lsWU4zYTBzeFN6Qm9McnFEaw?oc=5"
     }
    ]
-  },
-  {
-   "texto": "El municipio de San Fernando renovará cinco establecimientos educativos durante el verano. El intendente Juan Andreotti recorrió el inicio de las obras.",
-   "fuentes": [
-    {
-     "medio": "elcomercioonline.com.ar",
-     "url": "https://www.elcomercioonline.com.ar/articulos/60109438-San-Fernando-renovara-cinco-escuelas-durante-el-verano-Andreotti-recorrio-el-inicio-de-las-obras.html"
-    },
-    {
-     "medio": "Infomiba",
-     "url": "https://infomiba.com.ar/nota/60525/san-fernando-renovara-cinco-establecimientos-educativos-durante-el-verano/"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "interna-peronista-2027",
+   "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
+   "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Sin poder esquivar la interna, Kicillof comienza 2027 con el objetivo de una candidatura presidencial",
+     "url": "https://www.infobae.com/politica/2027/01/01/sin-poder-esquivar-la-interna-kicillof-comienza-2027-con-el-objetivo-de-una-candidatura-presidencial/",
+     "fecha": "2027-01-01T01:25-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "titulo": "El peronismo ante el año electoral: la interna entre Kicillof y Massa con Cristina Kirchner",
+     "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/",
+     "fecha": "2027-01-01T03:26-03:00",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "titulo": "Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas",
+     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
+     "fecha": "2026-12-30T17:12-03:00",
+     "dominio": "infoplatense.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/axel-kicillof-inicia-2027-con-el-objetivo-de-consolidar-su-candidatura-presidencial/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/cristina-kirchner-inicia-el-ano-electoral-con-su-liderazgo-en-disputa-y-un-peronismo-sin-candidato-definido/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0101202703501227/cristina-kirchner-llega-a-2027-con-influencia-en-el-pj-pero-enfrenta-una-disputa-por-el-liderazgo-opositor",
+     "dominio": "pinamar24.com.ar"
+    }
+   ],
+   "cantidad_notas": 6,
+   "vigente_desde": "2027-01-01T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2027-01-01T13:33-03:00"
+  },
   {
    "id": "kicillof-lula-massa",
    "titulo": "Asunción de Lula: Kicillof viajará a Brasil y se espera la presencia de Massa y Máximo Kirchner",
@@ -498,6 +551,17 @@
  ],
  "entrevistas": [
   {
+   "youtube": "G_dycvdDNMI",
+   "titulo": "Faltó planificación, inversión y organización seria (Katia Blanc - Diputada provincial FR)",
+   "canal": "Atlantis FM 94.5 Radio - Resistencia Chaco",
+   "fecha_txt": "hace 3 h",
+   "duracion": "13:42",
+   "url": "https://www.youtube.com/watch?v=G_dycvdDNMI",
+   "vigente_desde": "2027-01-01T13:33-03:00",
+   "desde_hora": "14",
+   "sumado": "2027-01-01T13:33-03:00"
+  },
+  {
    "youtube": "S-KnLw2fGX0",
    "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
    "canal": "Radio10",
@@ -532,8 +596,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 37,
-  "medios": 34,
-  "temas": 10
+  "notas_analizadas": 24,
+  "medios": 23,
+  "temas": 11
  }
 }

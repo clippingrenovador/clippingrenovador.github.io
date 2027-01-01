@@ -1,32 +1,19 @@
 {
-  "hora": "06",
+  "hora": "14",
   "claves": [
+    {"texto": "Al comenzar el año electoral, distintos medios se ocuparon de la interna del peronismo. HolaSalta la describió como una interna entre el gobernador Axel Kicillof y Sergio Massa con Cristina Kirchner, e InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner inician el verano sin candidatos ni reglas electorales definidas.", "fuentes": ["1697815918e3", "6c3d599e1d1e"]},
     {"texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.", "fuentes": ["762649ae8b1b", "3eaaa3b3250e"]},
     {"texto": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires, según Provincia Noticias.", "fuentes": ["82e9b0960248"]},
-    {"texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.", "fuentes": ["1fddb3e7329e"]},
-    {"texto": "El municipio de San Fernando renovará cinco establecimientos educativos durante el verano. El intendente Juan Andreotti recorrió el inicio de las obras.", "fuentes": ["395272113d68", "7e36574ed61b"]}
+    {"texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.", "fuentes": ["1fddb3e7329e"]}
   ],
   "retirar": [],
   "temas": [
-    {"id": "kicillof-lula-massa", "titulo": "Asunción de Lula: Kicillof viajará a Brasil y se espera la presencia de Massa y Máximo Kirchner",
-     "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil. TN y Diario Popular informaron que se esperan las presencias de Máximo Kirchner y Sergio Massa, y Los Andes mencionó un posible encuentro entre los tres. Varios medios señalaron que Javier Milei quedó fuera de la convocatoria.",
+    {"id": "interna-peronista-2027", "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
+     "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas.",
      "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["762649ae8b1b", "531d31a5df29", "3eaaa3b3250e"],
-     "otras": ["3ca2a913965b", "8c7d40abc635", "ef8857e862ad", "05aa998c4be7", "8b8d8a17edc0", "8e18f2f0ec01", "f0d372e2582b", "bf1a9335befd"]},
-    {"id": "malena-galmarini-ordenar-peronismo", "titulo": "Malena Galmarini pidió ordenar al peronismo bonaerense",
-     "resumen": "Según Provincia Noticias, Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires.",
-     "tono": "positivo", "dirigentes": ["Malena Galmarini"],
-     "principales": ["82e9b0960248"], "otras": []},
-    {"id": "tribuna-cuevas-dolares", "titulo": "Tribuna de Periodistas vinculó a hombres de Alberto Fernández y Massa con un entramado de cuevas",
-     "resumen": "Tribuna de Periodistas publicó una nota sobre un entramado millonario de dólares y cuevas no autorizadas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
-     "tono": "negativo", "dirigentes": ["Sergio Massa"],
-     "principales": ["1fddb3e7329e"], "otras": []},
-    {"id": "san-fernando-escuelas", "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
-     "resumen": "El intendente Juan Andreotti recorrió el inicio de las obras de renovación de escuelas en San Fernando. Según El Comercio Online e Infomiba, se intervendrán cinco establecimientos durante el verano; Diario Lo Nuestro destacó la inversión en educación del municipio a lo largo del año.",
-     "tono": "positivo", "dirigentes": ["Juan Andreotti"],
-     "principales": ["395272113d68", "7e36574ed61b", "731c52716a0b"],
-     "otras": ["d921e28f59ed", "fe9a87654501", "215bde08c767", "29f03fdff0f8", "ce7a4c555fc3"]}
+     "principales": ["0acfe5253b18", "1697815918e3", "6c3d599e1d1e"],
+     "otras": ["bbcd239f427b", "289f238f070c", "cbc33f794ede"]}
   ],
   "redes": [],
-  "entrevistas": []
+  "entrevistas": [{"video_id": "G_dycvdDNMI"}]
 }
