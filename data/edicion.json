@@ -1,31 +1,40 @@
 {
- "id": "2027-01-01-22",
- "generado": "2027-01-01T21:34-03:00",
- "hora": "22",
+ "id": "2027-01-02-06",
+ "generado": "2027-01-02T06:14-03:00",
+ "hora": "06",
  "claves": [
   {
-   "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa. Según 617 News, el acto puede convertirse en una foto política del peronismo.",
+   "texto": "Según Infobae, con PASO y por ahora sin reelecciones de intendentes, comenzó en el PJ bonaerense la carrera para suceder al gobernador Axel Kicillof.",
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/politica/2027/01/02/con-paso-y-por-ahora-sin-reelecciones-de-intendentes-comienza-la-carrera-en-el-pj-para-suceder-a-kicillof/"
+    },
+    {
+     "medio": "La 4x4 Radio",
+     "url": "https://la4x4radio.com.ar/la-pelea-por-la-sucesion-de-kicillof-los-nombres-en-danza-y-los-cuatro-escenarios-electorales-del-peronismo-bonaerense/"
+    }
+   ]
+  },
+  {
+   "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa.",
    "fuentes": [
     {
      "medio": "Diario UNO",
      "url": "https://www.diariouno.com.ar/politica/kicillof-confirmo-que-ira-la-asuncion-lula-esperan-sergio-massa-y-maximo-kirchner-n1631566"
     },
     {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/milei-no-fue-invitado-a-la-asuncion-de-lula-pero-kicillof-villarruel-massa-y-macri-si/"
-    },
-    {
-     "medio": "617 News",
-     "url": "https://617.news/kicillof-massa-maximo-kirchner-asuncion-lula/"
+     "medio": "Primera Edición",
+     "url": "https://www.primeraedicion.com.ar/nota/101173693/kicillof-asistira-a-la-asuncion-de-lula-que-invito-a-sergio-massa-mauricio-macri-y-victoria-villarruel/"
     }
    ]
   },
   {
-   "texto": "En una entrevista con El Destape, Cecilia Moreau sostuvo que el peronismo tiene que ordenarle la vida a los argentinos.",
+   "texto": "El presidente Javier Milei negó un \"plan platita\". Según NewsDigitales, un dirigente cercano a Sergio Massa le respondió que el Gobierno ya lo aplicó.",
    "fuentes": [
     {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/multimedia/04JvNH-DKAY/-el-peronismo-tiene-que-ordenarle-la-vida-a-los-argentinos-cecilia-moreau-en-batalla-cultural"
+     "medio": "NewsDigitales",
+     "url": "https://www.newsdigitales.com/politica/353977-milei-nego-un-plan-platita-y-un-hombre-de-massa-lo-cruzo-por-que-dice-que-ya-lo-hizo/"
     }
    ]
   },
@@ -41,18 +50,215 @@
      "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/"
     }
    ]
-  },
-  {
-   "texto": "En Tigre, el intendente Julio Zamora denunció una maniobra con bots. Zona Norte Diario informó que la denuncia incluyó una indirecta hacia el espacio de Sergio Massa.",
-   "fuentes": [
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/01/01/2027/tigre-zamora-denuncio-una-maniobra-con-bots-y-lanzo-una-indirecta-al-massismo-la-ventajita-de-siempre/"
-    }
-   ]
   }
  ],
  "temas": [
+  {
+   "id": "elecciones-pba-caba-nombres",
+   "titulo": "Elecciones 2027: arranca la carrera por la sucesión de Kicillof y los nombres para Provincia y Ciudad",
+   "resumen": "Infobae informó que, con PASO y por ahora sin reelecciones de intendentes, comenzó en el PJ la carrera para suceder a Axel Kicillof, y La Nación señaló que los intendentes del PJ se muestran cautelosos con la reelección indefinida. Agencia Noticias Argentinas y otros medios repasaron los nombres para la gobernación bonaerense y la jefatura de Gobierno porteña, entre ellos Sebastián Galmarini y Juan Andreotti.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Con PASO y por ahora sin reelecciones de intendentes, comienza la carrera en el PJ para suceder a Kicillof",
+     "url": "https://www.infobae.com/politica/2027/01/02/con-paso-y-por-ahora-sin-reelecciones-de-intendentes-comienza-la-carrera-en-el-pj-para-suceder-a-kicillof/",
+     "fecha": "2027-01-02T02:19-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "La Nación",
+     "titulo": "Los intendentes del PJ se muestran cautelosos con la reelección indefinida, pero se aferran al compromiso de Kicillof",
+     "url": "https://www.lanacion.com.ar/politica/los-intendentes-del-pj-se-muestran-cautelosos-con-la-reeleccion-indefinida-pero-se-aferran-al-nid02012027/",
+     "fecha": "2027-01-02T00:01-03:00",
+     "dominio": "lanacion.com.ar"
+    },
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Elecciones 2027: qué nombres suenan en la carrera por la sucesión en la Ciudad y la Provincia de Buenos Aires",
+     "url": "https://noticiasargentinas.com/politica/elecciones-2027--que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires_a6b382a7e4ee6eb55b4d31b74",
+     "fecha": "2027-01-01T19:43-03:00",
+     "dominio": "noticiasargentinas.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "La 4x4 Radio",
+     "url": "https://la4x4radio.com.ar/la-pelea-por-la-sucesion-de-kicillof-los-nombres-en-danza-y-los-cuatro-escenarios-electorales-del-peronismo-bonaerense/",
+     "dominio": "la4x4radio.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/elecciones-2027-que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires-94438/",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "LA17",
+     "url": "https://lu17.com/contenido/164146/santilli-tolosa-paz-jorge-macri-y-larreta-nombres-en-la-pelea-por-buenos-aires",
+     "dominio": "lu17.com"
+    },
+    {
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/01/01/2027/provincia-y-ciudad-quienes-ya-se-anotan-para-gobernar-desde-2027-y-que-falta/",
+     "dominio": "elargentino.com.ar"
+    },
+    {
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2027/01/carrera-electoral-2027-amba-santilli-pj-sucesion-kicillof-macri-larreta-santoro-caba.html",
+     "dominio": "cholilaonline.ar"
+    }
+   ],
+   "cantidad_notas": 8,
+   "vigente_desde": "2027-01-02T06:14-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "id": "milei-plan-platita",
+   "titulo": "Un dirigente cercano a Massa respondió a Milei por el \"plan platita\"",
+   "resumen": "Según NewsDigitales, el presidente Javier Milei negó un \"plan platita\" y un dirigente cercano a Sergio Massa le respondió que el Gobierno ya lo aplicó.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "NewsDigitales",
+     "titulo": "Milei negó un \"plan platita\" y un hombre de Massa lo cruzó: por qué dice que ya lo hizo",
+     "url": "https://www.newsdigitales.com/politica/353977-milei-nego-un-plan-platita-y-un-hombre-de-massa-lo-cruzo-por-que-dice-que-ya-lo-hizo/",
+     "fecha": "2027-01-01T22:30-03:00",
+     "dominio": "newsdigitales.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-02T06:14-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-02T06:14-03:00"
+  },
+  {
+   "id": "interna-peronista-2027",
+   "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
+   "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae y PINAMAR 24 informaron que Kicillof comienza el año con la mira puesta en una candidatura presidencial, pero deberá resolver la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Infobae",
+     "titulo": "Sin poder esquivar la interna, Kicillof comienza 2027 con el objetivo de una candidatura presidencial",
+     "url": "https://www.infobae.com/politica/2027/01/01/sin-poder-esquivar-la-interna-kicillof-comienza-2027-con-el-objetivo-de-una-candidatura-presidencial/",
+     "fecha": "2027-01-01T01:25-03:00",
+     "dominio": "infobae.com"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "titulo": "Kicillof inicia 2027 con la mira puesta en la Presidencia, pero deberá resolver la interna del peronismo",
+     "url": "https://www.pinamar24.com.ar/nota/0201202701073744/kicillof-inicia-2027-con-la-mira-puesta-en-la-presidencia-pero-deber-resolver-la-interna-del-peronismo",
+     "fecha": "2027-01-02T01:39-03:00",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "titulo": "El peronismo ante el año electoral: la interna entre Kicillof y Massa con Cristina Kirchner",
+     "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/",
+     "fecha": "2027-01-01T03:26-03:00",
+     "dominio": "holasalta.com"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "El Diario de la Pampa",
+     "url": "https://www.eldiariodelapampa.com.ar/pais/85306/cristina-kirchner-llega-a-2027-con-menos-poder-pero-conserva-influencia-en-el-peronismo",
+     "dominio": "eldiariodelapampa.com.ar"
+    },
+    {
+     "medio": "Parlamentario",
+     "url": "https://www.parlamentario.com/2027/01/01/milei-y-kicillof-candidatos/",
+     "dominio": "parlamentario.com"
+    },
+    {
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/economia/elecciones-paso-anotan_0_ntJi1BmFM6.html",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "HolaSalta Noticias",
+     "url": "https://holasalta.com/post/axel-kicillof-inicia-2027-con-el-objetivo-de-consolidar-su-candidatura-presidencial/",
+     "dominio": "holasalta.com"
+    },
+    {
+     "medio": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/cristina-kirchner-inicia-el-ano-electoral-con-su-liderazgo-en-disputa-y-un-peronismo-sin-candidato-definido/",
+     "dominio": "diarioneuquino.com.ar"
+    },
+    {
+     "medio": "PINAMAR 24",
+     "url": "https://www.pinamar24.com.ar/nota/0101202703501227/cristina-kirchner-llega-a-2027-con-influencia-en-el-pj-pero-enfrenta-una-disputa-por-el-liderazgo-opositor",
+     "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Cityenlinea",
+     "url": "https://cityenlinea.com.ar/a-nota/238958/debilitada-o-empoderada-cmo-llega-cristina-kirchner-al-ao-donde-el-pj-intentar-frenar-la-reeleccin-de-milei",
+     "dominio": "cityenlinea.com.ar"
+    },
+    {
+     "medio": "Diario Panorama",
+     "url": "https://www.diariopanorama.com/noticia/578087/kicillof-se-prepara-para-enfrentar-milei-2027-pero-debera-resolver-interna-peronismo",
+     "dominio": "diariopanorama.com"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2027-01-02T06:14-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T13:33-03:00"
+  },
+  {
+   "id": "manzano-milei-massa",
+   "titulo": "José Luis Manzano calificó la gestión de Milei y criticó la devaluación de Massa",
+   "resumen": "El empresario José Luis Manzano le puso un 9 al Gobierno de Javier Milei y destacó la velocidad del ajuste, según Clarín. Radio Gol informó que también marcó una crítica a la devaluación realizada por Sergio Massa.",
+   "tono": "negativo",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Clarin.com",
+     "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+     "url": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html",
+     "fecha": "2027-01-01T19:12-03:00",
+     "dominio": "clarin.com"
+    },
+    {
+     "medio": "Radio Gol",
+     "titulo": "José Luis Manzano calificó con un «9 u 8,50» la gestión de Milei y marcó su crítica a la devaluación de Massa",
+     "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/",
+     "fecha": "2027-01-01T17:27-03:00",
+     "dominio": "radiogol.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "Impacto Castex",
+     "url": "https://impactocastex.com.ar/politica/24264/manzano-califico-con-un-9-al-gobierno-de-milei-y-elogio-el-ajuste",
+     "dominio": "impactocastex.com.ar"
+    }
+   ],
+   "cantidad_notas": 3,
+   "vigente_desde": "2027-01-02T06:14-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
   {
    "id": "kicillof-lula-massa",
    "titulo": "Asunción de Lula: Kicillof confirmó su viaje a Brasil y se espera la presencia de Massa y Máximo Kirchner",
@@ -160,104 +366,6 @@
    "sumado": "2027-01-01T21:34-03:00"
   },
   {
-   "id": "interna-peronista-2027",
-   "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
-   "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Infobae",
-     "titulo": "Sin poder esquivar la interna, Kicillof comienza 2027 con el objetivo de una candidatura presidencial",
-     "url": "https://www.infobae.com/politica/2027/01/01/sin-poder-esquivar-la-interna-kicillof-comienza-2027-con-el-objetivo-de-una-candidatura-presidencial/",
-     "fecha": "2027-01-01T01:25-03:00",
-     "dominio": "infobae.com"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "titulo": "El peronismo ante el año electoral: la interna entre Kicillof y Massa con Cristina Kirchner",
-     "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/",
-     "fecha": "2027-01-01T03:26-03:00",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "El Diario de la Pampa",
-     "titulo": "Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo",
-     "url": "https://www.eldiariodelapampa.com.ar/pais/85306/cristina-kirchner-llega-a-2027-con-menos-poder-pero-conserva-influencia-en-el-peronismo",
-     "fecha": "2027-01-01T18:29-03:00",
-     "dominio": "eldiariodelapampa.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/axel-kicillof-inicia-2027-con-el-objetivo-de-consolidar-su-candidatura-presidencial/",
-     "dominio": "holasalta.com"
-    },
-    {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/cristina-kirchner-inicia-el-ano-electoral-con-su-liderazgo-en-disputa-y-un-peronismo-sin-candidato-definido/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "PINAMAR 24",
-     "url": "https://www.pinamar24.com.ar/nota/0101202703501227/cristina-kirchner-llega-a-2027-con-influencia-en-el-pj-pero-enfrenta-una-disputa-por-el-liderazgo-opositor",
-     "dominio": "pinamar24.com.ar"
-    },
-    {
-     "medio": "Cityenlinea",
-     "url": "https://cityenlinea.com.ar/a-nota/238958/debilitada-o-empoderada-cmo-llega-cristina-kirchner-al-ao-donde-el-pj-intentar-frenar-la-reeleccin-de-milei",
-     "dominio": "cityenlinea.com.ar"
-    },
-    {
-     "medio": "Diario Panorama",
-     "url": "https://www.diariopanorama.com/noticia/578087/kicillof-se-prepara-para-enfrentar-milei-2027-pero-debera-resolver-interna-peronismo",
-     "dominio": "diariopanorama.com"
-    }
-   ],
-   "cantidad_notas": 9,
-   "vigente_desde": "2027-01-01T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2027-01-01T13:33-03:00"
-  },
-  {
-   "id": "manzano-milei-massa",
-   "titulo": "José Luis Manzano calificó la gestión de Milei y criticó la devaluación de Massa",
-   "resumen": "El empresario José Luis Manzano le puso un 9 al Gobierno de Javier Milei y destacó la velocidad del ajuste, según Clarín. Radio Gol informó que también marcó una crítica a la devaluación realizada por Sergio Massa.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
-     "url": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html",
-     "fecha": "2027-01-01T19:12-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Radio Gol",
-     "titulo": "José Luis Manzano calificó con un «9 u 8,50» la gestión de Milei y marcó su crítica a la devaluación de Massa",
-     "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/",
-     "fecha": "2027-01-01T17:27-03:00",
-     "dominio": "radiogol.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 2,
-   "vigente_desde": "2027-01-01T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2027-01-01T21:34-03:00"
-  },
-  {
    "id": "tigre-zamora-bots",
    "titulo": "Tigre: Julio Zamora denunció una maniobra con bots",
    "resumen": "El intendente de Tigre, Julio Zamora, denunció una maniobra con bots. Según Zona Norte Diario, la denuncia incluyó una indirecta dirigida al espacio de Sergio Massa bajo la frase \"la ventajita de siempre\".",
@@ -274,55 +382,6 @@
    ],
    "otras": [],
    "cantidad_notas": 1,
-   "vigente_desde": "2027-01-01T21:34-03:00",
-   "desde_hora": "22",
-   "sumado": "2027-01-01T21:34-03:00"
-  },
-  {
-   "id": "elecciones-pba-caba-nombres",
-   "titulo": "Elecciones 2027: los nombres que suenan para la Provincia y la Ciudad de Buenos Aires",
-   "resumen": "Agencia Noticias Argentinas y otros medios repasaron los dirigentes que aparecen en la carrera por la gobernación bonaerense y la jefatura de Gobierno porteña. Entre los nombres mencionados figuran Sebastián Galmarini y Juan Andreotti, junto a Diego Santilli, Victoria Tolosa Paz, Jorge Macri y Horacio Rodríguez Larreta.",
-   "tono": "neutro",
-   "dirigentes": [
-    "Sebastián Galmarini",
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "Agencia Noticias Argentinas",
-     "titulo": "Elecciones 2027: qué nombres suenan en la carrera por la sucesión en la Ciudad y la Provincia de Buenos Aires",
-     "url": "https://noticiasargentinas.com/politica/elecciones-2027--que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires_a6b382a7e4ee6eb55b4d31b74",
-     "fecha": "2027-01-01T19:43-03:00",
-     "dominio": "noticiasargentinas.com"
-    },
-    {
-     "medio": "Diario El Norte - San Nicolás",
-     "titulo": "Elecciones 2027: los nombres que asoman en Buenos Aires",
-     "url": "https://diarioelnorte.com.ar/elecciones-2027-que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires-94438/",
-     "fecha": "2027-01-01T20:03-03:00",
-     "dominio": "diarioelnorte.com.ar"
-    },
-    {
-     "medio": "LA17",
-     "titulo": "Santilli, Tolosa Paz, Jorge Macri y Larreta: nombres en la pelea por Buenos Aires",
-     "url": "https://lu17.com/contenido/164146/santilli-tolosa-paz-jorge-macri-y-larreta-nombres-en-la-pelea-por-buenos-aires",
-     "fecha": "2027-01-01T20:38-03:00",
-     "dominio": "lu17.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "El Argentino Diario",
-     "url": "https://elargentino.com.ar/politica/01/01/2027/provincia-y-ciudad-quienes-ya-se-anotan-para-gobernar-desde-2027-y-que-falta/",
-     "dominio": "elargentino.com.ar"
-    },
-    {
-     "medio": "» Cholila Online",
-     "url": "https://cholilaonline.ar/2027/01/carrera-electoral-2027-amba-santilli-pj-sucesion-kicillof-macri-larreta-santoro-caba.html",
-     "dominio": "cholilaonline.ar"
-    }
-   ],
-   "cantidad_notas": 5,
    "vigente_desde": "2027-01-01T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2027-01-01T21:34-03:00"
@@ -407,55 +466,18 @@
    "vigente_desde": "2027-01-01T21:34-03:00",
    "desde_hora": "22",
    "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "malena-galmarini-ordenar-peronismo",
-   "titulo": "Malena Galmarini pidió ordenar al peronismo bonaerense",
-   "resumen": "Según Provincia Noticias, Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Malena Galmarini"
-   ],
-   "principales": [
-    {
-     "medio": "Provincia Noticias",
-     "titulo": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la Provincia",
-     "url": "https://provincianoticias.com.ar/nota/23287/malena-galmarini-pidio-ordenar-al-peronismo-y-reclamo-mas-acuerdos-para-impulsar-reformas-en-la-provincia/",
-     "fecha": "2026-12-31T18:56-03:00",
-     "dominio": "provincianoticias.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2027-01-01T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2027-01-01T05:33-03:00"
-  },
-  {
-   "id": "tribuna-cuevas-dolares",
-   "titulo": "Tribuna de Periodistas vinculó a hombres de Alberto Fernández y Massa con un entramado de cuevas",
-   "resumen": "Tribuna de Periodistas publicó una nota sobre un entramado millonario de dólares y cuevas no autorizadas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
-   "tono": "negativo",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Tribuna de Periodistas",
-     "titulo": "Dólares y cuevas “truchas”: cómo es el millonario entramado vinculado a hombres de Alberto y Massa",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dHS1lnWUd4ZzhKTnNNRmd3X3IyNDRfNWt4X2VSRG4zNlR0d1VsdEhmalJGeFIyOUVZYkJQckRoQndsRW5Uc2dRbjlyaEdLTXRMQ2ZSekc1cmFXLVY3UkJCSzdnb0NjM08tMzlWY0wyWGFReUdaWEZBZHFfa1F4a3lPaml5OTUxN0o3dE9hMEN6bTR3M3RyRXRYdTRzZTNCc0xEaHNGZEVyMUU0N1MyQmNqSmt4Z0czU2lsWU4zYTBzeFN6Qm9McnFEaw?oc=5",
-     "fecha": "2026-12-31T14:02-03:00",
-     "dominio": "periodicotribuna.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2027-01-01T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2027-01-01T05:33-03:00"
   }
  ],
- "redes": [],
+ "redes": [
+  {
+   "url": "https://twitter.com/MichelGuilleOK/status/2139029660444840250",
+   "autor": "@MichelGuilleOK",
+   "nota": "Guillermo Michel sobre el plan tributario del Gobierno.",
+   "vigente_desde": "2027-01-02T06:14-03:00",
+   "desde_hora": "06",
+   "sumado": "2027-01-02T06:14-03:00"
+  }
+ ],
  "entrevistas": [
   {
    "youtube": "04JvNH-DKAY",
@@ -492,8 +514,8 @@
   }
  ],
  "metricas": {
-  "notas_analizadas": 45,
-  "medios": 38,
-  "temas": 10
+  "notas_analizadas": 52,
+  "medios": 42,
+  "temas": 9
  }
 }

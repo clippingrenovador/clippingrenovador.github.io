@@ -1,18 +1,24 @@
 {
-  "hora": "22",
+  "hora": "06",
   "claves": [
     {
-      "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa. Según 617 News, el acto puede convertirse en una foto política del peronismo.",
+      "texto": "Según Infobae, con PASO y por ahora sin reelecciones de intendentes, comenzó en el PJ bonaerense la carrera para suceder al gobernador Axel Kicillof.",
       "fuentes": [
-        "176a04a9a09b",
-        "08100869f992",
-        "4a9330902b25"
+        "ac5b40c5295f",
+        "9c1bc1ba2f04"
       ]
     },
     {
-      "texto": "En una entrevista con El Destape, Cecilia Moreau sostuvo que el peronismo tiene que ordenarle la vida a los argentinos.",
+      "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa.",
       "fuentes": [
-        "1f2c6a378bb6"
+        "176a04a9a09b",
+        "a2e9c88d4f94"
+      ]
+    },
+    {
+      "texto": "El presidente Javier Milei negó un \"plan platita\". Según NewsDigitales, un dirigente cercano a Sergio Massa le respondió que el Gobierno ya lo aplicó.",
+      "fuentes": [
+        "61c79207e671"
       ]
     },
     {
@@ -21,68 +27,62 @@
         "ac2c2edb3eff",
         "33a79107c6ab"
       ]
-    },
-    {
-      "texto": "En Tigre, el intendente Julio Zamora denunció una maniobra con bots. Zona Norte Diario informó que la denuncia incluyó una indirecta hacia el espacio de Sergio Massa.",
-      "fuentes": [
-        "03e1adc5c6b9"
-      ]
     }
   ],
   "retirar": [],
   "temas": [
     {
-      "id": "kicillof-lula-massa",
-      "titulo": "Asunción de Lula: Kicillof confirmó su viaje a Brasil y se espera la presencia de Massa y Máximo Kirchner",
-      "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, y Diario UNO informó que se espera a Sergio Massa y Máximo Kirchner. 617 News señaló que el acto puede convertirse en una foto política del peronismo. Según InfoPlatense y TN, Javier Milei no fue invitado y el Gobierno aún no definió si enviará un representante.",
+      "id": "elecciones-pba-caba-nombres",
+      "titulo": "Elecciones 2027: arranca la carrera por la sucesión de Kicillof y los nombres para Provincia y Ciudad",
+      "resumen": "Infobae informó que, con PASO y por ahora sin reelecciones de intendentes, comenzó en el PJ la carrera para suceder a Axel Kicillof, y La Nación señaló que los intendentes del PJ se muestran cautelosos con la reelección indefinida. Agencia Noticias Argentinas y otros medios repasaron los nombres para la gobernación bonaerense y la jefatura de Gobierno porteña, entre ellos Sebastián Galmarini y Juan Andreotti.",
       "tono": "neutro",
+      "dirigentes": [
+        "Sebastián Galmarini",
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "ac5b40c5295f",
+        "a253d23aa64c",
+        "533526e65888"
+      ],
+      "otras": [
+        "9c1bc1ba2f04",
+        "0ff1d25eb70a",
+        "5d3f22664be4",
+        "7febad391ae8",
+        "eecdef20ee33"
+      ]
+    },
+    {
+      "id": "milei-plan-platita",
+      "titulo": "Un dirigente cercano a Massa respondió a Milei por el \"plan platita\"",
+      "resumen": "Según NewsDigitales, el presidente Javier Milei negó un \"plan platita\" y un dirigente cercano a Sergio Massa le respondió que el Gobierno ya lo aplicó.",
+      "tono": "positivo",
       "dirigentes": [
         "Sergio Massa"
       ],
       "principales": [
-        "176a04a9a09b",
-        "4a9330902b25",
-        "762649ae8b1b"
-      ],
-      "otras": [
-        "08100869f992",
-        "c54a51c43a31",
-        "40da13b9453e",
-        "a2e9c88d4f94",
-        "e7fd53865822",
-        "531d31a5df29",
-        "3eaaa3b3250e",
-        "3ca2a913965b",
-        "8c7d40abc635"
-      ]
-    },
-    {
-      "id": "moreau-batalla-cultural",
-      "titulo": "Cecilia Moreau: \"El peronismo tiene que ordenarle la vida a los argentinos\"",
-      "resumen": "Cecilia Moreau fue entrevistada en el programa Batalla Cultural de El Destape, donde afirmó que el peronismo tiene que ordenarle la vida a los argentinos.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Cecilia Moreau"
-      ],
-      "principales": [
-        "1f2c6a378bb6"
+        "61c79207e671"
       ],
       "otras": []
     },
     {
       "id": "interna-peronista-2027",
       "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
-      "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
+      "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae y PINAMAR 24 informaron que Kicillof comienza el año con la mira puesta en una candidatura presidencial, pero deberá resolver la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
       "tono": "neutro",
       "dirigentes": [
         "Sergio Massa"
       ],
       "principales": [
         "0acfe5253b18",
-        "1697815918e3",
-        "724f8eda838c"
+        "97b77367a1ee",
+        "1697815918e3"
       ],
       "otras": [
+        "724f8eda838c",
+        "dcee7a858be3",
+        "a6c48b85ba56",
         "6c3d599e1d1e",
         "3b5949ad5543",
         "289f238f070c",
@@ -103,79 +103,16 @@
         "ac2c2edb3eff",
         "33a79107c6ab"
       ],
-      "otras": []
-    },
-    {
-      "id": "tigre-zamora-bots",
-      "titulo": "Tigre: Julio Zamora denunció una maniobra con bots",
-      "resumen": "El intendente de Tigre, Julio Zamora, denunció una maniobra con bots. Según Zona Norte Diario, la denuncia incluyó una indirecta dirigida al espacio de Sergio Massa bajo la frase \"la ventajita de siempre\".",
-      "tono": "negativo",
-      "dirigentes": [],
-      "principales": [
-        "03e1adc5c6b9"
-      ],
-      "otras": []
-    },
-    {
-      "id": "elecciones-pba-caba-nombres",
-      "titulo": "Elecciones 2027: los nombres que suenan para la Provincia y la Ciudad de Buenos Aires",
-      "resumen": "Agencia Noticias Argentinas y otros medios repasaron los dirigentes que aparecen en la carrera por la gobernación bonaerense y la jefatura de Gobierno porteña. Entre los nombres mencionados figuran Sebastián Galmarini y Juan Andreotti, junto a Diego Santilli, Victoria Tolosa Paz, Jorge Macri y Horacio Rodríguez Larreta.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Sebastián Galmarini",
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "533526e65888",
-        "0ff1d25eb70a",
-        "5d3f22664be4"
-      ],
       "otras": [
-        "7febad391ae8",
-        "eecdef20ee33"
-      ]
-    },
-    {
-      "id": "michel-plan-tributario",
-      "titulo": "Guillermo Michel cuestionó el plan tributario de Milei",
-      "resumen": "Según El Intransigente, Guillermo Michel cuestionó el plan tributario del Gobierno de Javier Milei.",
-      "tono": "neutro",
-      "dirigentes": [
-        "Guillermo Michel"
-      ],
-      "principales": [
-        "197d950639fc"
-      ],
-      "otras": []
-    },
-    {
-      "id": "san-fernando-escuelas",
-      "titulo": "San Fernando: Andreotti renueva cinco escuelas y anunció una nueva Central de Protección Ciudadana",
-      "resumen": "El intendente Juan Andreotti puso en marcha la renovación de cinco establecimientos educativos durante el verano, según Infomiba y Redacción Norte. Cronos Noticias informó además que anunció la construcción de una nueva Central de Protección Ciudadana para el distrito.",
-      "tono": "positivo",
-      "dirigentes": [
-        "Juan Andreotti"
-      ],
-      "principales": [
-        "784e0378eb9d",
-        "7e36574ed61b",
-        "fbe12ea4f3e4"
-      ],
-      "otras": [
-        "05176c856a4c",
-        "d921e28f59ed",
-        "395272113d68",
-        "731c52716a0b"
+        "9829e7316983"
       ]
     }
   ],
-  "redes": [],
-  "entrevistas": [
+  "redes": [
     {
-      "video_id": "04JvNH-DKAY"
-    },
-    {
-      "video_id": "EvR51EQy5XI"
+      "tuit_id": "2139029660444840250",
+      "nota": "Guillermo Michel sobre el plan tributario del Gobierno."
     }
-  ]
+  ],
+  "entrevistas": []
 }
