@@ -1,58 +1,168 @@
 {
- "id": "2027-01-01-14",
- "generado": "2027-01-01T13:33-03:00",
- "hora": "14",
+ "id": "2027-01-01-22",
+ "generado": "2027-01-01T21:34-03:00",
+ "hora": "22",
  "claves": [
   {
-   "texto": "Al comenzar el año electoral, distintos medios se ocuparon de la interna del peronismo. HolaSalta la describió como una interna entre el gobernador Axel Kicillof y Sergio Massa con Cristina Kirchner, e InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner inician el verano sin candidatos ni reglas electorales definidas.",
+   "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa. Según 617 News, el acto puede convertirse en una foto política del peronismo.",
    "fuentes": [
     {
-     "medio": "HolaSalta Noticias",
-     "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/"
+     "medio": "Diario UNO",
+     "url": "https://www.diariouno.com.ar/politica/kicillof-confirmo-que-ira-la-asuncion-lula-esperan-sergio-massa-y-maximo-kirchner-n1631566"
     },
     {
      "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/"
-    }
-   ]
-  },
-  {
-   "texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.",
-   "fuentes": [
-    {
-     "medio": "TN",
-     "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/"
+     "url": "https://www.infoplatense.com.ar/milei-no-fue-invitado-a-la-asuncion-de-lula-pero-kicillof-villarruel-massa-y-macri-si/"
     },
     {
-     "medio": "Diario Popular",
-     "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610"
+     "medio": "617 News",
+     "url": "https://617.news/kicillof-massa-maximo-kirchner-asuncion-lula/"
     }
    ]
   },
   {
-   "texto": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires, según Provincia Noticias.",
+   "texto": "En una entrevista con El Destape, Cecilia Moreau sostuvo que el peronismo tiene que ordenarle la vida a los argentinos.",
    "fuentes": [
     {
-     "medio": "Provincia Noticias",
-     "url": "https://provincianoticias.com.ar/nota/23287/malena-galmarini-pidio-ordenar-al-peronismo-y-reclamo-mas-acuerdos-para-impulsar-reformas-en-la-provincia/"
+     "medio": "El Destape",
+     "url": "https://www.eldestapeweb.com/multimedia/04JvNH-DKAY/-el-peronismo-tiene-que-ordenarle-la-vida-a-los-argentinos-cecilia-moreau-en-batalla-cultural"
     }
    ]
   },
   {
-   "texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.",
+   "texto": "El empresario José Luis Manzano calificó con un 9 la gestión de Javier Milei y, según Radio Gol, expresó una crítica a la devaluación realizada por Sergio Massa.",
    "fuentes": [
     {
-     "medio": "Tribuna de Periodistas",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dHS1lnWUd4ZzhKTnNNRmd3X3IyNDRfNWt4X2VSRG4zNlR0d1VsdEhmalJGeFIyOUVZYkJQckRoQndsRW5Uc2dRbjlyaEdLTXRMQ2ZSekc1cmFXLVY3UkJCSzdnb0NjM08tMzlWY0wyWGFReUdaWEZBZHFfa1F4a3lPaml5OTUxN0o3dE9hMEN6bTR3M3RyRXRYdTRzZTNCc0xEaHNGZEVyMUU0N1MyQmNqSmt4Z0czU2lsWU4zYTBzeFN6Qm9McnFEaw?oc=5"
+     "medio": "Clarin.com",
+     "url": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html"
+    },
+    {
+     "medio": "Radio Gol",
+     "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/"
+    }
+   ]
+  },
+  {
+   "texto": "En Tigre, el intendente Julio Zamora denunció una maniobra con bots. Zona Norte Diario informó que la denuncia incluyó una indirecta hacia el espacio de Sergio Massa.",
+   "fuentes": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "url": "https://www.zonanortediario.com.ar/01/01/2027/tigre-zamora-denuncio-una-maniobra-con-bots-y-lanzo-una-indirecta-al-massismo-la-ventajita-de-siempre/"
     }
    ]
   }
  ],
  "temas": [
   {
+   "id": "kicillof-lula-massa",
+   "titulo": "Asunción de Lula: Kicillof confirmó su viaje a Brasil y se espera la presencia de Massa y Máximo Kirchner",
+   "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, y Diario UNO informó que se espera a Sergio Massa y Máximo Kirchner. 617 News señaló que el acto puede convertirse en una foto política del peronismo. Según InfoPlatense y TN, Javier Milei no fue invitado y el Gobierno aún no definió si enviará un representante.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sergio Massa"
+   ],
+   "principales": [
+    {
+     "medio": "Diario UNO",
+     "titulo": "Kicillof confirmó que irá a la asunción de Lula: esperan a Sergio Massa y Máximo Kirchner",
+     "url": "https://www.diariouno.com.ar/politica/kicillof-confirmo-que-ira-la-asuncion-lula-esperan-sergio-massa-y-maximo-kirchner-n1631566",
+     "fecha": "2027-01-01T17:23-03:00",
+     "dominio": "diariouno.com.ar"
+    },
+    {
+     "medio": "617 News",
+     "titulo": "Kicillof, Massa y Máximo: la asunción de Lula puede convertirse en una foto política del peronismo",
+     "url": "https://617.news/kicillof-massa-maximo-kirchner-asuncion-lula/",
+     "fecha": "2027-01-01T16:46-03:00",
+     "dominio": "617.news"
+    },
+    {
+     "medio": "TN",
+     "titulo": "Axel Kicillof confirmó que irá a la asunción de Lula en Brasil y se esperan las presencias de Máximo Kirchner y Massa",
+     "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/",
+     "fecha": "2026-12-31T17:08-03:00",
+     "dominio": "tn.com.ar"
+    }
+   ],
+   "otras": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/milei-no-fue-invitado-a-la-asuncion-de-lula-pero-kicillof-villarruel-massa-y-macri-si/",
+     "dominio": "infoplatense.com.ar"
+    },
+    {
+     "medio": "Canal26",
+     "url": "https://www.canal26.com/politica/2027/01/01/asuncion-presidencial-de-lula-da-silva-cuando-es-y-que-politicos-argentinos-estaran-presentes-en-brasil/",
+     "dominio": "canal26.com"
+    },
+    {
+     "medio": "TN",
+     "url": "https://tn.com.ar/politica/2027/01/01/sin-una-invitacion-para-milei-el-gobierno-aun-no-definio-si-enviara-un-representante-a-la-asuncion-de-lula/",
+     "dominio": "tn.com.ar"
+    },
+    {
+     "medio": "Primera Edición",
+     "url": "https://www.primeraedicion.com.ar/nota/101173693/kicillof-asistira-a-la-asuncion-de-lula-que-invito-a-sergio-massa-mauricio-macri-y-victoria-villarruel/",
+     "dominio": "primeraedicion.com.ar"
+    },
+    {
+     "medio": "El Canciller",
+     "url": "https://elcanciller.com/politica/kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasilia---habra-cumbre-peronista-en-la-capital-brasilena-_a6b37eb041811e2f7df729d40",
+     "dominio": "elcanciller.com"
+    },
+    {
+     "medio": "Los Andes",
+     "url": "https://www.losandes.com.ar/politica/asuncion-lula-brasil-posible-encuentro-kicillof-maximo-y-massa-y-una-invitacion-villarruel-encima-milei-n6019907",
+     "dominio": "losandes.com.ar"
+    },
+    {
+     "medio": "Diario Popular",
+     "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610",
+     "dominio": "diariopopular.com.ar"
+    },
+    {
+     "medio": "El Liberal",
+     "url": "https://www.elliberal.com.ar/nota/102919/2026/12/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-reunirse-con-massa-y-maximo-kirchner",
+     "dominio": "elliberal.com.ar"
+    },
+    {
+     "medio": "Diario El Norte - San Nicolás",
+     "url": "https://diarioelnorte.com.ar/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-coincidir-con-maximo-kirchner-y-sergio-massa/",
+     "dominio": "diarioelnorte.com.ar"
+    }
+   ],
+   "cantidad_notas": 12,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T05:33-03:00"
+  },
+  {
+   "id": "moreau-batalla-cultural",
+   "titulo": "Cecilia Moreau: \"El peronismo tiene que ordenarle la vida a los argentinos\"",
+   "resumen": "Cecilia Moreau fue entrevistada en el programa Batalla Cultural de El Destape, donde afirmó que el peronismo tiene que ordenarle la vida a los argentinos.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Cecilia Moreau"
+   ],
+   "principales": [
+    {
+     "medio": "El Destape",
+     "titulo": "️ \"EL PERONISMO TIENE QUE ORDENARLE LA VIDA A LOS ARGENTINOS\" | Cecilia Moreau en Batalla Cultural",
+     "url": "https://www.eldestapeweb.com/multimedia/04JvNH-DKAY/-el-peronismo-tiene-que-ordenarle-la-vida-a-los-argentinos-cecilia-moreau-en-batalla-cultural",
+     "fecha": "2027-01-01T12:30-03:00",
+     "dominio": "eldestapeweb.com"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
    "id": "interna-peronista-2027",
    "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
-   "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas.",
+   "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
    "tono": "neutro",
    "dirigentes": [
     "Sergio Massa"
@@ -73,14 +183,19 @@
      "dominio": "holasalta.com"
     },
     {
-     "medio": "InfoPlatense",
-     "titulo": "Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas",
-     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
-     "fecha": "2026-12-30T17:12-03:00",
-     "dominio": "infoplatense.com.ar"
+     "medio": "El Diario de la Pampa",
+     "titulo": "Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo",
+     "url": "https://www.eldiariodelapampa.com.ar/pais/85306/cristina-kirchner-llega-a-2027-con-menos-poder-pero-conserva-influencia-en-el-peronismo",
+     "fecha": "2027-01-01T18:29-03:00",
+     "dominio": "eldiariodelapampa.com.ar"
     }
    ],
    "otras": [
+    {
+     "medio": "InfoPlatense",
+     "url": "https://www.infoplatense.com.ar/kicillof-massa-y-maximo-kirchner-arrancan-un-verano-de-campana-sin-candidatos-ni-reglas-electorales-definidas/",
+     "dominio": "infoplatense.com.ar"
+    },
     {
      "medio": "HolaSalta Noticias",
      "url": "https://holasalta.com/post/axel-kicillof-inicia-2027-con-el-objetivo-de-consolidar-su-candidatura-presidencial/",
@@ -95,90 +210,203 @@
      "medio": "PINAMAR 24",
      "url": "https://www.pinamar24.com.ar/nota/0101202703501227/cristina-kirchner-llega-a-2027-con-influencia-en-el-pj-pero-enfrenta-una-disputa-por-el-liderazgo-opositor",
      "dominio": "pinamar24.com.ar"
+    },
+    {
+     "medio": "Cityenlinea",
+     "url": "https://cityenlinea.com.ar/a-nota/238958/debilitada-o-empoderada-cmo-llega-cristina-kirchner-al-ao-donde-el-pj-intentar-frenar-la-reeleccin-de-milei",
+     "dominio": "cityenlinea.com.ar"
+    },
+    {
+     "medio": "Diario Panorama",
+     "url": "https://www.diariopanorama.com/noticia/578087/kicillof-se-prepara-para-enfrentar-milei-2027-pero-debera-resolver-interna-peronismo",
+     "dominio": "diariopanorama.com"
     }
    ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2027-01-01T13:33-03:00",
-   "desde_hora": "14",
+   "cantidad_notas": 9,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
    "sumado": "2027-01-01T13:33-03:00"
   },
   {
-   "id": "kicillof-lula-massa",
-   "titulo": "Asunción de Lula: Kicillof viajará a Brasil y se espera la presencia de Massa y Máximo Kirchner",
-   "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil. TN y Diario Popular informaron que se esperan las presencias de Máximo Kirchner y Sergio Massa, y Los Andes mencionó un posible encuentro entre los tres. Varios medios señalaron que Javier Milei quedó fuera de la convocatoria.",
-   "tono": "neutro",
+   "id": "manzano-milei-massa",
+   "titulo": "José Luis Manzano calificó la gestión de Milei y criticó la devaluación de Massa",
+   "resumen": "El empresario José Luis Manzano le puso un 9 al Gobierno de Javier Milei y destacó la velocidad del ajuste, según Clarín. Radio Gol informó que también marcó una crítica a la devaluación realizada por Sergio Massa.",
+   "tono": "negativo",
    "dirigentes": [
     "Sergio Massa"
    ],
    "principales": [
     {
-     "medio": "TN",
-     "titulo": "Axel Kicillof confirmó que irá a la asunción de Lula en Brasil y se esperan las presencias de Máximo Kirchner y Massa",
-     "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/",
-     "fecha": "2026-12-31T17:08-03:00",
-     "dominio": "tn.com.ar"
+     "medio": "Clarin.com",
+     "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+     "url": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html",
+     "fecha": "2027-01-01T19:12-03:00",
+     "dominio": "clarin.com"
     },
     {
-     "medio": "Los Andes",
-     "titulo": "Asunción de Lula en Brasil: posible encuentro entre Kicillof, Máximo y Massa, y una invitación a Villarruel por encima de Milei",
-     "url": "https://www.losandes.com.ar/politica/asuncion-lula-brasil-posible-encuentro-kicillof-maximo-y-massa-y-una-invitacion-villarruel-encima-milei-n6019907",
-     "fecha": "2026-12-31T18:39-03:00",
-     "dominio": "losandes.com.ar"
+     "medio": "Radio Gol",
+     "titulo": "José Luis Manzano calificó con un «9 u 8,50» la gestión de Milei y marcó su crítica a la devaluación de Massa",
+     "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/",
+     "fecha": "2027-01-01T17:27-03:00",
+     "dominio": "radiogol.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 2,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "id": "tigre-zamora-bots",
+   "titulo": "Tigre: Julio Zamora denunció una maniobra con bots",
+   "resumen": "El intendente de Tigre, Julio Zamora, denunció una maniobra con bots. Según Zona Norte Diario, la denuncia incluyó una indirecta dirigida al espacio de Sergio Massa bajo la frase \"la ventajita de siempre\".",
+   "tono": "negativo",
+   "dirigentes": [],
+   "principales": [
+    {
+     "medio": "Zona Norte Diario Online",
+     "titulo": "Tigre: Zamora denunció una maniobra con bots y lanzó una indirecta al massismo: “La ventajita de siempre”",
+     "url": "https://www.zonanortediario.com.ar/01/01/2027/tigre-zamora-denuncio-una-maniobra-con-bots-y-lanzo-una-indirecta-al-massismo-la-ventajita-de-siempre/",
+     "fecha": "2027-01-01T19:40-03:00",
+     "dominio": "zonanortediario.com.ar"
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "id": "elecciones-pba-caba-nombres",
+   "titulo": "Elecciones 2027: los nombres que suenan para la Provincia y la Ciudad de Buenos Aires",
+   "resumen": "Agencia Noticias Argentinas y otros medios repasaron los dirigentes que aparecen en la carrera por la gobernación bonaerense y la jefatura de Gobierno porteña. Entre los nombres mencionados figuran Sebastián Galmarini y Juan Andreotti, junto a Diego Santilli, Victoria Tolosa Paz, Jorge Macri y Horacio Rodríguez Larreta.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Sebastián Galmarini",
+    "Juan Andreotti"
+   ],
+   "principales": [
+    {
+     "medio": "Agencia Noticias Argentinas",
+     "titulo": "Elecciones 2027: qué nombres suenan en la carrera por la sucesión en la Ciudad y la Provincia de Buenos Aires",
+     "url": "https://noticiasargentinas.com/politica/elecciones-2027--que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires_a6b382a7e4ee6eb55b4d31b74",
+     "fecha": "2027-01-01T19:43-03:00",
+     "dominio": "noticiasargentinas.com"
     },
     {
-     "medio": "Diario Popular",
-     "titulo": "Axel Kicillof viajará a Brasil para la asunción de Lula y se espera por Massa y Máximo Kirchner",
-     "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610",
-     "fecha": "2026-12-31T18:21-03:00",
-     "dominio": "diariopopular.com.ar"
+     "medio": "Diario El Norte - San Nicolás",
+     "titulo": "Elecciones 2027: los nombres que asoman en Buenos Aires",
+     "url": "https://diarioelnorte.com.ar/elecciones-2027-que-nombres-suenan-en-la-carrera-por-la-sucesion-en-la-ciudad-y-la-provincia-de-buenos-aires-94438/",
+     "fecha": "2027-01-01T20:03-03:00",
+     "dominio": "diarioelnorte.com.ar"
+    },
+    {
+     "medio": "LA17",
+     "titulo": "Santilli, Tolosa Paz, Jorge Macri y Larreta: nombres en la pelea por Buenos Aires",
+     "url": "https://lu17.com/contenido/164146/santilli-tolosa-paz-jorge-macri-y-larreta-nombres-en-la-pelea-por-buenos-aires",
+     "fecha": "2027-01-01T20:38-03:00",
+     "dominio": "lu17.com"
     }
    ],
    "otras": [
     {
-     "medio": "El Liberal",
-     "url": "https://www.elliberal.com.ar/nota/102919/2026/12/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-reunirse-con-massa-y-maximo-kirchner",
-     "dominio": "elliberal.com.ar"
+     "medio": "El Argentino Diario",
+     "url": "https://elargentino.com.ar/politica/01/01/2027/provincia-y-ciudad-quienes-ya-se-anotan-para-gobernar-desde-2027-y-que-falta/",
+     "dominio": "elargentino.com.ar"
     },
     {
-     "medio": "Diario El Norte - San Nicolás",
-     "url": "https://diarioelnorte.com.ar/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-coincidir-con-maximo-kirchner-y-sergio-massa/",
-     "dominio": "diarioelnorte.com.ar"
-    },
+     "medio": "» Cholila Online",
+     "url": "https://cholilaonline.ar/2027/01/carrera-electoral-2027-amba-santilli-pj-sucesion-kicillof-macri-larreta-santoro-caba.html",
+     "dominio": "cholilaonline.ar"
+    }
+   ],
+   "cantidad_notas": 5,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "id": "michel-plan-tributario",
+   "titulo": "Guillermo Michel cuestionó el plan tributario de Milei",
+   "resumen": "Según El Intransigente, Guillermo Michel cuestionó el plan tributario del Gobierno de Javier Milei.",
+   "tono": "neutro",
+   "dirigentes": [
+    "Guillermo Michel"
+   ],
+   "principales": [
     {
      "medio": "El Intransigente",
-     "url": "https://elintransigente.com/2026/12/31/axel-kicillof-viajara-brasil-asuncion-lula-da-silva-mientras-crece-tension-javier-milei/",
+     "titulo": "Guillermo Michel cuestionó el plan tributario de Milei y enumeró sus beneficios",
+     "url": "https://elintransigente.com/2027/01/01/guillermo-michel-cuestiono-plan-tributario-milei-enumero-beneficios/",
+     "fecha": "2027-01-01T17:32-03:00",
      "dominio": "elintransigente.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604829/kicillof-viajara-a-la-asuncion-de-lula-en-plena-interna-peronista-y-con-milei-fu",
-     "dominio": "grupolaprovincia.com"
-    },
+    }
+   ],
+   "otras": [],
+   "cantidad_notas": 1,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "id": "san-fernando-escuelas",
+   "titulo": "San Fernando: Andreotti renueva cinco escuelas y anunció una nueva Central de Protección Ciudadana",
+   "resumen": "El intendente Juan Andreotti puso en marcha la renovación de cinco establecimientos educativos durante el verano, según Infomiba y Redacción Norte. Cronos Noticias informó además que anunció la construcción de una nueva Central de Protección Ciudadana para el distrito.",
+   "tono": "positivo",
+   "dirigentes": [
+    "Juan Andreotti"
+   ],
+   "principales": [
     {
      "medio": "Cronos noticias",
-     "url": "https://infocronos.com.ar/nota/59643/kicillof-arranca-el-2027-en-clave-electoral-y-lejos-de-la-provincia-visita-a-brasil-para-la-asuncion-de-lula/",
+     "titulo": "Andreotti anunció la construcción de una nueva Central de Protección Ciudadana para San Fernando",
+     "url": "https://infocronos.com.ar/nota/59634/andreotti-anuncio-la-construccion-de-una-nueva-central-de-proteccion-ciudadana-para-san-fernando/",
+     "fecha": "2027-01-01T11:30-03:00",
      "dominio": "infocronos.com.ar"
     },
     {
-     "medio": "Diario Río Negro",
-     "url": "https://www.rionegro.com.ar/politica/axel-kicillof-posterga-las-definiciones-sobre-su-candidatura-y-prepara-un-viaje-a-brasil-por-la-asuncion-de-lula-4855067/",
-     "dominio": "rionegro.com.ar"
+     "medio": "Infomiba",
+     "titulo": "San Fernando renovará cinco establecimientos educativos durante el verano",
+     "url": "https://infomiba.com.ar/nota/60525/san-fernando-renovara-cinco-establecimientos-educativos-durante-el-verano/",
+     "fecha": "2026-12-31T17:03-03:00",
+     "dominio": "infomiba.com.ar"
     },
     {
-     "medio": "Diario Neuquino",
-     "url": "https://diarioneuquino.com.ar/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
-     "dominio": "diarioneuquino.com.ar"
-    },
-    {
-     "medio": "Diputados Bonaerenses",
-     "url": "https://diputadosbsas.com.ar/kicillof-viaja-asuncion-lula-da-silva-brasil/",
-     "dominio": "diputadosbsas.com.ar"
+     "medio": "Redacción Norte",
+     "titulo": "San Fernando: comenzaron las obras de renovación de cinco establecimientos educativos",
+     "url": "https://www.redaccionnorte.com.ar/san-fernando-comenzaron-las-obras-de-renovacion-de-cinco-establecimientos-educativos/",
+     "fecha": "2027-01-01T06:22-03:00",
+     "dominio": "redaccionnorte.com.ar"
     }
    ],
-   "cantidad_notas": 11,
-   "vigente_desde": "2027-01-01T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2027-01-01T05:33-03:00"
+   "otras": [
+    {
+     "medio": "Que Pasa Web",
+     "url": "https://www.quepasaweb.com.ar/san-fernando-inicio-la-renovacion-de-cinco-establecimientos-educativos-durante-el-verano-szn1/",
+     "dominio": "quepasaweb.com.ar"
+    },
+    {
+     "medio": "Diario Lo Nuestro",
+     "url": "https://www.diariolonuestro.com.ar/single-post/san-fernando-cierra-al-a%C3%B1o-como-lo-comenz%C3%B3-con-fuerte-inversi%C3%B3n-en-educaci%C3%B3n",
+     "dominio": "diariolonuestro.com.ar"
+    },
+    {
+     "medio": "elcomercioonline.com.ar",
+     "url": "https://www.elcomercioonline.com.ar/articulos/60109438-San-Fernando-renovara-cinco-escuelas-durante-el-verano-Andreotti-recorrio-el-inicio-de-las-obras.html",
+     "dominio": "elcomercioonline.com.ar"
+    },
+    {
+     "medio": "InfoBAN",
+     "url": "https://www.infoban.com.ar/30/12/2026/san-fernando-renovara-cinco-escuelas-durante-las-vacaciones-de-verano/",
+     "dominio": "infoban.com.ar"
+    }
+   ],
+   "cantidad_notas": 7,
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2026-12-30T21:34-03:00"
   },
   {
    "id": "malena-galmarini-ordenar-peronismo",
@@ -225,331 +453,32 @@
    "vigente_desde": "2027-01-01T05:33-03:00",
    "desde_hora": "06",
    "sumado": "2027-01-01T05:33-03:00"
-  },
-  {
-   "id": "san-fernando-escuelas",
-   "titulo": "San Fernando: Andreotti puso en marcha la renovación de cinco escuelas",
-   "resumen": "El intendente Juan Andreotti recorrió el inicio de las obras de renovación de escuelas en San Fernando. Según El Comercio Online e Infomiba, se intervendrán cinco establecimientos durante el verano; Diario Lo Nuestro destacó la inversión en educación del municipio a lo largo del año.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Juan Andreotti"
-   ],
-   "principales": [
-    {
-     "medio": "elcomercioonline.com.ar",
-     "titulo": "San Fernando renovará cinco escuelas durante el verano: Andreotti recorrió el inicio de las obras",
-     "url": "https://www.elcomercioonline.com.ar/articulos/60109438-San-Fernando-renovara-cinco-escuelas-durante-el-verano-Andreotti-recorrio-el-inicio-de-las-obras.html",
-     "fecha": "2026-12-31T00:34-03:00",
-     "dominio": "elcomercioonline.com.ar"
-    },
-    {
-     "medio": "Infomiba",
-     "titulo": "San Fernando renovará cinco establecimientos educativos durante el verano",
-     "url": "https://infomiba.com.ar/nota/60525/san-fernando-renovara-cinco-establecimientos-educativos-durante-el-verano/",
-     "fecha": "2026-12-31T17:03-03:00",
-     "dominio": "infomiba.com.ar"
-    },
-    {
-     "medio": "InfoBAN",
-     "titulo": "San Fernando renovará cinco escuelas durante las vacaciones de verano",
-     "url": "https://www.infoban.com.ar/30/12/2026/san-fernando-renovara-cinco-escuelas-durante-las-vacaciones-de-verano/",
-     "fecha": "2026-12-30T18:44-03:00",
-     "dominio": "infoban.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Diario Lo Nuestro",
-     "url": "https://www.diariolonuestro.com.ar/single-post/san-fernando-cierra-al-a%C3%B1o-como-lo-comenz%C3%B3-con-fuerte-inversi%C3%B3n-en-educaci%C3%B3n",
-     "dominio": "diariolonuestro.com.ar"
-    },
-    {
-     "medio": "Zona Norte Hoy",
-     "url": "https://www.zonanortehoy.com/san-fernando/juan-andreotti-visito-el-inicio-de-la-renovacion-de-escuelas-de-san-fernando/",
-     "dominio": "zonanortehoy.com"
-    },
-    {
-     "medio": "Grupo La Provincia",
-     "url": "https://grupolaprovincia.com/contenido/604775/andreotti-confirmo-el-inicio-de-obras-en-cinco-escuelas-de-san-fernando",
-     "dominio": "grupolaprovincia.com"
-    },
-    {
-     "medio": "Zona Norte Diario Online",
-     "url": "https://www.zonanortediario.com.ar/30/12/2026/juan-andreotti-recorrio-el-inicio-de-las-obras-de-renovacion-de-cinco-escuelas-de-san-fernando/",
-     "dominio": "zonanortediario.com.ar"
-    },
-    {
-     "medio": "REALPOLITIK",
-     "url": "https://realpolitik.com.ar/nota/75962/san-fernando-renovara-cinco-escuelas-durante-el-verano-con-fondos-municipales/",
-     "dominio": "realpolitik.com.ar"
-    }
-   ],
-   "cantidad_notas": 8,
-   "vigente_desde": "2027-01-01T05:33-03:00",
-   "desde_hora": "06",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "autarquia-judicial-fr",
-   "titulo": "Autarquía judicial: el proyecto, afectado por el conflicto entre Kicillof, La Cámpora y el Frente Renovador",
-   "resumen": "Letra P publicó que la autarquía judicial bonaerense quedó como víctima del conflicto entre el gobernador Axel Kicillof, La Cámpora y el Frente Renovador.",
-   "tono": "negativo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Letra P",
-     "titulo": "La autarquía judicial, víctima del conflicto entre Axel Kicillof, La Cámpora y el Frente Renovador",
-     "url": "https://www.letrap.com.ar/judiciales/la-autarquia-judicial-victima-del-conflicto-axel-kicillof-la-campora-y-el-frente-renovador-n5429324",
-     "fecha": "2026-12-31T09:13-03:00",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-31T21:33-03:00"
-  },
-  {
-   "id": "encuestas-peronismo-balotaje",
-   "titulo": "Encuestas de cierre de año: resultados dispares en un balotaje entre Milei, Kicillof y Massa",
-   "resumen": "Clarín publicó una encuesta en la que Javier Milei perdería un balotaje contra Axel Kicillof y contra Sergio Massa, por 5 y 8 puntos, en línea con sondeos difundidos por La Política Online y Revista Noticias. En cambio, Impacto Castex y Diario Voces publicaron relevamientos según los cuales Milei aventajaría a Kicillof y a Massa en una segunda vuelta.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Sergio Massa"
-   ],
-   "principales": [
-    {
-     "medio": "Clarin.com",
-     "titulo": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos",
-     "url": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html",
-     "fecha": "2026-12-31T06:01-03:00",
-     "dominio": "clarin.com"
-    },
-    {
-     "medio": "Impacto Castex",
-     "titulo": "Milei aventaja a Kicillof y Massa en dos balotajes, según una encuesta",
-     "url": "https://impactocastex.com.ar/politica/24088/milei-aventaja-a-kicillof-y-massa-en-dos-balotajes-segun-una-encuesta",
-     "fecha": "2026-12-31T10:00-03:00",
-     "dominio": "impactocastex.com.ar"
-    },
-    {
-     "medio": "diariovoces.com.ar",
-     "titulo": "La encuesta que revela que Milei le gana un balotaje a cualquier peronista",
-     "url": "https://www.diariovoces.com.ar/politica/la-encuesta-que-revela-que-milei-le-gana-un-balotaje-a-cualquier-peronista/",
-     "fecha": "2026-12-31T14:28-03:00",
-     "dominio": "diariovoces.com.ar"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "La Política Online",
-     "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
-     "dominio": "lapoliticaonline.com"
-    },
-    {
-     "medio": "Revista Noticias",
-     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-peronismo-unido-derrotaria-a-milei-en-un-ballotage.phtml",
-     "dominio": "noticias.perfil.com"
-    },
-    {
-     "medio": "El Destape",
-     "url": "https://www.eldestapeweb.com/elecciones/encuestas-argentinas",
-     "dominio": "eldestapeweb.com"
-    },
-    {
-     "medio": "Revista Noticias",
-     "url": "https://noticias.perfil.com/noticias/politica/encuesta-el-55-por-ciento-esta-en-contra-de-la-reeleccion-de-milei.phtml",
-     "dominio": "noticias.perfil.com"
-    },
-    {
-     "medio": "InfoPlatense",
-     "url": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
-     "dominio": "infoplatense.com.ar"
-    },
-    {
-     "medio": "Tucuman24",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTB5T0xNb3VrQk0yZUZqMUhWWXRzOGZVcVBGSUZGeG80cDRlQi0zdzVFNHJVRHBsSHFfZ0tXUC01Q0FranlYWXRuMG03SUd6WFBtV1NDWXZRN0JsdjE4Y1dkSnFReVhMeFJuOXlEY0pMaWRmdXMzM1FsNDBNUnRQLWMteFJVZk1OSFhwd21EUERfdw?oc=5",
-     "dominio": "tucuman24.com"
-    },
-    {
-     "medio": "iProfesional",
-     "url": "https://www.iprofesional.com/politica/473699-nueva-encuesta-mas-del-60-ya-decidio-su-voto-para-2027-y-milei-ve-una-ventaja-clave",
-     "dominio": "iprofesional.com"
-    },
-    {
-     "medio": "Urgente24",
-     "url": "https://urgente24.com/actualidad/javier-milei-termina-el-2026-perdiendo-votantes-bullrich-y-las-mujeres-y-jubilados-n639455",
-     "dominio": "urgente24.com"
-    }
-   ],
-   "cantidad_notas": 11,
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-28T21:40-03:00"
-  },
-  {
-   "id": "moreau-estatuto-periodista",
-   "titulo": "La Justicia suspendió la derogación del Estatuto del Periodista",
-   "resumen": "El Intransigente informó que la Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral. La nota citó una publicación de la diputada Cecilia Moreau sobre el fallo.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Cecilia Moreau"
-   ],
-   "principales": [
-    {
-     "medio": "El Intransigente",
-     "titulo": "La Justicia suspendió la derogación del Estatuto del Periodista prevista en la reforma laboral",
-     "url": "https://elintransigente.com/2026/12/31/justicia-suspendio-derogacion-estatuto-periodista-prevista-reforma-laboral/",
-     "fecha": "2026-12-31T01:04-03:00",
-     "dominio": "elintransigente.com"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-31T21:33-03:00"
-  },
-  {
-   "id": "garate-tres-arroyos-presupuesto",
-   "titulo": "Tres Arroyos: Garate cerró el año entre el rechazo al Presupuesto 2027 y un balance autocrítico",
-   "resumen": "Letra P describió el cierre de año del intendente Pablo Garate como una derrota política, tras el rechazo de la suba de tasas incluida en el Presupuesto 2027, y Garate convocó a una sesión extraordinaria del Concejo Deliberante para el 31 de diciembre. La Voz del Pueblo publicó su balance, que tituló con las tensiones políticas, la autocrítica y el rechazo a los aduladores, y LU24 informó que compartió un mensaje de fin de año con los vecinos.",
-   "tono": "mixto",
-   "dirigentes": [
-    "Pablo Garate"
-   ],
-   "principales": [
-    {
-     "medio": "La Voz del Pueblo",
-     "titulo": "Garate: desde las tensiones políticas a la autocrítica y el rechazo a los aduladores",
-     "url": "https://www.lavozdelpueblo.com.ar/garate-desde-las-tensiones-politicas-a-la-autocritica-y-el-rechazo-a-los-aduladores",
-     "fecha": "2026-12-31T09:00-03:00",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "titulo": "Impuestazo frustrado y derrota política: Pablo Garate cierra el año contra las cuerdas en Tres Arroyos",
-     "url": "https://www.letrap.com.ar/politica/impuestazo-frustrado-y-derrota-politica-pablo-garate-cierra-el-ano-contra-las-cuerdas-tres-arroyos-n5429361",
-     "fecha": "2026-12-30T17:25-03:00",
-     "dominio": "letrap.com.ar"
-    },
-    {
-     "medio": "La Brújula 24",
-     "titulo": "En Tres Arroyos, Garate convocó a una sesión extraordinaria para el 31: \"No tener presupuesto genera incertidumbre\"",
-     "url": "https://www.labrujula24.com/notas/2026/12/30/en-tres-arroyos-garate-convoco-a-una-sesion-extraordinaria-para-el-31-no-tener-presupuesto-genera-incertidumbre-n537714/",
-     "fecha": "2026-12-30T09:36-03:00",
-     "dominio": "labrujula24.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "LU24 – Radio Tres Arroyos",
-     "url": "https://www.lu24.com.ar/locales/pablo-garate-compartio-un-mensaje-de-fin-de-ano-y-saludo-a-los-vecinos-de-tres-a",
-     "dominio": "lu24.com.ar"
-    },
-    {
-     "medio": "La Voz del Pueblo",
-     "url": "https://www.lavozdelpueblo.com.ar/presupuesto-garate-convoco-a-una-sesion-extraordinaria-para-el-31",
-     "dominio": "lavozdelpueblo.com.ar"
-    },
-    {
-     "medio": "Letra P",
-     "url": "https://www.letrap.com.ar/politica/buenos-aires-garate-se-quedo-presupuesto-2027-el-rechazo-opositor-tres-arroyos-n5429361",
-     "dominio": "letrap.com.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T05:39-03:00"
-  },
-  {
-   "id": "golia-chacabuco",
-   "titulo": "Chacabuco: Golía cerró el año con actividades de gestión",
-   "resumen": "El intendente Darío Golía cedió por cinco años un inmueble a la Comisión Memoria y Justicia de Chacabuco, según Chacabuco en Red. También compartió el brindis de fin de año con los trabajadores municipales y la Municipalidad presentó el Programa Municipal de Verano 2027.",
-   "tono": "positivo",
-   "dirigentes": [
-    "Darío Golía"
-   ],
-   "principales": [
-    {
-     "medio": "Chacabuco en Red",
-     "titulo": "Golía cedió por 5 años un inmueble a la Comisión Memoria y Justicia Chacabuco",
-     "url": "https://chacabucoenred.com/golia-cedio-por-5-anos-un-inmueble-a-la-comision-memoria-y-justicia-chacabuco/",
-     "fecha": "2026-12-31T14:40-03:00",
-     "dominio": "chacabucoenred.com"
-    },
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Golía realizó el brindis de fin de año con los trabajadores municipales",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350143-golia-realizo-el-brindis-de-fin-de-ano-con-los-tra/",
-     "fecha": "2026-12-30T13:50-03:00",
-     "dominio": "diariodemocracia.com"
-    },
-    {
-     "medio": "Diario Democracia",
-     "titulo": "Se presentó el Programa Municipal de Verano 2027 en Chacabuco",
-     "url": "https://www.diariodemocracia.com/ciudad/chacabuco/350159-se-presento-el-programa-municipal-de-verano-2027-e/",
-     "fecha": "2026-12-31T09:15-03:00",
-     "dominio": "diariodemocracia.com"
-    }
-   ],
-   "otras": [
-    {
-     "medio": "Chacabuco en Red",
-     "url": "https://chacabucoenred.com/golia-se-reunio-con-jovenes-del-centro-de-estudiantes-de-chacabuco-en-la-plata/",
-     "dominio": "chacabucoenred.com"
-    },
-    {
-     "medio": "municipalidad de Chacabuco",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPME0yWGZ2OGl2cWJBUEE4WTR2V0JlQ2hDNENNSnB2Tlh6dERqaTMya3lmLXJvYUZRM1FUaHFFLXg5c0RRLU14OEw2SmZ2bll3NDVQVzJaRDh4R1lPWjJubmktZEdoZmtDdG9ub2xNQk4tNGdqbmc2cHVQYjJWNTJ4NDc1aDl6Z21oU3Fr?oc=5",
-     "dominio": "chacabuco.gob.ar"
-    },
-    {
-     "medio": "municipalidad de Chacabuco",
-     "url": "https://chacabuco.gob.ar/golia-entrego-reconocimientos-a-jubilados-municipales-y-trabajadores-con-extensa-trayectoria/",
-     "dominio": "chacabuco.gob.ar"
-    }
-   ],
-   "cantidad_notas": 6,
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-30T21:34-03:00"
-  },
-  {
-   "id": "olavarria-nueva-sede",
-   "titulo": "Olavarría: nueva sede con un llamado a la unidad del peronismo",
-   "resumen": "Vive Click informó que el Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027.",
-   "tono": "positivo",
-   "dirigentes": [],
-   "principales": [
-    {
-     "medio": "Vive Click",
-     "titulo": "El Foro Olavarría inauguró su nueva sede con un llamado a la unidad del peronismo de cara a 2027 - Central de Noticias",
-     "url": "https://vive.click/el-foro-olavarria-inauguro-su-nueva-sede-con-un-llamado-a-la-unidad-del-peronismo-de-cara-a-2027-central-de-noticias/",
-     "fecha": "2026-12-30T05:02-03:00",
-     "dominio": "vive.click"
-    }
-   ],
-   "otras": [],
-   "cantidad_notas": 1,
-   "vigente_desde": "2026-12-31T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-31T13:34-03:00"
   }
  ],
- "redes": [
-  {
-   "url": "https://twitter.com/ceciliamoreauok/status/2138379511850737816",
-   "autor": "@ceciliamoreauok",
-   "nota": "Cecilia Moreau, sobre la suspensión judicial de la derogación del Estatuto del Periodista.",
-   "vigente_desde": "2026-12-31T21:33-03:00",
-   "desde_hora": "22",
-   "sumado": "2026-12-31T21:33-03:00"
-  }
- ],
+ "redes": [],
  "entrevistas": [
+  {
+   "youtube": "04JvNH-DKAY",
+   "titulo": "🗳️ \"EL PERONISMO TIENE QUE ORDENARLE LA VIDA A LOS ARGENTINOS\" | Cecilia Moreau en Batalla Cultural",
+   "canal": "El Destape",
+   "fecha_txt": "hace 2 h",
+   "duracion": "18:39",
+   "url": "https://www.youtube.com/watch?v=04JvNH-DKAY",
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
+  {
+   "youtube": "EvR51EQy5XI",
+   "titulo": "Diego Giuliano, en carrera para competir por la gobernación de Santa Fe",
+   "canal": "Telefe Santa Fe",
+   "fecha_txt": "hace 1 h",
+   "duracion": "9:54",
+   "url": "https://www.youtube.com/watch?v=EvR51EQy5XI",
+   "vigente_desde": "2027-01-01T21:34-03:00",
+   "desde_hora": "22",
+   "sumado": "2027-01-01T21:34-03:00"
+  },
   {
    "youtube": "G_dycvdDNMI",
    "titulo": "Faltó planificación, inversión y organización seria (Katia Blanc - Diputada provincial FR)",
@@ -560,44 +489,11 @@
    "vigente_desde": "2027-01-01T13:33-03:00",
    "desde_hora": "14",
    "sumado": "2027-01-01T13:33-03:00"
-  },
-  {
-   "youtube": "S-KnLw2fGX0",
-   "titulo": "\"Esta va a ser la última Navidad de Milei como presidente\" Cecilia Moreau",
-   "canal": "Radio10",
-   "fecha_txt": "hace 1 h",
-   "duracion": "8:41",
-   "url": "https://www.youtube.com/watch?v=S-KnLw2fGX0",
-   "vigente_desde": "2026-12-31T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-31T13:34-03:00"
-  },
-  {
-   "youtube": "czTqpTkfvbk",
-   "titulo": "Sebastián Galmarini: La política entre la lógica y el corazón | CRUCES",
-   "canal": "NT | No Temas ",
-   "fecha_txt": "hace 2 h",
-   "duracion": "45:22",
-   "url": "https://www.youtube.com/watch?v=czTqpTkfvbk",
-   "vigente_desde": "2026-12-31T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-31T13:34-03:00"
-  },
-  {
-   "youtube": "ZLMDLJjaHKU",
-   "titulo": "Diego Giuliano perfiló su candidatura para ser Gobernador de Santa Fe",
-   "canal": "Radio LT10",
-   "fecha_txt": "hace 3 h",
-   "duracion": "16:33",
-   "url": "https://www.youtube.com/watch?v=ZLMDLJjaHKU",
-   "vigente_desde": "2026-12-31T13:34-03:00",
-   "desde_hora": "14",
-   "sumado": "2026-12-31T13:34-03:00"
   }
  ],
  "metricas": {
-  "notas_analizadas": 24,
-  "medios": 23,
-  "temas": 11
+  "notas_analizadas": 45,
+  "medios": 38,
+  "temas": 10
  }
 }

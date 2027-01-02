@@ -1,19 +1,181 @@
 {
-  "hora": "14",
+  "hora": "22",
   "claves": [
-    {"texto": "Al comenzar el año electoral, distintos medios se ocuparon de la interna del peronismo. HolaSalta la describió como una interna entre el gobernador Axel Kicillof y Sergio Massa con Cristina Kirchner, e InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner inician el verano sin candidatos ni reglas electorales definidas.", "fuentes": ["1697815918e3", "6c3d599e1d1e"]},
-    {"texto": "El gobernador Axel Kicillof confirmó que viajará a Brasil para la asunción de Luiz Inácio Lula da Silva. Según TN y Diario Popular, se esperan también las presencias de Máximo Kirchner y de Sergio Massa.", "fuentes": ["762649ae8b1b", "3eaaa3b3250e"]},
-    {"texto": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia de Buenos Aires, según Provincia Noticias.", "fuentes": ["82e9b0960248"]},
-    {"texto": "Tribuna de Periodistas publicó una nota sobre un entramado de operaciones con dólares y cuevas que, según el medio, estaría vinculado a hombres de Alberto Fernández y de Sergio Massa.", "fuentes": ["1fddb3e7329e"]}
+    {
+      "texto": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, a la que también fue invitado Sergio Massa. Según 617 News, el acto puede convertirse en una foto política del peronismo.",
+      "fuentes": [
+        "176a04a9a09b",
+        "08100869f992",
+        "4a9330902b25"
+      ]
+    },
+    {
+      "texto": "En una entrevista con El Destape, Cecilia Moreau sostuvo que el peronismo tiene que ordenarle la vida a los argentinos.",
+      "fuentes": [
+        "1f2c6a378bb6"
+      ]
+    },
+    {
+      "texto": "El empresario José Luis Manzano calificó con un 9 la gestión de Javier Milei y, según Radio Gol, expresó una crítica a la devaluación realizada por Sergio Massa.",
+      "fuentes": [
+        "ac2c2edb3eff",
+        "33a79107c6ab"
+      ]
+    },
+    {
+      "texto": "En Tigre, el intendente Julio Zamora denunció una maniobra con bots. Zona Norte Diario informó que la denuncia incluyó una indirecta hacia el espacio de Sergio Massa.",
+      "fuentes": [
+        "03e1adc5c6b9"
+      ]
+    }
   ],
   "retirar": [],
   "temas": [
-    {"id": "interna-peronista-2027", "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
-     "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. InfoPlatense señaló que Kicillof, Massa y Máximo Kirchner arrancan un verano de campaña sin candidatos ni reglas electorales definidas.",
-     "tono": "neutro", "dirigentes": ["Sergio Massa"],
-     "principales": ["0acfe5253b18", "1697815918e3", "6c3d599e1d1e"],
-     "otras": ["bbcd239f427b", "289f238f070c", "cbc33f794ede"]}
+    {
+      "id": "kicillof-lula-massa",
+      "titulo": "Asunción de Lula: Kicillof confirmó su viaje a Brasil y se espera la presencia de Massa y Máximo Kirchner",
+      "resumen": "El gobernador Axel Kicillof confirmó que asistirá a la asunción de Lula da Silva en Brasil, y Diario UNO informó que se espera a Sergio Massa y Máximo Kirchner. 617 News señaló que el acto puede convertirse en una foto política del peronismo. Según InfoPlatense y TN, Javier Milei no fue invitado y el Gobierno aún no definió si enviará un representante.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "176a04a9a09b",
+        "4a9330902b25",
+        "762649ae8b1b"
+      ],
+      "otras": [
+        "08100869f992",
+        "c54a51c43a31",
+        "40da13b9453e",
+        "a2e9c88d4f94",
+        "e7fd53865822",
+        "531d31a5df29",
+        "3eaaa3b3250e",
+        "3ca2a913965b",
+        "8c7d40abc635"
+      ]
+    },
+    {
+      "id": "moreau-batalla-cultural",
+      "titulo": "Cecilia Moreau: \"El peronismo tiene que ordenarle la vida a los argentinos\"",
+      "resumen": "Cecilia Moreau fue entrevistada en el programa Batalla Cultural de El Destape, donde afirmó que el peronismo tiene que ordenarle la vida a los argentinos.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Cecilia Moreau"
+      ],
+      "principales": [
+        "1f2c6a378bb6"
+      ],
+      "otras": []
+    },
+    {
+      "id": "interna-peronista-2027",
+      "titulo": "Comienza el año electoral: la interna del peronismo entre Kicillof, Massa y Cristina Kirchner",
+      "resumen": "Con el inicio de 2027, varios medios repasaron el escenario del peronismo. Infobae informó que Kicillof comienza el año con el objetivo de una candidatura presidencial y sin poder esquivar la interna, y HolaSalta tituló sobre la interna entre Kicillof y Massa con Cristina Kirchner. El Diario de la Pampa señaló que Cristina Kirchner llega a 2027 con menos poder, pero conserva influencia en el peronismo.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "0acfe5253b18",
+        "1697815918e3",
+        "724f8eda838c"
+      ],
+      "otras": [
+        "6c3d599e1d1e",
+        "3b5949ad5543",
+        "289f238f070c",
+        "cbc33f794ede",
+        "d92430db02da",
+        "db1c50cf906a"
+      ]
+    },
+    {
+      "id": "manzano-milei-massa",
+      "titulo": "José Luis Manzano calificó la gestión de Milei y criticó la devaluación de Massa",
+      "resumen": "El empresario José Luis Manzano le puso un 9 al Gobierno de Javier Milei y destacó la velocidad del ajuste, según Clarín. Radio Gol informó que también marcó una crítica a la devaluación realizada por Sergio Massa.",
+      "tono": "negativo",
+      "dirigentes": [
+        "Sergio Massa"
+      ],
+      "principales": [
+        "ac2c2edb3eff",
+        "33a79107c6ab"
+      ],
+      "otras": []
+    },
+    {
+      "id": "tigre-zamora-bots",
+      "titulo": "Tigre: Julio Zamora denunció una maniobra con bots",
+      "resumen": "El intendente de Tigre, Julio Zamora, denunció una maniobra con bots. Según Zona Norte Diario, la denuncia incluyó una indirecta dirigida al espacio de Sergio Massa bajo la frase \"la ventajita de siempre\".",
+      "tono": "negativo",
+      "dirigentes": [],
+      "principales": [
+        "03e1adc5c6b9"
+      ],
+      "otras": []
+    },
+    {
+      "id": "elecciones-pba-caba-nombres",
+      "titulo": "Elecciones 2027: los nombres que suenan para la Provincia y la Ciudad de Buenos Aires",
+      "resumen": "Agencia Noticias Argentinas y otros medios repasaron los dirigentes que aparecen en la carrera por la gobernación bonaerense y la jefatura de Gobierno porteña. Entre los nombres mencionados figuran Sebastián Galmarini y Juan Andreotti, junto a Diego Santilli, Victoria Tolosa Paz, Jorge Macri y Horacio Rodríguez Larreta.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Sebastián Galmarini",
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "533526e65888",
+        "0ff1d25eb70a",
+        "5d3f22664be4"
+      ],
+      "otras": [
+        "7febad391ae8",
+        "eecdef20ee33"
+      ]
+    },
+    {
+      "id": "michel-plan-tributario",
+      "titulo": "Guillermo Michel cuestionó el plan tributario de Milei",
+      "resumen": "Según El Intransigente, Guillermo Michel cuestionó el plan tributario del Gobierno de Javier Milei.",
+      "tono": "neutro",
+      "dirigentes": [
+        "Guillermo Michel"
+      ],
+      "principales": [
+        "197d950639fc"
+      ],
+      "otras": []
+    },
+    {
+      "id": "san-fernando-escuelas",
+      "titulo": "San Fernando: Andreotti renueva cinco escuelas y anunció una nueva Central de Protección Ciudadana",
+      "resumen": "El intendente Juan Andreotti puso en marcha la renovación de cinco establecimientos educativos durante el verano, según Infomiba y Redacción Norte. Cronos Noticias informó además que anunció la construcción de una nueva Central de Protección Ciudadana para el distrito.",
+      "tono": "positivo",
+      "dirigentes": [
+        "Juan Andreotti"
+      ],
+      "principales": [
+        "784e0378eb9d",
+        "7e36574ed61b",
+        "fbe12ea4f3e4"
+      ],
+      "otras": [
+        "05176c856a4c",
+        "d921e28f59ed",
+        "395272113d68",
+        "731c52716a0b"
+      ]
+    }
   ],
   "redes": [],
-  "entrevistas": [{"video_id": "G_dycvdDNMI"}]
+  "entrevistas": [
+    {
+      "video_id": "04JvNH-DKAY"
+    },
+    {
+      "video_id": "EvR51EQy5XI"
+    }
+  ]
 }
